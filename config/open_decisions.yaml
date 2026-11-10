@@ -4,25 +4,36 @@ protocol: v2.0
 status: UNSET_UNTIL_FREEZE_1
 
 llm:
-  provider: null
-  snapshot_id: null
-  stated_training_cutoff: null
-  data_use_terms: null
-  region: null
+  # AP-8. PROPOSED, pending team and guide sign-off. No hosted API.
+  provider: local-open-weights
+  snapshot_id: microsoft/Phi-4-mini-instruct@cfbefacb99257ffa30c83adab238a50856ac3083
+  stated_training_cutoff: "June 2024 (publicly available data); trained Nov–Dec 2024 — HF model card"
+  data_use_terms: "MIT. Weights are not sent to a hosted API. No training on study prompts."
+  region: local
   api_version: null
-  open_weights_replicate: null
-  open_weights_model: null
+  open_weights_replicate: optional
+  open_weights_model: meta-llama/Llama-3.2-3B-Instruct@0cb88a4f764b7a12671c53f0838cd831a0843b95
   open_weights_hash: null
+  status: PROPOSED
+  note: "The Llama replicate is gated. It is not downloaded in Stage 3. Its weight hash stays null until the user accepts the licence and a download is hashed."
 
 budget:
-  total_usd: null
-  total_inr: null
+  total_usd: 0
+  total_inr: 0
   token_cap: null
+  cpu_hours_cap: 72
+  cpu_hours_cap_status: PROPOSED
+  max_new_tokens_per_chunk: 1536
+  max_prompt_tokens: 16384
+  chunk_blocks: 20
   # Section 11.2 drop order is specified; it is not a decision to drop any arm.
   tier2_drop_order: [X3, X2, X6, X5, E7]
 
 custodian:
   identity: null
+  proposed: "Dr. A Robert Singh"
+  status: PROPOSED_PENDING_CONSENT_AND_PUBLIC_KEY
+  recipient: null
   # Recommended in Section 1.1; not appointed here.
   recommendation: "Dr. A Robert Singh or a nominated lab member who does not develop models or prompts"
 
@@ -59,3 +70,43 @@ tier2_tier3:
   # Stage 1 does not drop them and does not execute them.
   tier2_enabled: null
   tier3_enabled: null
+
+# AP-3. PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off.
+# Informed by the fold_L4 dev pilot. Does not change δ, the endpoint, the margins, or H1/H2.
+action_space:
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC
+  amendment: AP-3
+  needs_guide_signoff: true
+  group_4_5_and_silent: [1.0, 0.75, 0.5, 0.0]
+  group_3_unlisted_and_pooled_nonsilent: [1.0, 0.75, 0.5]
+  protected: [1.0]
+  e3_group3_unlisted_branch:
+    same_annotation_points: true
+    threshold_offset: 1
+    multipliers: [0.75, 0.5]
+  zero_forbidden_for: [group_3, unlisted, pooled_nonsilent]
+  oracle_reported_in_both_spaces: true
+
+# AP-4 / U8. Written before any U3 pilot output is computed. Pending guide sign-off.
+u8:
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC
+  amendment: AP-4
+  fixed_before_u3: true
+  needs_guide_signoff: true
+  if_family_a_vetoed:
+    label: insufficient_headroom
+    hypothesis_tested: false
+    still_reported_descriptively: [theta, tost, safety_coprimaries]
+    lead_confirmatory_family: study_B_under_its_own_preregistered_veto
+    secondaries_reported_as_planned: [S3, S4, S5]
+
+# D3. The user delegated the choice. The panel selected approve-with-conditions.
+u3:
+  approved: true
+  basis: "user delegated the choice to the panel on 11 Nov 2026 (message pt26u); panel selected approve-with-conditions"
+  conditions:
+    - after freeze1-rc1
+    - deterministic arms and oracle only
+    - fold-local selection
+    - fold_L1 source not label-used
+    - no sealed reads
