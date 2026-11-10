@@ -13,11 +13,13 @@ from core.hashing import sha256_json
 from editors.aggregate import aggregate_runs, budget_clip
 from editors.contract import SCALES
 from editors.llm_backend.stub import StubBackend
+from features.whitelist import assert_names_allowed, pack_key_names
 
 MAX_WORDS = 40
 
 
 def render_prompt(task_template: str, *, drug: str, budget_b: int, kappa: float, pack: list[dict]) -> str:
+    assert_names_allowed(pack_key_names(pack), where="prompt pack")
     return task_template.format(
         drug=drug,
         budget_b=budget_b,

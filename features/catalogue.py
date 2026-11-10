@@ -10,6 +10,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from features.whitelist import ALLOWED_WHO_COLUMNS, assert_names_allowed
+
 _AA3 = {
     "Ala": "A", "Arg": "R", "Asn": "N", "Asp": "D", "Cys": "C",
     "Gln": "Q", "Glu": "E", "Gly": "G", "His": "H", "Ile": "I",
@@ -83,16 +85,36 @@ def load_graded_list(path: Path, *, drugs: tuple[str, ...] = ("RIF", "INH")) -> 
     header = rows[header_index]
     # The sheet repeats column names across the ALL and WHO blocks.
     # Positions used here were read from this file on 2026-11-10.
+    # Indices were read from this workbook on 2026-11-10. Only whitelist columns
+    # are copied. Lineage counts and SOLO statistics are not.
     wanted = {
         "drug": 0,
         "gene": 1,
         "variant": 2,
+        "tier": 5,
         "effect": 6,
         "genomic_position": 7,
         "initial_grade": 65,
         "final_grade": 68,
         "change_vs_2nd": 70,
     }
+    used_headers = [
+        header[index]
+        for index in (
+            wanted["drug"],
+            wanted["gene"],
+            wanted["variant"],
+            wanted["tier"],
+            wanted["effect"],
+            wanted["genomic_position"],
+            wanted["final_grade"],
+            wanted["change_vs_2nd"],
+        )
+    ]
+    assert_names_allowed(used_headers, where="WHO columns copied into the catalogue table")
+    for name in used_headers:
+        if name not in ALLOWED_WHO_COLUMNS:
+            raise ValueError(f"WHO column {name!r} is not on the pack whitelist.")
     records = []
     names = {DRUG_NAMES[drug] for drug in drugs}
     for row in rows[header_index + 1 :]:
@@ -107,6 +129,7 @@ def load_graded_list(path: Path, *, drugs: tuple[str, ...] = ("RIF", "INH")) -> 
                 "drug": drug,
                 "gene": row[wanted["gene"]],
                 "who_variant": row[wanted["variant"]],
+                "tier": row[wanted["tier"]],
                 "effect": row[wanted["effect"]],
                 "genomic_position": row[wanted["genomic_position"]],
                 "grade_3rd": final,

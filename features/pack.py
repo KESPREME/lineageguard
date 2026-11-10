@@ -6,6 +6,7 @@ import numpy as np
 import pandas as pd
 
 from core.hashing import sha256_json
+from features.whitelist import assert_names_allowed, pack_key_names
 
 
 def stratum_codes(lineages: np.ndarray) -> dict[str, str]:
@@ -83,6 +84,7 @@ def editor_pack(features: pd.DataFrame, stats: pd.DataFrame, *, grade_column: st
                 else float(part["pocket_distance_angstrom"].min()),
             }
         )
+    assert_names_allowed(pack_key_names(packs), where="editor pack")
     return packs
 
 
