@@ -1,0 +1,504 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T19:10:46.034358+00:00",
+    "ist": "2026-11-11T00:40:46.034358+05:30"
+  },
+  "sealed_files_opened": false,
+  "replicates": 2000,
+  "drugs": {
+    "RIF": {
+      "e3_selected": {
+        "name": "B10_k0.5_t2_m0.5",
+        "identity": false,
+        "B": 10,
+        "kappa": 0.5,
+        "threshold": 2,
+        "multiplier": 0.5
+      },
+      "oracle_kappa": 0.25,
+      "prompt_fold_L4_source": {
+        "characters": 64257,
+        "blocks": 127,
+        "chunks": {
+          "20": 7,
+          "40": 4,
+          "60": 3
+        },
+        "approximate_tokens_chars_over_4": 16065,
+        "tokenizer": "none installed; characters/4, provider tokenizer differs"
+      },
+      "pseudo_targets": [
+        {
+          "pseudo_target": [
+            "L1"
+          ],
+          "bootstrap": {
+            "singleton": {
+              "rows": 562,
+              "delta_e3": {
+                "point": 2.616429531010489e-05,
+                "se": 0.00023632575883637501,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 7.322611811400731e-05,
+                "se": 0.00020904908567890331,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009726981107789703,
+                "se": 0.0006449572322774391,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 562,
+              "delta_e3": {
+                "point": 2.616429531010489e-05,
+                "se": 0.0004239079852383927,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 7.322611811400731e-05,
+                "se": 0.0004569527658745541,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009726981107789703,
+                "se": 0.0005186973608205193,
+                "replicates": 2000
+              }
+            },
+            "snp_12_marin_rlc_plus_drug_loci": {
+              "rows": 562,
+              "delta_e3": {
+                "point": 2.616429531010489e-05,
+                "se": 0.00024780793609464256,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 7.322611811400731e-05,
+                "se": 0.00021083038888209212,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009726981107789703,
+                "se": 0.000665860006700403,
+                "replicates": 2000
+              }
+            }
+          },
+          "dominant_site_excluded": {
+            "site": "10",
+            "resistant_at_site": 35,
+            "resistant": 119,
+            "rows_remaining": 510,
+            "b0_brier": 0.0465478552311189,
+            "e3_brier": 0.04654957964521022,
+            "h_e3": -1.7244140913183492e-06,
+            "h_oracle": 0.0010562721560175778
+          }
+        },
+        {
+          "pseudo_target": [
+            "L2"
+          ],
+          "bootstrap": {
+            "singleton": {
+              "rows": 4069,
+              "delta_e3": {
+                "point": 0.0004403076312428783,
+                "se": 8.997237488393486e-05,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0010425511261903872,
+                "se": 0.0004862053404302825,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0008383547439717934,
+                "se": 0.00020052074726835872,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 4069,
+              "delta_e3": {
+                "point": 0.0004403076312428783,
+                "se": 0.00015320551818323217,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0010425511261903872,
+                "se": 0.0007070659287435854,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0008383547439717934,
+                "se": 0.00033856600681306573,
+                "replicates": 2000
+              }
+            },
+            "snp_12_marin_rlc_plus_drug_loci": {
+              "rows": 4061,
+              "delta_e3": {
+                "point": 0.00043993088959910776,
+                "se": 0.0001046277945392955,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.001039690334724827,
+                "se": 0.0005484516011451032,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0008375544720418127,
+                "se": 0.00024614309021863057,
+                "replicates": 2000
+              }
+            }
+          },
+          "dominant_site_excluded": {
+            "site": "04",
+            "resistant_at_site": 448,
+            "resistant": 1847,
+            "rows_remaining": 3579,
+            "b0_brier": 0.03232212074329476,
+            "e3_brier": 0.03175189390430743,
+            "h_e3": 0.0005702268389873311,
+            "h_oracle": 0.0011183569095262295
+          }
+        },
+        {
+          "pseudo_target": [
+            "L3"
+          ],
+          "bootstrap": {
+            "singleton": {
+              "rows": 843,
+              "delta_e3": {
+                "point": 0.0005346199709780342,
+                "se": 0.00026195418873084937,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": -0.0023055193205046356,
+                "se": 0.0006510623012198615,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.000905843361606741,
+                "se": 0.00035542130174652466,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 843,
+              "delta_e3": {
+                "point": 0.0005346199709780342,
+                "se": 0.0007319466868315221,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": -0.0023055193205046356,
+                "se": 0.0010863892943633873,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.000905843361606741,
+                "se": 0.0004862040703471321,
+                "replicates": 2000
+              }
+            },
+            "snp_12_marin_rlc_plus_drug_loci": {
+              "rows": 843,
+              "delta_e3": {
+                "point": 0.0005346199709780342,
+                "se": 0.00026726233994483486,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": -0.0023055193205046356,
+                "se": 0.0007195565511427486,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.000905843361606741,
+                "se": 0.00035191057698137493,
+                "replicates": 2000
+              }
+            }
+          },
+          "dominant_site_excluded": {
+            "site": "06",
+            "resistant_at_site": 256,
+            "resistant": 370,
+            "rows_remaining": 530,
+            "b0_brier": 0.029577354919489006,
+            "e3_brier": 0.029106751665094407,
+            "h_e3": 0.00047060325439459913,
+            "h_oracle": 0.0002607459134508078
+          }
+        }
+      ],
+      "convergence_warnings": []
+    },
+    "INH": {
+      "e3_selected": {
+        "name": "identity",
+        "identity": true,
+        "B": null,
+        "kappa": null,
+        "threshold": null,
+        "multiplier": 1.0
+      },
+      "oracle_kappa": 0.25,
+      "prompt_fold_L4_source": {
+        "characters": 38359,
+        "blocks": 74,
+        "chunks": {
+          "20": 4,
+          "40": 2,
+          "60": 2
+        },
+        "approximate_tokens_chars_over_4": 9590,
+        "tokenizer": "none installed; characters/4, provider tokenizer differs"
+      },
+      "pseudo_targets": [
+        {
+          "pseudo_target": [
+            "L1"
+          ],
+          "bootstrap": {
+            "singleton": {
+              "rows": 572,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0012861595609423293,
+                "se": 0.0005267152522104873,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006637756702449392,
+                "se": 0.0019192020545132046,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 572,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0012861595609423293,
+                "se": 0.0011165381211241006,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006637756702449392,
+                "se": 0.0026144014957722368,
+                "replicates": 2000
+              }
+            },
+            "snp_12_marin_rlc_plus_drug_loci": {
+              "rows": 572,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0012861595609423293,
+                "se": 0.0005265718826816141,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006637756702449392,
+                "se": 0.002011329089865192,
+                "replicates": 2000
+              }
+            }
+          },
+          "dominant_site_excluded": {
+            "site": "04",
+            "resistant_at_site": 43,
+            "resistant": 163,
+            "rows_remaining": 397,
+            "b0_brier": 0.044842154346331015,
+            "e3_brier": 0.044842154346331015,
+            "h_e3": 0.0,
+            "h_oracle": 0.007762997809855836
+          }
+        },
+        {
+          "pseudo_target": [
+            "L2"
+          ],
+          "bootstrap": {
+            "singleton": {
+              "rows": 4103,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0010528444668078223,
+                "se": 0.0001137290262234031,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.000510002935279006,
+                "se": 0.00024232551528082048,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 4103,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0010528444668078223,
+                "se": 0.00012042765625595812,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.000510002935279006,
+                "se": 0.00015859249552189846,
+                "replicates": 2000
+              }
+            },
+            "snp_12_marin_rlc_plus_drug_loci": {
+              "rows": 4095,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0010517536051118416,
+                "se": 0.00017727019767082837,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0005139617085785017,
+                "se": 0.0002829260810321988,
+                "replicates": 2000
+              }
+            }
+          },
+          "dominant_site_excluded": {
+            "site": "04",
+            "resistant_at_site": 449,
+            "resistant": 2289,
+            "rows_remaining": 3617,
+            "b0_brier": 0.029644007543609647,
+            "e3_brier": 0.029644007543609647,
+            "h_e3": 0.0,
+            "h_oracle": 0.0005642480630184965
+          }
+        },
+        {
+          "pseudo_target": [
+            "L3"
+          ],
+          "bootstrap": {
+            "singleton": {
+              "rows": 868,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0009189297118453038,
+                "se": 0.0005971304355128744,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0003206499947078917,
+                "se": 0.00020963135504101612,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 868,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0009189297118453038,
+                "se": 0.001219676348362279,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0003206499947078917,
+                "se": 0.00023625683269163977,
+                "replicates": 2000
+              }
+            },
+            "snp_12_marin_rlc_plus_drug_loci": {
+              "rows": 868,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "delta_c1": {
+                "point": 0.0009189297118453038,
+                "se": 0.0006145342718227321,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0003206499947078917,
+                "se": 0.0002108189030324932,
+                "replicates": 2000
+              }
+            }
+          },
+          "dominant_site_excluded": {
+            "site": "06",
+            "resistant_at_site": 271,
+            "resistant": 405,
+            "rows_remaining": 545,
+            "b0_brier": 0.03002323906590146,
+            "e3_brier": 0.03002323906590146,
+            "h_e3": 0.0,
+            "h_oracle": -8.179188920301103e-05
+          }
+        }
+      ],
+      "convergence_warnings": []
+    }
+  },
+  "call_counts_panel_reading": {
+    "note": "Formulas as read by the gap panel from protocol section 14. R=5. Not a price lookup. The '2 extra' noise term is the panel's reading.",
+    "F3": {
+      "tier1_L_X1_X4": 90,
+      "tier2_X2_X3_X5_X6_E7": 150,
+      "study_B_Lk": 600,
+      "study_B_noise_panel": 240,
+      "pilot_80v_to_120v": "80v-120v"
+    },
+    "F4": {
+      "tier1_L_X1_X4": 120,
+      "tier2_X2_X3_X5_X6_E7": 200,
+      "study_B_Lk": 800,
+      "study_B_noise_panel": 320,
+      "pilot_80v_to_120v": "80v-120v"
+    }
+  },
+  "folds_not_rendered": "Prompts for fold_L1, fold_L2 and fold_L3 were not rendered. Their source tables contain L4 labels, and that use is not approved."
+}
