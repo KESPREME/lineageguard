@@ -90,6 +90,28 @@ def _position_mode(changed: set[int], who: set[int], codon: set[int]) -> str | N
     return None
 
 
+NUCLEOTIDE_LEVEL_GENES = {"fabG1", "furA", "aftA"}
+
+
+def codon_check(genome: str, locus: Locus, amino: int, ref_aa: str, who_positions: list[int]) -> dict:
+    """Reference-codon check used for protein-level genes.
+
+    A row is codon-verified when the H37Rv codon translates to WHO's reference
+    amino acid and at least one listed genomic position lies in that codon.
+    """
+    codon = reference_codon(genome, locus, amino)
+    translated = CODON.get(codon)
+    codon_pos = _codon_positions(locus, amino)
+    in_codon = sorted(set(who_positions) & codon_pos)
+    return {
+        "reference_codon": codon,
+        "translated": translated,
+        "codon_positions": sorted(codon_pos),
+        "positions_in_codon": in_codon,
+        "verified": bool(codon) and translated == ref_aa and bool(in_codon),
+    }
+
+
 def _protein_alleles(
     genome: str,
     locus: Locus,
@@ -216,6 +238,12 @@ def map_catalogue(
         mapped_tokens: list[dict] = []
         reason = None
         how = None
+        codon_info = {
+            "reference_codon": None,
+            "translated": None,
+            "positions_in_codon": [],
+            "position_agreement": None,
+        }
         feature_rule = _feature_rule(variant)
         if feature_rule is not None:
             how = "aggregate_rule"
@@ -240,8 +268,16 @@ def map_catalogue(
                 if locus is None or ref_aa is None or alt_aa is None:
                     reason = "gene_not_in_study_loci" if locus is None else "amino_acid_unparsed"
                 else:
+                    amino = int(protein.group("pos"))
+                    check = codon_check(genome, locus, amino, ref_aa, positions)
+                    codon_info = {
+                        "reference_codon": check["reference_codon"],
+                        "translated": check["translated"],
+                        "positions_in_codon": check["positions_in_codon"],
+                        "position_agreement": None,
+                    }
                     candidates, reason = _protein_alleles(
-                        genome, locus, int(protein.group("pos")), ref_aa, alt_aa, positions
+                        genome, locus, amino, ref_aa, alt_aa, positions
                     )
                     seen = set()
                     modes = []
@@ -253,18 +289,32 @@ def map_catalogue(
                                 continue
                             seen.add(identity)
                             mapped_tokens.append(token)
-                    if mapped_tokens:
+                    nucleotide_level = gene in NUCLEOTIDE_LEVEL_GENES
+                    if mapped_tokens and nucleotide_level:
                         how = "codon_positions:" + ",".join(sorted(set(modes)))
+                        codon_info["position_agreement"] = how
                         allele_set = None
-                    elif string_key is not None and string_rows > 0 and reason == "no_codon_matches_who_positions":
-                        # The reference codon is the named amino acid, and that
-                        # token is in the table, but the position list does not
-                        # meet the codon rule. Keep the row, and say so.
-                        how = "amino_acid_name_position_disagrees"
+                    elif mapped_tokens and check["verified"]:
+                        how = "amino_acid_level_match_codon_verified"
+                        codon_info["position_agreement"] = "codon_positions:" + ",".join(sorted(set(modes)))
+                        allele_set = None
+                    elif (
+                        not nucleotide_level
+                        and check["verified"]
+                        and string_key is not None
+                        and string_rows > 0
+                    ):
+                        # Protein-level genes are graded by amino-acid name.
+                        # The position list is not the join key. The codon
+                        # check above is what makes the name usable.
+                        how = "amino_acid_level_match_codon_verified"
+                        codon_info["position_agreement"] = "name_only_codon_verified"
                         mapped_tokens = [
                             {"gene": string_key[0], "mutation": string_key[1], "rows": string_rows}
                         ]
                         reason = None
+                    elif nucleotide_level and reason == "no_codon_matches_who_positions":
+                        reason = "nucleotide_level_gene_requires_position_match"
             elif indel:
                 locus = loci.get(indel.group("gene"))
                 if locus is None:
@@ -306,6 +356,10 @@ def map_catalogue(
                 "string_key": None if string_key is None else list(string_key),
                 "tokens": mapped_tokens,
                 "reason": reason,
+                "reference_codon": codon_info["reference_codon"],
+                "translated": codon_info["translated"],
+                "positions_in_codon": codon_info["positions_in_codon"],
+                "position_agreement": codon_info["position_agreement"],
             }
         )
     return {"rows": rows_out, "token_counts": {f"{g}:{m}": n for (g, m), n in counts.items()}}

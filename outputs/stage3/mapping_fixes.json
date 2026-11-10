@@ -1,0 +1,1400 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T20:00:53.324780+00:00",
+    "ist": "2026-11-11T01:30:53.324780+05:30"
+  },
+  "sealed_files_opened": false,
+  "phenotype_columns_read": false,
+  "annex_b_sha256": "2d3348e95f61b5752971690f2d9f113a7055c405bb1b9056ebc8e73092861860",
+  "summary": {
+    "by_drug": {
+      "RIF": {
+        "rows": 9681,
+        "by_grade": {
+          "1": {
+            "rows": 28,
+            "rows_mapped": 24,
+            "rows_observed": 24,
+            "rows_unmapped": 4,
+            "rows_unmapped_and_observed": 0
+          },
+          "2": {
+            "rows": 121,
+            "rows_mapped": 76,
+            "rows_observed": 76,
+            "rows_unmapped": 45,
+            "rows_unmapped_and_observed": 0
+          },
+          "3": {
+            "rows": 5953,
+            "rows_mapped": 1392,
+            "rows_observed": 1374,
+            "rows_unmapped": 4561,
+            "rows_unmapped_and_observed": 0
+          },
+          "4": {
+            "rows": 3493,
+            "rows_mapped": 699,
+            "rows_observed": 699,
+            "rows_unmapped": 2794,
+            "rows_unmapped_and_observed": 0
+          },
+          "5": {
+            "rows": 86,
+            "rows_mapped": 29,
+            "rows_observed": 29,
+            "rows_unmapped": 57,
+            "rows_unmapped_and_observed": 0
+          }
+        },
+        "string_join_hit_rows": 1451,
+        "position_or_rule_mapped_rows": 2220
+      },
+      "INH": {
+        "rows": 9389,
+        "by_grade": {
+          "1": {
+            "rows": 10,
+            "rows_mapped": 10,
+            "rows_observed": 10,
+            "rows_unmapped": 0,
+            "rows_unmapped_and_observed": 0
+          },
+          "2": {
+            "rows": 254,
+            "rows_mapped": 137,
+            "rows_observed": 137,
+            "rows_unmapped": 117,
+            "rows_unmapped_and_observed": 0
+          },
+          "3": {
+            "rows": 6810,
+            "rows_mapped": 1221,
+            "rows_observed": 1204,
+            "rows_unmapped": 5589,
+            "rows_unmapped_and_observed": 0
+          },
+          "4": {
+            "rows": 2242,
+            "rows_mapped": 317,
+            "rows_observed": 317,
+            "rows_unmapped": 1925,
+            "rows_unmapped_and_observed": 0
+          },
+          "5": {
+            "rows": 73,
+            "rows_mapped": 13,
+            "rows_observed": 13,
+            "rows_unmapped": 60,
+            "rows_unmapped_and_observed": 0
+          }
+        },
+        "string_join_hit_rows": 881,
+        "position_or_rule_mapped_rows": 1698
+      }
+    },
+    "group12_unmapped_and_observed": []
+  },
+  "name_only_codon_verified_rows": [
+    {
+      "drug": "INH",
+      "variant": "katG_p.Lys557Arg",
+      "grade": "3",
+      "reference_codon": "AAG",
+      "translated": "K",
+      "positions": [
+        2154442,
+        2154439,
+        2154441
+      ],
+      "positions_in_codon": [
+        2154441,
+        2154442
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "K557R",
+          "rows": 6
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Phe567Tyr",
+      "grade": "3",
+      "reference_codon": "TTC",
+      "translated": "F",
+      "positions": [
+        2154411,
+        2154412,
+        2154409
+      ],
+      "positions_in_codon": [
+        2154411,
+        2154412
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "F567Y",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Ala492Asp",
+      "grade": "3",
+      "reference_codon": "GCC",
+      "translated": "A",
+      "positions": [
+        2154637,
+        2154634,
+        2154636
+      ],
+      "positions_in_codon": [
+        2154636,
+        2154637
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "A492D",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Ala348Gly",
+      "grade": "3",
+      "reference_codon": "GCT",
+      "translated": "A",
+      "positions": [
+        2155068,
+        2155065,
+        2155069
+      ],
+      "positions_in_codon": [
+        2155068,
+        2155069
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "A348G",
+          "rows": 4
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Gly712Ala",
+      "grade": "3",
+      "reference_codon": "GGC",
+      "translated": "G",
+      "positions": [
+        2153976,
+        2153973,
+        2153977,
+        2153975
+      ],
+      "positions_in_codon": [
+        2153976,
+        2153977
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "G712A",
+          "rows": 3
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Val386Glu",
+      "grade": "3",
+      "reference_codon": "GTG",
+      "translated": "V",
+      "positions": [
+        2154954,
+        2154951,
+        2154955,
+        2154952
+      ],
+      "positions_in_codon": [
+        2154954,
+        2154955
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "V386E",
+          "rows": 6
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Val166Ile",
+      "grade": "3",
+      "reference_codon": "GTT",
+      "translated": "V",
+      "positions": [
+        2155612,
+        2155616,
+        2155613,
+        2155614
+      ],
+      "positions_in_codon": [
+        2155614,
+        2155616
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "V166I",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Ser140Asn",
+      "grade": "3",
+      "reference_codon": "AGC",
+      "translated": "S",
+      "positions": [
+        2155693,
+        2155691,
+        2155692,
+        2155689
+      ],
+      "positions_in_codon": [
+        2155692,
+        2155693
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "S140N",
+          "rows": 15
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Pro280Ser",
+      "grade": "3",
+      "reference_codon": "CCG",
+      "translated": "P",
+      "positions": [
+        2155270,
+        2155274,
+        2155272
+      ],
+      "positions_in_codon": [
+        2155272,
+        2155274
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "P280S",
+          "rows": 18
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "katG_p.Ile462Met",
+      "grade": "3",
+      "reference_codon": "ATC",
+      "translated": "I",
+      "positions": [
+        2154724,
+        2154726
+      ],
+      "positions_in_codon": [
+        2154726
+      ],
+      "tokens": [
+        {
+          "gene": "katG",
+          "mutation": "I462M",
+          "rows": 2
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "ahpC_p.Ala122Thr",
+      "grade": "3",
+      "reference_codon": "GCA",
+      "translated": "A",
+      "positions": [
+        2726551,
+        2726555,
+        2726556
+      ],
+      "positions_in_codon": [
+        2726556
+      ],
+      "tokens": [
+        {
+          "gene": "ahpC",
+          "mutation": "A122T",
+          "rows": 4
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "ahpC_p.Lys192Asn",
+      "grade": "3",
+      "reference_codon": "AAG",
+      "translated": "K",
+      "positions": [
+        2726768,
+        2726778,
+        2726779
+      ],
+      "positions_in_codon": [
+        2726768
+      ],
+      "tokens": [
+        {
+          "gene": "ahpC",
+          "mutation": "K192N",
+          "rows": 2
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "inhA_p.Glu80Ala",
+      "grade": "3",
+      "reference_codon": "GAG",
+      "translated": "E",
+      "positions": [
+        1674438,
+        1674435,
+        1674440
+      ],
+      "positions_in_codon": [
+        1674440
+      ],
+      "tokens": [
+        {
+          "gene": "inhA",
+          "mutation": "E80A",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "INH",
+      "variant": "inhA_p.Tyr182His",
+      "grade": "3",
+      "reference_codon": "TAC",
+      "translated": "Y",
+      "positions": [
+        1674741,
+        1674745,
+        1674742
+      ],
+      "positions_in_codon": [
+        1674745
+      ],
+      "tokens": [
+        {
+          "gene": "inhA",
+          "mutation": "Y182H",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Lys711Arg",
+      "grade": "3",
+      "reference_codon": "AAG",
+      "translated": "K",
+      "positions": [
+        761937,
+        761933,
+        761938
+      ],
+      "positions_in_codon": [
+        761937,
+        761938
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "K711R",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Ile873Phe",
+      "grade": "3",
+      "reference_codon": "ATC",
+      "translated": "I",
+      "positions": [
+        762423,
+        762421
+      ],
+      "positions_in_codon": [
+        762423
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "I873F",
+          "rows": 14
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Ser567Pro",
+      "grade": "3",
+      "reference_codon": "TCG",
+      "translated": "S",
+      "positions": [
+        761505,
+        761502
+      ],
+      "positions_in_codon": [
+        761505
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "S567P",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Lys446Gln",
+      "grade": "2",
+      "reference_codon": "AAG",
+      "translated": "K",
+      "positions": [
+        761141,
+        761138,
+        761142,
+        761139
+      ],
+      "positions_in_codon": [
+        761142
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "K446Q",
+          "rows": 11
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Ile162Val",
+      "grade": "3",
+      "reference_codon": "ATC",
+      "translated": "I",
+      "positions": [
+        760290,
+        760287
+      ],
+      "positions_in_codon": [
+        760290
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "I162V",
+          "rows": 3
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Gly442Glu",
+      "grade": "2",
+      "reference_codon": "GGG",
+      "translated": "G",
+      "positions": [
+        761127,
+        761131,
+        761129
+      ],
+      "positions_in_codon": [
+        761131
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "G442E",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Asp435Tyr",
+      "grade": "1",
+      "reference_codon": "GAC",
+      "translated": "D",
+      "positions": [
+        761108,
+        761109,
+        761107
+      ],
+      "positions_in_codon": [
+        761109
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "D435Y",
+          "rows": 451
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Ala902Pro",
+      "grade": "3",
+      "reference_codon": "GCC",
+      "translated": "A",
+      "positions": [
+        762510,
+        762507,
+        762509
+      ],
+      "positions_in_codon": [
+        762510
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "A902P",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Lys891Thr",
+      "grade": "3",
+      "reference_codon": "AAG",
+      "translated": "K",
+      "positions": [
+        762474,
+        762478
+      ],
+      "positions_in_codon": [
+        762478
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "K891T",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Val496Ala",
+      "grade": "3",
+      "reference_codon": "GTG",
+      "translated": "V",
+      "positions": [
+        761293,
+        761288
+      ],
+      "positions_in_codon": [
+        761293
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "V496A",
+          "rows": 46
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Ile1046Val",
+      "grade": "3",
+      "reference_codon": "ATC",
+      "translated": "I",
+      "positions": [
+        762941,
+        762938,
+        762942,
+        762939
+      ],
+      "positions_in_codon": [
+        762942
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "I1046V",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Thr444Pro",
+      "grade": "2",
+      "reference_codon": "ACC",
+      "translated": "T",
+      "positions": [
+        761134,
+        761136
+      ],
+      "positions_in_codon": [
+        761136
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "T444P",
+          "rows": 2
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Val113Ile",
+      "grade": "3",
+      "reference_codon": "GTC",
+      "translated": "V",
+      "positions": [
+        760139,
+        760143,
+        760140
+      ],
+      "positions_in_codon": [
+        760143
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "V113I",
+          "rows": 80
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Glu1169Ala",
+      "grade": "3",
+      "reference_codon": "GAG",
+      "translated": "E",
+      "positions": [
+        763312,
+        763323
+      ],
+      "positions_in_codon": [
+        763312
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "E1169A",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Asn437Tyr",
+      "grade": "2",
+      "reference_codon": "AAC",
+      "translated": "N",
+      "positions": [
+        761108,
+        761114,
+        761115
+      ],
+      "positions_in_codon": [
+        761115
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "N437Y",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Gln436Asn",
+      "grade": "2",
+      "reference_codon": "CAG",
+      "translated": "Q",
+      "positions": [
+        761108,
+        761112
+      ],
+      "positions_in_codon": [
+        761112
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "Q436N",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoB_p.Ser431Gly",
+      "grade": "2",
+      "reference_codon": "AGC",
+      "translated": "S",
+      "positions": [
+        761097,
+        761095
+      ],
+      "positions_in_codon": [
+        761097
+      ],
+      "tokens": [
+        {
+          "gene": "rpoB",
+          "mutation": "S431G",
+          "rows": 12
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.His465Tyr",
+      "grade": "3",
+      "reference_codon": "CAT",
+      "translated": "H",
+      "positions": [
+        764762,
+        764754,
+        764755
+      ],
+      "positions_in_codon": [
+        764762
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "H465Y",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Gln22Arg",
+      "grade": "3",
+      "reference_codon": "CAA",
+      "translated": "Q",
+      "positions": [
+        763433,
+        763430,
+        763434
+      ],
+      "positions_in_codon": [
+        763433,
+        763434
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "Q22R",
+          "rows": 15
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Ser1100Ala",
+      "grade": "3",
+      "reference_codon": "TCC",
+      "translated": "S",
+      "positions": [
+        766666,
+        766667,
+        766664
+      ],
+      "positions_in_codon": [
+        766667
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "S1100A",
+          "rows": 27
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Pro906Ala",
+      "grade": "5",
+      "reference_codon": "CCC",
+      "translated": "P",
+      "positions": [
+        766084,
+        766081,
+        766085,
+        766082
+      ],
+      "positions_in_codon": [
+        766085
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "P906A",
+          "rows": 341
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Thr927Ala",
+      "grade": "3",
+      "reference_codon": "ACC",
+      "translated": "T",
+      "positions": [
+        766147,
+        766148,
+        766146
+      ],
+      "positions_in_codon": [
+        766148
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "T927A",
+          "rows": 2
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Ile646Val",
+      "grade": "3",
+      "reference_codon": "ATC",
+      "translated": "I",
+      "positions": [
+        765304,
+        765305,
+        765303
+      ],
+      "positions_in_codon": [
+        765305
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "I646V",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Val756Ile",
+      "grade": "3",
+      "reference_codon": "GTC",
+      "translated": "V",
+      "positions": [
+        765631,
+        765635
+      ],
+      "positions_in_codon": [
+        765635
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "V756I",
+          "rows": 2
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoA_p.Glu338Asp",
+      "grade": "3",
+      "reference_codon": "GAG",
+      "translated": "E",
+      "positions": [
+        3877494,
+        3877492
+      ],
+      "positions_in_codon": [
+        3877494
+      ],
+      "tokens": [
+        {
+          "gene": "rpoA",
+          "mutation": "E338D",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoA_p.His243Gln",
+      "grade": "3",
+      "reference_codon": "CAC",
+      "translated": "H",
+      "positions": [
+        3877779,
+        3877776
+      ],
+      "positions_in_codon": [
+        3877779
+      ],
+      "tokens": [
+        {
+          "gene": "rpoA",
+          "mutation": "H243Q",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoA_p.Gly122Asp",
+      "grade": "3",
+      "reference_codon": "GGC",
+      "translated": "G",
+      "positions": [
+        3878141,
+        3878142,
+        3878139,
+        3878143
+      ],
+      "positions_in_codon": [
+        3878142,
+        3878143
+      ],
+      "tokens": [
+        {
+          "gene": "rpoA",
+          "mutation": "G122D",
+          "rows": 1
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Gly332Cys",
+      "grade": "3",
+      "reference_codon": "GGC",
+      "translated": "G",
+      "positions": [
+        764361,
+        764363
+      ],
+      "positions_in_codon": [
+        764363
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "G332C",
+          "rows": 25
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    },
+    {
+      "drug": "RIF",
+      "variant": "rpoC_p.Thr853Ser",
+      "grade": "3",
+      "reference_codon": "ACC",
+      "translated": "T",
+      "positions": [
+        765926,
+        765923,
+        765927
+      ],
+      "positions_in_codon": [
+        765926,
+        765927
+      ],
+      "tokens": [
+        {
+          "gene": "rpoC",
+          "mutation": "T853S",
+          "rows": 6
+        }
+      ],
+      "how": "amino_acid_level_match_codon_verified"
+    }
+  ],
+  "name_only_codon_verified_count": 43,
+  "rpob_group12": [
+    {
+      "variant": "rpoB_p.Asp435Tyr",
+      "expected_grade": "1",
+      "observed_grade": "1",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "GAC",
+      "positions_in_codon": [
+        761109
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    },
+    {
+      "variant": "rpoB_p.Lys446Gln",
+      "expected_grade": "2",
+      "observed_grade": "2",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "AAG",
+      "positions_in_codon": [
+        761142
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    },
+    {
+      "variant": "rpoB_p.Gly442Glu",
+      "expected_grade": "2",
+      "observed_grade": "2",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "GGG",
+      "positions_in_codon": [
+        761131
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    },
+    {
+      "variant": "rpoB_p.Thr444Pro",
+      "expected_grade": "2",
+      "observed_grade": "2",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "ACC",
+      "positions_in_codon": [
+        761136
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    },
+    {
+      "variant": "rpoB_p.Asn437Tyr",
+      "expected_grade": "2",
+      "observed_grade": "2",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "AAC",
+      "positions_in_codon": [
+        761115
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    },
+    {
+      "variant": "rpoB_p.Gln436Asn",
+      "expected_grade": "2",
+      "observed_grade": "2",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "CAG",
+      "positions_in_codon": [
+        761112
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    },
+    {
+      "variant": "rpoB_p.Ser431Gly",
+      "expected_grade": "2",
+      "observed_grade": "2",
+      "how": "amino_acid_level_match_codon_verified",
+      "reference_codon": "AGC",
+      "positions_in_codon": [
+        761097
+      ],
+      "grade_matches": true,
+      "class_matches": true
+    }
+  ],
+  "collision_index": {
+    "INH|fabG1|L203L": [
+      {
+        "variant": "inhA_c.-156C>T",
+        "grade": "3",
+        "allele_key": [
+          1674046,
+          "C",
+          "T"
+        ],
+        "feature_mutation": "c.607C>T"
+      },
+      {
+        "variant": "inhA_c.-154G>A",
+        "grade": "1",
+        "allele_key": [
+          1674048,
+          "G",
+          "A"
+        ],
+        "feature_mutation": "c.609G>A"
+      }
+    ],
+    "INH|katG|P241P": [
+      {
+        "variant": "katG_c.723C>G",
+        "grade": "5",
+        "allele_key": [
+          2155389,
+          "G",
+          "C"
+        ],
+        "feature_mutation": "c.723C>G"
+      },
+      {
+        "variant": "katG_c.723C>A",
+        "grade": "4",
+        "allele_key": [
+          2155389,
+          "G",
+          "T"
+        ],
+        "feature_mutation": "c.723C>A"
+      }
+    ],
+    "INH|katG|P29P": [
+      {
+        "variant": "katG_c.87C>T",
+        "grade": "4",
+        "allele_key": [
+          2156025,
+          "G",
+          "A"
+        ],
+        "feature_mutation": "c.87C>T"
+      },
+      {
+        "variant": "katG_c.87C>A",
+        "grade": "5",
+        "allele_key": [
+          2156025,
+          "G",
+          "T"
+        ],
+        "feature_mutation": "c.87C>A"
+      }
+    ],
+    "RIF|rpoB|T229T": [
+      {
+        "variant": "rpoB_c.687C>G",
+        "grade": "4",
+        "allele_key": [
+          760493,
+          "C",
+          "G"
+        ],
+        "feature_mutation": "c.687C>G"
+      },
+      {
+        "variant": "rpoB_c.687C>A",
+        "grade": "5",
+        "allele_key": [
+          760493,
+          "C",
+          "A"
+        ],
+        "feature_mutation": "c.687C>A"
+      }
+    ],
+    "RIF|rpoC|G1071G": [
+      {
+        "variant": "rpoC_c.3213C>T",
+        "grade": "4",
+        "allele_key": [
+          766582,
+          "C",
+          "T"
+        ],
+        "feature_mutation": "c.3213C>T"
+      },
+      {
+        "variant": "rpoC_c.3213C>A",
+        "grade": "5",
+        "allele_key": [
+          766582,
+          "C",
+          "A"
+        ],
+        "feature_mutation": "c.3213C>A"
+      }
+    ]
+  },
+  "l203l_claims": [
+    {
+      "variant": "inhA_c.-156C>T",
+      "grade": "3",
+      "allele_key": [
+        1674046,
+        "C",
+        "T"
+      ],
+      "feature_mutation": "c.607C>T"
+    },
+    {
+      "variant": "inhA_c.-154G>A",
+      "grade": "1",
+      "allele_key": [
+        1674048,
+        "G",
+        "A"
+      ],
+      "feature_mutation": "c.609G>A"
+    }
+  ],
+  "l203l_fold_L4_source_carriers": {
+    "source": "fold_L4 INH source UNIQUEID only; BINARY_PHENOTYPE was not read",
+    "non_null_rows": 90,
+    "unique_ids": 90,
+    "by_allele_unique_ids": {
+      "c.609G>A": 90,
+      "c.607C>T": 0
+    },
+    "unresolved_ids_logged": 0
+  },
+  "grade_conflicts_before_split": [
+    {
+      "drug": "INH",
+      "gene": "fabG1",
+      "mutation": "L203L",
+      "grades": [
+        "1",
+        "3"
+      ],
+      "variants": [
+        "inhA_c.-156C>T",
+        "inhA_c.-154G>A"
+      ],
+      "grade_used": "1"
+    },
+    {
+      "drug": "INH",
+      "gene": "katG",
+      "mutation": "P241P",
+      "grades": [
+        "4",
+        "5"
+      ],
+      "variants": [
+        "katG_c.723C>G",
+        "katG_c.723C>A"
+      ],
+      "grade_used": "4"
+    },
+    {
+      "drug": "INH",
+      "gene": "katG",
+      "mutation": "P29P",
+      "grades": [
+        "4",
+        "5"
+      ],
+      "variants": [
+        "katG_c.87C>T",
+        "katG_c.87C>A"
+      ],
+      "grade_used": "4"
+    },
+    {
+      "drug": "RIF",
+      "gene": "rpoB",
+      "mutation": "T229T",
+      "grades": [
+        "4",
+        "5"
+      ],
+      "variants": [
+        "rpoB_c.687C>G",
+        "rpoB_c.687C>A"
+      ],
+      "grade_used": "4"
+    },
+    {
+      "drug": "RIF",
+      "gene": "rpoC",
+      "mutation": "G1071G",
+      "grades": [
+        "4",
+        "5"
+      ],
+      "variants": [
+        "rpoC_c.3213C>T",
+        "rpoC_c.3213C>A"
+      ],
+      "grade_used": "4"
+    }
+  ],
+  "tokens_graded_before_split": 3803
+}

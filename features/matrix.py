@@ -60,6 +60,7 @@ def build_matrix(
     genes: list[str] | None = None,
     loci: dict[str, Locus] | None = None,
     genome: str = "",
+    collision_index: dict | None = None,
 ) -> dict:
     if "SEALED" in cohort.columns and bool(cohort["SEALED"].fillna(False).any()):
         raise SealedPathError("Feature matrix refused rows marked SEALED.")
@@ -84,6 +85,7 @@ def build_matrix(
     rrdr: set[int] = set()
     katg_lof: set[int] = set()
     inha_promoter: set[int] = set()
+    collision_log: list[dict] = []
 
     for record in mut.itertuples(index=False):
         sample = str(record.UNIQUEID)
@@ -98,7 +100,38 @@ def build_matrix(
         frs = float(record.FRS) if pd.notna(record.FRS) else float("nan")
         if not passes_allele_frequency(frs, bool(record.IS_NULL), bool(record.IS_MINOR), af_threshold):
             continue
-        feature = f"{gene}:{mutation}"
+        feature_mutation = mutation
+        collision_grade = None
+        collision_rule = None
+        if collision_index and loci is not None:
+            from features.collisions import resolve_collision
+
+            alleles = cryptic_alleles(
+                genome,
+                loci,
+                gene=gene,
+                mutation=mutation,
+                ref=None if pd.isna(getattr(record, "REF", None)) else str(record.REF),
+                alt=None if pd.isna(getattr(record, "ALT", None)) else str(record.ALT),
+            )
+            resolution = resolve_collision(
+                drug, gene, mutation, [item.key() for item in alleles], collision_index
+            )
+            if resolution is not None:
+                feature_mutation = resolution["feature_mutation"]
+                collision_grade = resolution["grade"]
+                collision_rule = resolution["reason"]
+                if not resolution["resolved"]:
+                    collision_log.append(
+                        {
+                            "uniqueid": sample,
+                            "gene": gene,
+                            "mutation": mutation,
+                            "grade_used": resolution["grade"],
+                            "reason": resolution["reason"],
+                        }
+                    )
+        feature = f"{gene}:{feature_mutation}"
         present[feature].add(row)
         kind = consequence(
             mutation,
@@ -117,8 +150,10 @@ def build_matrix(
             indel_last = (c_pos + span - 2) // 3 + 1
         elif amino is not None:
             indel_last = amino
-        catalogue = grades.get((drug, gene, mutation))
-        catalogue_grade = None if catalogue is None else catalogue.get("grade_3rd")
+        catalogue = grades.get((drug, gene, feature_mutation)) or grades.get((drug, gene, mutation))
+        catalogue_grade = collision_grade if collision_grade is not None else (
+            None if catalogue is None else catalogue.get("grade_3rd")
+        )
         grade, rule = grade_after_rules(
             drug=drug,
             gene=gene,
@@ -127,6 +162,8 @@ def build_matrix(
             amino_acid_number=amino,
             indel_length=float(record.INDEL_LENGTH) if pd.notna(getattr(record, "INDEL_LENGTH", np.nan)) else None,
         )
+        if collision_rule is not None:
+            rule = collision_rule
         if feature not in meta:
             ref_aa = protein[0] if protein else None
             alt_aa = protein[2] if protein else None
@@ -134,7 +171,8 @@ def build_matrix(
                 "feature_id": feature,
                 "kind": "variant",
                 "gene": gene,
-                "mutation": mutation,
+                "mutation": feature_mutation,
+                "cryptic_mutation": mutation,
                 "consequence": kind,
                 "amino_acid": amino,
                 "blosum62": blosum62(ref_aa, alt_aa) if ref_aa and alt_aa and alt_aa != "*" else None,
@@ -298,4 +336,5 @@ def build_matrix(
         "sample_block": blocks,
         "features": feature_table,
         "drug": drug,
+        "collision_log": collision_log,
     }

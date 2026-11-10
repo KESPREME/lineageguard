@@ -260,7 +260,10 @@ def who_snv_allele(loci: dict[str, Locus], variant: str, genomic_position: objec
     if not match:
         return None
     locus = loci.get(match.group("gene"))
-    positions = parse_positions(genomic_position)
+    if isinstance(genomic_position, (list, tuple)):
+        positions = [int(item) for item in genomic_position]
+    else:
+        positions = parse_positions(genomic_position)
     if locus is None or len(positions) != 1:
         return None
     coding_ref = match.group("ref")
