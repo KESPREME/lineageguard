@@ -107,6 +107,8 @@ def _sample_queries(rng: random.Random, loci: dict, accession_of: dict[str, str]
         columns=["UNIQUEID", "GENE", "GENE_POSITION", "CODON_IDX", "NUCLEOTIDE_INDEX", "VARIANT", "IS_NULL", "IS_MINOR"],
     ):
         frame = batch.to_pandas()
+        if "VARIANT" not in frame.columns:
+            frame = frame.reset_index()
         for record in frame.itertuples(index=False):
             if bool(record.IS_NULL) or bool(record.IS_MINOR):
                 continue
@@ -223,6 +225,8 @@ def main() -> None:
     loci = loci_from_feature_table(FT)
     table = _table_check(genome, loci)
     wgs = pq.read_table(WGS, columns=["UNIQUEID", "run_accession"]).to_pandas()
+    if "UNIQUEID" not in wgs.columns:
+        wgs = wgs.reset_index()
     accession_of = dict(zip(wgs["UNIQUEID"].astype(str), wgs["run_accession"].astype(str)))
     rng = random.Random(20261111)
     queries = _sample_queries(rng, loci, accession_of)
