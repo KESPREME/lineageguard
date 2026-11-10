@@ -10,8 +10,9 @@ import numpy as np
 import pandas as pd
 
 from core.errors import SealedPathError
+from features.alleles import Locus, cryptic_alleles, inha_upstream_window
 from features.blosum62 import blosum62
-from features.consequence import consequence, is_confident_call, is_nonsilent, parse_protein
+from features.consequence import _INDEL, consequence, is_confident_call, is_nonsilent, parse_protein
 from features.linkage import linkage_blocks
 from features.rules import RRDR, grade_after_rules, is_protected_grade
 
@@ -57,6 +58,8 @@ def build_matrix(
     min_carriers: int = 5,
     linkage_r: float = 0.9,
     genes: list[str] | None = None,
+    loci: dict[str, Locus] | None = None,
+    genome: str = "",
 ) -> dict:
     if "SEALED" in cohort.columns and bool(cohort["SEALED"].fillna(False).any()):
         raise SealedPathError("Feature matrix refused rows marked SEALED.")
@@ -105,6 +108,15 @@ def build_matrix(
         amino = int(protein[1]) if protein else (
             int(record.AMINO_ACID_NUMBER) if pd.notna(getattr(record, "AMINO_ACID_NUMBER", np.nan)) else None
         )
+        indel_match = _INDEL.match(str(mutation))
+        indel_last = amino
+        if amino is None and indel_match and int(indel_match.group(1)) > 0:
+            c_pos = int(indel_match.group(1))
+            span = len(indel_match.group(3))
+            amino = (c_pos - 1) // 3 + 1
+            indel_last = (c_pos + span - 2) // 3 + 1
+        elif amino is not None:
+            indel_last = amino
         catalogue = grades.get((drug, gene, mutation))
         catalogue_grade = None if catalogue is None else catalogue.get("grade_3rd")
         grade, rule = grade_after_rules(
@@ -137,12 +149,28 @@ def build_matrix(
                 else pocket_distance.get(amino),
                 "protected": is_protected_grade(grade),
             }
-        if drug == "RIF" and gene == "rpoB" and kind != "synonymous" and amino is not None and RRDR[0] <= amino <= RRDR[1]:
-            if is_nonsilent(kind):
-                rrdr.add(row)
-        if drug == "INH" and gene == "katG" and kind in {"nonsense", "frameshift", "start_loss"}:
+        overlaps_rrdr = (
+            amino is not None
+            and indel_last is not None
+            and not (indel_last < RRDR[0] or amino > RRDR[1])
+        )
+        if drug == "RIF" and gene == "rpoB" and overlaps_rrdr and is_nonsilent(kind):
+            rrdr.add(row)
+        large_deletion = kind == "inframe_indel" and indel_match is not None and len(indel_match.group(3)) >= 9
+        if drug == "INH" and gene == "katG" and (
+            kind in {"nonsense", "frameshift", "start_loss"} or large_deletion
+        ):
             katg_lof.add(row)
-        if drug == "INH" and gene in {"fabG1", "inhA"} and kind == "promoter":
+        in_inha_window = False
+        if drug == "INH" and loci is not None and gene in {"fabG1", "inhA"} and "inhA" in loci:
+            window = inha_upstream_window(loci["inhA"])
+            for allele in cryptic_alleles(
+                genome, loci, gene=gene, mutation=mutation, ref=getattr(record, "REF", None), alt=getattr(record, "ALT", None)
+            ):
+                if window[0] <= allele.pos <= window[1]:
+                    in_inha_window = True
+                    break
+        if drug == "INH" and gene in {"fabG1", "inhA"} and (kind == "promoter" or in_inha_window):
             inha_promoter.add(row)
         if drug == "INH" and gene == "ahpC" and kind == "promoter":
             ahpc_promoter.add(row)

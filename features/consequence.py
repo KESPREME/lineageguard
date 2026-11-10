@@ -12,8 +12,11 @@ import re
 _AA = "ACDEFGHIKLMNPQRSTVWY"
 _PROTEIN = re.compile(rf"^([{_AA}])(\d+)([{_AA}])$")
 _STOP = re.compile(rf"^([{_AA}])(\d+)\*$")
-_PROMOTER = re.compile(r"^c(-?\d+)([acgt])$")
-_INDEL = re.compile(r"^(\d+)_(ins|del)_([acgt]+)$")
+# gnomonicus writes the reference base, then the signed position, then the alt
+# base: c-15t, a-10c, g-17t. A pattern that requires a literal leading "c"
+# drops every promoter whose reference base is not C.
+_PROMOTER = re.compile(r"^([acgt])(-?\d+)([acgt])$")
+_INDEL = re.compile(r"^(-?\d+)_(ins|del)_([acgt]+)$")
 
 
 def is_confident_call(mutation: str) -> bool:
