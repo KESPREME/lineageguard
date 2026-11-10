@@ -2,6 +2,7 @@
   "status": "RELEASE_CANDIDATE \u2014 not Freeze 1",
   "tag": "freeze1-rc1",
   "method_commit": "d7a1d0f",
+  "tag_commit": "a478c807c27352006d1e1890319d881646b9cbdc",
   "note": "The annotated tag points at the commit that adds this manifest. Freeze 1 final still needs a custodian recipient and re-seal, guide sign-off on the margins and on AP-2, AP-3 and AP-4, and a registry choice. This manifest does not re-seal and does not delete seal.key.",
   "not_freeze_1_because": [
     "custodian recipient is null and the real folds are not re-sealed",
