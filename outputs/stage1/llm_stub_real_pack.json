@@ -1,0 +1,24 @@
+{
+  "RIF": {
+    "label": "DEV-ONLY",
+    "pack_hash": "ca0603d7a149604bcf7296e38f1eb29338d5e4b9742c61a799f9b9cbd90bf74c",
+    "pack_rows": 120,
+    "prompt_hash": "7b712352eb5b23bb54137cd97123ebc79297e823bbc51d2284a8745a3b964c27",
+    "n_runs": 5,
+    "repairs": 0,
+    "aggregated_edit_count": 0,
+    "backend": "stub",
+    "external_api_called": false
+  },
+  "INH": {
+    "label": "DEV-ONLY",
+    "pack_hash": "360717728c13d25fd83383d36ff06775780f805c74b27126da1eafa4b5c021e9",
+    "pack_rows": 63,
+    "prompt_hash": "af1cfa8b42e401120b8fef68d413682f0ecf4ba6c62a3c3edc0fcd617d204009",
+    "n_runs": 5,
+    "repairs": 0,
+    "aggregated_edit_count": 0,
+    "backend": "stub",
+    "external_api_called": false
+  }
+}
