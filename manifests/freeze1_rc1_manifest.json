@@ -1,0 +1,248 @@
+{
+  "status": "RELEASE_CANDIDATE \u2014 not Freeze 1",
+  "tag": "freeze1-rc1",
+  "method_commit": "d7a1d0f",
+  "note": "The annotated tag points at the commit that adds this manifest. Freeze 1 final still needs a custodian recipient and re-seal, guide sign-off on the margins and on AP-2, AP-3 and AP-4, and a registry choice. This manifest does not re-seal and does not delete seal.key.",
+  "not_freeze_1_because": [
+    "custodian recipient is null and the real folds are not re-sealed",
+    "guide sign-off on margins, AP-2, AP-3 and AP-4 is pending",
+    "registry choice is null"
+  ],
+  "files": {
+    "docs/protocol/LineageGuard_Protocol_v2.md": {
+      "group": "protocol",
+      "sha256": "587b483ff84b350dcc30a864c26701cebbb0b50f73f34bd8da7dd8a8c4def446",
+      "bytes": 60112
+    },
+    "AMENDMENTS.md": {
+      "group": "amendments",
+      "sha256": "e3e0150df75b30929ecb7de288d19664c36b6d830f7aef1638efc3ee13b196b9",
+      "bytes": 14283
+    },
+    "config/gene_classes.yaml": {
+      "group": "config",
+      "sha256": "79c3d805bb2363f5f407ad26664eca2acd68e19e283bd74b80f768dc4d25da8f",
+      "bytes": 1936
+    },
+    "config/model_pin.json": {
+      "group": "model_pin_record",
+      "sha256": "5ead13807cecabc4676d82a77f884100d73cdd2a0a4fedc1e519f26740e7e1da",
+      "bytes": 864
+    },
+    "config/open_decisions.yaml": {
+      "group": "config",
+      "sha256": "762b4338417a569052cea21abe6bc9fbfda79c6c80bee2852d61ed0109d302b2",
+      "bytes": 4270
+    },
+    "config/prompts/exemplars_synthetic.json": {
+      "group": "config",
+      "sha256": "c968175a34546441b9768babc4899bf2e8ed032af30956cffd07a1e2d3610c68",
+      "bytes": 1627
+    },
+    "config/prompts/exemplars_synthetic.txt": {
+      "group": "config",
+      "sha256": "60e8b3f1ca5e7b35f296e8a5dcff356324d59c6a2b32d31e62f44f88a9ffb5dc",
+      "bytes": 456
+    },
+    "config/prompts/system.txt": {
+      "group": "config",
+      "sha256": "0958f8338377fa68d33bb0c3175894adf546bb7dca546b6a0c1fa30207fd9c96",
+      "bytes": 1586
+    },
+    "config/prompts/task_template.txt": {
+      "group": "config",
+      "sha256": "31f9a9949370942a6ad5e72e76851b779f03910c9a1826eff8ed2b0d7dcc9e01",
+      "bytes": 614
+    },
+    "config/prompts/x1_task.txt": {
+      "group": "config",
+      "sha256": "1d07c05ce4f01c43b6034dbf7c7ab3e2de45ed8d3e31a1687656028abddc9f6c",
+      "bytes": 333
+    },
+    "config/study.yaml": {
+      "group": "config",
+      "sha256": "d75a6f12877222d20600452a5972ac76b8e252403fa5266c42d3c6e1be40afde",
+      "bytes": 4762
+    },
+    "features/pack.py": {
+      "group": "pack_builder",
+      "sha256": "827f818f745f6d4bdb46c0f854ccd74f88842b4629593c4631762143405f64d6",
+      "bytes": 3921
+    },
+    "features/whitelist.py": {
+      "group": "pack_builder",
+      "sha256": "c2814c85f8fdacb032ad5c538870abb9fb1b347f283a53e84ea3113a9466b3b7",
+      "bytes": 1741
+    },
+    "features/matrix.py": {
+      "group": "pack_builder",
+      "sha256": "b6e16df5f06f1c13c01471c0b4fc72a540ae3c7087448afd53ae5cfe3ab0dc99",
+      "bytes": 14549
+    },
+    "features/who_map.py": {
+      "group": "pack_builder",
+      "sha256": "8a2baa00d18169a097944b50aeecda1f5c0bb907c08a1b218b07dfb1b1b03da1",
+      "bytes": 18254
+    },
+    "features/collisions.py": {
+      "group": "pack_builder",
+      "sha256": "90b0d66742bd224a866678b30268eb6f440a5761a566c9d306af2740b78d9d81",
+      "bytes": 3672
+    },
+    "scripts/stage3_pilot.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "d0f9dfd759740b8423fa401472e957999e44bb73e6c06dc816b8b144a466208e",
+      "bytes": 30434
+    },
+    "scripts/stage3_u3.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "515c0c765f0965a3cc42b039acdce124b79c519aab6f27d1346f8c593ff8a9be",
+      "bytes": 15826
+    },
+    "eval/headroom.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "6708c746a9526480f0a68271293dfb542a46afef26b51cdb8a4497a43eb5ad1b",
+      "bytes": 4222
+    },
+    "eval/metrics.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "2f7d708fa009591c559e5704a8be87f66fc556329a66fc9aa96273326a80fc63",
+      "bytes": 3186
+    },
+    "eval/bootstrap.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "c49a16c8eb4de41b1b2381d6dd8d4005bcc0863a0736e242f9c513ad622d006c",
+      "bytes": 3411
+    },
+    "eval/decisions.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "4b49829963687e0e113521eb7821f0191f138c73803ebf92b5768287c938e69e",
+      "bytes": 2489
+    },
+    "pilot/diagnostics.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "03e62aaf6f5d1cd9a4657be02bfa0c9cf66ca28f7d74fdc6d485362045295795",
+      "bytes": 10727
+    },
+    "editors/__init__.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "666211b3c5dbca2d134097a9db572df849011c6a37c203d796cf42a2178eadbb",
+      "bytes": 70
+    },
+    "editors/action_space.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "84d141ba74f224e52f6be2a9709b1ced5ec8775e61d2482b121cd93d46ca7d82",
+      "bytes": 2343
+    },
+    "editors/aggregate.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "0dfb299777065f7099e43d4c2c9816c1e8dd7be2a4b1fabfc1c3532005583f17",
+      "bytes": 2945
+    },
+    "editors/contract.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "bf0aa6d6f36c8786cfa4bc862b2038e47914433b1bd7a65cd778e862ce785d8f",
+      "bytes": 3965
+    },
+    "editors/deterministic.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "1b2b8c1b4e8b2ff4b1caaad451f4d99e7dc79c46534b6a6ca3d98b0230af91e1",
+      "bytes": 4877
+    },
+    "editors/grid.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "ce421c582d022c6fc909283539d7e06d84205ce963ec421794641199e8c53167",
+      "bytes": 16788
+    },
+    "editors/llm_backend/__init__.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "36acb738e7a22670b9e661d1717f65d40d0efdd9a3328aaa434a3565b821f7f0",
+      "bytes": 80
+    },
+    "editors/llm_backend/base.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "af67cd54ba0706494ee0c10d4c76f2cb28b0c833cbdb4b2ffcd4020f4aea2e88",
+      "bytes": 266
+    },
+    "editors/llm_backend/guard.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "87b9dd42b8115e33a5f165c5e2a14cc6d194f3f0982206843ae3888c27e3e48d",
+      "bytes": 1205
+    },
+    "editors/llm_backend/local_hf.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "e34273691b40e2835796766b563f6e8350498c76925cd72ff328fc74953099dd",
+      "bytes": 4817
+    },
+    "editors/llm_backend/mock.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "46d7202d8963ab46ae3b63c142ed6944308dcce8029eff56e39bfd79d4df6b6e",
+      "bytes": 1163
+    },
+    "editors/llm_backend/stub.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "6dee2afd04374961c3b6b388988c939fca1803e4f3e95f493b35ff8b2d02cbb0",
+      "bytes": 1026
+    },
+    "editors/llm_editor.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "3b622e26a6154a64976d489ded3d0a61d9d66fe3794cd2d29a10aa893fe74664",
+      "bytes": 5037
+    },
+    "editors/random_edit.py": {
+      "group": "pilot_editor_oracle_metric",
+      "sha256": "0749211a14875a7d1ccb1713bb4d3ed1ff31ec401a1e721eb90530366589a81f",
+      "bytes": 1905
+    },
+    "data/raw/who/web_annex_b.bin": {
+      "group": "who_files",
+      "sha256": "2d3348e95f61b5752971690f2d9f113a7055c405bb1b9056ebc8e73092861860",
+      "bytes": 40327701
+    },
+    "data/raw/who/web_annex_c.bin": {
+      "group": "who_files",
+      "sha256": "74f83b80fda50c41c7889e08612770cd080823822d6dc2b17ba91c9feff82e9a",
+      "bytes": 6104070
+    },
+    "data/raw/who/who3_main.pdf": {
+      "group": "who_files",
+      "sha256": "a889eebcd469a839c15f1c2d08e3d5d814f885042dce59aa111bcccf9c7af195",
+      "bytes": 4675785
+    },
+    "manifests/data_manifest.json": {
+      "group": "data_manifest",
+      "sha256": "17d94b908bef2d05b37e37bfdf4efc0a02a4909c9e8fb8b1e51fd6b56d224591",
+      "bytes": 10722
+    },
+    "outputs/stage2/blocks_marin_rlc_plus_drug_loci.tsv": {
+      "group": "blocks_and_masks",
+      "sha256": "723559d53f2de1083dbcde7a123dd1f4145084baae89962231a58eed0fe1021b",
+      "bytes": 564734
+    },
+    "outputs/stage2/blocks_pe_ppe_repeats_plus_drug_loci.tsv": {
+      "group": "blocks_and_masks",
+      "sha256": "8d3dd773ac181fd9151fb0ac835a171b8c914a8a6f9de47ef6843101c552b4f1",
+      "bytes": 565682
+    },
+    "outputs/stage2/marin_rlc_plus_drug_loci.bed": {
+      "group": "blocks_and_masks",
+      "sha256": "2493d4fa48f43f4e45f061e680e37acee4898bee8ace6db36e9ee9911e30deb0",
+      "bytes": 21543
+    },
+    "outputs/stage2/pe_ppe_repeats_plus_drug_loci.bed": {
+      "group": "blocks_and_masks",
+      "sha256": "7aee0eaa102ccbb443c4e604e3aa4aa50ab11484e4a46eff67222bc7ce8eef12",
+      "bytes": 12924
+    },
+    "masks/marin-rlc.bed": {
+      "group": "blocks_and_masks",
+      "sha256": "bf6005f9c7798c489414e676fa1f0bec869cd711bf473a2034c09324e25cb4b6",
+      "bytes": 21711
+    },
+    "requirements.lock": {
+      "group": "requirements_lock",
+      "sha256": "b653462dbef7603e94abc8f807f0f10053a35d3b1d47025f63837c888b2f7ad8",
+      "bytes": 376
+    }
+  }
+}
