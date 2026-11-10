@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lineageguard-amr"
+version = "0.1.0"
+description = "Stage 1 pipeline for the LineageGuard-AMR sealed lineage-transfer benchmark."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  {name = "Nipun Gupta"},
+  {name = "Moksh Maheshwari"},
+]
+dependencies = [
+  "numpy==2.5.4",
+  "pandas==3.1.1",
+  "pyarrow==26.0.1",
+  "scikit-learn==1.9.1",
+  "scipy==1.18.1",
+  "PyYAML==6.0.1",
+  "python-calamine==0.6.2",
+  "pypdf==7.0.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[tool.setuptools.packages.find]
+include = ["core*", "data_build*", "features*", "models*", "editors*", "postprocess*", "eval*", "pilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

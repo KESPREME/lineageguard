@@ -1,0 +1,273 @@
+"""Source-fold feature matrix. Vocabulary and the frequency filter use only
+the rows passed in, which must already be a source fold.
+"""
+
+from __future__ import annotations
+
+from collections import defaultdict
+
+import numpy as np
+import pandas as pd
+
+from core.errors import SealedPathError
+from features.blosum62 import blosum62
+from features.consequence import consequence, is_confident_call, is_nonsilent, parse_protein
+from features.linkage import linkage_blocks
+from features.rules import RRDR, grade_after_rules, is_protected_grade
+
+AGGREGATES = (
+    "rpoB_RRDR_nonsilent_any",
+    "katG_LoF_any",
+    "inhA_promoter_any",
+    "ahpC_comp_with_katG_G3",
+)
+
+
+def passes_allele_frequency(frs: float, is_null: bool, is_minor: bool, threshold: float) -> bool:
+    """Apply the 0.75 rule when FRS is recorded.
+
+    Consensus rows in CRyPTIC v3.4.1 have missing FRS. Those rows are kept
+    only when they are not null and not minor. A numeric allele frequency is
+    not invented for them.
+    """
+    if bool(is_null):
+        return False
+    if frs == frs:  # not NaN
+        return float(frs) >= threshold
+    return not bool(is_minor)
+
+
+def _rrdr_distance(amino_acid: int | None) -> int | None:
+    if amino_acid is None:
+        return None
+    if RRDR[0] <= amino_acid <= RRDR[1]:
+        return 0
+    return min(abs(amino_acid - RRDR[0]), abs(amino_acid - RRDR[1]))
+
+
+def build_matrix(
+    mutations: pd.DataFrame,
+    cohort: pd.DataFrame,
+    *,
+    drug: str,
+    grades: dict[tuple[str, str, str], dict],
+    gene_classes: dict[str, str],
+    pocket_distance: dict[int, float] | None = None,
+    af_threshold: float = 0.75,
+    min_carriers: int = 5,
+    linkage_r: float = 0.9,
+    genes: list[str] | None = None,
+) -> dict:
+    if "SEALED" in cohort.columns and bool(cohort["SEALED"].fillna(False).any()):
+        raise SealedPathError("Feature matrix refused rows marked SEALED.")
+    cohort = cohort.reset_index(drop=True)
+    sample_ids = cohort["UNIQUEID"].astype(str).tolist()
+    sample_index = {sample: i for i, sample in enumerate(sample_ids)}
+    y = (cohort["BINARY_PHENOTYPE"].to_numpy() == "R").astype(np.int8)
+    blocks = cohort["block_id"].astype(str).to_numpy()
+    lineages = cohort["LINEAGE_CODE"].astype(str).to_numpy()
+
+    mut = mutations.reset_index() if "UNIQUEID" not in mutations.columns else mutations.copy()
+    if genes is not None:
+        mut = mut[mut["GENE"].isin(genes)]
+    mut = mut[mut["UNIQUEID"].astype(str).isin(sample_index)]
+
+    # per-sample calls
+    present: dict[str, set[int]] = defaultdict(set)
+    ambiguous_gene: dict[str, set[int]] = defaultdict(set)
+    meta: dict[str, dict] = {}
+    katg_g3: set[int] = set()
+    ahpc_promoter: set[int] = set()
+    rrdr: set[int] = set()
+    katg_lof: set[int] = set()
+    inha_promoter: set[int] = set()
+
+    for record in mut.itertuples(index=False):
+        sample = str(record.UNIQUEID)
+        row = sample_index.get(sample)
+        if row is None:
+            continue
+        gene = str(record.GENE)
+        mutation = str(record.MUTATION)
+        if not is_confident_call(mutation):
+            ambiguous_gene[gene].add(row)
+            continue
+        frs = float(record.FRS) if pd.notna(record.FRS) else float("nan")
+        if not passes_allele_frequency(frs, bool(record.IS_NULL), bool(record.IS_MINOR), af_threshold):
+            continue
+        feature = f"{gene}:{mutation}"
+        present[feature].add(row)
+        kind = consequence(
+            mutation,
+            indel_length=float(record.INDEL_LENGTH) if pd.notna(getattr(record, "INDEL_LENGTH", np.nan)) else None,
+        )
+        protein = parse_protein(mutation)
+        amino = int(protein[1]) if protein else (
+            int(record.AMINO_ACID_NUMBER) if pd.notna(getattr(record, "AMINO_ACID_NUMBER", np.nan)) else None
+        )
+        catalogue = grades.get((drug, gene, mutation))
+        catalogue_grade = None if catalogue is None else catalogue.get("grade_3rd")
+        grade, rule = grade_after_rules(
+            drug=drug,
+            gene=gene,
+            catalogue_grade=catalogue_grade,
+            consequence=kind,
+            amino_acid_number=amino,
+            indel_length=float(record.INDEL_LENGTH) if pd.notna(getattr(record, "INDEL_LENGTH", np.nan)) else None,
+        )
+        if feature not in meta:
+            ref_aa = protein[0] if protein else None
+            alt_aa = protein[2] if protein else None
+            meta[feature] = {
+                "feature_id": feature,
+                "kind": "variant",
+                "gene": gene,
+                "mutation": mutation,
+                "consequence": kind,
+                "amino_acid": amino,
+                "blosum62": blosum62(ref_aa, alt_aa) if ref_aa and alt_aa and alt_aa != "*" else None,
+                "grade_catalogue": catalogue_grade if catalogue_grade else "unlisted",
+                "grade_after_rules": grade,
+                "rule": rule,
+                "grade_2nd": None if catalogue is None else catalogue.get("grade_2nd_reconstructed"),
+                "gene_class": gene_classes.get(gene, "unassigned"),
+                "rrdr_codon_distance": _rrdr_distance(amino) if gene == "rpoB" else None,
+                "pocket_distance_angstrom": None
+                if pocket_distance is None or amino is None or gene != "rpoB"
+                else pocket_distance.get(amino),
+                "protected": is_protected_grade(grade),
+            }
+        if drug == "RIF" and gene == "rpoB" and kind != "synonymous" and amino is not None and RRDR[0] <= amino <= RRDR[1]:
+            if is_nonsilent(kind):
+                rrdr.add(row)
+        if drug == "INH" and gene == "katG" and kind in {"nonsense", "frameshift", "start_loss"}:
+            katg_lof.add(row)
+        if drug == "INH" and gene in {"fabG1", "inhA"} and kind == "promoter":
+            inha_promoter.add(row)
+        if drug == "INH" and gene == "ahpC" and kind == "promoter":
+            ahpc_promoter.add(row)
+        if drug == "INH" and gene == "katG" and (catalogue_grade == "3"):
+            katg_g3.add(row)
+
+    # Frequency filter on this source fold.
+    kept = []
+    rare_pools: dict[str, set[int]] = defaultdict(set)
+    for feature, rows in present.items():
+        if len(rows) >= min_carriers:
+            kept.append(feature)
+        else:
+            info = meta[feature]
+            pool = f"rare_pool:{info['gene']}:{info['consequence']}"
+            rare_pools[pool].update(rows)
+            if pool not in meta:
+                meta[pool] = {
+                    "feature_id": pool,
+                    "kind": "rare_pool",
+                    "gene": info["gene"],
+                    "mutation": None,
+                    "consequence": info["consequence"],
+                    "amino_acid": None,
+                    "blosum62": None,
+                    "grade_catalogue": "pooled_rare",
+                    "grade_after_rules": "pooled_rare",
+                    "rule": "frequency_pool",
+                    "grade_2nd": None,
+                    "gene_class": info["gene_class"],
+                    "rrdr_codon_distance": None,
+                    "pocket_distance_angstrom": None,
+                    # A pool can mix grades. It is not treated as neutral and it
+                    # is not protected unless every member would be, which we
+                    # cannot guarantee, so the pool is editable and E3 will not
+                    # zero it merely for being unlisted.
+                    "protected": False,
+                }
+    kept = sorted(kept)
+    pool_names = sorted(rare_pools)
+    aggregate_rows = {
+        "rpoB_RRDR_nonsilent_any": rrdr if drug == "RIF" else set(),
+        "katG_LoF_any": katg_lof if drug == "INH" else set(),
+        "inhA_promoter_any": inha_promoter if drug == "INH" else set(),
+        "ahpC_comp_with_katG_G3": (ahpc_promoter & katg_g3) if drug == "INH" else set(),
+    }
+    # Drug-specific aggregates that are all zeros are still included so the
+    # protected set is explicit.
+    aggregate_names = [name for name in AGGREGATES if drug == "RIF" and name.startswith("rpoB") or drug == "INH" and name != "rpoB_RRDR_nonsilent_any"]
+    if drug == "RIF":
+        aggregate_names = ["rpoB_RRDR_nonsilent_any"]
+    else:
+        aggregate_names = ["katG_LoF_any", "inhA_promoter_any", "ahpC_comp_with_katG_G3"]
+    for name in aggregate_names:
+        meta[name] = {
+            "feature_id": name,
+            "kind": "aggregate",
+            "gene": name.split("_")[0],
+            "mutation": None,
+            "consequence": "aggregate",
+            "amino_acid": None,
+            "blosum62": None,
+            "grade_catalogue": "rule",
+            "grade_after_rules": "2",
+            "rule": name,
+            "grade_2nd": None,
+            "gene_class": "rule_aggregate",
+            "rrdr_codon_distance": 0 if "RRDR" in name else None,
+            "pocket_distance_angstrom": None,
+            "protected": True,
+        }
+    locus_names = sorted(ambiguous_gene)
+    for gene in locus_names:
+        name = f"missingness:{gene}"
+        meta[name] = {
+            "feature_id": name,
+            "kind": "missingness",
+            "gene": gene,
+            "mutation": None,
+            "consequence": "missingness",
+            "amino_acid": None,
+            "blosum62": None,
+            "grade_catalogue": "missingness",
+            "grade_after_rules": "missingness",
+            "rule": "missingness_indicator",
+            "grade_2nd": None,
+            "gene_class": gene_classes.get(gene, "unassigned"),
+            "rrdr_codon_distance": None,
+            "pocket_distance_angstrom": None,
+            "protected": True,
+        }
+
+    column_names = kept + pool_names + aggregate_names + [f"missingness:{gene}" for gene in locus_names]
+    n = len(sample_ids)
+    matrix = np.zeros((n, len(column_names)), dtype=np.float64)
+    columns = {name: index for index, name in enumerate(column_names)}
+    for feature in kept:
+        for row in present[feature]:
+            matrix[row, columns[feature]] = 1.0
+    for pool in pool_names:
+        for row in rare_pools[pool]:
+            matrix[row, columns[pool]] = 1.0
+    for name in aggregate_names:
+        for row in aggregate_rows[name]:
+            matrix[row, columns[name]] = 1.0
+    for gene in locus_names:
+        for row in ambiguous_gene[gene]:
+            matrix[row, columns[f"missingness:{gene}"]] = 1.0
+
+    protected_flags = [bool(meta[name]["protected"]) for name in column_names]
+    block_ids = linkage_blocks(matrix, column_names, protected_flags, threshold=linkage_r)
+    records = []
+    for name, block, flag in zip(column_names, block_ids, protected_flags):
+        record = dict(meta[name])
+        record["block_id"] = block
+        record["protected"] = flag or bool(record["protected"])
+        record["carriers"] = int(matrix[:, columns[name]].sum())
+        records.append(record)
+    feature_table = pd.DataFrame.from_records(records)
+    return {
+        "X": matrix,
+        "y": y,
+        "sample_ids": sample_ids,
+        "lineage": lineages,
+        "sample_block": blocks,
+        "features": feature_table,
+        "drug": drug,
+    }

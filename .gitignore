@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/raw/
+data/derived/
+data/sealed/
+data/custodian/
+logs/
+outputs/stage1/llm_cache/
+.venv/

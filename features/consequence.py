@@ -1,0 +1,56 @@
+"""Deterministic consequence classes from CRyPTIC mutation strings.
+
+The strings are the gnomonicus calls shipped in MUTATIONS.parquet. This is
+not a second annotator. Ambiguous tokens (x/z and non-standard letters) are
+not called as present.
+"""
+
+from __future__ import annotations
+
+import re
+
+_AA = "ACDEFGHIKLMNPQRSTVWY"
+_PROTEIN = re.compile(rf"^([{_AA}])(\d+)([{_AA}])$")
+_STOP = re.compile(rf"^([{_AA}])(\d+)\*$")
+_PROMOTER = re.compile(r"^c(-?\d+)([acgt])$")
+_INDEL = re.compile(r"^(\d+)_(ins|del)_([acgt]+)$")
+
+
+def is_confident_call(mutation: str) -> bool:
+    text = str(mutation)
+    return bool(_PROTEIN.match(text) or _STOP.match(text) or _PROMOTER.match(text) or _INDEL.match(text))
+
+
+def parse_protein(mutation: str) -> tuple[str, int, str] | None:
+    match = _PROTEIN.match(str(mutation)) or _STOP.match(str(mutation))
+    if not match:
+        return None
+    return match.group(1), int(match.group(2)), match.group(3)
+
+
+def consequence(mutation: str, *, indel_length: float | None = None) -> str:
+    text = str(mutation)
+    protein = _PROTEIN.match(text)
+    if protein:
+        if protein.group(1) == "M" and protein.group(2) == "1" and protein.group(3) != "M":
+            return "start_loss"
+        if protein.group(1) == protein.group(3):
+            return "synonymous"
+        return "missense"
+    if _STOP.match(text):
+        return "nonsense"
+    if _PROMOTER.match(text):
+        return "promoter"
+    indel = _INDEL.match(text)
+    if indel:
+        length = len(indel.group(3))
+        if length % 3 != 0:
+            return "frameshift"
+        return "inframe_indel"
+    if indel_length is not None and indel_length == indel_length and int(indel_length) % 3 != 0:
+        return "frameshift"
+    return "other"
+
+
+def is_nonsilent(kind: str) -> bool:
+    return kind in {"missense", "nonsense", "frameshift", "inframe_indel", "start_loss"}

@@ -1,0 +1,160 @@
+study:
+  name: LineageGuard-AMR
+  protocol: v2.0
+  protocol_date: "2026-11-10"
+  status: draft_pre_freeze
+  claim_scope: internal_knowledge_assisted_lineage_transfer_benchmark
+
+drugs:
+  RIF:
+    column: RIF
+    ecoff_mg_l: 0.5
+    resistant_if: mic_strictly_greater_than_ecoff
+    plate_designs: [UKMYC5, UKMYC6]
+  INH:
+    column: INH
+    ecoff_mg_l: 0.1
+    resistant_if: mic_strictly_greater_than_ecoff
+    plate_designs: [UKMYC5, UKMYC6]
+
+cohort:
+  reading_day: 14
+  phenotype_quality: HIGH
+  binary_values: [R, S]
+  trust_phenotypes: true
+  duplicated_image: false
+  species_include: ["M. tuberculosis"]
+  lineages:
+    lineage1: L1
+    lineage2: L2
+    lineage3: L3
+    lineage4: L4
+  exclude_lineage_values: [mixed, lineage5, lineage6, lineage7, lineageBovis, "lineageBovis.BCG", lineageCaprae, clade_animal_A2, clade_animal_A3]
+  confirmatory_min_resistant_blocks: 203
+  pseudo_target_min_resistant: 100
+  # Earliest isolate: lowest ISOLATENO, then earliest first_public, then UNIQUEID.
+  # Phenotype is not used to choose which duplicate is kept.
+  dedup_keep: earliest_isolateno_then_first_public_then_uniqueid
+
+features:
+  allele_frequency_field: FRS
+  allele_frequency_primary: 0.75
+  allele_frequency_sensitivity: 0.25
+  # Observed in CRyPTIC v3.4.1 MUTATIONS: FRS is missing on consensus rows
+  # (including rpoB S450L) and is populated mainly on IS_MINOR rows.
+  # When FRS is present it is compared with the threshold.
+  # When FRS is missing, the row is a presence call only if IS_NULL is false
+  # and IS_MINOR is false. This does not invent a numeric allele frequency.
+  consensus_when_frs_missing: include_if_not_null_and_not_minor
+  min_carriers: 5
+  linkage_abs_r: 0.9
+  rrdr_codons: [426, 452]
+  # Promoter window is the WHO Web Annex B "Upstream region(s)" counted
+  # from the CDS start toward the upstream side. This definition is explicit
+  # because the annex column does not state the anchor in a separate note.
+  promoter_window: who_upstream_region_from_cds_start
+  standardize: false
+  encoding: binary_presence_unscaled
+
+loci_mode: protocol_minimum
+# Coordinates were read from GenBank AL123456.3 feature table (NC_000962.3)
+# on 2026-11-10. The stage-1 loader re-reads that table and errors if they differ.
+loci:
+  RIF:
+    - {gene: rpoB, start: 759807, end: 763325, strand: "+"}
+    - {gene: rpoC, start: 763370, end: 767320, strand: "+"}
+    - {gene: rpoA, start: 3877464, end: 3878507, strand: "-"}
+  INH:
+    - {gene: katG, start: 2153889, end: 2156111, strand: "-"}
+    - {gene: fabG1, start: 1673440, end: 1674183, strand: "+"}
+    - {gene: inhA, start: 1674202, end: 1675011, strand: "+"}
+    - {gene: ahpC, start: 2726193, end: 2726780, strand: "+"}
+    - {gene: furA, start: 2156149, end: 2156592, strand: "-"}
+
+model:
+  family: elasticnet_logistic
+  solver: saga
+  # Full inner-fold grid. stage1_execution_grid is what this VM runs.
+  C_grid: [0.1, 1.0, 10.0]
+  l1_ratio_grid: [0.2, 0.5, 0.8]
+  stage1_execution_grid:
+    C: [1.0]
+    l1_ratio: [0.5]
+  max_iter: 200
+  tol: 0.001
+  seed: 20261110
+  inner_folds_if_no_pseudo_target: 5
+
+editor:
+  scales: [1.0, 0.75, 0.5, 0.0]
+  budget_B: [5, 10, 20]
+  kappa: [0.1, 0.25, 0.5]
+  common_pair: {B: 10, kappa: 0.25}
+  stage1_execution_grid:
+    # Subset of the protocol grid, fixed here before any outer evaluation.
+    # Not chosen from held-out lineages.
+    threshold: [2, 3]
+    multiplier: [0.5, 0.0]
+    B: [10]
+    kappa: [0.25]
+  e1_lineage_difference_min: 0.2
+  e1_multiplier: 0.5
+  e3:
+    # Points are a pre-specified score, not a fitted weight.
+    grade_points: {4: 2, 5: 2, 3: 0, unlisted: 0}
+    consequence_points:
+      synonymous: 2
+      intergenic: 1
+      inframe_indel: 0
+      missense: 0
+      promoter: 0
+      nonsense: -2
+      frameshift: -2
+      start_loss: -2
+    blosum_conservative_at_least: 1
+    blosum_conservative_points: 1
+    blosum_disruptive_at_most: -1
+    blosum_disruptive_points: -1
+    lineage_difference_min: 0.2
+    lineage_points: 2
+  realizations: 5
+  max_rationale_words: 40
+  temperature: 0
+  llm_backend: stub
+
+postprocess:
+  primary: source_intercept_mle
+  sensitivity: [platt, mean_logit]
+  specificity_target: 0.98
+
+stats:
+  alpha_one_sided: 0.025
+  bootstrap_replicates: 2000
+  bootstrap_escalation: 10000
+  holm_escalation_margin: 0.005
+  bootstrap_seed: 20261110
+  equivalence_ci_level: 0.90
+  percentile_ci_level: 0.95
+  probability_clip: 1.0e-15
+
+structure:
+  pdb_id: 5UHC
+  ligand: RFP
+  ligand_name: RIFAMPICIN
+  beta_entity_id: "2"
+  contact_angstrom: 4.5
+
+pilot:
+  oracle_scales: [0.75, 0.5, 0.0]
+  stability_bootstraps_stage1: 0
+  label: DEV-ONLY
+
+banned_tables:
+  - PREDICTIONS
+  - EFFECTS
+banned_columns:
+  - WGS_PREDICTION_STRING
+  - ANTIBIOGRAM
+  - PREDICTION
+  - CATALOGUE_VALUES
+  - PREDICTION_VALUES
