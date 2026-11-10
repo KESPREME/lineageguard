@@ -28,3 +28,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** A grid with no no-edit point cannot select the unedited model when every edit is worse. Stage 1 ran only B = 10 and κ = 0.25. Adding the identity point is a parity correction. The numeric value of δ is unchanged, and so are the endpoint, the margins, and H1/H2.
 - **Informed by dev pilot (fold_L4 source):** yes. On that pilot every INH E3 point that was run had a higher macro-Brier than B0.
 - **Effect on sealed data:** none. The argmin reads fold_L4 source pseudo-targets only.
+
+## A3. Recipient sealing is added as tooling and is not applied to the real folds
+
+- **UTC:** 2026-11-10T19:10:53Z
+- **IST:** 2026-11-11T00:40:53+05:30
+- **What changed:** A second sealing path can encrypt to an X25519 public key. The outer runner now refuses to proceed unless a private-key path is supplied and the registered salted commitment matches. The symmetric seal of the real folds is unchanged.
+- **Reason:** The development side should be able to seal without holding a decryption key. The custodian who would hold the private key has not been named (open decision U1), so the real folds were not re-sealed and `data/custodian/seal.key` was not deleted. A retirement record with `deleted: false` was appended to `logs/key_retirement.jsonl`.
+- **Informed by dev pilot (fold_L4 source):** no. This is tooling, not a result of the pilot.
+- **Effect on sealed data:** none. No sealed file was read, rewritten, or deleted. Tests use throwaway keys.

@@ -311,13 +311,23 @@ def test_seal_requires_logged_unseal(tmp_path, monkeypatch):
     clear_token()
 
 
-def test_development_path_and_outer_runner_refuse_sealed_evaluation():
+def test_development_path_and_outer_runner_refuse_sealed_evaluation(tmp_path):
     with pytest.raises(SealedPathError):
         assert_development_path("/tmp/data/sealed/fold_L4/labels.parquet")
     with pytest.raises(PermissionError):
         run_outer(custodian_flag=False, registered_commit="abc", observed_commit="abc", fold_id="L4")
-    with pytest.raises(Stage1Boundary):
+    with pytest.raises(PermissionError, match="private key"):
         run_outer(custodian_flag=True, registered_commit="abc", observed_commit="abc", fold_id="L4")
+    key_file = tmp_path / "throwaway.key"
+    key_file.write_bytes(b"x" * 32)
+    with pytest.raises(Stage1Boundary):
+        run_outer(
+            custodian_flag=True,
+            registered_commit="abc",
+            observed_commit="abc",
+            fold_id="L4",
+            private_key_path=key_file,
+        )
     # Development packages must not call unseal.
     for package in ("models", "editors", "features", "postprocess", "pilot"):
         for path in (ROOT_DIR / package).rglob("*.py"):
