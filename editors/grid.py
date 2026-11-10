@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import numpy as np
 
+from editors.action_space import ActionSpace
 from editors.contract import validate_and_apply
 from editors.deterministic import propose_e1, propose_e2, propose_e3
 from editors.random_edit import random_edits
@@ -23,26 +24,69 @@ MULTIPLIERS = (0.5, 0.0)
 
 
 def identity_point() -> dict:
-    return {"name": "identity", "identity": True, "B": None, "kappa": None, "threshold": None, "multiplier": 1.0}
+    return {
+        "name": "identity",
+        "identity": True,
+        "B": None,
+        "kappa": None,
+        "threshold": None,
+        "multiplier": 1.0,
+        "group3_threshold": None,
+        "group3_multiplier": None,
+    }
+
+
+def _e3_point(**fields) -> dict:
+    point = {
+        "identity": False,
+        "threshold": None,
+        "multiplier": None,
+        "group3_threshold": None,
+        "group3_multiplier": None,
+    }
+    point.update(fields)
+    return point
 
 
 def e3_grid() -> list[dict]:
+    """Identity, then the Group 4/5 grid, then the Group 3/unlisted branch.
+
+    The branch uses the same annotation points at threshold + 1 and multipliers
+    {0.75, 0.5}. Budgets and kappa are not extended.
+    """
     points = [identity_point()]
     for budget in BUDGETS:
         for kappa in KAPPAS:
             for threshold in THRESHOLDS:
                 for multiplier in MULTIPLIERS:
                     points.append(
-                        {
-                            "name": f"B{budget}_k{kappa}_t{threshold}_m{multiplier}",
-                            "identity": False,
-                            "B": budget,
-                            "kappa": kappa,
-                            "threshold": threshold,
-                            "multiplier": multiplier,
-                        }
+                        _e3_point(
+                            name=f"B{budget}_k{kappa}_t{threshold}_m{multiplier}",
+                            B=budget,
+                            kappa=kappa,
+                            threshold=threshold,
+                            multiplier=multiplier,
+                        )
+                    )
+    for budget in BUDGETS:
+        for kappa in KAPPAS:
+            for threshold in THRESHOLDS:
+                for multiplier in (0.75, 0.5):
+                    points.append(
+                        _e3_point(
+                            name=f"B{budget}_k{kappa}_g3t{threshold + 1}_m{multiplier}",
+                            B=budget,
+                            kappa=kappa,
+                            group3_threshold=threshold + 1,
+                            group3_multiplier=multiplier,
+                        )
                     )
     return points
+
+
+def e3_grid_stage2() -> list[dict]:
+    """Group 4/5 points only. Used when a comparison must reproduce the Stage 2 grid."""
+    return [point for point in e3_grid() if point.get("group3_multiplier") is None]
 
 
 def attenuation_grid() -> list[dict]:
@@ -69,7 +113,7 @@ def propose_r2(_pack: list[dict], _point: dict) -> list[dict]:
     return []
 
 
-def apply_proposal(beta, block_ids, protected, proposal, X, point) -> dict:
+def apply_proposal(beta, block_ids, protected, proposal, X, point, allowed_scales=None) -> dict:
     if point.get("identity") or not proposal:
         return {"beta": np.asarray(beta, dtype=float).copy(), "accepted": [], "rejected": []}
     return validate_and_apply(
@@ -80,6 +124,7 @@ def apply_proposal(beta, block_ids, protected, proposal, X, point) -> dict:
         X,
         budget_b=int(point["B"]),
         kappa=float(point["kappa"]),
+        allowed_scales=allowed_scales,
     )
 
 
@@ -121,7 +166,26 @@ def pairwise_jaccard(sets: list[set[str]]) -> dict:
 def _e3_proposal(pack, config, point) -> list[dict]:
     if point.get("identity"):
         return []
-    return propose_e3(pack, config, threshold=point["threshold"], multiplier=point["multiplier"])
+    return propose_e3(
+        pack,
+        config,
+        threshold=point.get("threshold"),
+        multiplier=point.get("multiplier"),
+        group3_threshold=point.get("group3_threshold"),
+        group3_multiplier=point.get("group3_multiplier"),
+    )
+
+
+_POINT_KEYS = (
+    "name",
+    "identity",
+    "B",
+    "kappa",
+    "threshold",
+    "multiplier",
+    "group3_threshold",
+    "group3_multiplier",
+)
 
 
 def _accepted_blocks(result: dict) -> set[str]:
@@ -147,6 +211,7 @@ def select_family(
     """
     per_point = []
     edited_sets: list[set[str]] = []
+    allowed = ActionSpace().by_block(prepared[0]["pack"]) if prepared else None
     for point in points:
         fold_scores = []
         edited: set[str] = set()
@@ -154,7 +219,13 @@ def select_family(
         for item in prepared:
             proposal = propose(item["pack"], point)
             result = apply_proposal(
-                item["beta"], block_ids, protected, proposal, item["X"][item["train"]], point
+                item["beta"],
+                block_ids,
+                protected,
+                proposal,
+                item["X"][item["train"]],
+                point,
+                allowed,
             )
             probability = _predict(item["X"][item["train"]], y[item["train"]], item["X"][item["val"]], result["beta"])
             fold_scores.append(brier(y[item["val"]], probability))
@@ -162,7 +233,7 @@ def select_family(
             stored.append(result)
         per_point.append(
             {
-                "point": {key: point[key] for key in ("name", "identity", "B", "kappa", "threshold", "multiplier")},
+                "point": {key: point.get(key) for key in _POINT_KEYS},
                 "mean_brier": float(np.mean(fold_scores)) if fold_scores else float("nan"),
                 "fold_brier": [float(value) for value in fold_scores],
                 "edited_blocks": sorted(edited),
@@ -207,11 +278,13 @@ def r1_over_seeds(
                 edit for edit in selected.get("accepted", []) if edit.get("scale", 1.0) != 1.0 and not edit.get("abstain")
             ]
             scales = [float(edit["scale"]) for edit in accepted]
+            allowed = ActionSpace().by_block(item["pack"])
             proposal = random_edits(
                 item["pack"],
                 n_edits=len(scales),
                 scales=scales or [0.5],
                 seed=base_seed + offset,
+                allowed_scales=allowed,
             )
             result = apply_proposal(
                 item["beta"],
@@ -220,6 +293,7 @@ def r1_over_seeds(
                 proposal,
                 item["X"][item["train"]],
                 {"identity": not proposal, "B": budget_b, "kappa": kappa},
+                allowed,
             )
             probability = _predict(item["X"][item["train"]], y[item["train"]], item["X"][item["val"]], result["beta"])
             fold_scores.append(brier(y[item["val"]], probability))
@@ -231,6 +305,7 @@ def r1_over_seeds(
         "sd_brier": float(np.std(array, ddof=1)) if len(array) > 1 else 0.0,
         "min_brier": float(np.min(array)) if len(array) else float("nan"),
         "max_brier": float(np.max(array)) if len(array) else float("nan"),
+        "seed_briers": [float(value) for value in array],
     }
 
 
@@ -301,9 +376,12 @@ def score_deterministic_grids(
     selected = e3["selected"]
     selected_results = []
     for item in prepared:
+        allowed = ActionSpace().by_block(item["pack"])
         proposal = _e3_proposal(item["pack"], e3_config, selected)
         selected_results.append(
-            apply_proposal(item["beta"], block_ids, protected, proposal, item["X"][item["train"]], selected)
+            apply_proposal(
+                item["beta"], block_ids, protected, proposal, item["X"][item["train"]], selected, allowed
+            )
         )
     if selected.get("identity"):
         r1_budget, r1_kappa = 5, 0.25
@@ -366,14 +444,23 @@ def e4_e5_from_e3_blocks(
         identity_probability = _predict(item["X"][item["train"]], y[item["train"]], item["X"][item["val"]], item["beta"])
         identity_brier.append(brier(y[item["val"]], identity_probability))
         if blocks:
+            allowed = ActionSpace().by_block(item["pack"]) if "pack" in item else None
             masked = validate_and_apply(
                 item["beta"],
                 block_ids,
                 protected,
-                [{"block_id": block, "scale": 0.0, "points": 1.0} for block in blocks],
+                [
+                    {
+                        "block_id": block,
+                        "scale": 0.0 if allowed is None else min(allowed.get(block, (0.0,))),
+                        "points": 1.0,
+                    }
+                    for block in blocks
+                ],
                 item["X"][item["train"]],
                 budget_b=max(budget_b, len(blocks), 1),
                 kappa=kappa,
+                allowed_scales=allowed,
             )
             e4_probability = _predict(
                 item["X"][item["train"]], y[item["train"]], item["X"][item["val"]], masked["beta"]

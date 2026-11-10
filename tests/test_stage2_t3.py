@@ -30,7 +30,9 @@ def _signal_split():
 def test_grids_contain_identity_and_the_protocol_budgets():
     points = e3_grid()
     assert points[0]["identity"] is True
-    assert len(points) == 1 + 3 * 3 * 2 * 2
+    assert len(points) == 1 + 3 * 3 * 2 * 2 + 3 * 3 * 2 * 2
+    assert all(point.get("group3_multiplier") is None for point in points[1:37])
+    assert points[37]["group3_multiplier"] in (0.75, 0.5)
     assert {point["B"] for point in points if not point["identity"]} == {5, 10, 20}
     assert {point["kappa"] for point in points if not point["identity"]} == {0.1, 0.25, 0.5}
     assert len(attenuation_grid()) == 1 + 3 * 3 * 2

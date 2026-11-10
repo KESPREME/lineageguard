@@ -98,6 +98,93 @@ def murphy(y: np.ndarray, probability: np.ndarray, *, n_bins: int = 10) -> dict:
     }
 
 
+def beam_oracle(
+    X_train: np.ndarray,
+    y_train: np.ndarray,
+    X_target: np.ndarray,
+    y_target: np.ndarray,
+    beta: np.ndarray,
+    block_ids: list[str],
+    protected: set[str],
+    *,
+    kappa: float,
+    max_edits: int = 5,
+    beam_width: int = 50,
+    scales: tuple[float, ...] = (0.75, 0.5, 0.0),
+    block_scales: dict[str, tuple[float, ...]] | None = None,
+) -> dict:
+    """Beam search. On a tiny candidate set this is exhaustive. It does not replace the greedy veto."""
+    from editors.contract import contribution_change
+
+    groups: dict[str, np.ndarray] = {}
+    for index, name in enumerate(block_ids):
+        groups.setdefault(name, []).append(index)
+    groups = {name: np.asarray(indexes, dtype=int) for name, indexes in groups.items()}
+    if block_scales is None:
+        options = {block: scales for block in groups if block not in protected}
+    else:
+        options = {
+            block: tuple(scale for scale in allowed if scale != 1.0)
+            for block, allowed in block_scales.items()
+            if any(scale != 1.0 for scale in allowed)
+        }
+    beta = np.asarray(beta, dtype=float)
+    unedited_intercept = refit_intercept(X_train @ beta, y_train)
+    unedited = brier(y_target, sigmoid(unedited_intercept + X_target @ beta))
+
+    def score(chosen: dict[str, float]) -> float | None:
+        trial = beta.copy()
+        for block, scale in chosen.items():
+            trial[groups[block]] = scale * beta[groups[block]]
+        if contribution_change(X_train, beta, trial) > kappa + 1e-9:
+            return None
+        intercept = refit_intercept(X_train @ trial, y_train)
+        return brier(y_target, sigmoid(intercept + X_target @ trial))
+
+    # Each state is (brier, tuple of (block, scale) sorted).
+    beam = [(unedited, tuple())]
+    best = {0: 0.0}
+    for _depth in range(max_edits):
+        expanded = []
+        for current, chosen in beam:
+            used = {block for block, _scale in chosen}
+            for block, block_scales_ in options.items():
+                if block in used:
+                    continue
+                for scale in block_scales_:
+                    trial_chosen = dict(chosen)
+                    trial_chosen[block] = float(scale)
+                    value = score(trial_chosen)
+                    if value is None:
+                        continue
+                    expanded.append((value, tuple(sorted(trial_chosen.items()))))
+        if not expanded:
+            break
+        expanded.sort(key=lambda item: (item[0], item[1]))
+        # Unique states, best score first, capped at the beam width.
+        deduped = []
+        seen = set()
+        for value, chosen in expanded:
+            if chosen in seen:
+                continue
+            seen.add(chosen)
+            deduped.append((value, chosen))
+            if len(deduped) >= beam_width:
+                break
+        beam = deduped
+        for value, chosen in beam:
+            delta = float(unedited - value)
+            best[len(chosen)] = max(best.get(len(chosen), 0.0), delta)
+    return {
+        "kappa": kappa,
+        "max_edits": max_edits,
+        "beam_width": beam_width,
+        "exhaustive": len(options) <= 6 and max_edits <= 2,
+        "delta_by_edits": {str(edits): best[edits] for edits in sorted(best)},
+        "best_delta": float(max(best.values()) if best else 0.0),
+    }
+
+
 def oracle_path(
     X_train: np.ndarray,
     y_train: np.ndarray,
@@ -110,6 +197,7 @@ def oracle_path(
     kappa: float,
     max_edits: int,
     scales: tuple[float, ...] = (0.75, 0.5, 0.0),
+    block_scales: dict[str, tuple[float, ...]] | None = None,
 ) -> dict:
     """Greedy edits. The identity (zero edits) is the start, so the reported gain is ≥ 0.
 
@@ -122,7 +210,14 @@ def oracle_path(
     for index, name in enumerate(block_ids):
         groups.setdefault(name, []).append(index)
     groups = {name: np.asarray(indexes, dtype=int) for name, indexes in groups.items()}
-    candidates = [block for block in groups if block not in protected]
+    if block_scales is None:
+        candidates = [block for block in groups if block not in protected]
+        scale_of = {block: scales for block in candidates}
+    else:
+        candidates = [block for block, allowed in block_scales.items() if any(scale != 1.0 for scale in allowed)]
+        scale_of = {
+            block: tuple(scale for scale in block_scales[block] if scale != 1.0) for block in candidates
+        }
     chosen: dict[str, float] = {}
     beta = np.asarray(beta, dtype=float)
     unedited_intercept = refit_intercept(X_train @ beta, y_train)
@@ -134,7 +229,7 @@ def oracle_path(
         for block in candidates:
             if block in chosen:
                 continue
-            for scale in scales:
+            for scale in scale_of[block]:
                 trial = beta.copy()
                 for done, done_scale in chosen.items():
                     trial[groups[done]] = done_scale * beta[groups[done]]

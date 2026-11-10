@@ -22,12 +22,16 @@ def _lineage_span(fractions: dict | None) -> float:
     return max(values) - min(values)
 
 
-def e3_points(row: dict, config: dict) -> float:
+def e3_points(row: dict, config: dict, *, group: str = "group45") -> float:
     if row.get("protected"):
         return float("-inf")
     grades = [str(grade) for grade in row.get("grade_after_rules", [])]
-    if not grades or any(grade not in {"4", "5"} for grade in grades):
-        return float("-inf")
+    if group == "group45":
+        if not grades or any(grade not in {"4", "5"} for grade in grades):
+            return float("-inf")
+    else:
+        if not grades or any(grade in {"1", "2", "4", "5"} for grade in grades):
+            return float("-inf")
     points = max(config["grade_points"].get(grade, 0) for grade in grades)
     points += max(config["consequence_points"].get(kind, 0) for kind in row.get("consequences", ["other"]))
     blosum = row.get("blosum62_min")
@@ -40,19 +44,39 @@ def e3_points(row: dict, config: dict) -> float:
     return float(points)
 
 
-def propose_e3(pack: list[dict], config: dict, *, threshold: float, multiplier: float) -> list[dict]:
+def propose_e3(
+    pack: list[dict],
+    config: dict,
+    *,
+    threshold: float | None,
+    multiplier: float | None,
+    group3_threshold: float | None = None,
+    group3_multiplier: float | None = None,
+) -> list[dict]:
     edits = []
     for row in pack:
-        points = e3_points(row, config)
-        if points >= threshold:
-            edits.append(
-                {
-                    "block_id": row["block_id"],
-                    "scale": multiplier,
-                    "evidence_ids": row.get("evidence_ids", []),
-                    "points": points,
-                }
-            )
+        if threshold is not None and multiplier is not None:
+            points = e3_points(row, config, group="group45")
+            if points >= threshold:
+                edits.append(
+                    {
+                        "block_id": row["block_id"],
+                        "scale": multiplier,
+                        "evidence_ids": row.get("evidence_ids", []),
+                        "points": points,
+                    }
+                )
+        if group3_threshold is not None and group3_multiplier is not None:
+            points = e3_points(row, config, group="group3")
+            if points >= group3_threshold:
+                edits.append(
+                    {
+                        "block_id": row["block_id"],
+                        "scale": group3_multiplier,
+                        "evidence_ids": row.get("evidence_ids", []),
+                        "points": points,
+                    }
+                )
     return edits
 
 

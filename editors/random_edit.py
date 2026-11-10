@@ -11,6 +11,7 @@ def random_edits(
     n_edits: int,
     scales: list[float],
     seed: int,
+    allowed_scales: dict[str, tuple[float, ...]] | None = None,
 ) -> list[dict]:
     """Sample unprotected blocks and assign a permutation of ``scales``.
 
@@ -32,6 +33,15 @@ def random_edits(
     edits = []
     for index, scale in zip(indexes, chosen_scales):
         row = eligible[int(index)]
+        if allowed_scales is not None and float(scale) not in allowed_scales.get(str(row["block_id"]), ()):
+            legal = [
+                candidate
+                for candidate in eligible
+                if float(scale) in allowed_scales.get(str(candidate["block_id"]), ())
+            ]
+            if not legal:
+                continue
+            row = legal[int(rng.integers(0, len(legal)))]
         edits.append(
             {
                 "block_id": row["block_id"],

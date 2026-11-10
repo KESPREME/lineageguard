@@ -33,6 +33,7 @@ def validate_and_apply(
     *,
     budget_b: int,
     kappa: float,
+    allowed_scales: dict[str, tuple[float, ...]] | None = None,
 ) -> dict:
     """Apply accepted edits. Rejected items stay at scale 1 and are counted.
 
@@ -65,6 +66,8 @@ def validate_and_apply(
             reason = "unknown_block"
         if reason is None and block in protected_blocks and scale != 1.0:
             reason = "protected_block"
+        if reason is None and allowed_scales is not None and scale not in allowed_scales.get(block, ()):
+            reason = "scale_not_in_action_space"
         if reason is not None:
             rejected.append({"block_id": block, "scale": scale, "reason": reason})
             continue
