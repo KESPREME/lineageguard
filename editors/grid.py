@@ -324,7 +324,12 @@ def score_deterministic_grids(
     def _compact(result: dict) -> dict:
         return {key: value for key, value in result.items() if key != "points"} | {
             "point_mean_briers": [
-                {"name": row["point"]["name"], "mean_brier": row["mean_brier"], "n_edited": len(row["edited_blocks"])}
+                {
+                    "name": row["point"]["name"],
+                    "mean_brier": row["mean_brier"],
+                    "n_edited": len(row["edited_blocks"]),
+                    "edited_blocks": row["edited_blocks"],
+                }
                 for row in result["points"]
             ]
         }
