@@ -1,0 +1,13 @@
+{
+  "runs": 2,
+  "core_equal_ignoring_stamps": true,
+  "run1_stamps": {
+    "utc": "2026-11-10T20:09:34.073635+00:00",
+    "ist": "2026-11-11T01:39:34.073635+05:30"
+  },
+  "run2_stamps": {
+    "utc": "2026-11-10T20:15:10.373088+00:00",
+    "ist": "2026-11-11T01:45:10.373088+05:30"
+  },
+  "comparison": "json.dumps(payload, sort_keys=True) after removing stamps"
+}
