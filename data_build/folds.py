@@ -8,8 +8,9 @@ from pathlib import Path
 import pandas as pd
 
 from core.hashing import sha256_file
-from core.paths import CUSTODIAN, DERIVED, SEALED, assert_development_path
+from core.paths import CUSTODIAN, DERIVED, LOGS, SEALED, assert_development_path
 from core.sealing import generate_key, load_key, read_sealed, write_sealed
+from core.timeutil import now_stamps
 
 LINEAGES = ("L1", "L2", "L3", "L4")
 
@@ -60,9 +61,44 @@ def write_folds(
     return {"drug": drug, "folds": commitments}
 
 
+def _git_commit() -> str:
+    head = Path(__file__).resolve().parents[1] / ".git" / "HEAD"
+    try:
+        text = head.read_text(encoding="utf-8").strip()
+    except OSError:
+        return "UNKNOWN"
+    if text.startswith("ref:"):
+        ref = Path(__file__).resolve().parents[1] / ".git" / text.split()[1]
+        try:
+            return ref.read_text(encoding="utf-8").strip()
+        except OSError:
+            return "UNKNOWN"
+    return text
+
+
+def _log_label_access(fold_id: str, path: Path) -> None:
+    """Every label read appends fold, path, time and the git commit."""
+    import json
+
+    stamps = now_stamps()
+    record = {
+        "fold": fold_id,
+        "path": str(path),
+        "utc": stamps["utc"],
+        "ist": stamps["ist"],
+        "git_commit": _git_commit(),
+    }
+    LOGS.mkdir(parents=True, exist_ok=True)
+    with (LOGS / "label_access.jsonl").open("a", encoding="utf-8") as handle:
+        handle.write(json.dumps(record) + "\n")
+
+
 def load_source(drug: str, held_out_lineage: str) -> pd.DataFrame:
+    if held_out_lineage == "L1":
+        raise PermissionError("The fold_L1 source is not label-used.")
     path = DERIVED / "folds" / f"fold_{held_out_lineage}" / "source" / f"{drug}_labels.parquet"
     assert_development_path(path)
+    _log_label_access(held_out_lineage, path)
     frame = pd.read_parquet(path)
     if (frame["LINEAGE_CODE"] == held_out_lineage).any():
         raise RuntimeError(

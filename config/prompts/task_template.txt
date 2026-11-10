@@ -8,5 +8,5 @@ Schema:
 A block may instead be {{"block_id": "<id>", "abstain": true}}.
 {{"edits": []}} is a valid no-op.
 
-Knowledge pack (JSON). Stratum codes are anonymised source lineages. The held-out lineage is not named.
+Knowledge pack (JSON). Stratum codes are anonymised source groups. The held-out group is not named. Use only a multiplier listed in that row's allowed_multipliers.
 {pack_json}

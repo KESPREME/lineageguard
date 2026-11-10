@@ -137,3 +137,13 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** A custodian's `age-keygen` recipient is an `age1…` string. The custom framing cannot open it, and the custodian should be able to decrypt with an independent tool.
 - **Informed by dev pilot (fold_L4 source / U3):** no.
 - **Effect on sealed data:** none.
+
+## A14. Prompt text states the per-block multipliers (clarification of AP-3)
+
+- **UTC:** 2026-11-10T20:23:30Z
+- **IST:** 2026-11-11T01:53:30+05:30
+- **Status:** clarification of AP-3. Not a new grid.
+- **What changed:** The system prompt and the task template now say that each block lists its own allowed multipliers, and that 0 is not offered for Group 3, unlisted, or pooled non-silent blocks. The task template no longer uses the word "lineage". An annotation-only template and a synthetic exemplar file were added. No CRyPTIC pack is sent to a model.
+- **Reason:** The shared action space is not the single set {1, 0.75, 0.5, 0}. The prompt has to say so, or a model will propose a multiplier the validator must reject.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none.

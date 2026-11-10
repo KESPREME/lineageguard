@@ -24,6 +24,15 @@ AGGREGATES = (
 )
 
 
+def training_column_mask(matrix: np.ndarray, train_rows: np.ndarray, min_carriers: int) -> np.ndarray:
+    """Columns with enough carriers in the training rows. Target-only columns drop out."""
+    support = matrix[train_rows].sum(axis=0)
+    mask = support >= min_carriers
+    if not mask.any():
+        return np.ones(matrix.shape[1], dtype=bool)
+    return mask
+
+
 def passes_allele_frequency(frs: float, is_null: bool, is_minor: bool, threshold: float) -> bool:
     """Apply the 0.75 rule when FRS is recorded.
 
