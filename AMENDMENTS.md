@@ -19,3 +19,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - Oracle ΔBrier on that source (L1, L2, L3): RIF 0.001009, 0.000929, 0.000997; INH 0.007306, 0.000377, 0.002326.
 - The stub language-model backend made no edits. No external model was called.
 - Genomic 12-SNP blocks were not computed. Confirmatory block counts were left UNKNOWN.
+
+## A2. The editor grid includes the identity edit
+
+- **UTC:** 2026-11-10T18:48:47Z
+- **IST:** 2026-11-11T00:18:47+05:30
+- **What changed:** E1, E2, E3, E4, E5, and the R2 scaffold now include an identity (no-edit) point. That point is eligible for the same inner-fold argmin as the other points. The grid uses protocol budgets B ∈ {5, 10, 20} and κ ∈ {0.1, 0.25, 0.5}. Thresholds stay {2, 3} and multipliers stay {0.5, 0}, the levels named in the Stage 1 configuration. R1 is drawn for 200 seeds at the budget of the selected E3 point. The S1 output includes L minus B0. The R2 scaffold has no distilled rubric, so its only point is the identity edit.
+- **Reason:** A grid with no no-edit point cannot select the unedited model when every edit is worse. Stage 1 ran only B = 10 and κ = 0.25. Adding the identity point is a parity correction. The numeric value of δ is unchanged, and so are the endpoint, the margins, and H1/H2.
+- **Informed by dev pilot (fold_L4 source):** yes. On that pilot every INH E3 point that was run had a higher macro-Brier than B0.
+- **Effect on sealed data:** none. The argmin reads fold_L4 source pseudo-targets only.
