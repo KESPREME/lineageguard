@@ -6,6 +6,7 @@ data/derived/
 data/sealed/
 data/custodian/
 logs/
+models/
 data_build/snp_blocks
 outputs/stage1/llm_cache/
 .venv/

@@ -1,0 +1,20 @@
+{
+  "by_lineage": {
+    "L1": {
+      "resistant_isolates_with_a_block": 163,
+      "resistant_12snp_blocks": 131,
+      "resistant_5snp_blocks": 146
+    },
+    "L2": {
+      "resistant_isolates_with_a_block": 2289,
+      "resistant_12snp_blocks": 1049,
+      "resistant_5snp_blocks": 1618
+    },
+    "L3": {
+      "resistant_isolates_with_a_block": 405,
+      "resistant_12snp_blocks": 349,
+      "resistant_5snp_blocks": 371
+    }
+  },
+  "resistant_accessions_without_a_block": []
+}
