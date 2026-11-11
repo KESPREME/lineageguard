@@ -1,0 +1,32 @@
+# Stated before any resistant-isolate count for Stage 6.
+# RIF and INH are not re-screened. Studies A, B, and C stay nulls.
+stated_before_counts: true
+minimum_resistant_isolates_per_source_fold: 30
+minimum_resistant_isolates_per_pseudo_target: 10
+outer_folds: [L2, L3, L4]
+never_label_used_as_source: [L1]
+l1_pseudo_target: non_confirmatory
+eligible_if: "at least one outer fold in {L2, L3, L4} has a deduplicated source with >= 30 resistant isolates and at least one other lineage inside that source with >= 10 resistant isolates"
+cohort: "protocol Section 4.2 build_labels, then the frozen dedup. Pre-dedup Role 1 counts are inventory only and do not decide eligibility."
+ecoff: "only an ECOFF already written in config/study.yaml or in a frozen file under data/raw. If none is found, the drug is ineligible for a fit and the ECOFF is UNVERIFIED. Do not invent one. Binary phenotype alone does not replace the ECOFF check."
+who_name_map:
+  # Exact phenotype DRUG code to WHO Graded_Mutation_List drug string.
+  # A code absent from this map has WHO coverage UNVERIFIED and is ineligible for a fit.
+  RIF: Rifampicin
+  INH: Isoniazid
+  EMB: Ethambutol
+  PZA: Pyrazinamide
+  LFX: Levofloxacin
+  MXF: Moxifloxacin
+  AMK: Amikacin
+  KAN: Kanamycin
+  CAP: Capreomycin
+  ETH: Ethionamide
+  BDQ: Bedaquiline
+  LZD: Linezolid
+  CFZ: Clofazimine
+  DLM: Delamanid
+  STR: Streptomycin
+who_coverage_rule: "count rows in the frozen WHO 3rd-edition Graded Mutation List whose drug cell equals the mapped name. Group 1/2 rows are those whose final grade parses as 1 or 2. Zero rows, or no Group 1/2 row, makes the drug ineligible for a fit because protection cannot be defined."
+feature_rule: "a fit requires gene coordinates already present in the frozen GenBank table or config/study.yaml. Missing coordinates make the feature space UNVERIFIED and the drug ineligible for a fit."
+not_screened: [RIF, INH]

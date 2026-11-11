@@ -247,5 +247,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. The ceiling uses dev pseudo-target labels as a diagnostic. It does not choose a method.
 - **Effect on sealed data:** none. No sealed file was opened. The age recipient was not used.
 
+## A25. Stage 6 eligibility rule, stated before any resistant-isolate count
+
+- **UTC:** 2026-11-11T08:16:19.991385+00:00
+- **IST:** 2026-11-11T13:46:19.991385+05:30
+- **What changed:** `config/stage6_eligibility_rule.yaml` fixes the screen minimum before any Stage 6 count. A drug other than RIF or INH is eligible for a later fit only if a deduplicated source fold in {L2, L3, L4} has at least 30 resistant isolates and at least one pseudo-target lineage in that source has at least 10. An ECOFF, a WHO drug name, and a gene coordinate must already be in the frozen files. Otherwise the missing item is UNVERIFIED and the drug is ineligible for a fit. RIF and INH are not re-screened.
+- **Reason:** The user asked for the minimum rule before the counts.
+- **Informed by dev pilot / U3 / veto:** no. No Stage 6 count has been computed.
+- **Effect on sealed data:** none.
+
 
 
