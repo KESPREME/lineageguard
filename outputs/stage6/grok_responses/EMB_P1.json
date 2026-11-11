@@ -1,0 +1,130 @@
+{
+  "edits": [
+    {
+      "block_id": "B0071",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 3.75, 44 resistant carriers of 45. Scale 1.5."
+    },
+    {
+      "block_id": "B0053",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 2.92, 31 resistant carriers of 39. Scale 1.5."
+    },
+    {
+      "block_id": "B0079",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 0.48, 32 resistant carriers of 41. Scale 1.5."
+    },
+    {
+      "block_id": "B0134",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "embB pooled missense, beta_sum 1.36, 54 resistant carriers. Not treated as neutral. Scale 1.5."
+    },
+    {
+      "block_id": "B0042",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 1.14, 53 resistant carriers of 68. Scale 1.5."
+    },
+    {
+      "block_id": "B0046",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 2.48, 67 resistant carriers of 93. Scale 1.5."
+    },
+    {
+      "block_id": "B0043",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 2.48, 41 resistant carriers of 54. Scale 1.5."
+    },
+    {
+      "block_id": "B0050",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 2.22, 14 resistant carriers of 16. Scale 1.5."
+    },
+    {
+      "block_id": "B0026",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA frameshift, grade 3, beta_sum 1.31, 13 resistant carriers and 0 susceptible. Scale 1.5."
+    },
+    {
+      "block_id": "B0128",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "embA frameshift, pooled, beta_sum 2.91, 13 resistant carriers of 15. Scale 1.5."
+    },
+    {
+      "block_id": "B0131",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "embA promoter, pooled, beta_sum 0.61, 13 resistant and 12 susceptible carriers. Scale 1.5."
+    },
+    {
+      "block_id": "B0148",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "ubiA missense, pooled, beta_sum 1.54, 48 resistant carriers of 67. Scale 1.5."
+    },
+    {
+      "block_id": "B0150",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "ubiA missense, grade 3, beta_sum 1.02, 13 resistant carriers of 16. Scale 1.5."
+    },
+    {
+      "block_id": "B0064",
+      "action": "add",
+      "value": 0.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 0, 13 resistant carriers of 23. Add 0.5."
+    }
+  ]
+}

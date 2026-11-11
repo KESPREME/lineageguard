@@ -283,5 +283,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. The inventory counts decide eligibility. They do not choose an edit.
 - **Effect on sealed data:** none.
 
+## A29. Stage 6 screen result. Only ethambutol passed the gates
+
+- **UTC:** 2026-11-11T09:23:18.383709+00:00
+- **IST:** 2026-11-11T14:53:18.383709+05:30
+- **What changed:** The dev screen was run after tag `stage6-screen-plan`. Ethambutol passed G0 and both headroom gates. The other nine eligible drugs did not. The Grok editor was then run on the three fold_L4 ethambutol pseudo-targets. Its median Brier gain versus identity is negative. Rifampicin and isoniazid were not re-fit. Studies A, B, and C for those two drugs stay nulls. Holm was not applied because one drug was carried forward.
+- **Reason:** The pre-committed rule runs the editor only after G0 and a headroom gate.
+- **Informed by dev pilot / U3 / veto:** yes. Dev pseudo-targets only.
+- **Effect on sealed data:** none.
+
 
 
