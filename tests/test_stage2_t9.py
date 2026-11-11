@@ -38,7 +38,7 @@ def test_public_key_seals_and_only_the_private_key_opens(tmp_path, monkeypatch):
     assert record["deleted"] is False
     assert throwaway.exists()
     real = ROOT / "data" / "custodian" / "seal.key"
-    assert real.exists()
+    assert not real.exists()
 
 
 def test_outer_runner_still_stops_before_a_sealed_read(tmp_path):

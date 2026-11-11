@@ -300,6 +300,8 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** Independent custodian per AP-2 / Dr. Singh. The user and Dr. Singh approved the re-seal, the later shred, and the custodian run. This run is only step 1. It does not shred the old key.
 - **Informed by dev pilot / U3 / veto:** no. No outer-fold metric is computed.
 - **Effect on sealed data:** the old ciphertexts stay. This commit does not add ciphertext. The following commit adds one age file beside each old ciphertext, plus `data/custodian/canary.age` and `data/custodian/reseal_manifest.json`. Plaintext is not retained. The old key is not shredded.
+- **Custodian verification, as reported, not observed in this environment:** PASSED. The custodian decrypted `canary.age` and all 8 `.age2` files with the new private key. Ciphertext sha256, plaintext sha256 and byte sizes matched `reseal_manifest.json`. The manifest copy sha256 is `5c828eed6a32276b716e6b4bfdf3a4bf2f6d486db36e565151154d947bce74a4`. The canary sha256 matched `94623e3e7ca5d7e8121ebbca5604169cf26dd7a2aa3d4abe17361942957bbc18`.
+- **Shred:** UTC 2026-11-11T12:42:13.120244+00:00. IST 2026-11-11T18:12:13.120244+05:30. Command `shred -u -z -n 3 data/custodian/seal.key`. The file is gone. Leftover pytest keys named `seal.key` under `/tmp/pytest-of-ubuntu` were shredded with the same command. The old LGSEAL1 ciphertexts stay on disk and are marked retired in `data/custodian/reseal_manifest.json` and `data/sealed/README.md`. They are undecryptable. Tag `reseal-v2-verified` records this step. It is not Freeze 1.
 
 
 

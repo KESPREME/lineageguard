@@ -58,7 +58,11 @@ custodian:
     reason: "independent custodian per AP-2 / Dr. Singh"
     recipient_file: config/custodian_recipient.txt
     old_key_path: data/custodian/seal.key
-    old_key_shredded: false
+    old_key_shredded: true
+    shred_command: "shred -u -z -n 3"
+    shred_ist: "2026-11-11T18:12:13.120244+05:30"
+    shred_utc: "2026-11-11T12:42:13.120244+00:00"
+    custodian_verification: PASSED_AS_REPORTED_BY_CUSTODIAN
     offline_private_key_backup: UNVERIFIED
 
 registry:

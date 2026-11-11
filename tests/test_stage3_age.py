@@ -24,4 +24,4 @@ def test_age_round_trip_and_transition_scripts_refuse(tmp_path: Path):
         result = subprocess.run(["python3", str(ROOT / "scripts" / script)], capture_output=True, text=True)
         assert result.returncode == 2
         assert "Refusing" in result.stderr
-    assert (ROOT / "data" / "custodian" / "seal.key").is_file()
+    assert not (ROOT / "data" / "custodian" / "seal.key").exists()

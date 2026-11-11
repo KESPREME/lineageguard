@@ -55,21 +55,21 @@ def test_reseal_v2_refuses_without_confirmation():
     assert result.returncode == 2
     assert "Refusing" in result.stderr
     key = ROOT / "data" / "custodian" / "seal.key"
-    assert key.is_file()
-    assert key.stat().st_size == 32
+    assert not key.exists()
 
 
 def test_reseal_manifest_matches_ciphertexts_and_keeps_the_old_key():
     key = ROOT / "data" / "custodian" / "seal.key"
-    assert key.is_file()
-    assert key.stat().st_size == 32
+    assert not key.exists()
     manifest_path = ROOT / "data" / "custodian" / "reseal_manifest.json"
     text = manifest_path.read_text(encoding="utf-8")
     assert "BINARY_PHENOTYPE" not in text
     assert "UNIQUEID" not in text
     manifest = json.loads(text)
-    assert manifest["round_trip_decrypt"] == "UNVERIFIED"
-    assert manifest["old_key"]["deleted"] is False
+    assert manifest["round_trip_decrypt"] == "PASSED_AS_REPORTED_BY_CUSTODIAN"
+    assert manifest["old_key"]["deleted"] is True
+    assert manifest["lgseal_retired"]["decryptable"] is False
+    assert manifest["lgseal_retired"]["files_left_in_place"] is True
     assert manifest["recipient_sha256"] == "6112c1d979d92b1cde739d53a499247d30a9c1c939cabfdb6e59ead1eedafe9d"
     assert len(manifest["artifacts"]) == 8
     for row in manifest["artifacts"]:
@@ -82,10 +82,9 @@ def test_reseal_manifest_matches_ciphertexts_and_keeps_the_old_key():
     assert "canary_string" not in canary
 
 
-def test_seal_key_is_still_in_place():
+def test_seal_key_was_shredded():
     key = ROOT / "data" / "custodian" / "seal.key"
-    assert key.is_file()
-    assert key.stat().st_size == 32
+    assert not key.exists()
     recipient = (ROOT / "config" / "custodian_recipient.txt").read_text(encoding="utf-8").strip()
     assert recipient == "age1lmcpuc3afvpr0thk94ly05r0swjzwf730jp2037n9n6tnqyxm56q7w4adl"
     assert "\n" not in recipient

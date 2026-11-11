@@ -52,3 +52,7 @@ Outputs:
 | `tests/` | Synthetic tests, including the planted-confounder case |
 
 `eval/outer.py` refuses to score a sealed fold in Stage 1 even if a custodian flag and a commit hash are supplied.
+
+## Custodian seal
+
+`data/custodian/seal.key` was shredded on 2026-11-11 at 18:12:13 IST after the custodian reported that the eight `.age2` files decrypt. The old `.lgseal` ciphertexts remain on disk and are retired. They are not in git. The age files and the re-seal manifest are. See `data/sealed/README.md`.
