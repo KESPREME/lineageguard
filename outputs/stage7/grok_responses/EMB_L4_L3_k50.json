@@ -1,0 +1,15 @@
+{
+  "editor": "Grok 4.7",
+  "snapshot_id": "Grok 4.7",
+  "weight_sha256": null,
+  "revision": null,
+  "training_cutoff": "UNVERIFIED",
+  "prompt_commit": "e394d418e936f78ef8fe496014d3deb5686322af",
+  "edits": [
+    {
+      "block_id": "B0134",
+      "multiplier": 0.5,
+      "rationale": "embB grade pooled_rare, beta_sum 1.0954, k carriers 4 of which 1 resistant, source carriers 143 of which 38 resistant. Multiplier 0.5."
+    }
+  ]
+}

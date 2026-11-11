@@ -1,0 +1,30 @@
+{
+  "editor": "Grok 4.7",
+  "snapshot_id": "Grok 4.7",
+  "weight_sha256": null,
+  "revision": null,
+  "training_cutoff": "UNVERIFIED",
+  "prompt_commit": "e394d418e936f78ef8fe496014d3deb5686322af",
+  "edits": [
+    {
+      "block_id": "B0233",
+      "multiplier": 0.5,
+      "rationale": "ubiA grade pooled_rare, beta_sum 1.6331, k carriers 4 of which 1 resistant, source carriers 78 of which 37 resistant. Multiplier 0.5."
+    },
+    {
+      "block_id": "B0218",
+      "multiplier": 0.5,
+      "rationale": "embB grade pooled_rare, beta_sum 1.1376, k carriers 4 of which 0 resistant, source carriers 230 of which 52 resistant. Multiplier 0.5."
+    },
+    {
+      "block_id": "B0176",
+      "multiplier": 0.5,
+      "rationale": "glpK grade 3, beta_sum 1.8263, k carriers 3 of which 0 resistant, source carriers 58 of which 32 resistant. Multiplier 0.5."
+    },
+    {
+      "block_id": "B0104",
+      "multiplier": 1.5,
+      "rationale": "embB grade 3, beta_sum 0.4671, k carriers 2 of which 2 resistant, source carriers 5 of which 2 resistant. Multiplier 1.5."
+    }
+  ]
+}
