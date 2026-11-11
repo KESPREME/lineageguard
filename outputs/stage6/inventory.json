@@ -1,0 +1,4385 @@
+{
+  "coordinates_trusted": true,
+  "drugs": {
+    "AMC": {
+      "drug_code": "AMC",
+      "drug_name": "AMOXICILIN-CLAVULANATE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "AMI": {
+      "after_dedup": {
+        "L1": {
+          "R": 13,
+          "S": 556
+        },
+        "L2": {
+          "R": 405,
+          "S": 3465
+        },
+        "L3": {
+          "R": 27,
+          "S": 785
+        },
+        "L4": {
+          "R": 237,
+          "S": 5294
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 287,
+        "rows_after_subject_dedup": 10782,
+        "rows_before_dedup": 11069,
+        "subject_pairs": 10782,
+        "subject_pairs_with_discordant_phenotype": 3
+      },
+      "drug_code": "AMI",
+      "drug_name": "AMIKACIN",
+      "ecoff_mg_l": 1.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 41,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 173,
+        "excluded_no_genome": 4859,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1550,
+        "excluded_not_m_tuberculosis": 26,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3967,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 11069,
+        "phenotype_rows": 21685,
+        "phenotype_rows_before_plate_join": 16127
+      },
+      "gene_coordinates": {
+        "Rv2477c": {
+          "catalogue_rows": 476,
+          "coordinates": {
+            "end": 2784042,
+            "gene": "Rv2477c",
+            "rv_id": "Rv2477c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2782366,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "bacA": {
+          "catalogue_rows": 387,
+          "coordinates": {
+            "end": 2064728,
+            "gene": "bacA",
+            "rv_id": "Rv1819c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2062809,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "ccsA": {
+          "catalogue_rows": 308,
+          "coordinates": {
+            "end": 620865,
+            "gene": "ccsA",
+            "rv_id": "Rv0529",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 619891,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "eis": {
+          "catalogue_rows": 369,
+          "coordinates": {
+            "end": 2715332,
+            "gene": "eis",
+            "rv_id": "Rv2416c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2714124,
+            "strand": "-"
+          },
+          "group_1_or_2": 1
+        },
+        "rrs": {
+          "catalogue_rows": 836,
+          "coordinates": {
+            "end": 1473382,
+            "gene": "rrs",
+            "rv_id": "Rvnr01",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1471846,
+            "strand": "+"
+          },
+          "group_1_or_2": 3
+        },
+        "whiB6": {
+          "catalogue_rows": 613,
+          "coordinates": {
+            "end": 4338521,
+            "gene": "whiB6",
+            "rv_id": "Rv3862c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4338171,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "whiB7": {
+          "catalogue_rows": 232,
+          "coordinates": {
+            "end": 3568679,
+            "gene": "whiB7",
+            "rv_id": "Rv3197A",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3568401,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21685,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 13,
+          "S": 583
+        },
+        "L2": {
+          "R": 406,
+          "S": 3667
+        },
+        "L3": {
+          "R": 30,
+          "S": 789
+        },
+        "L4": {
+          "R": 240,
+          "S": 5341
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 13,
+            "L3": 27,
+            "L4": 237
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 277
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 13,
+            "L2": 405,
+            "L4": 237
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 655
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 13,
+            "L2": 405,
+            "L3": 27
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 445
+        }
+      },
+      "who_by_grade": {
+        "1": 2,
+        "2": 2,
+        "3": 2576,
+        "4": 617,
+        "5": 24
+      },
+      "who_genes": {
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 476
+        },
+        "bacA": {
+          "group_1_or_2": 0,
+          "rows": 387
+        },
+        "ccsA": {
+          "group_1_or_2": 0,
+          "rows": 308
+        },
+        "eis": {
+          "group_1_or_2": 1,
+          "rows": 369
+        },
+        "rrs": {
+          "group_1_or_2": 3,
+          "rows": 836
+        },
+        "whiB6": {
+          "group_1_or_2": 0,
+          "rows": 613
+        },
+        "whiB7": {
+          "group_1_or_2": 0,
+          "rows": 232
+        }
+      },
+      "who_group_1": 2,
+      "who_group_2": 2,
+      "who_name": "Amikacin",
+      "who_rows": 3221
+    },
+    "AMX": {
+      "drug_code": "AMX",
+      "drug_name": "AMOXICILIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "AZM": {
+      "drug_code": "AZM",
+      "drug_name": "AZITHROMYCIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "BDQ": {
+      "after_dedup": {
+        "L1": {
+          "R": 4,
+          "S": 533
+        },
+        "L2": {
+          "R": 59,
+          "S": 3843
+        },
+        "L3": {
+          "R": 25,
+          "S": 736
+        },
+        "L4": {
+          "R": 39,
+          "S": 5404
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 289,
+        "rows_after_subject_dedup": 10643,
+        "rows_before_dedup": 10932,
+        "subject_pairs": 10643,
+        "subject_pairs_with_discordant_phenotype": 2
+      },
+      "drug_code": "BDQ",
+      "drug_name": "BEDAQUILINE",
+      "ecoff_mg_l": 0.25,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 92,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 168,
+        "excluded_no_genome": 4753,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 27,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 4161,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 10932,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 15880
+      },
+      "gene_coordinates": {
+        "Rv0678": {
+          "catalogue_rows": 295,
+          "coordinates": {
+            "end": 779487,
+            "gene": "Rv0678",
+            "rv_id": "Rv0678",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 778990,
+            "strand": "+"
+          },
+          "group_1_or_2": 129
+        },
+        "Rv1979c": {
+          "catalogue_rows": 330,
+          "coordinates": {
+            "end": 2223164,
+            "gene": "Rv1979c",
+            "rv_id": "Rv1979c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2221719,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "atpE": {
+          "catalogue_rows": 25,
+          "coordinates": {
+            "end": 1461290,
+            "gene": "atpE",
+            "rv_id": "Rv1305",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1461045,
+            "strand": "+"
+          },
+          "group_1_or_2": 6
+        },
+        "lpqB": {
+          "catalogue_rows": 189,
+          "coordinates": {
+            "end": 3624910,
+            "gene": "lpqB",
+            "rv_id": "Rv3244c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3623159,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mmpL5": {
+          "catalogue_rows": 470,
+          "coordinates": {
+            "end": 778480,
+            "gene": "mmpL5",
+            "rv_id": "Rv0676c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 775586,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mmpS5": {
+          "catalogue_rows": 107,
+          "coordinates": {
+            "end": 778905,
+            "gene": "mmpS5",
+            "rv_id": "Rv0677c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 778477,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mtrA": {
+          "catalogue_rows": 97,
+          "coordinates": {
+            "end": 3627349,
+            "gene": "mtrA",
+            "rv_id": "Rv3246c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3626663,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mtrB": {
+          "catalogue_rows": 175,
+          "coordinates": {
+            "end": 3626613,
+            "gene": "mtrB",
+            "rv_id": "Rv3245c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3624910,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "pepQ": {
+          "catalogue_rows": 148,
+          "coordinates": {
+            "end": 2860418,
+            "gene": "pepQ",
+            "rv_id": "Rv2535c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2859300,
+            "strand": "-"
+          },
+          "group_1_or_2": 11
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 4,
+          "S": 563
+        },
+        "L2": {
+          "R": 60,
+          "S": 4051
+        },
+        "L3": {
+          "R": 26,
+          "S": 741
+        },
+        "L4": {
+          "R": 39,
+          "S": 5448
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L3": 25,
+            "L4": 39
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 68
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L2": 59,
+            "L4": 39
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 102
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L2": 59,
+            "L3": 25
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 88
+        }
+      },
+      "who_by_grade": {
+        "1": 18,
+        "2": 128,
+        "3": 1155,
+        "4": 534,
+        "5": 1
+      },
+      "who_genes": {
+        "Rv0678": {
+          "group_1_or_2": 129,
+          "rows": 295
+        },
+        "Rv1979c": {
+          "group_1_or_2": 0,
+          "rows": 330
+        },
+        "atpE": {
+          "group_1_or_2": 6,
+          "rows": 25
+        },
+        "lpqB": {
+          "group_1_or_2": 0,
+          "rows": 189
+        },
+        "mmpL5": {
+          "group_1_or_2": 0,
+          "rows": 470
+        },
+        "mmpS5": {
+          "group_1_or_2": 0,
+          "rows": 107
+        },
+        "mtrA": {
+          "group_1_or_2": 0,
+          "rows": 97
+        },
+        "mtrB": {
+          "group_1_or_2": 0,
+          "rows": 175
+        },
+        "pepQ": {
+          "group_1_or_2": 11,
+          "rows": 148
+        }
+      },
+      "who_group_1": 18,
+      "who_group_2": 128,
+      "who_name": "Bedaquiline",
+      "who_rows": 1836
+    },
+    "CAP": {
+      "drug_code": "CAP",
+      "drug_name": "CAPREOMYCIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": {
+        "1": 6,
+        "2": 76,
+        "3": 2502,
+        "4": 284,
+        "5": 27
+      },
+      "who_genes": {
+        "Rv2680": {
+          "group_1_or_2": 0,
+          "rows": 91
+        },
+        "Rv2681": {
+          "group_1_or_2": 0,
+          "rows": 176
+        },
+        "bacA": {
+          "group_1_or_2": 0,
+          "rows": 190
+        },
+        "ccsA": {
+          "group_1_or_2": 0,
+          "rows": 140
+        },
+        "rrl": {
+          "group_1_or_2": 0,
+          "rows": 959
+        },
+        "rrs": {
+          "group_1_or_2": 3,
+          "rows": 669
+        },
+        "tlyA": {
+          "group_1_or_2": 79,
+          "rows": 233
+        },
+        "whiB6": {
+          "group_1_or_2": 0,
+          "rows": 437
+        }
+      },
+      "who_group_1": 6,
+      "who_group_2": 76,
+      "who_name": "Capreomycin",
+      "who_rows": 2895
+    },
+    "CFZ": {
+      "after_dedup": {
+        "L1": {
+          "R": 15,
+          "S": 523
+        },
+        "L2": {
+          "R": 198,
+          "S": 3455
+        },
+        "L3": {
+          "R": 35,
+          "S": 646
+        },
+        "L4": {
+          "R": 156,
+          "S": 4779
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 278,
+        "rows_after_subject_dedup": 9807,
+        "rows_before_dedup": 10085,
+        "subject_pairs": 9807,
+        "subject_pairs_with_discordant_phenotype": 10
+      },
+      "drug_code": "CFZ",
+      "drug_name": "CLOFAZIMINE",
+      "ecoff_mg_l": 0.25,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 52,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 157,
+        "excluded_no_genome": 4535,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1549,
+        "excluded_not_m_tuberculosis": 18,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 5287,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 10085,
+        "phenotype_rows": 21683,
+        "phenotype_rows_before_plate_join": 14795
+      },
+      "gene_coordinates": {
+        "Rv0678": {
+          "catalogue_rows": 257,
+          "coordinates": {
+            "end": 779487,
+            "gene": "Rv0678",
+            "rv_id": "Rv0678",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 778990,
+            "strand": "+"
+          },
+          "group_1_or_2": 101
+        },
+        "Rv1453": {
+          "catalogue_rows": 283,
+          "coordinates": {
+            "end": 1639646,
+            "gene": "Rv1453",
+            "rv_id": "Rv1453",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1638381,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv1979c": {
+          "catalogue_rows": 363,
+          "coordinates": {
+            "end": 2223164,
+            "gene": "Rv1979c",
+            "rv_id": "Rv1979c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2221719,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2983": {
+          "catalogue_rows": 97,
+          "coordinates": {
+            "end": 3339762,
+            "gene": "Rv2983",
+            "rv_id": "Rv2983",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3339118,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "fbiA": {
+          "catalogue_rows": 214,
+          "coordinates": {
+            "end": 3641538,
+            "gene": "fbiA",
+            "rv_id": "Rv3261",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3640543,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "fbiB": {
+          "catalogue_rows": 194,
+          "coordinates": {
+            "end": 3642881,
+            "gene": "fbiB",
+            "rv_id": "Rv3262",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3641535,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "fbiC": {
+          "catalogue_rows": 365,
+          "coordinates": {
+            "end": 1305501,
+            "gene": "fbiC",
+            "rv_id": "Rv1173",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1302931,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "fgd1": {
+          "catalogue_rows": 147,
+          "coordinates": {
+            "end": 491793,
+            "gene": "fgd1",
+            "rv_id": "Rv0407",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 490783,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "mmpL5": {
+          "catalogue_rows": 492,
+          "coordinates": {
+            "end": 778480,
+            "gene": "mmpL5",
+            "rv_id": "Rv0676c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 775586,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mmpS5": {
+          "catalogue_rows": 109,
+          "coordinates": {
+            "end": 778905,
+            "gene": "mmpS5",
+            "rv_id": "Rv0677c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 778477,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "pepQ": {
+          "catalogue_rows": 151,
+          "coordinates": {
+            "end": 2860418,
+            "gene": "pepQ",
+            "rv_id": "Rv2535c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2859300,
+            "strand": "-"
+          },
+          "group_1_or_2": 6
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21683,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 15,
+          "S": 551
+        },
+        "L2": {
+          "R": 208,
+          "S": 3650
+        },
+        "L3": {
+          "R": 35,
+          "S": 650
+        },
+        "L4": {
+          "R": 156,
+          "S": 4820
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 15,
+            "L3": 35,
+            "L4": 156
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 206
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 15,
+            "L2": 198,
+            "L4": 156
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 369
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 15,
+            "L2": 198,
+            "L3": 35
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 248
+        }
+      },
+      "who_by_grade": {
+        "1": 3,
+        "2": 104,
+        "3": 1759,
+        "4": 781,
+        "5": 25
+      },
+      "who_genes": {
+        "Rv0678": {
+          "group_1_or_2": 101,
+          "rows": 257
+        },
+        "Rv1453": {
+          "group_1_or_2": 0,
+          "rows": 283
+        },
+        "Rv1979c": {
+          "group_1_or_2": 0,
+          "rows": 363
+        },
+        "Rv2983": {
+          "group_1_or_2": 0,
+          "rows": 97
+        },
+        "fbiA": {
+          "group_1_or_2": 0,
+          "rows": 214
+        },
+        "fbiB": {
+          "group_1_or_2": 0,
+          "rows": 194
+        },
+        "fbiC": {
+          "group_1_or_2": 0,
+          "rows": 365
+        },
+        "fgd1": {
+          "group_1_or_2": 0,
+          "rows": 147
+        },
+        "mmpL5": {
+          "group_1_or_2": 0,
+          "rows": 492
+        },
+        "mmpS5": {
+          "group_1_or_2": 0,
+          "rows": 109
+        },
+        "pepQ": {
+          "group_1_or_2": 6,
+          "rows": 151
+        }
+      },
+      "who_group_1": 3,
+      "who_group_2": 104,
+      "who_name": "Clofazimine",
+      "who_rows": 2672
+    },
+    "CIP": {
+      "drug_code": "CIP",
+      "drug_name": "CIPROFLOXACIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "CLR": {
+      "drug_code": "CLR",
+      "drug_name": "CLARITHROMYCIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "CYC": {
+      "drug_code": "CYC",
+      "drug_name": "CYCLOSERINE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": {
+        "1": 1,
+        "2": 5,
+        "3": 135,
+        "4": 44
+      },
+      "who_genes": {
+        "ald": {
+          "group_1_or_2": 0,
+          "rows": 64
+        },
+        "alr": {
+          "group_1_or_2": 5,
+          "rows": 52
+        },
+        "cycA": {
+          "group_1_or_2": 1,
+          "rows": 54
+        },
+        "ddlA": {
+          "group_1_or_2": 0,
+          "rows": 15
+        }
+      },
+      "who_group_1": 1,
+      "who_group_2": 5,
+      "who_name": "Cycloserine",
+      "who_rows": 185
+    },
+    "DCS": {
+      "drug_code": "DCS",
+      "drug_name": "D-CYCLOSERINE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "DLM": {
+      "after_dedup": {
+        "L1": {
+          "R": 14,
+          "S": 507
+        },
+        "L2": {
+          "R": 61,
+          "S": 3632
+        },
+        "L3": {
+          "R": 17,
+          "S": 718
+        },
+        "L4": {
+          "R": 48,
+          "S": 4910
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 285,
+        "rows_after_subject_dedup": 9907,
+        "rows_before_dedup": 10192,
+        "subject_pairs": 9907,
+        "subject_pairs_with_discordant_phenotype": 7
+      },
+      "drug_code": "DLM",
+      "drug_name": "DELAMANID",
+      "ecoff_mg_l": 0.12,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 118,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 165,
+        "excluded_no_genome": 4481,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1550,
+        "excluded_not_m_tuberculosis": 20,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 5157,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 10192,
+        "phenotype_rows": 21683,
+        "phenotype_rows_before_plate_join": 14858
+      },
+      "gene_coordinates": {
+        "Rv0077c": {
+          "catalogue_rows": 178,
+          "coordinates": {
+            "end": 86466,
+            "gene": "Rv0077c",
+            "rv_id": "Rv0077c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 85636,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv0078": {
+          "catalogue_rows": 122,
+          "coordinates": {
+            "end": 87133,
+            "gene": "Rv0078",
+            "rv_id": "Rv0078",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 86528,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2073c": {
+          "catalogue_rows": 117,
+          "coordinates": {
+            "end": 2330963,
+            "gene": "Rv2073c",
+            "rv_id": "Rv2073c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2330214,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2983": {
+          "catalogue_rows": 82,
+          "coordinates": {
+            "end": 3339762,
+            "gene": "Rv2983",
+            "rv_id": "Rv2983",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3339118,
+            "strand": "+"
+          },
+          "group_1_or_2": 2
+        },
+        "ddn": {
+          "catalogue_rows": 94,
+          "coordinates": {
+            "end": 3987299,
+            "gene": "ddn",
+            "rv_id": "Rv3547",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3986844,
+            "strand": "+"
+          },
+          "group_1_or_2": 21
+        },
+        "dprE2": {
+          "catalogue_rows": 87,
+          "coordinates": {
+            "end": 4237929,
+            "gene": "dprE2",
+            "rv_id": "Rv3791",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4237165,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "fbiA": {
+          "catalogue_rows": 191,
+          "coordinates": {
+            "end": 3641538,
+            "gene": "fbiA",
+            "rv_id": "Rv3261",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3640543,
+            "strand": "+"
+          },
+          "group_1_or_2": 4
+        },
+        "fbiB": {
+          "catalogue_rows": 172,
+          "coordinates": {
+            "end": 3642881,
+            "gene": "fbiB",
+            "rv_id": "Rv3262",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3641535,
+            "strand": "+"
+          },
+          "group_1_or_2": 4
+        },
+        "fbiC": {
+          "catalogue_rows": 319,
+          "coordinates": {
+            "end": 1305501,
+            "gene": "fbiC",
+            "rv_id": "Rv1173",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1302931,
+            "strand": "+"
+          },
+          "group_1_or_2": 8
+        },
+        "fgd1": {
+          "catalogue_rows": 129,
+          "coordinates": {
+            "end": 491793,
+            "gene": "fgd1",
+            "rv_id": "Rv0407",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 490783,
+            "strand": "+"
+          },
+          "group_1_or_2": 3
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21683,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 15,
+          "S": 533
+        },
+        "L2": {
+          "R": 65,
+          "S": 3842
+        },
+        "L3": {
+          "R": 18,
+          "S": 720
+        },
+        "L4": {
+          "R": 49,
+          "S": 4950
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 14,
+            "L3": 17,
+            "L4": 48
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 79
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 14,
+            "L2": 61,
+            "L4": 48
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 123
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 14,
+            "L2": 61,
+            "L3": 17
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 92
+        }
+      },
+      "who_by_grade": {
+        "2": 42,
+        "3": 940,
+        "4": 509
+      },
+      "who_genes": {
+        "Rv0077c": {
+          "group_1_or_2": 0,
+          "rows": 178
+        },
+        "Rv0078": {
+          "group_1_or_2": 0,
+          "rows": 122
+        },
+        "Rv2073c": {
+          "group_1_or_2": 0,
+          "rows": 117
+        },
+        "Rv2983": {
+          "group_1_or_2": 2,
+          "rows": 82
+        },
+        "ddn": {
+          "group_1_or_2": 21,
+          "rows": 94
+        },
+        "dprE2": {
+          "group_1_or_2": 0,
+          "rows": 87
+        },
+        "fbiA": {
+          "group_1_or_2": 4,
+          "rows": 191
+        },
+        "fbiB": {
+          "group_1_or_2": 4,
+          "rows": 172
+        },
+        "fbiC": {
+          "group_1_or_2": 8,
+          "rows": 319
+        },
+        "fgd1": {
+          "group_1_or_2": 3,
+          "rows": 129
+        }
+      },
+      "who_group_1": 0,
+      "who_group_2": 42,
+      "who_name": "Delamanid",
+      "who_rows": 1491
+    },
+    "EMB": {
+      "after_dedup": {
+        "L1": {
+          "R": 71,
+          "S": 467
+        },
+        "L2": {
+          "R": 1035,
+          "S": 2797
+        },
+        "L3": {
+          "R": 162,
+          "S": 623
+        },
+        "L4": {
+          "R": 762,
+          "S": 4661
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 248,
+        "rows_after_subject_dedup": 10578,
+        "rows_before_dedup": 10826,
+        "subject_pairs": 10578,
+        "subject_pairs_with_discordant_phenotype": 33
+      },
+      "drug_code": "EMB",
+      "drug_name": "ETHAMBUTOL",
+      "ecoff_mg_l": 4.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 55,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 163,
+        "excluded_no_genome": 4782,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 24,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 4283,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 10826,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 15795
+      },
+      "gene_coordinates": {
+        "Rv2477c": {
+          "catalogue_rows": 665,
+          "coordinates": {
+            "end": 2784042,
+            "gene": "Rv2477c",
+            "rv_id": "Rv2477c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2782366,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2752c": {
+          "catalogue_rows": 1227,
+          "coordinates": {
+            "end": 3066191,
+            "gene": "Rv2752c",
+            "rv_id": "Rv2752c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3064515,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "aftB": {
+          "catalogue_rows": 805,
+          "coordinates": {
+            "end": 4268836,
+            "gene": "aftB",
+            "rv_id": "Rv3805c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4266953,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "embA": {
+          "catalogue_rows": 1558,
+          "coordinates": {
+            "end": 4246517,
+            "gene": "embA",
+            "rv_id": "Rv3794",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4243233,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "embB": {
+          "catalogue_rows": 1551,
+          "coordinates": {
+            "end": 4249810,
+            "gene": "embB",
+            "rv_id": "Rv3795",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4246514,
+            "strand": "+"
+          },
+          "group_1_or_2": 13
+        },
+        "embC": {
+          "catalogue_rows": 2019,
+          "coordinates": {
+            "end": 4243147,
+            "gene": "embC",
+            "rv_id": "Rv3793",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4239863,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "embR": {
+          "catalogue_rows": 570,
+          "coordinates": {
+            "end": 1417347,
+            "gene": "embR",
+            "rv_id": "Rv1267c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1416181,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "glpK": {
+          "catalogue_rows": 717,
+          "coordinates": {
+            "end": 4139755,
+            "gene": "glpK",
+            "rv_id": "Rv3696c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4138202,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "ubiA": {
+          "catalogue_rows": 397,
+          "coordinates": {
+            "end": 4269833,
+            "gene": "ubiA",
+            "rv_id": "Rv3806c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4268925,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 71,
+          "S": 492
+        },
+        "L2": {
+          "R": 1081,
+          "S": 2926
+        },
+        "L3": {
+          "R": 165,
+          "S": 627
+        },
+        "L4": {
+          "R": 765,
+          "S": 4699
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 71,
+            "L3": 162,
+            "L4": 762
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 995
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 71,
+            "L2": 1035,
+            "L4": 762
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 1868
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 71,
+            "L2": 1035,
+            "L3": 162
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 1268
+        }
+      },
+      "who_by_grade": {
+        "1": 10,
+        "2": 3,
+        "3": 6591,
+        "4": 2811,
+        "5": 94
+      },
+      "who_genes": {
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 665
+        },
+        "Rv2752c": {
+          "group_1_or_2": 0,
+          "rows": 1227
+        },
+        "aftB": {
+          "group_1_or_2": 0,
+          "rows": 805
+        },
+        "embA": {
+          "group_1_or_2": 0,
+          "rows": 1558
+        },
+        "embB": {
+          "group_1_or_2": 13,
+          "rows": 1551
+        },
+        "embC": {
+          "group_1_or_2": 0,
+          "rows": 2019
+        },
+        "embR": {
+          "group_1_or_2": 0,
+          "rows": 570
+        },
+        "glpK": {
+          "group_1_or_2": 0,
+          "rows": 717
+        },
+        "ubiA": {
+          "group_1_or_2": 0,
+          "rows": 397
+        }
+      },
+      "who_group_1": 10,
+      "who_group_2": 3,
+      "who_name": "Ethambutol",
+      "who_rows": 9509
+    },
+    "ETH": {
+      "after_dedup": {
+        "L1": {
+          "R": 122,
+          "S": 448
+        },
+        "L2": {
+          "R": 610,
+          "S": 3289
+        },
+        "L3": {
+          "R": 49,
+          "S": 780
+        },
+        "L4": {
+          "R": 767,
+          "S": 4949
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 300,
+        "rows_after_subject_dedup": 11014,
+        "rows_before_dedup": 11314,
+        "subject_pairs": 11014,
+        "subject_pairs_with_discordant_phenotype": 18
+      },
+      "drug_code": "ETH",
+      "drug_name": "ETHIONAMIDE",
+      "ecoff_mg_l": 4.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 69,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 165,
+        "excluded_no_genome": 4944,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 22,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3619,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 11314,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 16445
+      },
+      "gene_coordinates": {
+        "Rv0077c": {
+          "catalogue_rows": 315,
+          "coordinates": {
+            "end": 86466,
+            "gene": "Rv0077c",
+            "rv_id": "Rv0077c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 85636,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv0078": {
+          "catalogue_rows": 196,
+          "coordinates": {
+            "end": 87133,
+            "gene": "Rv0078",
+            "rv_id": "Rv0078",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 86528,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv0565c": {
+          "catalogue_rows": 528,
+          "coordinates": {
+            "end": 657470,
+            "gene": "Rv0565c",
+            "rv_id": "Rv0565c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 656010,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv3083": {
+          "catalogue_rows": 524,
+          "coordinates": {
+            "end": 3449991,
+            "gene": "Rv3083",
+            "rv_id": "Rv3083",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3448504,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "ethA": {
+          "catalogue_rows": 1313,
+          "coordinates": {
+            "end": 4327473,
+            "gene": "ethA",
+            "rv_id": "Rv3854c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4326004,
+            "strand": "-"
+          },
+          "group_1_or_2": 421
+        },
+        "ethR": {
+          "catalogue_rows": 207,
+          "coordinates": {
+            "end": 4328199,
+            "gene": "ethR",
+            "rv_id": "Rv3855",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4327549,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "inhA": {
+          "catalogue_rows": 279,
+          "coordinates": {
+            "end": 1675011,
+            "gene": "inhA",
+            "rv_id": "Rv1484",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1674202,
+            "strand": "+"
+          },
+          "group_1_or_2": 8
+        },
+        "mshA": {
+          "catalogue_rows": 541,
+          "coordinates": {
+            "end": 576790,
+            "gene": "mshA",
+            "rv_id": "Rv0486",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 575348,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "mshC": {
+          "catalogue_rows": 280,
+          "coordinates": {
+            "end": 2392459,
+            "gene": "mshC",
+            "rv_id": "Rv2130c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2391215,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 127,
+          "S": 471
+        },
+        "L2": {
+          "R": 627,
+          "S": 3485
+        },
+        "L3": {
+          "R": 52,
+          "S": 784
+        },
+        "L4": {
+          "R": 779,
+          "S": 4989
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 122,
+            "L3": 49,
+            "L4": 767
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 938
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 122,
+            "L2": 610,
+            "L4": 767
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 1499
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 122,
+            "L2": 610,
+            "L3": 49
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 781
+        }
+      },
+      "who_by_grade": {
+        "1": 5,
+        "2": 424,
+        "3": 2858,
+        "4": 889,
+        "5": 7
+      },
+      "who_genes": {
+        "Rv0077c": {
+          "group_1_or_2": 0,
+          "rows": 315
+        },
+        "Rv0078": {
+          "group_1_or_2": 0,
+          "rows": 196
+        },
+        "Rv0565c": {
+          "group_1_or_2": 0,
+          "rows": 528
+        },
+        "Rv3083": {
+          "group_1_or_2": 0,
+          "rows": 524
+        },
+        "ethA": {
+          "group_1_or_2": 421,
+          "rows": 1313
+        },
+        "ethR": {
+          "group_1_or_2": 0,
+          "rows": 207
+        },
+        "inhA": {
+          "group_1_or_2": 8,
+          "rows": 279
+        },
+        "mshA": {
+          "group_1_or_2": 0,
+          "rows": 541
+        },
+        "mshC": {
+          "group_1_or_2": 0,
+          "rows": 280
+        }
+      },
+      "who_group_1": 5,
+      "who_group_2": 424,
+      "who_name": "Ethionamide",
+      "who_rows": 4183
+    },
+    "ETP": {
+      "drug_code": "ETP",
+      "drug_name": "ERTAPENEM",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "FQS": {
+      "drug_code": "FQS",
+      "drug_name": "FLUOROQUINOLONE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "GEN": {
+      "drug_code": "GEN",
+      "drug_name": "GENTAMICIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "GFX": {
+      "drug_code": "GFX",
+      "drug_name": "GATIFLOXACIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "IMI": {
+      "drug_code": "IMI",
+      "drug_name": "IMIPENEM",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "INH": {
+      "after_dedup": {
+        "L1": {
+          "R": 163,
+          "S": 409
+        },
+        "L2": {
+          "R": 2289,
+          "S": 1814
+        },
+        "L3": {
+          "R": 405,
+          "S": 463
+        },
+        "L4": {
+          "R": 2635,
+          "S": 3339
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 330,
+        "rows_after_subject_dedup": 11517,
+        "rows_before_dedup": 11847,
+        "subject_pairs": 11517,
+        "subject_pairs_with_discordant_phenotype": 13
+      },
+      "drug_code": "INH",
+      "drug_name": "ISONIAZID",
+      "ecoff_mg_l": 0.1,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": false,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 187,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 183,
+        "excluded_no_genome": 4890,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 27,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3000,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 11847,
+        "phenotype_rows": 21682,
+        "phenotype_rows_before_plate_join": 16947
+      },
+      "gene_coordinates": {
+        "Rv0010c": {
+          "catalogue_rows": 637,
+          "coordinates": {
+            "end": 13558,
+            "gene": "Rv0010c",
+            "rv_id": "Rv0010c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 13133,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv1129c": {
+          "catalogue_rows": 726,
+          "coordinates": {
+            "end": 1254534,
+            "gene": "Rv1129c",
+            "rv_id": "Rv1129c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1253074,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv1258c": {
+          "catalogue_rows": 619,
+          "coordinates": {
+            "end": 1407340,
+            "gene": "Rv1258c",
+            "rv_id": "Rv1258c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1406081,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2752c": {
+          "catalogue_rows": 1255,
+          "coordinates": {
+            "end": 3066191,
+            "gene": "Rv2752c",
+            "rv_id": "Rv2752c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3064515,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "ahpC": {
+          "catalogue_rows": 327,
+          "coordinates": {
+            "end": 2726780,
+            "gene": "ahpC",
+            "rv_id": "Rv2428",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2726193,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "dnaA": {
+          "catalogue_rows": 1160,
+          "coordinates": {
+            "end": 1524,
+            "gene": "dnaA",
+            "rv_id": "Rv0001",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "glpK": {
+          "catalogue_rows": 761,
+          "coordinates": {
+            "end": 4139755,
+            "gene": "glpK",
+            "rv_id": "Rv3696c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4138202,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "hadA": {
+          "catalogue_rows": 172,
+          "coordinates": {
+            "end": 732406,
+            "gene": "hadA",
+            "rv_id": "Rv0635",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 731930,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "inhA": {
+          "catalogue_rows": 445,
+          "coordinates": {
+            "end": 1675011,
+            "gene": "inhA",
+            "rv_id": "Rv1484",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1674202,
+            "strand": "+"
+          },
+          "group_1_or_2": 8
+        },
+        "katG": {
+          "catalogue_rows": 1943,
+          "coordinates": {
+            "end": 2156111,
+            "gene": "katG",
+            "rv_id": "Rv1908c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2153889,
+            "strand": "-"
+          },
+          "group_1_or_2": 256
+        },
+        "mshA": {
+          "catalogue_rows": 877,
+          "coordinates": {
+            "end": 576790,
+            "gene": "mshA",
+            "rv_id": "Rv0486",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 575348,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "mshC": {
+          "catalogue_rows": 467,
+          "coordinates": {
+            "end": 2392459,
+            "gene": "mshC",
+            "rv_id": "Rv2130c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2391215,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [
+        "not screened; Studies A, B, and C stay nulls"
+      ],
+      "phenotype_rows": 21682,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 175,
+          "S": 430
+        },
+        "L2": {
+          "R": 2473,
+          "S": 1869
+        },
+        "L3": {
+          "R": 411,
+          "S": 464
+        },
+        "L4": {
+          "R": 2664,
+          "S": 3361
+        }
+      },
+      "screened": false,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 163,
+            "L3": 405,
+            "L4": 2635
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 3203
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 163,
+            "L2": 2289,
+            "L4": 2635
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 5087
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 163,
+            "L2": 2289,
+            "L3": 405
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 2857
+        }
+      },
+      "who_by_grade": {
+        "1": 10,
+        "2": 254,
+        "3": 6810,
+        "4": 2242,
+        "5": 73
+      },
+      "who_genes": {
+        "Rv0010c": {
+          "group_1_or_2": 0,
+          "rows": 637
+        },
+        "Rv1129c": {
+          "group_1_or_2": 0,
+          "rows": 726
+        },
+        "Rv1258c": {
+          "group_1_or_2": 0,
+          "rows": 619
+        },
+        "Rv2752c": {
+          "group_1_or_2": 0,
+          "rows": 1255
+        },
+        "ahpC": {
+          "group_1_or_2": 0,
+          "rows": 327
+        },
+        "dnaA": {
+          "group_1_or_2": 0,
+          "rows": 1160
+        },
+        "glpK": {
+          "group_1_or_2": 0,
+          "rows": 761
+        },
+        "hadA": {
+          "group_1_or_2": 0,
+          "rows": 172
+        },
+        "inhA": {
+          "group_1_or_2": 8,
+          "rows": 445
+        },
+        "katG": {
+          "group_1_or_2": 256,
+          "rows": 1943
+        },
+        "mshA": {
+          "group_1_or_2": 0,
+          "rows": 877
+        },
+        "mshC": {
+          "group_1_or_2": 0,
+          "rows": 467
+        }
+      },
+      "who_group_1": 10,
+      "who_group_2": 254,
+      "who_name": "Isoniazid",
+      "who_rows": 9389
+    },
+    "KAN": {
+      "after_dedup": {
+        "L1": {
+          "R": 11,
+          "S": 570
+        },
+        "L2": {
+          "R": 477,
+          "S": 3498
+        },
+        "L3": {
+          "R": 33,
+          "S": 828
+        },
+        "L4": {
+          "R": 409,
+          "S": 5308
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 301,
+        "rows_after_subject_dedup": 11134,
+        "rows_before_dedup": 11435,
+        "subject_pairs": 11134,
+        "subject_pairs_with_discordant_phenotype": 6
+      },
+      "drug_code": "KAN",
+      "drug_name": "KANAMYCIN",
+      "ecoff_mg_l": 4.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 70,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 180,
+        "excluded_no_genome": 5001,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1550,
+        "excluded_not_m_tuberculosis": 28,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3420,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 11435,
+        "phenotype_rows": 21684,
+        "phenotype_rows_before_plate_join": 16644
+      },
+      "gene_coordinates": {
+        "Rv2477c": {
+          "catalogue_rows": 494,
+          "coordinates": {
+            "end": 2784042,
+            "gene": "Rv2477c",
+            "rv_id": "Rv2477c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2782366,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "bacA": {
+          "catalogue_rows": 395,
+          "coordinates": {
+            "end": 2064728,
+            "gene": "bacA",
+            "rv_id": "Rv1819c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2062809,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "ccsA": {
+          "catalogue_rows": 311,
+          "coordinates": {
+            "end": 620865,
+            "gene": "ccsA",
+            "rv_id": "Rv0529",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 619891,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "eis": {
+          "catalogue_rows": 394,
+          "coordinates": {
+            "end": 2715332,
+            "gene": "eis",
+            "rv_id": "Rv2416c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2714124,
+            "strand": "-"
+          },
+          "group_1_or_2": 5
+        },
+        "rrs": {
+          "catalogue_rows": 863,
+          "coordinates": {
+            "end": 1473382,
+            "gene": "rrs",
+            "rv_id": "Rvnr01",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1471846,
+            "strand": "+"
+          },
+          "group_1_or_2": 3
+        },
+        "whiB6": {
+          "catalogue_rows": 626,
+          "coordinates": {
+            "end": 4338521,
+            "gene": "whiB6",
+            "rv_id": "Rv3862c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4338171,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "whiB7": {
+          "catalogue_rows": 230,
+          "coordinates": {
+            "end": 3568679,
+            "gene": "whiB7",
+            "rv_id": "Rv3197A",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3568401,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21684,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 12,
+          "S": 598
+        },
+        "L2": {
+          "R": 479,
+          "S": 3708
+        },
+        "L3": {
+          "R": 36,
+          "S": 835
+        },
+        "L4": {
+          "R": 412,
+          "S": 5355
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 11,
+            "L3": 33,
+            "L4": 409
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 453
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 11,
+            "L2": 477,
+            "L4": 409
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 897
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 11,
+            "L2": 477,
+            "L3": 33
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 521
+        }
+      },
+      "who_by_grade": {
+        "1": 6,
+        "2": 2,
+        "3": 2650,
+        "4": 635,
+        "5": 20
+      },
+      "who_genes": {
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 494
+        },
+        "bacA": {
+          "group_1_or_2": 0,
+          "rows": 395
+        },
+        "ccsA": {
+          "group_1_or_2": 0,
+          "rows": 311
+        },
+        "eis": {
+          "group_1_or_2": 5,
+          "rows": 394
+        },
+        "rrs": {
+          "group_1_or_2": 3,
+          "rows": 863
+        },
+        "whiB6": {
+          "group_1_or_2": 0,
+          "rows": 626
+        },
+        "whiB7": {
+          "group_1_or_2": 0,
+          "rows": 230
+        }
+      },
+      "who_group_1": 6,
+      "who_group_2": 2,
+      "who_name": "Kanamycin",
+      "who_rows": 3313
+    },
+    "LEV": {
+      "after_dedup": {
+        "L1": {
+          "R": 42,
+          "S": 497
+        },
+        "L2": {
+          "R": 892,
+          "S": 2915
+        },
+        "L3": {
+          "R": 172,
+          "S": 624
+        },
+        "L4": {
+          "R": 478,
+          "S": 5135
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 286,
+        "rows_after_subject_dedup": 10755,
+        "rows_before_dedup": 11041,
+        "subject_pairs": 10755,
+        "subject_pairs_with_discordant_phenotype": 9
+      },
+      "drug_code": "LEV",
+      "drug_name": "LEVOFLOXACIN",
+      "ecoff_mg_l": 1.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 24,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 173,
+        "excluded_no_genome": 4892,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 25,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3978,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 11041,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 16131
+      },
+      "gene_coordinates": {
+        "Rv1129c": {
+          "catalogue_rows": 512,
+          "coordinates": {
+            "end": 1254534,
+            "gene": "Rv1129c",
+            "rv_id": "Rv1129c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1253074,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2477c": {
+          "catalogue_rows": 430,
+          "coordinates": {
+            "end": 2784042,
+            "gene": "Rv2477c",
+            "rv_id": "Rv2477c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2782366,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2752c": {
+          "catalogue_rows": 907,
+          "coordinates": {
+            "end": 3066191,
+            "gene": "Rv2752c",
+            "rv_id": "Rv2752c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3064515,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "glpK": {
+          "catalogue_rows": 492,
+          "coordinates": {
+            "end": 4139755,
+            "gene": "glpK",
+            "rv_id": "Rv3696c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4138202,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "gyrA": {
+          "catalogue_rows": 1161,
+          "coordinates": {
+            "end": 9818,
+            "gene": "gyrA",
+            "rv_id": "Rv0006",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 7302,
+            "strand": "+"
+          },
+          "group_1_or_2": 10
+        },
+        "gyrB": {
+          "catalogue_rows": 810,
+          "coordinates": {
+            "end": 7267,
+            "gene": "gyrB",
+            "rv_id": "Rv0005",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 5240,
+            "strand": "+"
+          },
+          "group_1_or_2": 8
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 42,
+          "S": 528
+        },
+        "L2": {
+          "R": 902,
+          "S": 3107
+        },
+        "L3": {
+          "R": 177,
+          "S": 627
+        },
+        "L4": {
+          "R": 484,
+          "S": 5174
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 42,
+            "L3": 172,
+            "L4": 478
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 692
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 42,
+            "L2": 892,
+            "L4": 478
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 1412
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 42,
+            "L2": 892,
+            "L3": 172
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 1106
+        }
+      },
+      "who_by_grade": {
+        "1": 11,
+        "2": 7,
+        "3": 2849,
+        "4": 1411,
+        "5": 34
+      },
+      "who_genes": {
+        "Rv1129c": {
+          "group_1_or_2": 0,
+          "rows": 512
+        },
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 430
+        },
+        "Rv2752c": {
+          "group_1_or_2": 0,
+          "rows": 907
+        },
+        "glpK": {
+          "group_1_or_2": 0,
+          "rows": 492
+        },
+        "gyrA": {
+          "group_1_or_2": 10,
+          "rows": 1161
+        },
+        "gyrB": {
+          "group_1_or_2": 8,
+          "rows": 810
+        }
+      },
+      "who_group_1": 11,
+      "who_group_2": 7,
+      "who_name": "Levofloxacin",
+      "who_rows": 4312
+    },
+    "LZD": {
+      "after_dedup": {
+        "L1": {
+          "R": 16,
+          "S": 519
+        },
+        "L2": {
+          "R": 53,
+          "S": 3726
+        },
+        "L3": {
+          "R": 8,
+          "S": 784
+        },
+        "L4": {
+          "R": 74,
+          "S": 5182
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 277,
+        "rows_after_subject_dedup": 10362,
+        "rows_before_dedup": 10639,
+        "subject_pairs": 10362,
+        "subject_pairs_with_discordant_phenotype": 3
+      },
+      "drug_code": "LZD",
+      "drug_name": "LINEZOLID",
+      "ecoff_mg_l": 1.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 23,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 163,
+        "excluded_no_genome": 4826,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 23,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 4459,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 10639,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 15651
+      },
+      "gene_coordinates": {
+        "rplC": {
+          "catalogue_rows": 137,
+          "coordinates": {
+            "end": 801462,
+            "gene": "rplC",
+            "rv_id": "Rv0701",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 800809,
+            "strand": "+"
+          },
+          "group_1_or_2": 1
+        },
+        "rrl": {
+          "catalogue_rows": 873,
+          "coordinates": {
+            "end": 1476795,
+            "gene": "rrl",
+            "rv_id": "Rvnr02",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1473658,
+            "strand": "+"
+          },
+          "group_1_or_2": 9
+        },
+        "tsnR": {
+          "catalogue_rows": 159,
+          "coordinates": {
+            "end": 1854388,
+            "gene": "tsnR",
+            "rv_id": "Rv1644",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1853606,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 16,
+          "S": 547
+        },
+        "L2": {
+          "R": 53,
+          "S": 3932
+        },
+        "L3": {
+          "R": 8,
+          "S": 788
+        },
+        "L4": {
+          "R": 75,
+          "S": 5220
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 16,
+            "L4": 74
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 98
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 16,
+            "L2": 53,
+            "L4": 74
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 143
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 16,
+            "L2": 53
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 77
+        }
+      },
+      "who_by_grade": {
+        "1": 1,
+        "2": 9,
+        "3": 1064,
+        "4": 90,
+        "5": 5
+      },
+      "who_genes": {
+        "rplC": {
+          "group_1_or_2": 1,
+          "rows": 137
+        },
+        "rrl": {
+          "group_1_or_2": 9,
+          "rows": 873
+        },
+        "tsnR": {
+          "group_1_or_2": 0,
+          "rows": 159
+        }
+      },
+      "who_group_1": 1,
+      "who_group_2": 9,
+      "who_name": "Linezolid",
+      "who_rows": 1169
+    },
+    "MEF": {
+      "drug_code": "MEF",
+      "drug_name": "MEFLOQUINE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "MPM": {
+      "drug_code": "MPM",
+      "drug_name": "MEROPENEM",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "MXF": {
+      "after_dedup": {
+        "L1": {
+          "R": 30,
+          "S": 475
+        },
+        "L2": {
+          "R": 818,
+          "S": 2909
+        },
+        "L3": {
+          "R": 91,
+          "S": 655
+        },
+        "L4": {
+          "R": 420,
+          "S": 4845
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 273,
+        "rows_after_subject_dedup": 10243,
+        "rows_before_dedup": 10516,
+        "subject_pairs": 10243,
+        "subject_pairs_with_discordant_phenotype": 5
+      },
+      "drug_code": "MXF",
+      "drug_name": "MOXIFLOXACIN",
+      "ecoff_mg_l": 1.0,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": true,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 27,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 165,
+        "excluded_no_genome": 4762,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 24,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 4639,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 10516,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 15467
+      },
+      "gene_coordinates": {
+        "Rv1129c": {
+          "catalogue_rows": 471,
+          "coordinates": {
+            "end": 1254534,
+            "gene": "Rv1129c",
+            "rv_id": "Rv1129c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1253074,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2477c": {
+          "catalogue_rows": 406,
+          "coordinates": {
+            "end": 2784042,
+            "gene": "Rv2477c",
+            "rv_id": "Rv2477c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2782366,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2752c": {
+          "catalogue_rows": 835,
+          "coordinates": {
+            "end": 3066191,
+            "gene": "Rv2752c",
+            "rv_id": "Rv2752c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3064515,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "glpK": {
+          "catalogue_rows": 476,
+          "coordinates": {
+            "end": 4139755,
+            "gene": "glpK",
+            "rv_id": "Rv3696c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4138202,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "gyrA": {
+          "catalogue_rows": 1077,
+          "coordinates": {
+            "end": 9818,
+            "gene": "gyrA",
+            "rv_id": "Rv0006",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 7302,
+            "strand": "+"
+          },
+          "group_1_or_2": 10
+        },
+        "gyrB": {
+          "catalogue_rows": 752,
+          "coordinates": {
+            "end": 7267,
+            "gene": "gyrB",
+            "rv_id": "Rv0005",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 5240,
+            "strand": "+"
+          },
+          "group_1_or_2": 8
+        }
+      },
+      "ineligible_reasons": [],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 30,
+          "S": 502
+        },
+        "L2": {
+          "R": 826,
+          "S": 3093
+        },
+        "L3": {
+          "R": 94,
+          "S": 658
+        },
+        "L4": {
+          "R": 425,
+          "S": 4888
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 30,
+            "L3": 91,
+            "L4": 420
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 541
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 30,
+            "L2": 818,
+            "L4": 420
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 1268
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 30,
+            "L2": 818,
+            "L3": 91
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 939
+        }
+      },
+      "who_by_grade": {
+        "1": 10,
+        "2": 8,
+        "3": 2638,
+        "4": 1333,
+        "5": 28
+      },
+      "who_genes": {
+        "Rv1129c": {
+          "group_1_or_2": 0,
+          "rows": 471
+        },
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 406
+        },
+        "Rv2752c": {
+          "group_1_or_2": 0,
+          "rows": 835
+        },
+        "glpK": {
+          "group_1_or_2": 0,
+          "rows": 476
+        },
+        "gyrA": {
+          "group_1_or_2": 10,
+          "rows": 1077
+        },
+        "gyrB": {
+          "group_1_or_2": 8,
+          "rows": 752
+        }
+      },
+      "who_group_1": 10,
+      "who_group_2": 8,
+      "who_name": "Moxifloxacin",
+      "who_rows": 4017
+    },
+    "OFX": {
+      "drug_code": "OFX",
+      "drug_name": "OFLOXACIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "PAN": {
+      "drug_code": "PAN",
+      "drug_name": "PRETOMANID",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": {
+        "2": 19,
+        "3": 109,
+        "4": 87
+      },
+      "who_genes": {
+        "Rv0077c": {
+          "group_1_or_2": 0,
+          "rows": 28
+        },
+        "Rv0078": {
+          "group_1_or_2": 0,
+          "rows": 12
+        },
+        "Rv2073c": {
+          "group_1_or_2": 0,
+          "rows": 17
+        },
+        "Rv2983": {
+          "group_1_or_2": 1,
+          "rows": 14
+        },
+        "ddn": {
+          "group_1_or_2": 12,
+          "rows": 23
+        },
+        "dprE2": {
+          "group_1_or_2": 0,
+          "rows": 19
+        },
+        "fbiA": {
+          "group_1_or_2": 2,
+          "rows": 23
+        },
+        "fbiB": {
+          "group_1_or_2": 1,
+          "rows": 21
+        },
+        "fbiC": {
+          "group_1_or_2": 1,
+          "rows": 33
+        },
+        "fgd1": {
+          "group_1_or_2": 2,
+          "rows": 25
+        }
+      },
+      "who_group_1": 0,
+      "who_group_2": 19,
+      "who_name": "Pretomanid",
+      "who_rows": 215
+    },
+    "PAS": {
+      "drug_code": "PAS",
+      "drug_name": "PAS",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "incomplete S/R boundary on UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "ECOFF UNVERIFIED: incomplete S/R boundary on UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 7038,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 0,
+          "S": 0
+        },
+        "L2": {
+          "R": 0,
+          "S": 0
+        },
+        "L3": {
+          "R": 0,
+          "S": 0
+        },
+        "L4": {
+          "R": 0,
+          "S": 0
+        }
+      },
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "PTO": {
+      "drug_code": "PTO",
+      "drug_name": "PROTHIONAMIDE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "PZA": {
+      "drug_code": "PZA",
+      "drug_name": "PYRAZINAMIDE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": {
+        "1": 147,
+        "2": 304,
+        "3": 1858,
+        "4": 971,
+        "5": 35
+      },
+      "who_genes": {
+        "PPE35": {
+          "group_1_or_2": 0,
+          "rows": 884
+        },
+        "Rv1258c": {
+          "group_1_or_2": 0,
+          "rows": 346
+        },
+        "Rv3236c": {
+          "group_1_or_2": 0,
+          "rows": 313
+        },
+        "clpC1": {
+          "group_1_or_2": 0,
+          "rows": 441
+        },
+        "panD": {
+          "group_1_or_2": 0,
+          "rows": 120
+        },
+        "pncA": {
+          "group_1_or_2": 451,
+          "rows": 727
+        },
+        "rpsA": {
+          "group_1_or_2": 0,
+          "rows": 338
+        },
+        "sigE": {
+          "group_1_or_2": 0,
+          "rows": 146
+        }
+      },
+      "who_group_1": 147,
+      "who_group_2": 304,
+      "who_name": "Pyrazinamide",
+      "who_rows": 3315
+    },
+    "RFB": {
+      "after_dedup": {
+        "L1": {
+          "R": 114,
+          "S": 475
+        },
+        "L2": {
+          "R": 1873,
+          "S": 2359
+        },
+        "L3": {
+          "R": 343,
+          "S": 560
+        },
+        "L4": {
+          "R": 1714,
+          "S": 4320
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 348,
+        "rows_after_subject_dedup": 11758,
+        "rows_before_dedup": 12106,
+        "subject_pairs": 11758,
+        "subject_pairs_with_discordant_phenotype": 29
+      },
+      "drug_code": "RFB",
+      "drug_name": "RIFABUTIN",
+      "ecoff_mg_l": 0.12,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": false,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 35,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 183,
+        "excluded_no_genome": 5144,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 28,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 2638,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 12106,
+        "phenotype_rows": 21682,
+        "phenotype_rows_before_plate_join": 17461
+      },
+      "gene_coordinates": {},
+      "ineligible_reasons": [
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 21682,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 116,
+          "S": 505
+        },
+        "L2": {
+          "R": 1978,
+          "S": 2503
+        },
+        "L3": {
+          "R": 351,
+          "S": 561
+        },
+        "L4": {
+          "R": 1729,
+          "S": 4363
+        }
+      },
+      "screened": true,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 114,
+            "L3": 343,
+            "L4": 1714
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 2171
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 114,
+            "L2": 1873,
+            "L4": 1714
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 3701
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 114,
+            "L2": 1873,
+            "L3": 343
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 2330
+        }
+      },
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "RIF": {
+      "after_dedup": {
+        "L1": {
+          "R": 119,
+          "S": 443
+        },
+        "L2": {
+          "R": 1847,
+          "S": 2222
+        },
+        "L3": {
+          "R": 370,
+          "S": 473
+        },
+        "L4": {
+          "R": 1939,
+          "S": 3790
+        }
+      },
+      "dedup": {
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 314,
+        "rows_after_subject_dedup": 11203,
+        "rows_before_dedup": 11517,
+        "subject_pairs": 11203,
+        "subject_pairs_with_discordant_phenotype": 27
+      },
+      "drug_code": "RIF",
+      "drug_name": "RIFAMPICIN",
+      "ecoff_mg_l": 0.5,
+      "ecoff_reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+      "eligible_for_fit": false,
+      "exclusions": {
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "excluded_binary_not_R_or_S": 121,
+        "excluded_discordant_plates": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 176,
+        "excluded_no_genome": 4975,
+        "excluded_no_matching_day14_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 23,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3321,
+        "excluded_untrusted": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "labelled_rows": 11517,
+        "phenotype_rows": 21681,
+        "phenotype_rows_before_plate_join": 16691
+      },
+      "gene_coordinates": {
+        "RRDR": {
+          "catalogue_rows": 1,
+          "coordinates": "UNVERIFIED",
+          "group_1_or_2": 1
+        },
+        "Rv1129c": {
+          "catalogue_rows": 719,
+          "coordinates": {
+            "end": 1254534,
+            "gene": "Rv1129c",
+            "rv_id": "Rv1129c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 1253074,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2477c": {
+          "catalogue_rows": 694,
+          "coordinates": {
+            "end": 2784042,
+            "gene": "Rv2477c",
+            "rv_id": "Rv2477c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 2782366,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "Rv2752c": {
+          "catalogue_rows": 1256,
+          "coordinates": {
+            "end": 3066191,
+            "gene": "Rv2752c",
+            "rv_id": "Rv2752c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3064515,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "glpK": {
+          "catalogue_rows": 744,
+          "coordinates": {
+            "end": 4139755,
+            "gene": "glpK",
+            "rv_id": "Rv3696c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 4138202,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "lpqB": {
+          "catalogue_rows": 594,
+          "coordinates": {
+            "end": 3624910,
+            "gene": "lpqB",
+            "rv_id": "Rv3244c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3623159,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mtrA": {
+          "catalogue_rows": 345,
+          "coordinates": {
+            "end": 3627349,
+            "gene": "mtrA",
+            "rv_id": "Rv3246c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3626663,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "mtrB": {
+          "catalogue_rows": 537,
+          "coordinates": {
+            "end": 3626613,
+            "gene": "mtrB",
+            "rv_id": "Rv3245c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3624910,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "nusG": {
+          "catalogue_rows": 346,
+          "coordinates": {
+            "end": 734970,
+            "gene": "nusG",
+            "rv_id": "Rv0639",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 734254,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        },
+        "rpoA": {
+          "catalogue_rows": 683,
+          "coordinates": {
+            "end": 3878507,
+            "gene": "rpoA",
+            "rv_id": "Rv3457c",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 3877464,
+            "strand": "-"
+          },
+          "group_1_or_2": 0
+        },
+        "rpoB": {
+          "catalogue_rows": 1914,
+          "coordinates": {
+            "end": 763325,
+            "gene": "rpoB",
+            "rv_id": "Rv0667",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 759807,
+            "strand": "+"
+          },
+          "group_1_or_2": 148
+        },
+        "rpoC": {
+          "catalogue_rows": 1848,
+          "coordinates": {
+            "end": 767320,
+            "gene": "rpoC",
+            "rv_id": "Rv0668",
+            "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+            "start": 763370,
+            "strand": "+"
+          },
+          "group_1_or_2": 0
+        }
+      },
+      "ineligible_reasons": [
+        "not screened; Studies A, B, and C stay nulls"
+      ],
+      "phenotype_rows": 21681,
+      "role1_pre_dedup": {
+        "L1": {
+          "R": 121,
+          "S": 471
+        },
+        "L2": {
+          "R": 1939,
+          "S": 2353
+        },
+        "L3": {
+          "R": 379,
+          "S": 473
+        },
+        "L4": {
+          "R": 1956,
+          "S": 3825
+        }
+      },
+      "screened": false,
+      "source_folds": {
+        "fold_L2": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 119,
+            "L3": 370,
+            "L4": 1939
+          },
+          "source_lineages": [
+            "L1",
+            "L3",
+            "L4"
+          ],
+          "source_resistant": 2428
+        },
+        "fold_L3": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 119,
+            "L2": 1847,
+            "L4": 1939
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "source_resistant": 3905
+        },
+        "fold_L4": {
+          "eligible": true,
+          "pseudo_targets_resistant": {
+            "L1": 119,
+            "L2": 1847,
+            "L3": 370
+          },
+          "source_lineages": [
+            "L1",
+            "L2",
+            "L3"
+          ],
+          "source_resistant": 2336
+        }
+      },
+      "who_by_grade": {
+        "1": 28,
+        "2": 121,
+        "3": 5953,
+        "4": 3493,
+        "5": 86
+      },
+      "who_genes": {
+        "RRDR": {
+          "group_1_or_2": 1,
+          "rows": 1
+        },
+        "Rv1129c": {
+          "group_1_or_2": 0,
+          "rows": 719
+        },
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 694
+        },
+        "Rv2752c": {
+          "group_1_or_2": 0,
+          "rows": 1256
+        },
+        "glpK": {
+          "group_1_or_2": 0,
+          "rows": 744
+        },
+        "lpqB": {
+          "group_1_or_2": 0,
+          "rows": 594
+        },
+        "mtrA": {
+          "group_1_or_2": 0,
+          "rows": 345
+        },
+        "mtrB": {
+          "group_1_or_2": 0,
+          "rows": 537
+        },
+        "nusG": {
+          "group_1_or_2": 0,
+          "rows": 346
+        },
+        "rpoA": {
+          "group_1_or_2": 0,
+          "rows": 683
+        },
+        "rpoB": {
+          "group_1_or_2": 148,
+          "rows": 1914
+        },
+        "rpoC": {
+          "group_1_or_2": 0,
+          "rows": 1848
+        }
+      },
+      "who_group_1": 28,
+      "who_group_2": 121,
+      "who_name": "Rifampicin",
+      "who_rows": 9681
+    },
+    "STM": {
+      "drug_code": "STM",
+      "drug_name": "STREPTOMYCIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": {
+        "1": 21,
+        "2": 210,
+        "3": 2462,
+        "4": 592,
+        "5": 22
+      },
+      "who_genes": {
+        "Rv1258c": {
+          "group_1_or_2": 0,
+          "rows": 306
+        },
+        "Rv2477c": {
+          "group_1_or_2": 0,
+          "rows": 342
+        },
+        "bacA": {
+          "group_1_or_2": 0,
+          "rows": 310
+        },
+        "gid": {
+          "group_1_or_2": 223,
+          "rows": 904
+        },
+        "glpK": {
+          "group_1_or_2": 0,
+          "rows": 392
+        },
+        "rpsL": {
+          "group_1_or_2": 4,
+          "rows": 159
+        },
+        "rrs": {
+          "group_1_or_2": 4,
+          "rows": 687
+        },
+        "whiB7": {
+          "group_1_or_2": 0,
+          "rows": 207
+        }
+      },
+      "who_group_1": 21,
+      "who_group_2": 210,
+      "who_name": "Streptomycin",
+      "who_rows": 3307
+    },
+    "STX": {
+      "drug_code": "STX",
+      "drug_name": "SITAFLOXACIN",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "SXT": {
+      "drug_code": "SXT",
+      "drug_name": "COTRIMOXAZOLE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "SZD": {
+      "drug_code": "SZD",
+      "drug_name": "SUTEZOLID",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "TRD": {
+      "drug_code": "TRD",
+      "drug_name": "TERIZIDONE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    },
+    "TZE": {
+      "drug_code": "TZE",
+      "drug_name": "THIOACETAZONE",
+      "ecoff_mg_l": null,
+      "ecoff_reason": "absent from UKMYC5",
+      "eligible_for_fit": false,
+      "ineligible_reasons": [
+        "no phenotype rows",
+        "ECOFF UNVERIFIED: absent from UKMYC5",
+        "WHO name UNVERIFIED"
+      ],
+      "phenotype_rows": 0,
+      "screened": true,
+      "who_by_grade": null,
+      "who_genes": null,
+      "who_group_1": null,
+      "who_group_2": null,
+      "who_name": "UNVERIFIED",
+      "who_rows": null
+    }
+  },
+  "ecoff_check_against_study_yaml": {
+    "INH": {
+      "matches_study_yaml": true,
+      "plate": {
+        "ecoff_mg_l": 0.1,
+        "reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+        "ukmyc5": 0.1,
+        "ukmyc6": 0.1
+      },
+      "study_yaml": 0.1
+    },
+    "RIF": {
+      "matches_study_yaml": true,
+      "plate": {
+        "ecoff_mg_l": 0.5,
+        "reason": "shared maximum finite UKMYC concentration labelled S; next finite well is R",
+        "ukmyc5": 0.5,
+        "ukmyc6": 0.5
+      },
+      "study_yaml": 0.5
+    }
+  },
+  "gene_coordinate_header_genes": [
+    "PPE35",
+    "Rv0010c",
+    "Rv0077c",
+    "Rv0078",
+    "Rv0565c",
+    "Rv0678",
+    "Rv1129c",
+    "Rv1258c",
+    "Rv1453",
+    "Rv1979c",
+    "Rv2073c",
+    "Rv2477c",
+    "Rv2680",
+    "Rv2681",
+    "Rv2752c",
+    "Rv2983",
+    "Rv3083",
+    "Rv3236c",
+    "aftB",
+    "ahpC",
+    "ald",
+    "alr",
+    "atpE",
+    "bacA",
+    "ccsA",
+    "clpC1",
+    "cycA",
+    "ddlA",
+    "ddn",
+    "dnaA",
+    "dprE2",
+    "eis",
+    "embA",
+    "embB",
+    "embC",
+    "embR",
+    "ethA",
+    "ethR",
+    "fbiA",
+    "fbiB",
+    "fbiC",
+    "fgd1",
+    "gid",
+    "glpK",
+    "gyrA",
+    "gyrB",
+    "hadA",
+    "inhA",
+    "katG",
+    "lpqB",
+    "mmpL5",
+    "mmpS5",
+    "mshA",
+    "mshC",
+    "mtrA",
+    "mtrB",
+    "nusG",
+    "panD",
+    "pepQ",
+    "pncA",
+    "rplC",
+    "rpoA",
+    "rpoB",
+    "rpoC",
+    "rpsA",
+    "rpsL",
+    "rrl",
+    "rrs",
+    "sigE",
+    "tlyA",
+    "tsnR",
+    "ubiA",
+    "whiB6",
+    "whiB7"
+  ],
+  "locus_check_against_study_yaml": [
+    {
+      "drug": "RIF",
+      "gene": "rpoB",
+      "matches": true,
+      "on_sheet": true,
+      "study_yaml": {
+        "end": 763325,
+        "start": 759807,
+        "strand": "+"
+      },
+      "who_sheet": {
+        "end": 763325,
+        "gene": "rpoB",
+        "rv_id": "Rv0667",
+        "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+        "start": 759807,
+        "strand": "+"
+      }
+    },
+    {
+      "drug": "RIF",
+      "gene": "rpoC",
+      "matches": true,
+      "on_sheet": true,
+      "study_yaml": {
+        "end": 767320,
+        "start": 763370,
+        "strand": "+"
+      },
+      "who_sheet": {
+        "end": 767320,
+        "gene": "rpoC",
+        "rv_id": "Rv0668",
+        "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+        "start": 763370,
+        "strand": "+"
+      }
+    },
+    {
+      "drug": "RIF",
+      "gene": "rpoA",
+      "matches": true,
+      "on_sheet": true,
+      "study_yaml": {
+        "end": 3878507,
+        "start": 3877464,
+        "strand": "-"
+      },
+      "who_sheet": {
+        "end": 3878507,
+        "gene": "rpoA",
+        "rv_id": "Rv3457c",
+        "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+        "start": 3877464,
+        "strand": "-"
+      }
+    },
+    {
+      "drug": "INH",
+      "gene": "katG",
+      "matches": true,
+      "on_sheet": true,
+      "study_yaml": {
+        "end": 2156111,
+        "start": 2153889,
+        "strand": "-"
+      },
+      "who_sheet": {
+        "end": 2156111,
+        "gene": "katG",
+        "rv_id": "Rv1908c",
+        "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+        "start": 2153889,
+        "strand": "-"
+      }
+    },
+    {
+      "drug": "INH",
+      "gene": "fabG1",
+      "matches": false,
+      "on_sheet": false,
+      "study_yaml": {
+        "end": 1674183,
+        "start": 1673440,
+        "strand": "+"
+      },
+      "who_sheet": "UNVERIFIED"
+    },
+    {
+      "drug": "INH",
+      "gene": "inhA",
+      "matches": true,
+      "on_sheet": true,
+      "study_yaml": {
+        "end": 1675011,
+        "start": 1674202,
+        "strand": "+"
+      },
+      "who_sheet": {
+        "end": 1675011,
+        "gene": "inhA",
+        "rv_id": "Rv1484",
+        "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+        "start": 1674202,
+        "strand": "+"
+      }
+    },
+    {
+      "drug": "INH",
+      "gene": "ahpC",
+      "matches": true,
+      "on_sheet": true,
+      "study_yaml": {
+        "end": 2726780,
+        "start": 2726193,
+        "strand": "+"
+      },
+      "who_sheet": {
+        "end": 2726780,
+        "gene": "ahpC",
+        "rv_id": "Rv2428",
+        "source": "WHO Gene_Coordinates Left/Right; strand from the Rv ID suffix in the same row",
+        "start": 2726193,
+        "strand": "+"
+      }
+    },
+    {
+      "drug": "INH",
+      "gene": "furA",
+      "matches": false,
+      "on_sheet": false,
+      "study_yaml": {
+        "end": 2156592,
+        "start": 2156149,
+        "strand": "-"
+      },
+      "who_sheet": "UNVERIFIED"
+    }
+  ],
+  "minimum_resistant_per_pseudo_target": 10,
+  "minimum_resistant_per_source_fold": 30,
+  "phenotype_drug_codes": [
+    "AMI",
+    "BDQ",
+    "CFZ",
+    "DLM",
+    "EMB",
+    "ETH",
+    "INH",
+    "KAN",
+    "LEV",
+    "LZD",
+    "MXF",
+    "PAS",
+    "RFB",
+    "RIF"
+  ],
+  "raw_files_modified": false,
+  "rule_file": "config/stage6_eligibility_rule.yaml",
+  "sealed_files_opened": false,
+  "sha256": "c14f04ffc668d0d486ae82507adfe35118e4a217cb995b884137f78ded5ec713",
+  "stamps": {
+    "ist": "2026-11-11T13:55:39.191898+05:30",
+    "utc": "2026-11-11T08:25:39.191898+00:00"
+  },
+  "who_drug_names": [
+    "Amikacin",
+    "Bedaquiline",
+    "Capreomycin",
+    "Clofazimine",
+    "Cycloserine",
+    "Delamanid",
+    "Ethambutol",
+    "Ethionamide",
+    "Isoniazid",
+    "Kanamycin",
+    "Levofloxacin",
+    "Linezolid",
+    "Moxifloxacin",
+    "Pretomanid",
+    "Pyrazinamide",
+    "Rifampicin",
+    "Streptomycin"
+  ]
+}
