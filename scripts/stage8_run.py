@@ -601,6 +601,27 @@ def _arm_table(records: list[dict], lineages: list[str], arms: list[str]) -> dic
             per_seed.append(float(np.mean(values)))
         if present and per_seed:
             summary = bootstrap_intervals(per_seed)
+            per_seed_targets = []
+            for seed in range(1, 21):
+                per_seed_targets.append(
+                    [
+                        float(
+                            next(item for item in records if item["seed"] == seed and item["lineage"] == lineage)["scores"][arm]["brier"]
+                        )
+                        for lineage in lineages
+                    ]
+                )
+            rng = np.random.default_rng(20261110)
+            draws = []
+            for _ in range(2000):
+                chosen = rng.integers(0, len(per_seed_targets), size=len(per_seed_targets))
+                values = []
+                for index in chosen:
+                    target_values = per_seed_targets[int(index)]
+                    picked = rng.integers(0, len(target_values), size=len(target_values))
+                    values.append(float(np.mean([target_values[int(item)] for item in picked])))
+                draws.append(float(np.mean(values)))
+            summary["ci95_seeds_and_targets"] = [float(np.quantile(draws, 0.025)), float(np.quantile(draws, 0.975))]
             extras = {}
             for metric in ("reliability", "resolution", "uncertainty", "auroc", "auprc"):
                 metric_seeds = []
@@ -809,6 +830,29 @@ def main() -> None:
                 pair.append(float(row["scores"][strongest]))
             delta_values.append(float(np.mean(pair)) - winner_seeds[seed - 1])
         delta = bootstrap_intervals(delta_values)
+        per_target_delta = []
+        for seed in range(1, 21):
+            pair = []
+            for lineage in plan["confirmation"]["confirmatory_targets"]:
+                base = next(
+                    item
+                    for item in study_rows
+                    if item["fold"] == fold and item["lineage"] == lineage and item["k"] == k and item["seed"] == seed
+                )
+                win = next(item for item in records if item["seed"] == seed and item["lineage"] == lineage)
+                pair.append(float(base["scores"][strongest]) - float(win["scores"][winner]["brier"]))
+            per_target_delta.append(pair)
+        rng = np.random.default_rng(20261110)
+        draws = []
+        for _ in range(2000):
+            chosen = rng.integers(0, len(per_target_delta), size=len(per_target_delta))
+            values = []
+            for index in chosen:
+                target_values = per_target_delta[int(index)]
+                picked = rng.integers(0, len(target_values), size=len(target_values))
+                values.append(float(np.mean([target_values[int(item)] for item in picked])))
+            draws.append(float(np.mean(values)))
+        delta["ci95_seeds_and_targets"] = [float(np.quantile(draws, 0.025)), float(np.quantile(draws, 0.975))]
         payload = {
             "label": "EXPLORATORY",
             "sealed_files_opened": False,

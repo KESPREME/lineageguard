@@ -339,5 +339,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. The Study D dev result already existed. No Stage 8 model has been fit.
 - **Effect on sealed data:** none. No sealed file is read.
 
+## A35. Stage 8 exploratory result does not clear δ
+
+- **UTC:** 2026-11-11T19:21:28.747104+00:00
+- **IST:** 2026-11-12T00:51:28.747104+05:30
+- **What changed:** `outputs/stage8/selection.json`, `outputs/stage8/confirmation.json`, and `prereg/Stage8_Exploratory.md` record the exploratory round. The arm selected on fold L3 is `l2_sp`. Scored once on fold L4, Brier(museamr_frozen_head) − Brier(l2_sp) has mean 0.00175653897422684. The 95% interval is [0.0006781778044548822, 0.0028849943420790032]. `beats_delta` is false. No outer prediction file was written.
+- **Reason:** The pre-committed confirmation rule asks whether that difference is at least 0.005. It is not.
+- **Informed by dev pilot / U3 / veto:** yes. Development pseudo-targets only. The sealed outer labels were not opened.
+- **Effect on sealed data:** none.
+
 
 
