@@ -265,5 +265,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no.
 - **Effect on sealed data:** none.
 
+## A27. Stage 6 gene coordinates are checked per gene
+
+- **UTC:** 2026-11-11T08:25:03.535713+00:00
+- **IST:** 2026-11-11T13:55:03.535713+05:30
+- **What changed:** The WHO Gene_Coordinates sheet matches `config/study.yaml` for rpoB, rpoC, rpoA, katG, inhA, and ahpC. fabG1 and furA are absent from that sheet, so their coordinates stay UNVERIFIED. Their absence does not void a gene that is on the sheet and matches. A drug is ineligible for a fit when a Group 1 or Group 2 gene for that drug has no row on the sheet. The 30-resistant and 10-resistant minimums are unchanged. No model has been fit.
+- **Reason:** A global failure on two isoniazid genes that are not on the sheet would have rejected every other drug for a reason that is not about those drugs.
+- **Informed by dev pilot / U3 / veto:** no. The first inventory pass had already counted isolates. This change does not alter those counts. It only corrects which genes are usable.
+- **Effect on sealed data:** none.
+
 
 

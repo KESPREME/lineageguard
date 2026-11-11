@@ -231,6 +231,12 @@ def main() -> None:
     for drug, entries in study["loci"].items():
         for entry in entries:
             observed = coordinates.get(entry["gene"])
+            matches = bool(
+                observed
+                and observed["start"] == int(entry["start"])
+                and observed["end"] == int(entry["end"])
+                and observed["strand"] == entry["strand"]
+            )
             locus_check.append(
                 {
                     "drug": drug,
@@ -241,15 +247,15 @@ def main() -> None:
                         "strand": entry["strand"],
                     },
                     "who_sheet": observed if observed else "UNVERIFIED",
-                    "matches": bool(
-                        observed
-                        and observed["start"] == int(entry["start"])
-                        and observed["end"] == int(entry["end"])
-                        and observed["strand"] == entry["strand"]
-                    ),
+                    "matches": matches,
+                    "on_sheet": observed is not None,
                 }
             )
-    coordinates_trusted = all(item["matches"] for item in locus_check)
+    # A gene on the sheet is usable when every study.yaml gene that is also on
+    # the sheet matches. A study.yaml gene absent from the sheet stays
+    # UNVERIFIED and does not void the other genes.
+    on_sheet = [item for item in locus_check if item["on_sheet"]]
+    coordinates_trusted = bool(on_sheet) and all(item["matches"] for item in on_sheet)
 
     drugs = {}
     wanted = sorted(set(codes) | set(present))
@@ -284,6 +290,8 @@ def main() -> None:
             reasons.append("WHO name UNVERIFIED")
         elif coverage is None or coverage["group_1"] + coverage["group_2"] == 0:
             reasons.append("no WHO Group 1 or Group 2 row")
+        if raw_rows:
+            entry["role1_pre_dedup"] = role1_pre_dedup_counts(phenotypes, plates, genomes, code)
         if raw_rows and boundary["ecoff_mg_l"] is not None:
             labels, exclusions = build_labels(
                 phenotypes,
@@ -297,7 +305,6 @@ def main() -> None:
             folds = _source_folds(after)
             entry["exclusions"] = exclusions
             entry["dedup"] = dedup_counts
-            entry["role1_pre_dedup"] = role1_pre_dedup_counts(phenotypes, plates, genomes, code)
             entry["after_dedup"] = after
             entry["source_folds"] = folds["folds"]
             if code not in NOT_SCREENED and not folds["any_eligible"]:
