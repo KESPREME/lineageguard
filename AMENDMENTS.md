@@ -330,5 +330,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. Dev pseudo-targets only. Seeds 1–20. The sealed outer labels were not opened.
 - **Effect on sealed data:** none.
 
+## A34. Stage 8 exploratory plan, before any Stage 8 fit
+
+- **UTC:** 2026-11-11T19:03:01.500172+00:00
+- **IST:** 2026-11-12T00:33:01.500172+05:30
+- **What changed:** `config/stage8.yaml` and `prereg/Stage8_Plan.md` fix the exploratory arms, the metrics, and the confirmation design. Selection is outer fold L3, confirmatory pseudo-targets L2 and L4, k = 50, seeds 1–20. Confirmation is one selected arm on outer fold L4, pseudo-targets L2 and L3, with no retuning. The Group 1/2 scaling arm and the site check cannot win selection. This is amendment A34 because A31 is the Study D plan, A32 is the frozen-head baseline, and A33 is the Study D negative result.
+- **Reason:** The dev pseudo-targets have already been seen. The design has to be written before a Stage 8 fit. The attached review is a set of claims. Its expected effect sizes are not targets and are not copied here.
+- **Informed by dev pilot / U3 / veto:** yes. The Study D dev result already existed. No Stage 8 model has been fit.
+- **Effect on sealed data:** none. No sealed file is read.
+
 
 

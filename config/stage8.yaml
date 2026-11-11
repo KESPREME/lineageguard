@@ -1,0 +1,84 @@
+# Exploratory. Not a registration. Fixed before any Stage 8 fit.
+status: exploratory_not_a_registration
+label: EXPLORATORY
+reason: "Study D already used these dev pseudo-targets. Stage 8 does not reopen the sealed outer folds."
+drug: EMB
+delta: 0.005
+delta_source: "Same floor as Study D. Not a new estimand and not a registration."
+k: 50
+seeds: 20
+seed_base: 20261111
+bootstrap: "2000 resamples. Seed 20261110. Primary interval resamples seeds. A second interval resamples seeds and, inside each draw, the confirmatory targets."
+
+selection:
+  fold: L3
+  confirmatory_targets: [L2, L4]
+  descriptive_target: L1
+  metric: "Mean Brier over the two confirmatory targets, then the mean over seeds 1-20."
+  tie_break: ascending_name
+confirmation:
+  fold: L4
+  confirmatory_targets: [L2, L3]
+  rule: "Score the single selected arm once. Do not retune it. Do not use L4 to choose the arm."
+
+eligible_for_selection:
+  - saerens_em
+  - eb_shrunk_intercept
+  - l2_sp
+  - gate_brier
+  - gate_logloss
+  - target_editor
+  - features_frozen_head
+  - interval_mic
+  - lgbm_source_plus_k
+not_eligible_for_selection:
+  - group12_gamma
+  - site_loso
+not_eligible_reason:
+  group12_gamma: "Departs from the pre-registered WHO Group 1/2 protection rule. Reported on the selection fold only."
+  site_loso: "A within-lineage site check, not a k-label method."
+
+equal_information_baselines:
+  - identity
+  - retrain_source_plus_k
+  - warm_start_k
+  - importance_reweight
+  - platt_k
+  - isotonic_k
+  - museamr_frozen_head
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+  - saerens_em
+  - eb_shrunk_intercept
+  - l2_sp
+beats_delta: "On the confirmation fold, Brier(strongest Study D baseline) minus Brier(selected arm) is at least 0.005. The Study D baselines are the twelve already scored in outputs/stage7. New baselines are in the selection race. They are not re-ranked on L4."
+
+arms:
+  saerens_em: "EM prior adjustment on the k-set source probabilities only. Evaluation rows are not used. Attributed to Saerens, Latinne and Decaestecker, Neural Computation 2002, as named in the review. That PDF was not re-read for this plan."
+  eb_shrunk_intercept: "Shrunk target prevalence (r_k + m * source prevalence) / (k + m). m is the Beta method-of-moments strength of the source-lineage prevalences in that fold. If that strength is undefined, m = 10 and the fallback is recorded."
+  l2_sp: "Log-loss on the k labels plus λ times the squared distance of the coefficients from the source coefficients. λ in {0.01, 0.1, 1, 10, 100}, chosen by inner CV Brier on k. The intercept is free."
+  gate_brier: "Same committed Grok edits and candidates. Accept on inner-CV Brier only. The 10-bin ECE veto is not applied."
+  gate_logloss: "Same candidates. Accept on inner-CV log-loss only."
+  target_editor: "One new Grok proposal per selection target, from seed 0. The pack uses the first inner-CV training fold of that seed's k only. Evaluation isolates are not in the pack. The same acceptance rule as Study D, including the ECE veto, is applied on seeds 1-20."
+  features_frozen_head: "Source elastic net on the existing binary features plus embB×ubiA, embB×embA-promoter, per-gene burden, and a heteroresistance count (FRS from 0.10 up to but not including 0.75). Intercept refit on k. Coefficients come from the source fit."
+  interval_mic: "L2-penalized Gaussian interval model on the parsed UKMYC MIC bounds. P(MIC > 4 mg/L) is the predictive probability. The penalty is L2 with strength 1, not the full elastic net. This limitation is recorded if the arm runs."
+  lgbm_source_plus_k: "LightGBM on source rows plus the k rows. n_estimators 100, learning_rate 0.05, num_leaves 15, min_child_samples 20, subsample 0.8, colsample_bytree 0.8, seed 20261110. Not tuned on evaluation rows."
+  group12_gamma: "DEVIATION. One multiplier in {0.8, 0.9, 1.1, 1.25} applied to every final-grade 1 or 2 coefficient. ahpC stays at 1. Sign and within-group order stay fixed because the multiplier is positive and shared. Chosen by inner CV Brier on k. Intercept refit on k."
+  site_loso: "Inside a selection-fold target lineage, hold out each site with at least 30 isolates and 5 resistant isolates. Identity uses no target labels. The comparison intercept uses the other sites of that lineage. This is not a k-draw."
+
+editor:
+  multipliers: [0.5, 0.75, 1.25, 1.5]
+  max_edits: 10
+  max_blocks_in_pack: 40
+  protected: "Grade 1 and 2, and ahpC, stay at multiplier 1 in the editor. The deviation arm is separate."
+  pack_sort: "Absolute mean training-fold residual among carriers, descending, then block_id."
+  training_fold: "First stratified training fold of seed 0. Cap 5. random_state 20261111."
+
+metrics: [brier, reliability, resolution, uncertainty, auroc, auprc]
+murphy_bins: 10
+sealed: "No path under data/sealed is read."
+eth_mxf: "Not in this round unless the EMB confirmation has already been written. They are not used to choose the EMB arm."
+review: "uploads review is a set of claims. Its expected effect sizes are not targets and are not copied here."
