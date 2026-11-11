@@ -1,0 +1,159 @@
+{
+  "status": "RELEASE_CANDIDATE \u2014 not Freeze 1",
+  "tag": "freeze1-rc2",
+  "method_commit": "493d4b843233ad281377c0bb93af2cd86f196dca",
+  "tag_commit": null,
+  "editor": "Grok 4.7",
+  "training_cutoff": "UNVERIFIED",
+  "open_weights_editor": false,
+  "note": "The annotated tag points at the commit that adds this manifest. Freeze 1 final still needs a custodian recipient and re-seal, guide sign-off, and a registry choice. This manifest does not re-seal and does not delete seal.key. No Study B number is in this commit.",
+  "not_freeze_1_because": [
+    "custodian recipient is null and the real folds are not re-sealed",
+    "guide sign-off on margins, AP-2, AP-3, AP-4, AP-11 and AP-12 is pending",
+    "registry choice is null",
+    "the editor training cut-off is UNVERIFIED"
+  ],
+  "files": {
+    "docs/protocol/LineageGuard_Protocol_v2.md": {
+      "sha256": "587b483ff84b350dcc30a864c26701cebbb0b50f73f34bd8da7dd8a8c4def446",
+      "bytes": 60112
+    },
+    "AMENDMENTS.md": {
+      "sha256": "fd8941e94361f253e7e1f91d5389c66c670902ccb993fbb1cfcf831f266e4c74",
+      "bytes": 20808
+    },
+    "config/open_decisions.yaml": {
+      "sha256": "5ba8b61479705144f4a3b1ab9cb6183872f1be435de35ac3ac95b8c42bc3f275",
+      "bytes": 5524
+    },
+    "config/grok_editor_freeze.yaml": {
+      "sha256": "2152f5a51d7756a3ea5dad3b7241ae87795e500ecba486cecff054c1855c5a08",
+      "bytes": 1457
+    },
+    "config/studyB.yaml": {
+      "sha256": "ed42be1239a631c5518f3a97a0486f1a9c5c784797787a51c10940b9cd6f8680",
+      "bytes": 251
+    },
+    "config/studyB_seeds.yaml": {
+      "sha256": "a5cbc178ccf638035eb04bb149a6e6313cddb8b26c3fe7ade0f3036a2ebec356",
+      "bytes": 1603
+    },
+    "config/prompts/system.txt": {
+      "sha256": "0958f8338377fa68d33bb0c3175894adf546bb7dca546b6a0c1fa30207fd9c96",
+      "bytes": 1586
+    },
+    "config/prompts/task_template.txt": {
+      "sha256": "31f9a9949370942a6ad5e72e76851b779f03910c9a1826eff8ed2b0d7dcc9e01",
+      "bytes": 614
+    },
+    "config/prompts/x1_task.txt": {
+      "sha256": "1d07c05ce4f01c43b6034dbf7c7ab3e2de45ed8d3e31a1687656028abddc9f6c",
+      "bytes": 333
+    },
+    "outputs/stage4/prompt_manifest.json": {
+      "sha256": "18262b5cbf4edf575114264067a41cff3dea7b8bc6170891ce96e4617dd70089",
+      "bytes": 4465
+    },
+    "outputs/stage4/chunk_tokens.json": {
+      "sha256": "20830e8319a918cb1ceb69a452322bcefe26121c3916383b552189ba16e7bf59",
+      "bytes": 2752
+    },
+    "outputs/stage3/veto.json": {
+      "sha256": "728e5e47de608ace38a98bdfb8b1a940d07140a7d6244c8ccc69e3d2ddb67c3c",
+      "bytes": 25105
+    },
+    "outputs/stage4/prompts/fold_L4__INH__L1__L.txt": {
+      "sha256": "3390b320be10951800ebfc9e2ba310b8d1fcfca3b00b8ed90367f92749f78aeb",
+      "bytes": 40308
+    },
+    "outputs/stage4/prompts/fold_L4__INH__L1__X1.txt": {
+      "sha256": "a656f59757bb099384ef8f8303f07e637e547e9176fa05522566d135efa6e7d9",
+      "bytes": 37278
+    },
+    "outputs/stage4/prompts/fold_L4__INH__L2__L.txt": {
+      "sha256": "9f054bd439b06287b6acd8ea0e307684b2d42a3b0489e411d2de7eb5be1805ba",
+      "bytes": 30444
+    },
+    "outputs/stage4/prompts/fold_L4__INH__L2__X1.txt": {
+      "sha256": "44c44ab4fb73129b40f2e64f26c43163b6022d6168cb1cbb7ca46110da87e458",
+      "bytes": 28121
+    },
+    "outputs/stage4/prompts/fold_L4__INH__L3__L.txt": {
+      "sha256": "96e68a410b53079abd6fb9082944663c09bf1225d7adaf17de2e7d81dbf278af",
+      "bytes": 41629
+    },
+    "outputs/stage4/prompts/fold_L4__INH__L3__X1.txt": {
+      "sha256": "833876e09e837da0becf9cb942e8399fe956d818511e4c157858d216a0a2facb",
+      "bytes": 38562
+    },
+    "outputs/stage4/prompts/fold_L4__RIF__L2__L.txt": {
+      "sha256": "d1d43ed13232c0e7b1e45822daf44a9865a6483d862b03d408ab04c18c0ec8bd",
+      "bytes": 35599
+    },
+    "outputs/stage4/prompts/fold_L4__RIF__L2__X1.txt": {
+      "sha256": "5a57bb26a84173b73cdd2581794d8b47fe7af618ba65b32dd97d483174afb1b9",
+      "bytes": 33013
+    },
+    "outputs/stage4/prompts/fold_L4__RIF__L3__L.txt": {
+      "sha256": "b523eb03cf601a6fe3c8151334d0f5e9ac6db60e9d489be25798ef5021357786",
+      "bytes": 73336
+    },
+    "outputs/stage4/prompts/fold_L4__RIF__L3__X1.txt": {
+      "sha256": "d7423f7a179d22c7e19d1b35255268460bb423967e38edca394ee6fee9b5a3b2",
+      "bytes": 68654
+    },
+    "outputs/stage4/prompts/synthetic__S5__L.txt": {
+      "sha256": "90fa7737b0abfcfefb0ee1a4e28825996da819e6072fadd324196ff5cd08f11a",
+      "bytes": 3953
+    },
+    "outputs/stage4/prompts/synthetic__S5__X1.txt": {
+      "sha256": "e582affb5d41c508ae5ebd5392d78d201d6083034118b9020326c8e5a38a3186",
+      "bytes": 3662
+    }
+  },
+  "sealed_ciphertext_sha256": {
+    "data/sealed/fold_L1/INH_labels.lgseal": {
+      "sha256": "e654ff8a5ae0efa72a1fdceb6187b4074620b523020068e75745fb3a73afca9f",
+      "bytes": 359395
+    },
+    "data/sealed/fold_L1/RIF_labels.lgseal": {
+      "sha256": "05db192ab337cd5ad6986db3a597769c77fc143ed112d4cb60e0bb4b935449dd",
+      "bytes": 352824
+    },
+    "data/sealed/fold_L2/INH_labels.lgseal": {
+      "sha256": "f17e557a03b7b06a409d47ab00b8384dcd388bcaaf7788e170943a725b82d28c",
+      "bytes": 2585689
+    },
+    "data/sealed/fold_L2/RIF_labels.lgseal": {
+      "sha256": "5c0e65b834bbd6455730310d85b954f7607a6a4438b81791f3c9a004676f8d77",
+      "bytes": 2561717
+    },
+    "data/sealed/fold_L3/INH_labels.lgseal": {
+      "sha256": "1b49b6dde920d8570303f817ce2c78ee87b4129c61e68e09ffe4473f8eeeaa45",
+      "bytes": 545340
+    },
+    "data/sealed/fold_L3/RIF_labels.lgseal": {
+      "sha256": "6e84530f61c7c1fa27d358382cddab3e361491bf22fd3b8f3dc2db3c07a35256",
+      "bytes": 529214
+    },
+    "data/sealed/fold_L4/INH_labels.lgseal": {
+      "sha256": "6b6a75cfe2e877608bf76e914240d7b59078f33138e55c76e06180e93ef85108",
+      "bytes": 3785939
+    },
+    "data/sealed/fold_L4/RIF_labels.lgseal": {
+      "sha256": "d1c3b003bfd3cd053a3ddd0d4de1919ae3ca4e61b972389ee6c179c09179213a",
+      "bytes": 3626479
+    }
+  },
+  "seal_key_existence": {
+    "path": "data/custodian/seal.key",
+    "bytes": 32,
+    "mtime_unix": 1794332571.513843,
+    "contents_read": false
+  },
+  "label_access_hash_chain": {
+    "lines": 42,
+    "final_line_sha256": "482c562fa753b982a1cb8face7dfef6fd6510b414b4b95e22e7e32f7eae12965",
+    "file_sha256": "b8046013617e175b5025930380565a3045432b0f655c68f85c5b73a78f3ee9e3"
+  }
+}
