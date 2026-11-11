@@ -209,4 +209,15 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no. No Study B number was produced.
 - **Effect on sealed data:** none.
 
+## A21. Study B eligibility is recomputed from the block table (bug fix)
+
+- **UTC:** 2026-11-11T03:52:00.289266+00:00
+- **IST:** 2026-11-11T09:22:00.289266+05:30
+- **Status:** bug fix. The ≥100 resistant 12-SNP-block rule is unchanged.
+- **What changed:** The runner looked for `block_counts_fold_L2` and `block_counts_fold_L3` files that were never written. It now calls the Stage 3 counter on the source labels and the Marin block table. The first post-tag execution wrote no Study B file.
+- **Reason:** Only the fold_L4 count files are on disk.
+- **Informed by dev pilot / U3 / veto:** no. No Study B number was produced.
+- **Effect on sealed data:** none.
+
+
 

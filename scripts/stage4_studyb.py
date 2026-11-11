@@ -60,8 +60,17 @@ def _blocks_for(shared: dict) -> tuple[np.ndarray, dict[str, str]]:
 
 
 def _eligible(held_out: str, drug: str) -> set[str]:
-    path = ROOT / "outputs" / "stage3" / f"block_counts_fold_{held_out}_{drug}.json"
-    counts = json.loads(path.read_text(encoding="utf-8"))
+    """Same ≥100 resistant 12-SNP-block rule. Recomputed from the block table.
+
+    Separate count files exist for fold_L4 only. Fold_L2 and fold_L3 are
+    counted here from the source labels and the Marin block table.
+    """
+    from data_build.folds import load_source
+    from scripts.stage3_u3 import _resistant_blocks
+
+    source = load_source(drug, held_out)
+    table = pd.read_csv(BLOCKS, sep="\t", dtype=str)
+    counts = _resistant_blocks(source, table)
     return {name for name, row in counts["by_lineage"].items() if int(row["resistant_12snp_blocks"]) >= 100}
 
 

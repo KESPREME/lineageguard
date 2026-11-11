@@ -34,7 +34,13 @@ def _tag() -> None:
 
 
 def _eligible(held_out: str, drug: str) -> list[str]:
-    counts = json.loads((ROOT / "outputs" / "stage3" / f"block_counts_fold_{held_out}_{drug}.json").read_text(encoding="utf-8"))
+    from data_build.folds import load_source
+    from scripts.stage3_u3 import _resistant_blocks
+    import pandas as pd
+
+    source = load_source(drug, held_out)
+    table = pd.read_csv(ROOT / "outputs" / "stage2" / "blocks_marin_rlc_plus_drug_loci.tsv", sep="\t", dtype=str)
+    counts = _resistant_blocks(source, table)
     return sorted(name for name, row in counts["by_lineage"].items() if int(row["resistant_12snp_blocks"]) >= 100)
 
 
