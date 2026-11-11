@@ -93,7 +93,7 @@ def _require_one_recipient(path: Path) -> None:
                 stanzas += 1
                 if not line.startswith(b"-> X25519 "):
                     raise RuntimeError(f"{path.name} has a non-recipient stanza")
-            elif line in (b"---\n", b"---"):
+            elif line.startswith(b"---"):
                 break
             elif line == b"":
                 raise RuntimeError(f"{path.name} header is truncated")
