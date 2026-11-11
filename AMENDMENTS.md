@@ -292,5 +292,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. Dev pseudo-targets only.
 - **Effect on sealed data:** none.
 
+## A30. Custodian key transition, step 1 of 3: recipient recorded, re-seal not yet a verified decrypt
+
+- **UTC:** 2026-11-11T12:23:00.038050+00:00
+- **IST:** 2026-11-11T17:53:00.038050+05:30
+- **What changed:** `config/custodian_recipient.txt` now holds one age public recipient. Its sha256 is `6112c1d979d92b1cde739d53a499247d30a9c1c939cabfdb6e59ead1eedafe9d`. The old key identifier is the path `data/custodian/seal.key`, 32 bytes, format LGSEAL1. No fingerprint of that symmetric key is recorded, because that would be key material. `scripts/custodian_reseal_v2.py` is the step-1 tool. It re-encrypts each existing sealed artifact to this recipient only and leaves the old ciphertext and the old key in place. A custodian decrypt of the new ciphertext is UNVERIFIED in this run: the private key is not in this environment. The statement that Dr. Singh holds an offline backup is the user's statement and was not observed here, so that backup is UNVERIFIED.
+- **Reason:** Independent custodian per AP-2 / Dr. Singh. The user and Dr. Singh approved the re-seal, the later shred, and the custodian run. This run is only step 1. It does not shred the old key.
+- **Informed by dev pilot / U3 / veto:** no. No outer-fold metric is computed.
+- **Effect on sealed data:** the old ciphertexts stay. This commit does not add ciphertext. The following commit adds one age file beside each old ciphertext, plus `data/custodian/canary.age` and `data/custodian/reseal_manifest.json`. Plaintext is not retained. The old key is not shredded.
+
 
 

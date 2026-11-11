@@ -3,8 +3,15 @@ __pycache__/
 *.pyc
 data/raw/
 data/derived/
-data/sealed/
-data/custodian/
+# The old symmetric ciphertexts and the symmetric key stay untracked.
+# The step-1 age re-seal files are the exception.
+data/sealed/**
+!data/sealed/**/
+!data/sealed/**/*.age2
+data/custodian/**
+!data/custodian/
+!data/custodian/reseal_manifest.json
+!data/custodian/canary.age
 logs/
 models/
 data_build/snp_blocks

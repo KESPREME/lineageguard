@@ -51,7 +51,15 @@ custodian:
   age_recipient_recorded: age1lmcpuc3afvpr0thk94ly05r0swjzwf730jp2037n9n6tnqyxm56q7w4adl
   age_recipient_holder: "the user's assistant, acting on the guide's instruction relayed by the user on 11 Nov 2026"
   independent_of_analysts: false
+  # Stage 5 did not re-seal. Step 1 of the later transition is a separate record.
   reseal_this_run: false
+  reseal_v2_step1:
+    approved_by: "the user and Dr. Singh, as stated in the step-1 instruction"
+    reason: "independent custodian per AP-2 / Dr. Singh"
+    recipient_file: config/custodian_recipient.txt
+    old_key_path: data/custodian/seal.key
+    old_key_shredded: false
+    offline_private_key_backup: UNVERIFIED
 
 registry:
   choice: null

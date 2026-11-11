@@ -44,8 +44,25 @@ def test_emb_editor_did_not_touch_a_protected_coefficient():
     assert payload["holm"] == "not_applied_one_drug"
 
 
+def test_reseal_v2_refuses_without_confirmation():
+    import subprocess
+
+    result = subprocess.run(
+        ["python3", str(ROOT / "scripts" / "custodian_reseal_v2.py")],
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 2
+    assert "Refusing" in result.stderr
+    key = ROOT / "data" / "custodian" / "seal.key"
+    assert key.is_file()
+    assert key.stat().st_size == 32
+
+
 def test_seal_key_is_still_in_place():
     key = ROOT / "data" / "custodian" / "seal.key"
     assert key.is_file()
     assert key.stat().st_size == 32
-    assert not (ROOT / "config" / "custodian_recipient.txt").exists()
+    recipient = (ROOT / "config" / "custodian_recipient.txt").read_text(encoding="utf-8").strip()
+    assert recipient == "age1lmcpuc3afvpr0thk94ly05r0swjzwf730jp2037n9n6tnqyxm56q7w4adl"
+    assert "\n" not in recipient
