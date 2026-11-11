@@ -128,8 +128,26 @@ def load_source(drug: str, held_out_lineage: str) -> pd.DataFrame:
     return frame
 
 
-def load_sealed_labels(drug: str, held_out_lineage: str, key: bytes) -> pd.DataFrame:
-    """Decrypt sealed labels. Caller must already have called core.sealing.unseal."""
+def load_sealed_labels(
+    drug: str,
+    held_out_lineage: str,
+    key: bytes | None = None,
+    *,
+    identity_path: Path | None = None,
+) -> pd.DataFrame:
+    """Decrypt sealed labels.
+
+    The age2 path takes an identity file supplied at runtime. The symmetric
+    path remains for throwaway LGSEAL1 tests and still requires unseal.
+    """
+    if identity_path is not None:
+        if key is not None:
+            raise ValueError("Pass an age identity or a symmetric key, not both.")
+        from data_build.age_labels import load_age2_frame
+
+        return load_age2_frame(drug, held_out_lineage, identity_path)
+    if key is None:
+        raise PermissionError("Sealed labels require an age identity or a symmetric key.")
     path = SEALED / f"fold_{held_out_lineage}" / f"{drug}_labels.lgseal"
     raw = read_sealed(path, fold_id=held_out_lineage, key=key)
     return pd.read_json(raw.decode("utf-8"))
