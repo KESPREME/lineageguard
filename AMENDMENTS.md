@@ -199,3 +199,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no. No editor output existed when this entry was written. The endpoint, δ, the margins, and H1/H2 are unchanged.
 - **Effect on sealed data:** none.
 
+## A20. Study B runner passed the wrong config into E3 (bug fix)
+
+- **UTC:** 2026-11-11T03:49:31.167251+00:00
+- **IST:** 2026-11-11T09:19:31.167251+05:30
+- **Status:** bug fix. The AP-11 rule is unchanged.
+- **What changed:** `scripts/stage4_studyb.py` now passes `study["editor"]["e3"]` into the existing E3 proposer. The first execution, after freeze1-rc2, raised `KeyError: 'grade_points'` on the first draw and wrote no Brier.
+- **Reason:** The proposer expects the E3 point table. The runner was handing it the whole study file.
+- **Informed by dev pilot / U3 / veto:** no. No Study B number was produced.
+- **Effect on sealed data:** none.
+
+

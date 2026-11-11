@@ -117,7 +117,7 @@ def _one_target(shared, study, drug, held_out, lineage_name, seeds, spec, e3_poi
         for lam in lambdas:
             f2_beta = ridge_toward(Xs, ys, beta, beta, protected_cols, lam, steps=int(spec["f2_newton_steps"]))
             f3_beta = ridge_toward(Xs, ys, beta, beta, protected_cols, lam, steps=int(spec["f3_newton_steps"]))
-            proposal = _propose(pack, study, e3_point)
+            proposal = _propose(pack, study["editor"]["e3"], e3_point)
             edited = apply_proposal(beta, block_ids, protected_blocks, proposal, X[train], e3_point, allowed)["beta"]
             f4_beta = ridge_toward(Xs, ys, beta, edited, protected_cols, lam, steps=1)
             by_lambda[str(lam)] = {
