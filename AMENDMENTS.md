@@ -229,5 +229,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. This entry is informed by the Study B dev file. The AP-11 rule was committed before that file.
 - **Effect on sealed data:** none. No sealed Study B run is started.
 
+## A23. Study C exploration plan pre-committed
+
+- **UTC:** 2026-11-11T07:47:24.100303+00:00
+- **IST:** 2026-11-11T13:17:24.100303+05:30
+- **What changed:** `prereg/StudyC_Exploration_Plan.md` and `config/studyC_exploration.yaml` freeze the order SSX, then KEB, then HTM, with LFR as the add-on "selected + LFR" and E8 as a comparator. Gates G0–G3, the grids, the budget, and the rule that the first method passing G0–G3 per drug is carried forward are in those files. Pooled dev results are vetoes only (§12.5 option A). Studies A and B stay nulls. An age recipient is recorded in `config/open_decisions.yaml` and in the Study C yaml. The holder is the user's assistant, acting on the guide's instruction relayed by the user on 11 Nov 2026, and is not independent of the analysts. `config/custodian_recipient.txt` is not written. The recipient is not used to re-seal. `data/custodian/seal.key` is not moved or deleted.
+- **Reason:** Study C exploration plan pre-committed; informed by dev pilot: yes (Stage 4 descriptives); sealed: none.
+- **Informed by dev pilot / U3 / veto:** yes. The Stage 4 descriptives and the Stage 4 gap panel motivated the order. No Stage 5 fit has been run.
+- **Effect on sealed data:** none.
+
 
 

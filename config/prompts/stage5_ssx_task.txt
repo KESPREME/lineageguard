@@ -1,0 +1,7 @@
+Drug: {drug}
+Pseudo-target code: {target_code}
+Budget B: {budget_b}
+Kappa cap: {kappa}
+Propose sign-safe edits for eligible blocks only.
+Pack:
+{pack_json}

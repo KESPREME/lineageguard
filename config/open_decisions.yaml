@@ -46,6 +46,12 @@ custodian:
   recipient: null
   # Recommended in Section 1.1; not appointed here.
   recommendation: "Dr. A Robert Singh or a nominated lab member who does not develop models or prompts"
+  # Recorded 11 Nov 2026. Not an appointment of an independent custodian.
+  # config/custodian_recipient.txt is not written. The key is not used to re-seal.
+  age_recipient_recorded: age1lmcpuc3afvpr0thk94ly05r0swjzwf730jp2037n9n6tnqyxm56q7w4adl
+  age_recipient_holder: "the user's assistant, acting on the guide's instruction relayed by the user on 11 Nov 2026"
+  independent_of_analysts: false
+  reseal_this_run: false
 
 registry:
   choice: null

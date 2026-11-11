@@ -1,0 +1,15 @@
+{
+  "cpu_hours_max": 48,
+  "grok_calls_max": 600,
+  "cpu_seconds_used": 0,
+  "grok_calls_used": 0,
+  "candidates_started": [],
+  "events": [
+    {
+      "event": "plan_frozen",
+      "cpu_seconds_used": 0,
+      "grok_calls_used": 0,
+      "note": "No Stage 5 fit has been run."
+    }
+  ]
+}

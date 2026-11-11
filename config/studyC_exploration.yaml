@@ -1,0 +1,134 @@
+# Frozen before any Stage 5 compute. studyC-explore-plan tags the commit that adds this file.
+# Studies A and B stay nulls. This file does not reopen them.
+protocol: v2.0
+study: C
+status: exploration_plan_not_a_registration
+option_12_5: A
+order: [SSX, KEB, HTM]
+addon: LFR
+comparator: E8
+carry_forward: first_method_passing_G0_G1_G2_G3_per_drug
+pooled_dev_results: veto_only
+
+delta: 0.005
+delta_half: 0.0025
+margins:
+  m_se: 0.02
+  m_sp: 0.01
+specificity_target: 0.98
+
+gates:
+  G0: "median over eligible dev pseudo-targets of Brier(B0) - Brier(ceiling) >= 0.005. If it fails, stop T2-T4 for that drug."
+  G1: "median H_oracle in that method's action space >= 0.005. H_oracle is the greedy path. The beam does not replace it."
+  G2: "realised method, fold-local source-only selection: median delta >= 0.0025 and delta > 0 on at least 2/3 of the eligible pseudo-targets. G-SSX is fold_L4 only and is labelled n=5 descriptive. It is not the carried method."
+  G3: "on every pseudo-target in the G2 set, at the source-locked threshold, sensitivity >= sensitivity(B0) - 0.02 and specificity >= specificity(B0) - 0.01."
+
+eligible:
+  rule: ">= 100 resistant 12-SNP blocks, folds L2 L3 L4 sources, same counter as A21"
+  llm_folds: [L4]
+  no_llm_folds: [L2, L3]
+  never_label_used: [L1]
+
+budget:
+  cpu_hours_max: 48
+  grok_calls_max: 600
+  candidates_max: 4
+  comparator: E8
+  no_reranking: true
+
+ceiling:
+  family: elasticnet_logistic
+  solver: saga
+  l1_ratio: 0.5
+  C_grid: [0.1, 1.0, 10.0]
+  tie_break: lowest_C
+  max_iter: 200
+  tol: 0.001
+  seed: 20261110
+  outer_folds: 5
+  inner_folds: 3
+  cluster: block_12
+  missing_block: "missing-{accession}"
+  fold_hash: "sha256 of '{seed}|{block_id}' , first 8 hex digits, modulo n_folds"
+  inner_seed_offset: 1
+  feature_space: "source-fold matrix after min_carriers on the source rows only"
+  labels: "pseudo-target labels are used only inside the ceiling and its inner C choice"
+  b0: "source elastic-net at C=1, l1_ratio=0.5, source-only intercept, same vocabulary"
+
+ssx:
+  multipliers_attenuation: [0.5, 0.75]
+  multipliers_upweight: [1.25, 1.5, 2.0]
+  scale_zero: false
+  reason_scale_zero_excluded: "acceptance test 3 requires sign(beta') = sign(beta) unless beta is 0 and the move is an additive positive. Scale 0 fails that test. Group 3 and unlisted blocks are not forced to 0."
+  additive_logit: [0.25, 0.5, 1.0]
+  budget_B_max: 20
+  kappa_max: 1.0
+  kappa_definition: "absolute value of the mean over source rows of X @ (beta' - beta), before the intercept refit"
+  intercept_edit: false
+  P: source_intercept_mle_after_edit
+  sign_rule: "multipliers keep the sign of a nonzero coefficient. Upweights require beta > 0. Additive moves require beta >= 0."
+  genes:
+    RIF: [rpoB]
+    INH: [katG, fabG1, inhA, ahpC]
+  eligible_consequences: [missense, nonsense, frameshift, inframe_indel, start_loss, promoter]
+  excluded_consequences: [synonymous, other]
+  excluded_grades: ["4", "5"]
+  include_pooled: true
+  pooled_grade: pooled_rare
+  block_rule: "every member gene is in the drug list, no member is synonymous or other, no member grade is 4 or 5, the block is not protected"
+  e_ssx:
+    upweight_scale_fixed: 1.5
+    rank: "eligible blocks with beta_sum >= 0, ordered by source resistant-among-carriers descending, then block_id ascending"
+    grid_B: [5, 10, 20]
+    grid_a: [0.25, 0.5, 1.0]
+    selection: "inner leave-one-source-lineage-out on source labels only. Lowest mean inner Brier. Ties: smaller B, then smaller a."
+  oracle:
+    search: greedy_forward
+    stop: "B=20, kappa, or no action with a strictly lower target Brier after P"
+    beam_width: 20
+    beam_max_edits: 5
+    beam_role: reliability_check_not_G1
+  grok:
+    sessions: 3
+    fold: L4
+    cutoff: UNVERIFIED
+    controls: [masked_name, shuffled_annotation, identity, random_eligible]
+    random_draws: 100
+    random_seed: 20261111
+  carried_arm: E-SSX
+
+keb:
+  run_if: "SSX fails G1 or G2 or G3 for that drug, and G0 passed"
+  strength_grid: [0.25, 0.5, 1.0, 2.0, 4.0]
+  factor_family: [pack, grok]
+  grok_fold_only: L4
+  selection: inner_leave_one_source_lineage_out
+  protected: "sign preserved. For beta >= 0, beta' >= max(0, logit(source_threshold) - source_intercept). Lone carriers of that feature stay at or above the source-locked threshold."
+  prior_mean_eligible: ">= 0"
+
+htm:
+  run_if: "KEB also fails G1 or G2 or G3 for that drug, and G0 passed"
+  tau_scale_grid: [0.25, 0.5, 1.0, 2.0]
+  quadrature: gauss_hermite
+  floor: "Group 1/2 carriers with p_B0 >= t keep p >= t"
+  selection: inner_leave_one_source_lineage_out
+
+lfr:
+  role: addon_of_carried_method
+  composite_name: "selected + LFR"
+  method: "EM prior-shift with the intercept adjusted label-free. The protected floor applies."
+  report: "estimated target prevalence and a bootstrap percentile interval"
+
+e8:
+  role: comparator_only
+  group: "source lineage by phenotype"
+  objective: worst_group_logistic
+  not_a_gate: true
+
+custodian_record:
+  age_recipient: age1lmcpuc3afvpr0thk94ly05r0swjzwf730jp2037n9n6tnqyxm56q7w4adl
+  who: "the user's assistant, acting on the guide's instruction relayed by the user on 11 Nov 2026"
+  independent_of_analysts: false
+  reseal_this_run: false
+  custodian_recipient_txt_written: false
+  seal_key: "left in place; not read, moved, or deleted"
