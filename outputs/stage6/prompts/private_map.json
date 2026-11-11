@@ -1,0 +1,17 @@
+[
+  {
+    "prompt_id": "EMB/P1",
+    "fold": "fold_L4",
+    "lineage": "L1"
+  },
+  {
+    "prompt_id": "EMB/P2",
+    "fold": "fold_L4",
+    "lineage": "L2"
+  },
+  {
+    "prompt_id": "EMB/P3",
+    "fold": "fold_L4",
+    "lineage": "L3"
+  }
+]
