@@ -256,5 +256,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no. No Stage 6 count has been computed.
 - **Effect on sealed data:** none.
 
+## A26. Stage 6 ECOFF and WHO-name rules, still before resistant-isolate counts
+
+- **UTC:** 2026-11-11T08:18:35.656077+00:00
+- **IST:** 2026-11-11T13:48:35.656077+05:30
+- **What changed:** The phenotype code list in `DRUG_CODES.csv.gz` uses AMI, LEV, and STM, not the hint codes AMK, LFX, and STR. WHO coverage is a case-insensitive match of `DRUG_NAME` to the WHO workbook drug cell. The hint map does not decide coverage. The ECOFF for a fit is the shared maximum finite UKMYC5 and UKMYC6 concentration whose plate call is S, and only when both designs exist and agree and the next well is R. This rule is accepted only if it returns the frozen study.yaml values 0.5 for RIF and 0.1 for INH. MYCOTB is not used. A drug missing from either UKMYC design, or with disagreeing boundaries, has ECOFF UNVERIFIED and is ineligible for a fit. No resistant-isolate count has been computed.
+- **Reason:** The frozen plate file has no column named ECOFF. The boundary is read from it. The code list is the file's own names.
+- **Informed by dev pilot / U3 / veto:** no.
+- **Effect on sealed data:** none.
+
 
 

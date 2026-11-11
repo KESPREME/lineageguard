@@ -8,7 +8,8 @@ never_label_used_as_source: [L1]
 l1_pseudo_target: non_confirmatory
 eligible_if: "at least one outer fold in {L2, L3, L4} has a deduplicated source with >= 30 resistant isolates and at least one other lineage inside that source with >= 10 resistant isolates"
 cohort: "protocol Section 4.2 build_labels, then the frozen dedup. Pre-dedup Role 1 counts are inventory only and do not decide eligibility."
-ecoff: "only an ECOFF already written in config/study.yaml or in a frozen file under data/raw. If none is found, the drug is ineligible for a fit and the ECOFF is UNVERIFIED. Do not invent one. Binary phenotype alone does not replace the ECOFF check."
+ecoff: "only an ECOFF already written in config/study.yaml or read from a frozen file under data/raw. The plate file has no ECOFF column. For a drug on both UKMYC5 and UKMYC6, the ECOFF is the shared maximum finite concentration whose plate BINARY_PHENOTYPE is S, and only when both designs agree and the next well is R. This derivation is used only if it returns the frozen study.yaml values 0.5 for RIF and 0.1 for INH. MYCOTB is not used. A missing or disagreeing UKMYC boundary makes the ECOFF UNVERIFIED and the drug ineligible for a fit."
+who_name_match: "case-insensitive equality of DRUG_CODES.DRUG_NAME and the WHO Graded_Mutation_List drug cell. The hint map below does not decide coverage."
 who_name_map:
   # Exact phenotype DRUG code to WHO Graded_Mutation_List drug string.
   # A code absent from this map has WHO coverage UNVERIFIED and is ineligible for a fit.
