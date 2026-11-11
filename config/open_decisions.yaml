@@ -110,3 +110,18 @@ u3:
     - fold-local selection
     - fold_L1 source not label-used
     - no sealed reads
+
+# AP-11. Written before any Study B number. Does not change δ.
+study_b:
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC2
+  amendment: AP-11
+  needs_guide_signoff: true
+  n_primary: 50
+  n_descriptive: 20
+  draws: 50
+  fallback_draws: 10
+  fallback_if_projected_cpu_hours_per_drug_exceeds: 24
+  delta: 0.005
+  action_space: common
+  neighbour_rule: "12-SNP blocks that share the support block's 25-SNP block"
+  informed_by_u3_veto: yes

@@ -147,3 +147,43 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The shared action space is not the single set {1, 0.75, 0.5, 0}. The prompt has to say so, or a model will propose a multiplier the validator must reject.
 - **Informed by dev pilot (fold_L4 source / U3):** no.
 - **Effect on sealed data:** none.
+
+## A15. Study A outcome under AP-4, copied from the committed veto
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** record of the outcome already fixed by A7. AP-4 is not rewritten.
+- **What changed:** Nothing in the rule. The outcome is recorded: H1-RIF and H1-INH: insufficient headroom (median H_oracle 0.0011341762760920318 / 0.002473586841962201 < δ 0.005); not tested; θ, TOST and the safety co-primaries are to be reported descriptively from the deferred custodian run; Study B leads under its own veto; S3–S5 as planned.
+- **Reason:** A7 already stated the consequence. This entry copies the numbers from `outputs/stage3/veto.json` so the outcome sits next to the rule. The relayed medians 0.001134 and 0.002474 match that file once rounded.
+- **Informed by dev pilot / U3 / veto:** yes. The numbers are the veto. The rule is the one written before U3.
+- **Effect on sealed data:** none.
+
+## A16. AP-11. Study B veto quantity (clarification)
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** PROPOSED clarification, adopted provisionally for Freeze-1-rc2, pending guide sign-off. Written before any Study B number.
+- **What changed:** For each fold in {L2, L3, L4}, each drug, and each eligible pseudo-target (≥100 resistant 12-SNP blocks), take the pre-registered n = 50 support draws. The query is the pseudo-target minus the support blocks and their 12-SNP neighbours (other 12-SNP blocks that share the support block's 25-SNP block). H_oracle,B(draw) = Brier_Q(P_50(B0)) − Brier_Q(P_50(greedy oracle edit)), in the common action space, at the maximum over B ∈ {5, 10, 20} and κ ∈ {0.1, 0.25, 0.5}, with the greedy selection scored on query labels. H_oracle,B(P) is the mean over draws. The veto is the median of those means over eligible pseudo-targets, compared with δ = 0.005. n = 20 is descriptive. Room_B = H_oracle,B − H_F4, with the same 5th-percentile pooled lower-bound procedure as Stage 3. Pre-declared compute fallback, fixed before the timed dry run: the first 10 pre-registered seeds if that dry run projects more than 24 CPU-hours per drug.
+- **Reason:** Protocol §12.4 applies the headroom veto to each study, and §12.3 defined H_oracle for the zero-label setting. Study B needs the same rule stated for a support/query design before any Study B number exists.
+- **Informed by dev pilot / U3 / veto:** yes; clarification. No change to the endpoint, δ, the margins, or H1/H2.
+- **Effect on sealed data:** none.
+
+## A17. Beam-oracle results cannot change AP-4
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** pre-commitment. Written before the Stage 4 beam run.
+- **What changed:** Nothing in AP-4. Beam-oracle results are reliability diagnostics. They cannot alter AP-4's outcome.
+- **Reason:** A wider beam can only raise a lower bound on the in-grid oracle. Using that rise to reopen a veto that has already fired would be a forking path.
+- **Informed by dev pilot / U3 / veto:** yes. The commitment is about the veto that has already been recorded.
+- **Effect on sealed data:** none.
+
+## A18. Dev LLM and Study B work before Freeze 1 final
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** deviation, at the user's instruction of 11 Nov 2026.
+- **What changed:** Nothing in the protocol's custodian sequence. Development LLM runs and the Study B dev pilot proceed before Freeze 1 final. Custodian steps stay deferred. No sealed file is opened.
+- **Reason:** The user said not to wait for the custodian key, and to keep the held-out folds sealed.
+- **Informed by dev pilot / U3 / veto:** yes. The deviation is the decision to continue after the veto, not a change to the veto.
+- **Effect on sealed data:** none. `seal.key` stays in place.

@@ -1,0 +1,8 @@
+# Pre-specified before any Study B draw. Not tuned on a result.
+lambda_grid: [0.1, 1.0, 10.0, 100.0]
+f2_newton_steps: 1
+f3_newton_steps: 8
+oracle_kappas: [0.1, 0.25, 0.5]
+oracle_budgets: [5, 10, 20]
+bootstrap_replicates: 2000
+bootstrap_seed: 20261111

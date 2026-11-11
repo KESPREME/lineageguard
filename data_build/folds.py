@@ -76,21 +76,42 @@ def _git_commit() -> str:
     return text
 
 
+def label_access_path() -> Path:
+    return LOGS / "label_access.jsonl"
+
+
+def _last_label_hash() -> str:
+    path = label_access_path()
+    if not path.is_file():
+        return "0" * 64
+    last = ""
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            last = line
+    if not last:
+        return "0" * 64
+    import hashlib
+
+    return hashlib.sha256(last.encode("utf-8")).hexdigest()
+
+
 def _log_label_access(fold_id: str, path: Path) -> None:
-    """Every label read appends fold, path, time and the git commit."""
+    """Every label read appends fold, path, time, git commit, and the previous line's SHA-256."""
     import json
 
     stamps = now_stamps()
     record = {
         "fold": fold_id,
-        "path": str(path),
-        "utc": stamps["utc"],
-        "ist": stamps["ist"],
         "git_commit": _git_commit(),
+        "ist": stamps["ist"],
+        "path": str(path),
+        "prev_sha256": _last_label_hash(),
+        "utc": stamps["utc"],
     }
     LOGS.mkdir(parents=True, exist_ok=True)
-    with (LOGS / "label_access.jsonl").open("a", encoding="utf-8") as handle:
-        handle.write(json.dumps(record) + "\n")
+    line = json.dumps(record, sort_keys=True, separators=(",", ":"))
+    with label_access_path().open("a", encoding="utf-8") as handle:
+        handle.write(line + "\n")
 
 
 def load_source(drug: str, held_out_lineage: str) -> pd.DataFrame:
