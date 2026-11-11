@@ -187,3 +187,15 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The user said not to wait for the custodian key, and to keep the held-out folds sealed.
 - **Informed by dev pilot / U3 / veto:** yes. The deviation is the decision to continue after the veto, not a change to the veto.
 - **Effect on sealed data:** none. `seal.key` stays in place.
+
+## A19. AP-12. Grok is the only editor; the open-weights model is dropped
+
+- **UTC:** 2026-11-11T03:41:23.050853+00:00
+- **IST:** 2026-11-11T09:11:23.050853+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc2, pending guide sign-off. Written before any editor response.
+- **What changed:** The editor is Grok, the model running this agent. The observable strings are "You are an AI coding assistant, powered by Grok 4.7." and "You are Grok 4.7, a language model trained by SpaceXAI." No weight revision or file hash is available. The training cut-off is UNVERIFIED and is not guessed. AP-8 (local microsoft/Phi-4-mini-instruct @ cfbefacb99257ffa30c83adab238a50856ac3083, and the gated Llama-3.2-3B-Instruct replicate) is not the editor. No open-weights model is downloaded or run for a pack. The Stage 2/3 ban on hosted LLMs now applies to every hosted LLM except this Grok session. No other API is called and nothing is spent. Memorisation risk: CRyPTIC, WHO catalogues, and related papers may be in the training data, so an edit may not come from the pack alone. Reproducibility: there is no exposed temperature or seed, a second pass is fresh reasoning rather than a bit-exact rerun, and another session can differ.
+- **Procedure fixed here, before any editor output:** System and task templates in `config/prompts/` are unchanged. Exemplars are not added to the call. The pack is the Stage 3 whitelist (`features/llm_pack.py` `LLM_PACK_KEYS`) and nothing else. The output schema is the JSON object in the task template. Budget B = 10 and kappa = 0.25, the pre-specified `common_pair`. Validation is `parse_edit_json` plus `validate_and_apply` (grid, protected block, per-block multipliers, B, kappa). One schema repair is allowed and must be logged; a kappa or budget rejection is recorded and is not a reason to rewrite the prompt. Calls are one whole pack per eligible fold_L4 pseudo-target, for arms L and X1, not 20-block chunks. `chunk_blocks: 20` stays in the config as the dropped local-model setting and is not used. The primary score uses run 0 only. The repeat, fixed now, is `fold_L4/RIF/L2/L` run 1, and it is a determinism check, not a second chance at the score. The editor uses only the rendered pack text. Labels, Brier scores, oracle paths, and outcome files are not consulted while the edits are written. The validator and the scorer run only after those responses are logged.
+- **Reason:** The user said, verbatim, "Make Grok the only editor and drop the open model".
+- **Informed by dev pilot / U3 / veto:** no. No editor output existed when this entry was written. The endpoint, δ, the margins, and H1/H2 are unchanged.
+- **Effect on sealed data:** none.
+

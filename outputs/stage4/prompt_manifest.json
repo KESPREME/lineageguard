@@ -1,0 +1,109 @@
+{
+  "sealed_files_opened": false,
+  "model_called": false,
+  "editor_output_written": false,
+  "system_sha256": "0958f8338377fa68d33bb0c3175894adf546bb7dca546b6a0c1fa30207fd9c96",
+  "task_sha256": "31f9a9949370942a6ad5e72e76851b779f03910c9a1826eff8ed2b0d7dcc9e01",
+  "x1_sha256": "1d07c05ce4f01c43b6034dbf7c7ab3e2de45ed8d3e31a1687656028abddc9f6c",
+  "budget_b": 10,
+  "kappa": 0.25,
+  "repeat_prompt_id": "fold_L4/RIF/L2/L",
+  "prompts": [
+    {
+      "prompt_id": "fold_L4/RIF/L2/L",
+      "file": "outputs/stage4/prompts/fold_L4__RIF__L2__L.txt",
+      "blocks": 50,
+      "characters": 35599,
+      "sha256": "d1d43ed13232c0e7b1e45822daf44a9865a6483d862b03d408ab04c18c0ec8bd",
+      "pack_sha256": "5b56f008aacb63527ce510b6edbae8cff09458a61dbe1c96ca214c23745d49e6"
+    },
+    {
+      "prompt_id": "fold_L4/RIF/L2/X1",
+      "file": "outputs/stage4/prompts/fold_L4__RIF__L2__X1.txt",
+      "blocks": 50,
+      "characters": 33013,
+      "sha256": "5a57bb26a84173b73cdd2581794d8b47fe7af618ba65b32dd97d483174afb1b9",
+      "pack_sha256": "ad01ca7154cc82cd03a8b5168b6fe639a9781d8caf3e3e93d84eb80f74306883"
+    },
+    {
+      "prompt_id": "fold_L4/RIF/L3/L",
+      "file": "outputs/stage4/prompts/fold_L4__RIF__L3__L.txt",
+      "blocks": 108,
+      "characters": 73336,
+      "sha256": "b523eb03cf601a6fe3c8151334d0f5e9ac6db60e9d489be25798ef5021357786",
+      "pack_sha256": "f28b8b68ac46f3b4eb799600715626db167b0ebf6e3f678a6aee2556fd229b2a"
+    },
+    {
+      "prompt_id": "fold_L4/RIF/L3/X1",
+      "file": "outputs/stage4/prompts/fold_L4__RIF__L3__X1.txt",
+      "blocks": 108,
+      "characters": 68654,
+      "sha256": "d7423f7a179d22c7e19d1b35255268460bb423967e38edca394ee6fee9b5a3b2",
+      "pack_sha256": "ffc631bc167f3e51f69961bff1d0af73a1929f23614ba6434cfc66dff30bb9b4"
+    },
+    {
+      "prompt_id": "fold_L4/INH/L1/L",
+      "file": "outputs/stage4/prompts/fold_L4__INH__L1__L.txt",
+      "blocks": 58,
+      "characters": 40308,
+      "sha256": "3390b320be10951800ebfc9e2ba310b8d1fcfca3b00b8ed90367f92749f78aeb",
+      "pack_sha256": "3ab1e1af7805519946f4ce26b18cb2be1a39f55054046cc6b26e6bf9ae8547a7"
+    },
+    {
+      "prompt_id": "fold_L4/INH/L1/X1",
+      "file": "outputs/stage4/prompts/fold_L4__INH__L1__X1.txt",
+      "blocks": 58,
+      "characters": 37278,
+      "sha256": "a656f59757bb099384ef8f8303f07e637e547e9176fa05522566d135efa6e7d9",
+      "pack_sha256": "a721f98d7c1c68a91165b01a163816448d8433bb5d4e43a8366f402362102622"
+    },
+    {
+      "prompt_id": "fold_L4/INH/L2/L",
+      "file": "outputs/stage4/prompts/fold_L4__INH__L2__L.txt",
+      "blocks": 43,
+      "characters": 30444,
+      "sha256": "9f054bd439b06287b6acd8ea0e307684b2d42a3b0489e411d2de7eb5be1805ba",
+      "pack_sha256": "3490f49f544c2ca698fa9f45d05f1c6ddd9daab13f8cb271c3b269788c5e3c85"
+    },
+    {
+      "prompt_id": "fold_L4/INH/L2/X1",
+      "file": "outputs/stage4/prompts/fold_L4__INH__L2__X1.txt",
+      "blocks": 43,
+      "characters": 28121,
+      "sha256": "44c44ab4fb73129b40f2e64f26c43163b6022d6168cb1cbb7ca46110da87e458",
+      "pack_sha256": "7bef52c8b614b18c652f630d792526327f8419a5d8b67b072a755967399865f8"
+    },
+    {
+      "prompt_id": "fold_L4/INH/L3/L",
+      "file": "outputs/stage4/prompts/fold_L4__INH__L3__L.txt",
+      "blocks": 60,
+      "characters": 41629,
+      "sha256": "96e68a410b53079abd6fb9082944663c09bf1225d7adaf17de2e7d81dbf278af",
+      "pack_sha256": "75ba966de06b062ae751d5cb11ec51d71c37b28235f91094d992a1ded4b692db"
+    },
+    {
+      "prompt_id": "fold_L4/INH/L3/X1",
+      "file": "outputs/stage4/prompts/fold_L4__INH__L3__X1.txt",
+      "blocks": 60,
+      "characters": 38562,
+      "sha256": "833876e09e837da0becf9cb942e8399fe956d818511e4c157858d216a0a2facb",
+      "pack_sha256": "ee719961eb661d97626a166a2cf2a2cda71daa8d2c9bd39c658f4c8577cfd59c"
+    },
+    {
+      "prompt_id": "synthetic/S5/L",
+      "file": "outputs/stage4/prompts/synthetic__S5__L.txt",
+      "blocks": 3,
+      "characters": 3953,
+      "sha256": "90fa7737b0abfcfefb0ee1a4e28825996da819e6072fadd324196ff5cd08f11a",
+      "pack_sha256": "62c6b4d62ac0b3b777061ab52be02a6497cad420d2d29cb5fdfe16a59fbfe625"
+    },
+    {
+      "prompt_id": "synthetic/S5/X1",
+      "file": "outputs/stage4/prompts/synthetic__S5__X1.txt",
+      "blocks": 3,
+      "characters": 3662,
+      "sha256": "e582affb5d41c508ae5ebd5392d78d201d6083034118b9020326c8e5a38a3186",
+      "pack_sha256": "17bcfce41c75ea3363efd35df1d4561b00c55d7bc2313d31fe6dc0e22ccb12cb"
+    }
+  ]
+}

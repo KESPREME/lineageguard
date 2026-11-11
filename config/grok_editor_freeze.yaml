@@ -1,0 +1,42 @@
+# Frozen before any Grok editor response. AP-12. Do not edit after the prompt manifest exists.
+amendment: AP-12
+editor: "Grok 4.7"
+training_cutoff: UNVERIFIED
+system_prompt: config/prompts/system.txt
+task_prompt: config/prompts/task_template.txt
+x1_prompt: config/prompts/x1_task.txt
+exemplars_included: false
+pack_keys_module: features/llm_pack.py
+pack_sort: ["members[0].gene", "block_id"]
+output_schema: '{"edits": [{"block_id": "<id>", "scale": 0.5, "evidence_ids": ["<pack id>"], "rationale": "<at most 40 words>"}]}'
+abstain_schema: '{"block_id": "<id>", "abstain": true}'
+empty_is_valid: true
+budget_b: 10
+kappa: 0.25
+budget_source: config/study.yaml editor.common_pair
+chunk_blocks_used: false
+chunk_blocks_left_in_config: 20
+validation:
+  - editors.llm_editor.parse_edit_json
+  - editors.contract.validate_and_apply
+schema_repairs_allowed: 1
+repair_does_not_cover: [budget_B, budget_kappa, protected_block, scale_not_in_action_space]
+primary_run_index: 0
+repeat:
+  prompt_id: fold_L4/RIF/L2/L
+  run_index: 1
+  role: determinism_only
+scope:
+  - fold_L4 eligible pseudo-targets, arms L and X1
+  - synthetic/S5/L and synthetic/S5/X1
+editor_may_read:
+  - the rendered prompt file for that call
+editor_may_not_read_while_writing:
+  - labels
+  - Brier scores
+  - oracle paths
+  - outcome JSON
+scoring_after_responses_only: true
+r1_seed: 20261111
+r1_budget: 10
+r1_note: "Random edits use the frozen budget, not the number of edits Grok happened to emit."
