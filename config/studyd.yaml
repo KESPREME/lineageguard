@@ -1,0 +1,74 @@
+# Frozen before any Study D fit. Not a registration.
+status: plan_not_a_registration
+source: outputs/stage6/gates.json
+source_rule: "Stage 6 carry_forward, then the same gates on each dev pseudo-target."
+delta: 0.005
+delta_source: "EMB Stage 6 delta. The floor binds. Not recomputed for Study D."
+
+drug: EMB
+not_included:
+  reason: "Stage 6 carried_forward is EMB only. ETH passed SSX and failed G0. MXF passed G0 and failed both headroom gates. RIF and INH stay nulls."
+
+# ceiling_gain >= 0.005 and (attenuation_h_oracle >= 0.005 or ssx_gain >= 0.005).
+# Numbers are copied from outputs/stage6/by_drug/EMB.json.
+confirmatory_targets:
+  - {fold: L3, lineage: L2, ceiling_gain: 0.009670, attenuation_h_oracle: 0.005042, ssx_gain: 0.008788, n: 3832, n_resistant: 1035}
+  - {fold: L3, lineage: L4, ceiling_gain: 0.019607, attenuation_h_oracle: 0.011342, ssx_gain: 0.012939, n: 5423, n_resistant: 762}
+  - {fold: L4, lineage: L2, ceiling_gain: 0.008568, attenuation_h_oracle: 0.002570, ssx_gain: 0.005890, n: 3832, n_resistant: 1035}
+  - {fold: L4, lineage: L3, ceiling_gain: 0.014029, attenuation_h_oracle: 0.013794, ssx_gain: 0.017928, n: 785, n_resistant: 162}
+descriptive_targets:
+  label: non_confirmatory
+  rows:
+    - {fold: L3, lineage: L1, ceiling_gain: 0.005418, attenuation_h_oracle: 0.005271, ssx_gain: 0.010403, n: 538, n_resistant: 71}
+    - {fold: L4, lineage: L1, ceiling_gain: 0.008505, attenuation_h_oracle: 0.007919, ssx_gain: 0.012440, n: 538, n_resistant: 71}
+excluded_emb_targets:
+  - {fold: L2, lineage: L1, reason: "ceiling_gain 0.003189 is below 0.005"}
+  - {fold: L2, lineage: L3, reason: "ceiling_gain is negative"}
+  - {fold: L2, lineage: L4, reason: "ceiling_gain is negative"}
+
+k: [10, 25, 50, 100]
+primary_k: 50
+evaluation_seeds: 20
+editor_seed: 0
+seed_base: 20261111
+draw_rule: "Uniform over target-lineage isolates in the source fold. Redraw unless the draw has at least 2 resistant and 2 susceptible isolates. The outer held-out lineage is not sampled."
+eval_rows: "Target-lineage isolates in the source fold that are not in the k draw. Sealed files are not read."
+
+editor:
+  sees: "Seed 0 only. One pack per target and k. Evaluation seeds do not go back to the editor."
+  max_blocks_in_pack: 40
+  max_edits: 10
+  multipliers: [0.5, 0.75, 1.25, 1.5]
+  protected: "WHO final grade 1 or 2, and any block whose gene is ahpC. Multiplier stays 1."
+  grade_4_5: "Attenuation only (0.5 or 0.75). No up-weight. No scale 0."
+  group3_and_unlisted: "0.5, 0.75, 1.25, or 1.5. Not zero. Not treated as neutral by force."
+  sign: "Multiplier is positive. A negative coefficient stays negative."
+  acceptance: "On each evaluation seed, inner stratified CV on that seed's k. Candidates are no-edit, the full proposal, and each single-block edit. Accept the best inner-CV Brier only if it is strictly better than no-edit and its ECE is not higher than the no-edit ECE. Otherwise no-edit."
+  ece_bins: 10
+  ece_tolerance: 0.0
+  cv_splits_cap: 5
+
+baselines:
+  - identity
+  - retrain_source_plus_k
+  - warm_start_k
+  - importance_reweight
+  - platt_k
+  - isotonic_k
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+baseline_note: "E1-E5 use the existing grids. The k labels select the point by inner CV. Identity does not use k. Retrain, warm start, reweighting, Platt and isotonic use the same k and not the eval rows."
+model: "elastic-net logistic, C=1, l1_ratio=0.5, max_iter=200, same as config/study.yaml"
+
+primary:
+  estimand: "At k=50, mean over confirmatory targets and seeds of Brier(strongest baseline) minus Brier(editor), on the eval rows. Positive means the editor has the lower Brier."
+  strongest: "The baseline with the lowest mean Brier at k=50 across confirmatory targets and seeds. Name tie-break is ascending."
+  clears_bar: "Point estimate >= 0.005 and the percentile 95% bootstrap interval over seeds has lower bound > 0."
+  bootstrap: "2000 resamples of the 20 seeds. Seed 20261110."
+  tost: "90% interval inside (-0.005, 0.005) is practical equivalence, not a clearance."
+  other_k: secondary
+
+sealed: "No path under data/sealed is read. No outer label is read. No outer prediction file is written unless this primary clears the bar."

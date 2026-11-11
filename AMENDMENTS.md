@@ -303,5 +303,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Custodian verification, as reported, not observed in this environment:** PASSED. The custodian decrypted `canary.age` and all 8 `.age2` files with the new private key. Ciphertext sha256, plaintext sha256 and byte sizes matched `reseal_manifest.json`. The manifest copy sha256 is `5c828eed6a32276b716e6b4bfdf3a4bf2f6d486db36e565151154d947bce74a4`. The canary sha256 matched `94623e3e7ca5d7e8121ebbca5604169cf26dd7a2aa3d4abe17361942957bbc18`.
 - **Shred:** UTC 2026-11-11T12:42:13.120244+00:00. IST 2026-11-11T18:12:13.120244+05:30. Command `shred -u -z -n 3 data/custodian/seal.key`. The file is gone. Leftover pytest keys named `seal.key` under `/tmp/pytest-of-ubuntu` were shredded with the same command. The old LGSEAL1 ciphertexts stay on disk and are marked retired in `data/custodian/reseal_manifest.json` and `data/sealed/README.md`. They are undecryptable. Tag `reseal-v2-verified` records this step. It is not Freeze 1.
 
+## A31. Study D plan, before any Study D fit
+
+- **UTC:** 2026-11-11T17:24:14.647110+00:00
+- **IST:** 2026-11-11T22:54:14.647110+05:30
+- **What changed:** `prereg/StudyD_Plan.md` and `config/studyd.yaml` fix the drug, the dev pseudo-targets, k, the seeds, the editor constraints, the baselines, and the primary bar. No Study D model has been fit.
+- **Reason:** The choice has to be written before the run. Stage 6 carried only ethambutol. The listed lineages are the ethambutol dev pseudo-targets whose own ceiling and headroom cleared 0.005. L1 is descriptive.
+- **Informed by dev pilot / U3 / veto:** yes. The Stage 6 gate file already existed. It is not a Study D result.
+- **Effect on sealed data:** none. No sealed file is read.
+
 
 
