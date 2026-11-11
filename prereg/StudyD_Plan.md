@@ -38,7 +38,13 @@ The editor may propose at most 10 block multipliers in {0.5, 0.75, 1.25, 1.5}. W
 
 On each reported draw, inner stratified CV on that draw’s k labels chooses among no-edit, the full proposal, and each single-block edit. A candidate is accepted only when its mean inner-CV Brier is strictly better than no-edit and its ECE is not higher. ECE uses 10 equal-width bins. Otherwise the fit stays unedited.
 
-Baselines that see the same k labels are: retrain on source plus k, warm-start the elastic-net on k, phenotype-prevalence importance weights, Platt, isotonic, and E1–E5 selected by the same inner CV. Identity is the source model with no k. The model is the existing elastic-net, C = 1, l1 ratio 0.5, max_iter 200.
+Baselines that see the same k labels are: retrain on source plus k, warm-start the elastic-net on k (200 additional iterations), phenotype-prevalence importance weights, Platt, isotonic, a frozen-head fine-tune, and E1–E5 selected by the same inner CV. Identity is the source model with no k. The model is the existing elastic-net, C = 1, l1 ratio 0.5, max_iter 200.
+
+The frozen-head baseline is the feasible MuseAMR analogue. Liu, Zhu, Wang, Li, Wang and Yang, medRxiv doi:10.64898/2026.07.20.26358475, posted 22 July 2026, fine-tune with the backbone frozen and the classifier trainable. Here the source coefficients stay frozen and the intercept is refit on the same k labels. Their network is not reimplemented. A 10% or 50% regional draw, and a draw of 5 or 20 resistant isolates matched 1:5 with susceptible isolates, would not be this k, so those protocols are not used. The preprint is not peer-reviewed. This baseline does not reproduce MuseAMR.
+
+Leave-one-lineage-out on lineages 1–4 is the setup already stated in the BIG-TB README (Tasmin, Mohanty, Kulkarni, Farhat and Green, bioRxiv 2026.01.30.702134). The README section “Lineage-Aware Robustness Evaluation” was read on 11 Nov 2026. Study D uses the existing protocol folds. It does not claim that split as a contribution. BIG-TB’s AUC figures are their cohort and were not reproduced here.
+
+Pack rows are sorted by resistant carriers in the seed-0 draw, then by resistant carriers in the source train, then by block id. At most 40 blocks are shown. This sort was fixed before any pack file.
 
 The primary comparison is k = 50. For each seed, average Brier(strongest baseline) minus Brier(editor) over the four confirmatory targets. The strongest baseline is the one with the lowest mean Brier at k = 50; a tie breaks by ascending name. Study D clears the bar only if that mean is at least 0.005 and the percentile 95% interval from 2000 seed resamples has a lower bound above 0. A 90% interval inside (−0.005, 0.005) is practical equivalence, not clearance. The other values of k are secondary.
 

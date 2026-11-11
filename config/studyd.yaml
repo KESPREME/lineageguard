@@ -36,6 +36,7 @@ eval_rows: "Target-lineage isolates in the source fold that are not in the k dra
 
 editor:
   sees: "Seed 0 only. One pack per target and k. Evaluation seeds do not go back to the editor."
+  pack_sort: "k_resistant descending, then source_resistant descending, then block_id ascending. Fixed before any pack file."
   max_blocks_in_pack: 40
   max_edits: 10
   multipliers: [0.5, 0.75, 1.25, 1.5]
@@ -55,13 +56,24 @@ baselines:
   - importance_reweight
   - platt_k
   - isotonic_k
+  - museamr_frozen_head
   - E1
   - E2
   - E3
   - E4
   - E5
-baseline_note: "E1-E5 use the existing grids. The k labels select the point by inner CV. Identity does not use k. Retrain, warm start, reweighting, Platt and isotonic use the same k and not the eval rows."
+baseline_note: "E1-E5 use the existing grids. The k labels select the point by inner CV. Identity does not use k. Retrain, warm start, reweighting, Platt, isotonic and the frozen-head baseline use the same k and not the eval rows."
+warm_start_additional_iterations: 200
+museamr_frozen_head:
+  name: museamr_frozen_head
+  what: "Source coefficients stay frozen. The intercept is refit on the same k labels. Added before any Study D fit."
+  source: "Liu et al., medRxiv 10.64898/2026.07.20.26358475, posted 22 July 2026. Preprint, not peer-reviewed. Methods read from the v1 PDF."
+  not_done:
+    - "Their wide-and-deep network, GloVe initialisation, residual blocks, cross-attention and drug embeddings are not this elastic net."
+    - "Regional fine-tuning on 10% or 50% of a local cohort would not be this k."
+    - "Emerging-drug episodes use 5 or 20 resistant isolates matched 1:5 with susceptible isolates, a new drug embedding, learning rate 1e-4 and 10 epochs. That is a different draw and has no counterpart here."
 model: "elastic-net logistic, C=1, l1_ratio=0.5, max_iter=200, same as config/study.yaml"
+lolo: "Leave-one-lineage-out on L1-L4 is the BIG-TB lineage-aware setup (Tasmin et al., bioRxiv 2026.01.30.702134; README section Lineage-Aware Robustness Evaluation, read 11 Nov 2026). It is not a Study D contribution. Their AUC figures are their cohort and were not reproduced here."
 
 primary:
   estimand: "At k=50, mean over confirmatory targets and seeds of Brier(strongest baseline) minus Brier(editor), on the eval rows. Positive means the editor has the lower Brier."

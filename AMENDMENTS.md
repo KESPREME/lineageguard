@@ -312,5 +312,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. The Stage 6 gate file already existed. It is not a Study D result.
 - **Effect on sealed data:** none. No sealed file is read.
 
+## A32. Study D frozen-head baseline, before any Study D fit
+
+- **UTC:** 2026-11-11T17:36:46.455470+00:00
+- **IST:** 2026-11-11T23:06:46.455470+05:30
+- **What changed:** The equal-information baselines gain `museamr_frozen_head`: source coefficients stay frozen and the intercept is refit on the same k labels. The pack sort and the 200 extra warm-start iterations are written in `config/studyd.yaml`. Leave-one-lineage-out on L1–L4 is recorded as the BIG-TB README setup, not as a Study D contribution. No Study D model has been fit.
+- **Reason:** Liu et al., medRxiv doi:10.64898/2026.07.20.26358475, posted 22 July 2026, fine-tune with a frozen backbone. Their 10% and 50% regional draws, and their 5 or 20 resistant isolates matched 1:5, would not be this k, so they are not used. Their network is not reimplemented. The BIG-TB README section “Lineage-Aware Robustness Evaluation” was read on this date (Tasmin et al., bioRxiv 2026.01.30.702134).
+- **Informed by dev pilot / U3 / veto:** no. This is a literature addition. No Study D number exists.
+- **Effect on sealed data:** none.
+
 
 
