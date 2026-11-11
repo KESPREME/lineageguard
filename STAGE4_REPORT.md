@@ -38,6 +38,7 @@ The endpoint, δ, the margins, and H1/H2 were not changed. The amendment log is 
 - A18 records the user's instruction to continue before Freeze 1 final, with the held-out folds sealed.
 - A19 is AP-12. The editor is Grok. The open-weights model is not the editor.
 - A20 and A21 are bug fixes. Both executions that hit them wrote no Study B file.
+- A22 records that the finished Study B file leaves Room as `not_computed`. The runner was not edited and the file was not regenerated.
 
 AP-12, as recorded. The observable strings in this session are "You are an AI coding assistant, powered by Grok 4.7." and "You are Grok 4.7, a language model trained by SpaceXAI." There is no weight revision and no weight-file SHA-256. The training cut-off is UNVERIFIED. It was not guessed. Memorisation: CRyPTIC, the WHO catalogues, and related papers may be in the training data, so an edit may not come from the pack alone. Reproducibility: no temperature or seed is exposed; a second pass is fresh reasoning, not a bit-exact rerun; another session can differ.
 
@@ -109,9 +110,98 @@ S4 was not run. The protocol's validity condition is a model cut-off before 30 O
 
 AP-11 was committed, and `freeze1-rc2` was tagged, before any Study B Brier was written. Two earlier executions raised `KeyError: 'grade_points'` and `FileNotFoundError` for the missing fold_L2 count file. Neither wrote `outputs/stage4/studyB_veto.json`.
 
-The run after A21 is the one that writes that file. Its per-drug call is copied into this section when the file exists. Until then the veto result is not claimed.
+The file from the run after A21 is `outputs/stage4/studyB_veto.json`, SHA-256 `e80723ff949b8ae8c2c0153e62cdadb28987635bbe56640ed5f6e60024e7f946`. `sealed_files_opened` is false. `lk_ran` is false. The string stored from `git rev-parse freeze1-rc2` is the annotated tag object `c11657184005da2c7c1296335037383b8f6e1b9f`. The tagged commit is `17786c830f8418146d793ee6fe4d49845fbc0a84`. The manifest field `tag_commit` is still null. The tag was not moved.
 
-F1 is an intercept fit on the support only. It is not P_k. B0 and the edited arms are scored after P_k. The greedy oracle searches with the source intercept and is then rescored under P_k. λ is chosen per fold and drug by the mean F2 query Brier on the same draws that are scored. That selection is optimistic for F2. F3 and F4 use that λ. L_k was not run. The frozen prompt list did not include support-count packs, and adding them after the editor responses would have been a new prompt. The custodian runner still defaults L_k to off. A custodian who runs L_k would be a separate consent item, not a change to AP-9.
+The probe is one draw, and the seed count follows that probe only. RIF: 0.5202904030000006 process-seconds, 6 targets, projected 0.08671506716666676 CPU-hours at 50 seeds and both support sizes, `seeds_used` 50. INH: 1.5460612879996916 process-seconds, 9 targets, projected 0.3865153219999229 CPU-hours, `seeds_used` 50. Both projections are under the 24 CPU-hour cap, so the pre-declared fallback to the first 10 seeds was not used. Later draws took longer than the probe. The seed count was not changed after that.
+
+Every logged draw is valid. There are 1500 draw-log rows, 50 per pseudo-target per support size. `protected_unchanged` is true on every serialised target. That flag is the oracle replay compared with the source coefficients on the protected columns. No draw recorded an error. Four draws needed a second attempt. None were dropped.
+
+AP-11 uses the n=50 means. The median is over eligible pseudo-targets in folds L2, L3, and L4. δ = 0.005. H_oracle is the query Brier of P_50(B0) minus the query Brier of P_50(oracle). Positive means the oracle has the lower Brier.
+
+| Drug | Pseudo-targets | Median H_oracle | Outcome | Hypothesis tested | Label |
+|---|---:|---:|---|---|---|
+| RIF | 6 | 0.0008958454699072931 | insufficient_headroom | false | H2-d: insufficient headroom |
+| INH | 9 | 0.002645683528951527 | insufficient_headroom | false | H2-d: insufficient headroom |
+
+Neither drug survives AP-11. No sealed Study B run is required for either drug. Family B has no hypothesis left for Holm on this dev veto.
+
+The n=50 per-pseudo-target means that enter the median:
+
+| Drug | Fold | Lineage | Mean H_oracle | Draws |
+|---|---|---|---:|---:|
+| RIF | L4 | L2 | 0.0009052543793399564 | 50 |
+| RIF | L4 | L3 | 0.0008864365604746299 | 50 |
+| RIF | L2 | L3 | 0.00016074965092798793 | 50 |
+| RIF | L2 | L4 | 0.0012823784749713357 | 50 |
+| RIF | L3 | L2 | 0.00021543621612725924 | 50 |
+| RIF | L3 | L4 | 0.0012184426612636282 | 50 |
+| INH | L4 | L1 | 0.006556253334903808 | 50 |
+| INH | L4 | L2 | 0.0005164272608645152 | 50 |
+| INH | L4 | L3 | 0.0002075713266167345 | 50 |
+| INH | L2 | L1 | 0.0031647418357261354 | 50 |
+| INH | L2 | L3 | 0.0004066901519118489 | 50 |
+| INH | L2 | L4 | 0.002645683528951527 | 50 |
+| INH | L3 | L1 | 0.0036242896359539515 | 50 |
+| INH | L3 | L2 | 0.00048278655161208855 | 50 |
+| INH | L3 | L4 | 0.004203489006759728 | 50 |
+
+One of the nine INH means, fold_L4 L1, is 0.006556253334903808, which is above 0.005. The veto uses the median. That point is non-confirmatory.
+
+λ is one value per fold and drug, the grid point with the lowest mean F2 query Brier on the same draws that are scored. That choice is optimistic for F2. F3 and F4 use that λ. The n=50 and n=20 choices are separate.
+
+| Drug | Fold | λ at n=50 | λ at n=20 |
+|---|---|---:|---:|
+| RIF | L4 | 100.0 | 10.0 |
+| RIF | L2 | 100.0 | 100.0 |
+| RIF | L3 | 100.0 | 100.0 |
+| INH | L4 | 1.0 | 1.0 |
+| INH | L2 | 100.0 | 100.0 |
+| INH | L3 | 10.0 | 10.0 |
+
+Across-draw SD of Δ for F1, F2, and F4. The script pools every eligible pseudo-target in the fold and then takes the sample SD with divisor n−1. It does not store a separate SD per pseudo-target. Δ is the query Brier of P_50(B0) minus the query Brier of the arm. Positive means the arm has the lower Brier. F3 is scored inside each draw and is not in these stored summaries.
+
+| Drug | Fold | Size | Arm | Draws | Mean Δ | SD |
+|---|---|---|---|---:|---:|---:|
+| RIF | L4 | n50 | f1 | 100 | -0.001572031089687611 | 0.005062149544011495 |
+| RIF | L4 | n50 | f2 | 100 | 3.1310777949164135e-06 | 3.1642884848407015e-05 |
+| RIF | L4 | n50 | f4 | 100 | 3.1310777905187506e-06 | 3.164288485304472e-05 |
+| RIF | L4 | n20 | f1 | 100 | -0.0031869367422342402 | 0.006745345623367654 |
+| RIF | L4 | n20 | f2 | 100 | 1.4888411387279157e-05 | 0.00011405863131931594 |
+| RIF | L4 | n20 | f4 | 100 | 1.4888411499935847e-05 | 0.00011405863120889467 |
+| RIF | L2 | n50 | f1 | 100 | -0.0017303918168246146 | 0.00568431035456518 |
+| RIF | L2 | n50 | f2 | 100 | -0.00010650582622107621 | 0.00012155854703929851 |
+| RIF | L2 | n50 | f4 | 100 | -0.00010650582622107615 | 0.00012155854703929847 |
+| RIF | L2 | n20 | f1 | 100 | -0.005404314983489418 | 0.011198325916253395 |
+| RIF | L2 | n20 | f2 | 100 | -4.9431782062282144e-05 | 5.4125797743938265e-05 |
+| RIF | L2 | n20 | f4 | 100 | -4.9431782062282144e-05 | 5.4125797743938265e-05 |
+| RIF | L3 | n50 | f1 | 100 | -0.0015211556407091762 | 0.0039387938907760045 |
+| RIF | L3 | n50 | f2 | 100 | -6.319256864254101e-05 | 6.586703149995738e-05 |
+| RIF | L3 | n50 | f4 | 100 | -6.319256864254101e-05 | 6.586703149995738e-05 |
+| RIF | L3 | n20 | f1 | 100 | -0.003308229931846171 | 0.006492009959718182 |
+| RIF | L3 | n20 | f2 | 100 | -2.2388492554556403e-05 | 2.4307138216548476e-05 |
+| RIF | L3 | n20 | f4 | 100 | -2.2388492554556403e-05 | 2.4307138216548476e-05 |
+| INH | L4 | n50 | f1 | 150 | -0.0013767689418776783 | 0.004554738328100292 |
+| INH | L4 | n50 | f2 | 150 | 0.0006574840236994836 | 0.0013911230897232856 |
+| INH | L4 | n50 | f4 | 150 | 0.0006574840236994836 | 0.0013911230897232856 |
+| INH | L4 | n20 | f1 | 150 | -0.0048422242285180075 | 0.009095923189476877 |
+| INH | L4 | n20 | f2 | 150 | 0.00033638503999658387 | 0.0008732371335011 |
+| INH | L4 | n20 | f4 | 150 | 0.00033638503999658387 | 0.0008732371335011 |
+| INH | L2 | n50 | f1 | 150 | -0.002283927556086763 | 0.00769120222847717 |
+| INH | L2 | n50 | f2 | 150 | 7.920582374268376e-05 | 0.0002928001833542636 |
+| INH | L2 | n50 | f4 | 150 | 7.920582374268384e-05 | 0.00029280018335426354 |
+| INH | L2 | n20 | f1 | 150 | -0.005968866767456937 | 0.010459504501444878 |
+| INH | L2 | n20 | f2 | 150 | 3.3394077687239575e-05 | 0.00011605079830643998 |
+| INH | L2 | n20 | f4 | 150 | 3.339407768723953e-05 | 0.00011605079830644 |
+| INH | L3 | n50 | f1 | 150 | -0.0002863569404595506 | 0.005526508093705418 |
+| INH | L3 | n50 | f2 | 150 | 0.0003747256615671393 | 0.0015087866171092613 |
+| INH | L3 | n50 | f4 | 150 | 0.0003747256615671393 | 0.0015087866171092613 |
+| INH | L3 | n20 | f1 | 150 | -0.004174440926895227 | 0.010478666324802528 |
+| INH | L3 | n20 | f2 | 150 | 0.00031552483244728127 | 0.000826693977709359 |
+| INH | L3 | n20 | f4 | 150 | 0.00031552483244728127 | 0.000826693977709359 |
+
+Room is not computed. Every fold's `room.status` is `not_computed`, with the note that the low-room sub-rule is not an override of the median comparison. `room_draws` is created inside the support-size loop. The n=20 pass starts that list empty and does not fill it, and `room_for_targets` runs after that pass. `pooled_room_bound` returns `not_computed` on an empty list. The squared-error vectors are not in the JSON, so the bound is not recoverable from the file. The file was not regenerated. A22 records this. AP-11 does not read Room.
+
+F1 is an intercept fit on the support only. It is not P_k. B0 and the edited arms are scored after P_k. The greedy oracle searches with the source intercept and is then rescored under P_k. L_k was not run. The frozen prompt list did not include support-count packs, and adding them after the editor responses would have been a new prompt. The custodian runner still defaults L_k to off. A custodian who runs L_k would be a separate consent item, not a change to AP-9. The dev veto fired for both drugs, so that consent item is not required for a confirmatory Study B run of either drug.
 
 ## 8. Study C
 
@@ -131,7 +221,7 @@ Deferred, and not done here:
 - Freeze 1 final, then Freeze 2.
 - Guide sign-off on the margins (m_se 0.02, m_sp 0.01), on AP-2, AP-3, AP-4, AP-11, and AP-12. Registry choice is null. The primary SNP-mask path is null.
 - The outer Study A run: descriptive θ, TOST, and the safety co-primaries, labelled "descriptive; hypothesis not tested". Placeholders for those numbers are in `results_draft.md`.
-- A Study B confirmatory run only for a drug whose AP-11 veto does not fire. If the dev veto fires, the recorded label is "H2-d: insufficient headroom" and that drug does not need a sealed Study B run.
+- A Study B confirmatory run only for a drug whose AP-11 veto does not fire. Both drugs fired. The recorded label is "H2-d: insufficient headroom". Neither drug needs a sealed Study B run.
 - Study C confirmatory estimates only if the draft is registered.
 - L_k on a sealed support, only with separate custodian consent. AP-9 is unchanged: the custodian does not run an LLM for Study A.
 

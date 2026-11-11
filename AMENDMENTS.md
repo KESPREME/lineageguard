@@ -219,5 +219,15 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no. No Study B number was produced.
 - **Effect on sealed data:** none.
 
+## A22. The Study B dev file is kept; Room in that file is not computed
+
+- **UTC:** 2026-11-11T06:16:44.782846+00:00
+- **IST:** 2026-11-11T11:46:44.782846+05:30
+- **Status:** record of the written file. The runner is not edited. The file is not regenerated.
+- **What changed:** Nothing in the protocol, the endpoint, δ, the margins, or H1/H2. `outputs/stage4/studyB_veto.json` has `room.status` equal to `not_computed` on every fold. `room_draws` is created inside the support-size loop, so the n=20 pass replaces the n=50 draws with an empty list before `room_for_targets` runs. `pooled_room_bound` returns `not_computed` on an empty list. The squared-error vectors are not stored, so the bound cannot be recovered from the file. AP-11 compares the median of the per-pseudo-target mean H_oracle values with δ and does not read Room. Both drugs have outcome `insufficient_headroom`, `hypothesis_tested` false, and the label "H2-d: insufficient headroom".
+- **Reason:** The veto file exists. Recomputing it would replace a finished dev call. The missing Room bound is not an input to that call.
+- **Informed by dev pilot / U3 / veto:** yes. This entry is informed by the Study B dev file. The AP-11 rule was committed before that file.
+- **Effect on sealed data:** none. No sealed Study B run is started.
+
 
 

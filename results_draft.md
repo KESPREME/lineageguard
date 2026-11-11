@@ -31,11 +31,17 @@ A beam of width 50 at κ = 0.5 and B ≤ 20 (`outputs/stage4/beam_b20.json`, SHA
 
 ## 4. Study B
 
-The dev veto is AP-11, committed and tagged as `freeze1-rc2` before any Study B number. The per-drug result is the `ap11` object in `outputs/stage4/studyB_veto.json`. This draft does not state that call until that file is the one cited in `STAGE4_REPORT.md` section 7.
+The dev veto is AP-11, committed and tagged as `freeze1-rc2` before any Study B number. The file is `outputs/stage4/studyB_veto.json` (SHA-256 `e80723ff949b8ae8c2c0153e62cdadb28987635bbe56640ed5f6e60024e7f946`). No sealed file was opened. L_k was not run.
 
-If the veto fires, the label is "H2-d: insufficient headroom" and that drug is not tested. Family B Holm runs only over H2 hypotheses that survive AP-11.
+At n=50 the median H_oracle is 0.0008958454699072931 for RIF (6 pseudo-targets) and 0.002645683528951527 for INH (9 pseudo-targets). Both are below δ = 0.005. The outcome for both drugs is insufficient_headroom. The hypothesis is not tested. The label is "H2-d: insufficient headroom". One INH mean, fold_L4 L1, is 0.006556253334903808 and sits above 0.005. The veto uses the median. That point is non-confirmatory.
 
-PENDING CUSTODIAN RUN: a confirmatory Study B result, and only for a drug whose dev veto does not fire. L_k was not run in development. A custodian L_k run would need separate consent. AP-9 is unchanged.
+This is insufficient headroom for the support-to-query transfer under P_k. It is not a finding of no lineage effect. Family B Holm has nothing to run over, because neither H2 survives AP-11.
+
+The across-draw SDs of Δ for F1, F2, and F4, the λ chosen on each fold, and the probe timings are in `STAGE4_REPORT.md` section 7. Room was not computed: the written `room.status` is `not_computed` on every fold, for the reason recorded in A22. AP-11 does not read Room. The file was not regenerated.
+
+Seeds used were 50 for both drugs. The probe projections, 0.08671506716666676 CPU-hours for RIF and 0.3865153219999229 for INH, were under the 24-hour cap.
+
+PENDING CUSTODIAN RUN: none for a confirmatory Study B result. The dev veto fired for both drugs. L_k remains a separate consent item and was not run. AP-9 is unchanged.
 
 ## 5. LLM descriptive check
 
@@ -60,5 +66,5 @@ The oracle is greedy, with a beam sensitivity that barely moves it. The dev key 
 PENDING CUSTODIAN RUN:
 
 - Study A outer descriptive θ, TOST, and safety co-primaries.
-- Study B confirmatory result, only if the dev veto for that drug does not fire.
+- Study B confirmatory result: not pending. The dev veto fired for RIF and for INH, so neither drug has a sealed Study B run.
 - Study C estimates, only if the draft is registered.
