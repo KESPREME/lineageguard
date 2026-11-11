@@ -148,6 +148,55 @@ def load_graded_list(path: Path, *, drugs: tuple[str, ...] = ("RIF", "INH")) -> 
     return frame.drop(columns=["header_check"])
 
 
+def load_graded_list_named(path: Path, name_to_code: dict[str, str]) -> pd.DataFrame:
+    """Same columns as ``load_graded_list``, for WHO drug names other than the default pair.
+
+    ``load_graded_list`` is unchanged. A workbook drug cell is kept only when it
+    is a key of ``name_to_code``. The short code is the value.
+    """
+    import python_calamine
+
+    workbook = python_calamine.CalamineWorkbook.from_path(str(path))
+    rows = workbook.get_sheet_by_name("Graded_Mutation_List").to_python()
+    header_index = next(i for i, row in enumerate(rows) if row and row[0] == "drug")
+    header = rows[header_index]
+    wanted = {
+        "drug": 0,
+        "gene": 1,
+        "variant": 2,
+        "tier": 5,
+        "effect": 6,
+        "genomic_position": 7,
+        "final_grade": 68,
+        "change_vs_2nd": 70,
+    }
+    if "FINAL CONFIDENCE GRADING" not in str(header[wanted["final_grade"]]):
+        raise ValueError(f"WHO final-grade header changed: {header[wanted['final_grade']]!r}")
+    records = []
+    for row in rows[header_index + 1 :]:
+        if not row or row[0] not in name_to_code:
+            continue
+        final = parse_group(row[wanted["final_grade"]])
+        change = row[wanted["change_vs_2nd"]] if len(row) > wanted["change_vs_2nd"] else None
+        key = canonical_cryptic_key(row[wanted["variant"]])
+        records.append(
+            {
+                "drug": name_to_code[row[0]],
+                "gene": row[wanted["gene"]],
+                "who_variant": row[wanted["variant"]],
+                "tier": row[wanted["tier"]],
+                "effect": row[wanted["effect"]],
+                "genomic_position": row[wanted["genomic_position"]],
+                "grade_3rd": final,
+                "grade_2nd_reconstructed": second_edition_grade(final, change),
+                "change_vs_2nd": change,
+                "cryptic_gene": None if key is None else key[0],
+                "cryptic_mutation": None if key is None else key[1],
+            }
+        )
+    return pd.DataFrame.from_records(records)
+
+
 def grade_lookup(frame: pd.DataFrame) -> dict[tuple[str, str, str], dict]:
     """Key (drug, gene, cryptic mutation) -> grade fields. First row wins."""
     lookup: dict[tuple[str, str, str], dict] = {}
