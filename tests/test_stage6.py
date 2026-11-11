@@ -8,6 +8,8 @@ from pathlib import Path
 
 import yaml
 
+from core.hashing import sha256_file
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -45,8 +47,6 @@ def test_emb_editor_did_not_touch_a_protected_coefficient():
 
 
 def test_reseal_v2_refuses_without_confirmation():
-    import subprocess
-
     result = subprocess.run(
         ["python3", str(ROOT / "scripts" / "custodian_reseal_v2.py")],
         capture_output=True,
@@ -57,6 +57,29 @@ def test_reseal_v2_refuses_without_confirmation():
     key = ROOT / "data" / "custodian" / "seal.key"
     assert key.is_file()
     assert key.stat().st_size == 32
+
+
+def test_reseal_manifest_matches_ciphertexts_and_keeps_the_old_key():
+    key = ROOT / "data" / "custodian" / "seal.key"
+    assert key.is_file()
+    assert key.stat().st_size == 32
+    manifest_path = ROOT / "data" / "custodian" / "reseal_manifest.json"
+    text = manifest_path.read_text(encoding="utf-8")
+    assert "BINARY_PHENOTYPE" not in text
+    assert "UNIQUEID" not in text
+    manifest = json.loads(text)
+    assert manifest["round_trip_decrypt"] == "UNVERIFIED"
+    assert manifest["old_key"]["deleted"] is False
+    assert manifest["recipient_sha256"] == "6112c1d979d92b1cde739d53a499247d30a9c1c939cabfdb6e59ead1eedafe9d"
+    assert len(manifest["artifacts"]) == 8
+    for row in manifest["artifacts"]:
+        assert sha256_file(ROOT / row["path"]) == row["old_ciphertext_sha256"]
+        assert sha256_file(ROOT / row["new_path"]) == row["new_ciphertext_sha256"]
+        assert row["old_ciphertext_nbytes"] - row["plaintext_nbytes"] == 23
+        assert len(row["plaintext_sha256"]) == 64
+    canary = manifest["canary"]
+    assert sha256_file(ROOT / canary["path"]) == canary["ciphertext_sha256"]
+    assert "canary_string" not in canary
 
 
 def test_seal_key_is_still_in_place():
