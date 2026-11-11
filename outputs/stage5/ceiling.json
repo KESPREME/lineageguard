@@ -1,0 +1,1004 @@
+{
+  "label": "DEV-ONLY ceiling diagnostic. Not a method result.",
+  "sealed_files_opened": false,
+  "training_cutoff": "UNVERIFIED",
+  "plan_commit": "4d814d57785c9dbe6f6cd8dfc238f23d77f8dd97",
+  "plan_tag": "studyC-explore-plan",
+  "spec_sha256": "50f0227c1b34ee9d555606e69fd7aee51d126ba255bddda657160bf9bfbfeaff",
+  "G0_rule": "median gain >= 0.005",
+  "drugs": {
+    "RIF": {
+      "n_pseudo_targets": 6,
+      "median_gain": 0.0006823120147411311,
+      "delta": 0.005,
+      "G0_pass": false,
+      "median_addressable_share": 0.17061923583662714,
+      "median_reliability": 0.0017285997213604613
+    },
+    "INH": {
+      "n_pseudo_targets": 9,
+      "median_gain": 0.003583794022500579,
+      "delta": 0.005,
+      "G0_pass": false,
+      "median_addressable_share": 1.0,
+      "median_reliability": 0.0018902892518957344
+    }
+  },
+  "rows": [
+    {
+      "drug": "RIF",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "n": 4069,
+      "n_features": 54,
+      "b0_brier": 0.03330923938352329,
+      "b0_brier_on_scored_rows": 0.03330923938352329,
+      "ceiling_brier": 0.03119281800464544,
+      "gain": 0.002116421378877846,
+      "scored_rows": 4069,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 621,
+          "n_train": 3448,
+          "C": 1.0,
+          "inner_brier": 0.03316137154623653,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 549,
+          "n_train": 3520,
+          "C": 10.0,
+          "inner_brier": 0.029960792575051517,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 1684,
+          "n_train": 2385,
+          "C": 10.0,
+          "inner_brier": 0.034416848371666184,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 537,
+          "n_train": 3532,
+          "C": 10.0,
+          "inner_brier": 0.030072421479205528,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 678,
+          "n_train": 3391,
+          "C": 10.0,
+          "inner_brier": 0.03149728316550405,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0017389037591554104,
+      "calibration_slope": 1.1018661438531074,
+      "calibration_in_the_large": 0.03747967138093272,
+      "addressable": {
+        "n_R_notprot": 27,
+        "n_addressable": 6,
+        "addressable_share": 0.2222222222222222,
+        "n_eligible_columns": 5
+      },
+      "process_seconds": 1.2776140649999999
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "n": 843,
+      "n_features": 111,
+      "b0_brier": 0.040077543318471145,
+      "b0_brier_on_scored_rows": 0.040077543318471145,
+      "ceiling_brier": 0.040769425542654635,
+      "gain": -0.000691882224183489,
+      "scored_rows": 843,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 167,
+          "n_train": 676,
+          "C": 1.0,
+          "inner_brier": 0.043363487076598636,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 163,
+          "n_train": 680,
+          "C": 10.0,
+          "inner_brier": 0.03923163431625994,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 183,
+          "n_train": 660,
+          "C": 10.0,
+          "inner_brier": 0.03978757553501986,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 173,
+          "n_train": 670,
+          "C": 10.0,
+          "inner_brier": 0.04607880955931139,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 157,
+          "n_train": 686,
+          "C": 10.0,
+          "inner_brier": 0.03154394421389227,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.00193416994624105,
+      "calibration_slope": 1.030430900792123,
+      "calibration_in_the_large": -0.02152087482329401,
+      "addressable": {
+        "n_R_notprot": 11,
+        "n_addressable": 2,
+        "addressable_share": 0.18181818181818182,
+        "n_eligible_columns": 19
+      },
+      "process_seconds": 0.7392127119999987
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "n": 843,
+      "n_features": 133,
+      "b0_brier": 0.03674444064549634,
+      "b0_brier_on_scored_rows": 0.03674444064549634,
+      "ceiling_brier": 0.04077964252397586,
+      "gain": -0.0040352018784795204,
+      "scored_rows": 843,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 167,
+          "n_train": 676,
+          "C": 1.0,
+          "inner_brier": 0.043320988997899025,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 163,
+          "n_train": 680,
+          "C": 10.0,
+          "inner_brier": 0.039515970096730024,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 183,
+          "n_train": 660,
+          "C": 10.0,
+          "inner_brier": 0.04044324530975498,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 173,
+          "n_train": 670,
+          "C": 10.0,
+          "inner_brier": 0.04628782632345897,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 157,
+          "n_train": 686,
+          "C": 10.0,
+          "inner_brier": 0.03162513203195123,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.000956467958454259,
+      "calibration_slope": 1.027832831099768,
+      "calibration_in_the_large": -0.008753624807288196,
+      "addressable": {
+        "n_R_notprot": 11,
+        "n_addressable": 2,
+        "addressable_share": 0.18181818181818182,
+        "n_eligible_columns": 29
+      },
+      "process_seconds": 0.8605551560000002
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "n": 5729,
+      "n_features": 54,
+      "b0_brier": 0.03949621339653631,
+      "b0_brier_on_scored_rows": 0.03949621339653631,
+      "ceiling_brier": 0.03748244012110617,
+      "gain": 0.0020137732754301405,
+      "scored_rows": 5729,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 1172,
+          "n_train": 4557,
+          "C": 10.0,
+          "inner_brier": 0.03729664205257733,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 1514,
+          "n_train": 4215,
+          "C": 10.0,
+          "inner_brier": 0.03266865012593291,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 964,
+          "n_train": 4765,
+          "C": 1.0,
+          "inner_brier": 0.04069109264346369,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 1036,
+          "n_train": 4693,
+          "C": 1.0,
+          "inner_brier": 0.04029099169765242,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 1043,
+          "n_train": 4686,
+          "C": 10.0,
+          "inner_brier": 0.037806897071349765,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0018596999256497175,
+      "calibration_slope": 1.056833135793526,
+      "calibration_in_the_large": 0.041899330306573834,
+      "addressable": {
+        "n_R_notprot": 69,
+        "n_addressable": 11,
+        "addressable_share": 0.15942028985507245,
+        "n_eligible_columns": 5
+      },
+      "process_seconds": 1.4359241920000017
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "n": 4069,
+      "n_features": 133,
+      "b0_brier": 0.03017608788120599,
+      "b0_brier_on_scored_rows": 0.03017608788120599,
+      "ceiling_brier": 0.03082523712715387,
+      "gain": -0.0006491492459478783,
+      "scored_rows": 4069,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 621,
+          "n_train": 3448,
+          "C": 10.0,
+          "inner_brier": 0.032526129254302684,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 549,
+          "n_train": 3520,
+          "C": 10.0,
+          "inner_brier": 0.03005847865255465,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 1684,
+          "n_train": 2385,
+          "C": 10.0,
+          "inner_brier": 0.03340724158715377,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 537,
+          "n_train": 3532,
+          "C": 10.0,
+          "inner_brier": 0.030807037409513172,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 678,
+          "n_train": 3391,
+          "C": 10.0,
+          "inner_brier": 0.03169360764970624,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.00024856969165382257,
+      "calibration_slope": 1.0490774821833089,
+      "calibration_in_the_large": 0.008586104739898626,
+      "addressable": {
+        "n_R_notprot": 20,
+        "n_addressable": 3,
+        "addressable_share": 0.15,
+        "n_eligible_columns": 29
+      },
+      "process_seconds": 3.775043709000002
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "n": 5729,
+      "n_features": 111,
+      "b0_brier": 0.03628328630502187,
+      "b0_brier_on_scored_rows": 0.03628328630502187,
+      "ceiling_brier": 0.03367494154520908,
+      "gain": 0.0026083447598127876,
+      "scored_rows": 5729,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 1172,
+          "n_train": 4557,
+          "C": 10.0,
+          "inner_brier": 0.033053697446198016,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 1514,
+          "n_train": 4215,
+          "C": 10.0,
+          "inner_brier": 0.030113105937484032,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 964,
+          "n_train": 4765,
+          "C": 1.0,
+          "inner_brier": 0.03715421750768951,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 1036,
+          "n_train": 4693,
+          "C": 10.0,
+          "inner_brier": 0.03656747502447674,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 1043,
+          "n_train": 4686,
+          "C": 10.0,
+          "inner_brier": 0.034038904193223966,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0017182956835655122,
+      "calibration_slope": 0.991767732385824,
+      "calibration_in_the_large": 0.03884787481951152,
+      "addressable": {
+        "n_R_notprot": 34,
+        "n_addressable": 0,
+        "addressable_share": 0.0,
+        "n_eligible_columns": 19
+      },
+      "process_seconds": 3.1742676260000025
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L1",
+      "n": 572,
+      "n_features": 58,
+      "b0_brier": 0.05351125878262608,
+      "b0_brier_on_scored_rows": 0.05351125878262608,
+      "ceiling_brier": 0.04762000104527209,
+      "gain": 0.005891257737353994,
+      "scored_rows": 572,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 96,
+          "n_train": 476,
+          "C": 10.0,
+          "inner_brier": 0.04157250969440667,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 110,
+          "n_train": 462,
+          "C": 10.0,
+          "inner_brier": 0.049702200668015284,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 109,
+          "n_train": 463,
+          "C": 10.0,
+          "inner_brier": 0.048518656553218846,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 140,
+          "n_train": 432,
+          "C": 10.0,
+          "inner_brier": 0.05995383639714071,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 117,
+          "n_train": 455,
+          "C": 10.0,
+          "inner_brier": 0.044976634286645875,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0014432420204780856,
+      "calibration_slope": 0.9668450350578074,
+      "calibration_in_the_large": 0.018918433486152908,
+      "addressable": {
+        "n_R_notprot": 13,
+        "n_addressable": 13,
+        "addressable_share": 1.0,
+        "n_eligible_columns": 27
+      },
+      "process_seconds": 0.29699922600000406
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "n": 4103,
+      "n_features": 43,
+      "b0_brier": 0.02977307501020309,
+      "b0_brier_on_scored_rows": 0.02977307501020309,
+      "ceiling_brier": 0.028896498119329678,
+      "gain": 0.0008765768908734137,
+      "scored_rows": 4103,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 624,
+          "n_train": 3479,
+          "C": 10.0,
+          "inner_brier": 0.02889619844250046,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 546,
+          "n_train": 3557,
+          "C": 10.0,
+          "inner_brier": 0.02817829878120531,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 1708,
+          "n_train": 2395,
+          "C": 10.0,
+          "inner_brier": 0.03313014468370152,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 537,
+          "n_train": 3566,
+          "C": 10.0,
+          "inner_brier": 0.02442402750784611,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 688,
+          "n_train": 3415,
+          "C": 10.0,
+          "inner_brier": 0.029214591939395188,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0020544384061027764,
+      "calibration_slope": 1.206754743360328,
+      "calibration_in_the_large": -0.0040968082158877595,
+      "addressable": {
+        "n_R_notprot": 81,
+        "n_addressable": 81,
+        "addressable_share": 1.0,
+        "n_eligible_columns": 18
+      },
+      "process_seconds": 1.112759693000001
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "n": 868,
+      "n_features": 60,
+      "b0_brier": 0.034400997902864876,
+      "b0_brier_on_scored_rows": 0.034400997902864876,
+      "ceiling_brier": 0.032816013046174854,
+      "gain": 0.001584984856690022,
+      "scored_rows": 868,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 176,
+          "n_train": 692,
+          "C": 10.0,
+          "inner_brier": 0.03562517639666692,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 170,
+          "n_train": 698,
+          "C": 10.0,
+          "inner_brier": 0.037978296109645766,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 185,
+          "n_train": 683,
+          "C": 10.0,
+          "inner_brier": 0.0403229315707621,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 173,
+          "n_train": 695,
+          "C": 10.0,
+          "inner_brier": 0.03963460795216797,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 164,
+          "n_train": 704,
+          "C": 10.0,
+          "inner_brier": 0.04068269827578545,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0007564006984658857,
+      "calibration_slope": 1.0787522899099178,
+      "calibration_in_the_large": -0.004146751779846469,
+      "addressable": {
+        "n_R_notprot": 22,
+        "n_addressable": 21,
+        "addressable_share": 0.9545454545454546,
+        "n_eligible_columns": 27
+      },
+      "process_seconds": 0.4025308219999957
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L1",
+      "n": 572,
+      "n_features": 83,
+      "b0_brier": 0.050256515005668856,
+      "b0_brier_on_scored_rows": 0.050256515005668856,
+      "ceiling_brier": 0.04663238200822919,
+      "gain": 0.0036241329974396677,
+      "scored_rows": 572,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 96,
+          "n_train": 476,
+          "C": 10.0,
+          "inner_brier": 0.04107896150436434,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 110,
+          "n_train": 462,
+          "C": 10.0,
+          "inner_brier": 0.04987730638203376,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 109,
+          "n_train": 463,
+          "C": 10.0,
+          "inner_brier": 0.04852562637319055,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 140,
+          "n_train": 432,
+          "C": 10.0,
+          "inner_brier": 0.05982992392239327,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 117,
+          "n_train": 455,
+          "C": 10.0,
+          "inner_brier": 0.04503291346890568,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0010837511961945788,
+      "calibration_slope": 0.9625023395773663,
+      "calibration_in_the_large": 0.013526000098184221,
+      "addressable": {
+        "n_R_notprot": 13,
+        "n_addressable": 13,
+        "addressable_share": 1.0,
+        "n_eligible_columns": 41
+      },
+      "process_seconds": 0.44984003199999734
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "n": 868,
+      "n_features": 84,
+      "b0_brier": 0.03745252668181209,
+      "b0_brier_on_scored_rows": 0.03745252668181209,
+      "ceiling_brier": 0.033868732659311514,
+      "gain": 0.003583794022500579,
+      "scored_rows": 868,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 176,
+          "n_train": 692,
+          "C": 10.0,
+          "inner_brier": 0.036187329427808466,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 170,
+          "n_train": 698,
+          "C": 10.0,
+          "inner_brier": 0.03825855720586894,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 185,
+          "n_train": 683,
+          "C": 10.0,
+          "inner_brier": 0.04026038544933877,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 173,
+          "n_train": 695,
+          "C": 10.0,
+          "inner_brier": 0.040505450505412315,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 164,
+          "n_train": 704,
+          "C": 10.0,
+          "inner_brier": 0.041449845801520994,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0018902892518957344,
+      "calibration_slope": 0.9271415634288734,
+      "calibration_in_the_large": -0.008305126254152917,
+      "addressable": {
+        "n_R_notprot": 22,
+        "n_addressable": 21,
+        "addressable_share": 0.9545454545454546,
+        "n_eligible_columns": 40
+      },
+      "process_seconds": 0.5901220639999991
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "n": 5974,
+      "n_features": 43,
+      "b0_brier": 0.03623013974877331,
+      "b0_brier_on_scored_rows": 0.03623013974877331,
+      "ceiling_brier": 0.028887212339237852,
+      "gain": 0.007342927409535457,
+      "scored_rows": 5974,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 1235,
+          "n_train": 4739,
+          "C": 10.0,
+          "inner_brier": 0.02976783328004217,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 1553,
+          "n_train": 4421,
+          "C": 10.0,
+          "inner_brier": 0.029349587339921542,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 1006,
+          "n_train": 4968,
+          "C": 10.0,
+          "inner_brier": 0.03047082326351663,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 1095,
+          "n_train": 4879,
+          "C": 10.0,
+          "inner_brier": 0.02860136665861548,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 1085,
+          "n_train": 4889,
+          "C": 10.0,
+          "inner_brier": 0.02956297656980132,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0046945798331831864,
+      "calibration_slope": 1.480883016435713,
+      "calibration_in_the_large": 0.04715846080540492,
+      "addressable": {
+        "n_R_notprot": 127,
+        "n_addressable": 43,
+        "addressable_share": 0.33858267716535434,
+        "n_eligible_columns": 18
+      },
+      "process_seconds": 1.3502229159999999
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L1",
+      "n": 572,
+      "n_features": 93,
+      "b0_brier": 0.04572054515733301,
+      "b0_brier_on_scored_rows": 0.04572054515733301,
+      "ceiling_brier": 0.04663238200822919,
+      "gain": -0.0009118368508961791,
+      "scored_rows": 572,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 96,
+          "n_train": 476,
+          "C": 10.0,
+          "inner_brier": 0.04107896150436434,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 110,
+          "n_train": 462,
+          "C": 10.0,
+          "inner_brier": 0.04987730638203376,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 109,
+          "n_train": 463,
+          "C": 10.0,
+          "inner_brier": 0.04852562637319055,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 140,
+          "n_train": 432,
+          "C": 10.0,
+          "inner_brier": 0.05982992392239327,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 117,
+          "n_train": 455,
+          "C": 10.0,
+          "inner_brier": 0.04503291346890568,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.002382474178695001,
+      "calibration_slope": 0.9501543740834955,
+      "calibration_in_the_large": 0.018989976035052147,
+      "addressable": {
+        "n_R_notprot": 13,
+        "n_addressable": 13,
+        "addressable_share": 1.0,
+        "n_eligible_columns": 44
+      },
+      "process_seconds": 0.49735029800000063
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "n": 4103,
+      "n_features": 84,
+      "b0_brier": 0.028296239983746672,
+      "b0_brier_on_scored_rows": 0.028296239983746672,
+      "ceiling_brier": 0.028960778639093063,
+      "gain": -0.000664538655346391,
+      "scored_rows": 4103,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 624,
+          "n_train": 3479,
+          "C": 10.0,
+          "inner_brier": 0.028052397693282567,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 546,
+          "n_train": 3557,
+          "C": 10.0,
+          "inner_brier": 0.02846442998194653,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 1708,
+          "n_train": 2395,
+          "C": 10.0,
+          "inner_brier": 0.03347870545181759,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 537,
+          "n_train": 3566,
+          "C": 10.0,
+          "inner_brier": 0.02408387682522135,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 688,
+          "n_train": 3415,
+          "C": 10.0,
+          "inner_brier": 0.028887501044623894,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.0012801225575347036,
+      "calibration_slope": 0.9228058141215327,
+      "calibration_in_the_large": -0.0022879662461644523,
+      "addressable": {
+        "n_R_notprot": 80,
+        "n_addressable": 80,
+        "addressable_share": 1.0,
+        "n_eligible_columns": 40
+      },
+      "process_seconds": 2.1954663530000005
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "n": 5974,
+      "n_features": 59,
+      "b0_brier": 0.03572344453845015,
+      "b0_brier_on_scored_rows": 0.03572344453845015,
+      "ceiling_brier": 0.028876186174469267,
+      "gain": 0.0068472583639808855,
+      "scored_rows": 5974,
+      "unscored_rows": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "n_test": 1235,
+          "n_train": 4739,
+          "C": 10.0,
+          "inner_brier": 0.029662356705683943,
+          "status": "fit"
+        },
+        {
+          "fold": 1,
+          "n_test": 1553,
+          "n_train": 4421,
+          "C": 10.0,
+          "inner_brier": 0.029172388386182645,
+          "status": "fit"
+        },
+        {
+          "fold": 2,
+          "n_test": 1006,
+          "n_train": 4968,
+          "C": 10.0,
+          "inner_brier": 0.030434675557459524,
+          "status": "fit"
+        },
+        {
+          "fold": 3,
+          "n_test": 1095,
+          "n_train": 4879,
+          "C": 10.0,
+          "inner_brier": 0.028728915842333305,
+          "status": "fit"
+        },
+        {
+          "fold": 4,
+          "n_test": 1085,
+          "n_train": 4889,
+          "C": 10.0,
+          "inner_brier": 0.02962346718331119,
+          "status": "fit"
+        }
+      ],
+      "reliability": 0.003902923706377102,
+      "calibration_slope": 1.2417029380065148,
+      "calibration_in_the_large": 0.04735209708279964,
+      "addressable": {
+        "n_R_notprot": 126,
+        "n_addressable": 41,
+        "addressable_share": 0.3253968253968254,
+        "n_eligible_columns": 26
+      },
+      "process_seconds": 1.9495069129999933
+    }
+  ]
+}

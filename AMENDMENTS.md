@@ -238,5 +238,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. The Stage 4 descriptives and the Stage 4 gap panel motivated the order. No Stage 5 fit has been run.
 - **Effect on sealed data:** none.
 
+## A24. G0 failed for both drugs; no Study C method is registered
+
+- **UTC:** 2026-11-11T07:59:33.731574+00:00
+- **IST:** 2026-11-11T13:29:33.731574+05:30
+- **What changed:** The ceiling diagnostic was run on the dev pseudo-targets and written to `outputs/stage5/ceiling.json`. RIF median gain 0.0006823120147411311. INH median gain 0.003583794022500579. Both are below δ = 0.005, so G0 fails. T2, T3, T4, LFR, and E8 were not started. The Study C draft records the null plan and stays unregistered. Studies A and B are unchanged.
+- **Reason:** The pre-committed rule stops method work for a drug when G0 fails.
+- **Informed by dev pilot / U3 / veto:** yes. The ceiling uses dev pseudo-target labels as a diagnostic. It does not choose a method.
+- **Effect on sealed data:** none. No sealed file was opened. The age recipient was not used.
+
 
 

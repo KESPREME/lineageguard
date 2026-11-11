@@ -1,8 +1,19 @@
 # Study C draft. Anatomy of lineage-transfer error
 
-Status: **DRAFT — not registered.** This file needs guide approval. It is not a registration. No Study C estimate was computed for this draft.
+Status: **DRAFT — not registered.** This file needs guide approval. It is not a registration. No confirmatory Study C estimate was computed.
 
-Study C is estimation only. It does not test an editor. It does not reopen AP-4, and it is not a rescue of Family A. A different edit space (up-weighting, a larger κ, or editing protected features) is future work, not a result of this draft.
+## Stage 5 null plan
+
+The exploration plan was tagged `studyC-explore-plan` before the ceiling run. G0 failed for both drugs. No method is carried forward.
+
+| Drug | G0 median ceiling gain | δ | G0 | Carried method |
+|---|---:|---:|---|---|
+| RIF | 0.0006823120147411311 | 0.005 | fail | none |
+| INH | 0.003583794022500579 | 0.005 | fail | none |
+
+SSX, KEB, HTM, LFR, and E8 were not run. The numbers are in `outputs/stage5/ceiling.json`. This draft stays estimation-only. It does not reopen AP-4, and it is not a rescue of Family A or of the Study B veto.
+
+Study C is estimation only. It does not test an editor. A different edit space was the Stage 5 exploration. That exploration did not clear G0, so it is not a registered method.
 
 ## Question
 

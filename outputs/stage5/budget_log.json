@@ -1,15 +1,24 @@
 {
   "cpu_hours_max": 48,
   "grok_calls_max": 600,
-  "cpu_seconds_used": 0,
+  "cpu_seconds_used": 20.107415776999996,
+  "cpu_seconds_note": "Sum of process_time around the cross-fitted ceiling fits in outputs/stage5/ceiling.json. Matrix construction time was not added to this counter. The ceiling file was written at 2026-11-11T07:56:53Z, about five minutes after the plan commit. That wall interval is not itself a CPU measurement. The instrumented total is far under 48 CPU-hours.",
   "grok_calls_used": 0,
-  "candidates_started": [],
+  "candidates_started": ["G0"],
   "events": [
     {
       "event": "plan_frozen",
       "cpu_seconds_used": 0,
       "grok_calls_used": 0,
       "note": "No Stage 5 fit has been run."
+    },
+    {
+      "event": "G0_finished",
+      "cpu_seconds_used": 20.107415776999996,
+      "grok_calls_used": 0,
+      "RIF_G0_pass": false,
+      "INH_G0_pass": false,
+      "note": "T2-T4 were not started."
     }
   ]
 }
