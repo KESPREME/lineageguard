@@ -321,5 +321,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no. This is a literature addition. No Study D number exists.
 - **Effect on sealed data:** none.
 
+## A33. Study D dev result is negative
+
+- **UTC:** 2026-11-11T17:51:01.154912+00:00
+- **IST:** 2026-11-11T23:21:01.154912+05:30
+- **What changed:** Dev scoring of the committed Study D packs is recorded in `outputs/stage7/studyd_results.json` and `prereg/StudyD_DevResult.md`. At k=50 the strongest baseline is `museamr_frozen_head`. The mean of Brier(strongest) minus Brier(editor) is 0.000057392070197206936. The 95% interval is [−0.000060455497010789976, 0.00017251326933924284]. The point is below 0.005 and the interval includes values below 0. Study D does not clear the bar. The 90% interval is inside (−0.005, 0.005), which is equivalence with the frozen head, not clearance. No outer prediction file was written.
+- **Reason:** The pre-committed rule requires the editor to beat the strongest equal-information baseline by δ = 0.005 with a 95% interval above 0. It does not.
+- **Informed by dev pilot / U3 / veto:** yes. Dev pseudo-targets only. Seeds 1–20. The sealed outer labels were not opened.
+- **Effect on sealed data:** none.
+
 
 

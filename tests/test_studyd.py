@@ -85,6 +85,21 @@ def test_clearance_needs_the_point_and_the_lower_bound():
     assert not clears_bar({"mean": 0.004, "ci95": [0.001, 0.01]})
 
 
+def test_recorded_dev_result_does_not_clear_the_bar():
+    import json
+
+    from eval.studyd import clears_bar, tost_equivalent
+
+    data = json.loads((ROOT / "outputs" / "stage7" / "studyd_results.json").read_text(encoding="utf-8"))
+    delta = data["primary"]["delta_vs_strongest"]
+    assert data["sealed_files_opened"] is False
+    assert data["primary"]["strongest_baseline"] == "museamr_frozen_head"
+    assert data["clears_bar"] is False
+    assert clears_bar(delta, delta=0.005) is False
+    assert tost_equivalent(delta, delta=0.005) is True
+    assert "UNIQUEID" not in (ROOT / "outputs" / "stage7" / "provenance.jsonl").read_text(encoding="utf-8")
+
+
 def test_plan_records_the_frozen_head_and_the_protocols_that_are_not_used():
     plan = yaml.safe_load((ROOT / "config" / "studyd.yaml").read_text(encoding="utf-8"))
     assert "museamr_frozen_head" in plan["baselines"]
