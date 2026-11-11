@@ -274,5 +274,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** no. The first inventory pass had already counted isolates. This change does not alter those counts. It only corrects which genes are usable.
 - **Effect on sealed data:** none.
 
+## A28. Stage 6 screen plan, before any fit
+
+- **UTC:** 2026-11-11T08:28:54.770032+00:00
+- **IST:** 2026-11-11T13:58:54.770032+05:30
+- **What changed:** `prereg/Stage6_Screen_Plan.md` and `config/stage6_screen.yaml` fix the ten eligible drugs, the pseudo-targets, the per-drug delta formula, G0, the attenuation oracle, and the SSX oracle. Rifampicin and isoniazid are not in the fit list. No Stage 6 model has been fit.
+- **Reason:** The screen plan is tagged before any fit.
+- **Informed by dev pilot / U3 / veto:** yes. The inventory counts decide eligibility. They do not choose an edit.
+- **Effect on sealed data:** none.
+
 
 
