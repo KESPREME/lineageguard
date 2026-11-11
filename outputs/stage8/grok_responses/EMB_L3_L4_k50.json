@@ -1,0 +1,10 @@
+{
+  "editor": "Grok 4.7",
+  "snapshot_id": "Grok 4.7",
+  "weight_sha256": null,
+  "revision": null,
+  "training_cutoff": "UNVERIFIED",
+  "prompt_commit": "19cfba71386fbac4d8c826e7cd7ed5b33a24bbb5",
+  "rule": "From pack fields only. Skip protected and ahpc. Skip a null residual, |beta_sum| < 0.05, or |train_mean_residual| < 0.05. A one-carrier block is edited only if |train_mean_residual| >= 0.5. Positive residual with positive beta is upweighted; positive residual with negative beta is attenuated. Negative residual reverses that. Grade 4 or 5 is never upweighted. |residual| >= 0.5 uses 1.5 or 0.5; otherwise 1.25 or 0.75. At most 10 edits.",
+  "edits": []
+}
