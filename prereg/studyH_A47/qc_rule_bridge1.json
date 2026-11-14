@@ -1,0 +1,156 @@
+{
+ "n": 100,
+ "data_sources": {
+  "capped": 94,
+  "full_file": 6
+ },
+ "full_file_runs": [
+  "ERR2184288",
+  "ERR2184543",
+  "ERR2510676",
+  "ERR3287511",
+  "ERR4811813",
+  "ERR4812065"
+ ],
+ "dist": {
+  "genome_b5": {
+   "min": 0.931752,
+   "p5": 0.97023385,
+   "p25": 0.986521,
+   "median": 0.989825,
+   "p75": 0.99219575,
+   "max": 0.997937
+  },
+  "target_b5": {
+   "min": 0.97643,
+   "p5": 0.989,
+   "p25": 0.99993,
+   "median": 1.0,
+   "p75": 1.0,
+   "max": 1.0
+  },
+  "genome_median": {
+   "min": 23.0,
+   "p5": 42.0,
+   "p25": 58.0,
+   "median": 60.0,
+   "p75": 60.0,
+   "max": 135.0
+  },
+  "target_median": {
+   "min": 25.0,
+   "p5": 43.95,
+   "p25": 57.0,
+   "median": 60.0,
+   "p75": 62.0,
+   "max": 149.0
+  }
+ },
+ "fails": {
+  "Q1": 0,
+  "Q2": 1,
+  "Q3": 0,
+  "combined": 1,
+  "old_rule": 3
+ },
+ "fail_lists": {
+  "Q1": [],
+  "Q2": [
+   "ERR4812065"
+  ],
+  "Q3": [],
+  "old": [
+   "ERR4811813",
+   "ERR4812065",
+   "ERR3287511"
+  ]
+ },
+ "lowest": [
+  {
+   "sample_id": "ERR4812065",
+   "data": "full_file",
+   "genome_b5": 0.931752,
+   "target_b5": 0.97643,
+   "target_b5_no_exempt": 0.97643,
+   "genome_median": 23,
+   "target_median": 25
+  },
+  {
+   "sample_id": "ERR3287511",
+   "data": "full_file",
+   "genome_b5": 0.948456,
+   "target_b5": 0.98776,
+   "target_b5_no_exempt": 0.98776,
+   "genome_median": 127,
+   "target_median": 145
+  },
+  {
+   "sample_id": "ERR4811813",
+   "data": "full_file",
+   "genome_b5": 0.947991,
+   "target_b5": 0.98787,
+   "target_b5_no_exempt": 0.98787,
+   "genome_median": 135,
+   "target_median": 149
+  },
+  {
+   "sample_id": "ERR4797052",
+   "data": "capped",
+   "genome_b5": 0.996178,
+   "target_b5": 0.989,
+   "target_b5_no_exempt": 0.989,
+   "genome_median": 51,
+   "target_median": 53
+  },
+  {
+   "sample_id": "ERR4797170",
+   "data": "capped",
+   "genome_b5": 0.983173,
+   "target_b5": 0.989,
+   "target_b5_no_exempt": 0.989,
+   "genome_median": 53,
+   "target_median": 52
+  },
+  {
+   "sample_id": "ERR4829054",
+   "data": "capped",
+   "genome_b5": 0.986678,
+   "target_b5": 0.989,
+   "target_b5_no_exempt": 0.989,
+   "genome_median": 60,
+   "target_median": 64
+  }
+ ],
+ "five_gene_discordant_all": [],
+ "overall_discordant_all": [],
+ "passing": {
+  "n": 99,
+  "overall": {
+   "matched": 1596,
+   "ours_only": 0,
+   "cryptic_only": 0
+  },
+  "five_gene": {
+   "matched": 156,
+   "ours_only": 0,
+   "cryptic_only": 0
+  }
+ },
+ "all100": {
+  "overall": {
+   "matched": 1608,
+   "ours_only": 0,
+   "cryptic_only": 0
+  },
+  "five_gene": {
+   "matched": 157,
+   "ours_only": 0,
+   "cryptic_only": 0
+  }
+ },
+ "large_del": {
+  "events": 12,
+  "detected": 12
+ },
+ "G5_projected": 0.99
+}

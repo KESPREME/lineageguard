@@ -1,0 +1,89 @@
+{
+ "prespec": "BRIDGE2_GATE_PRESPEC.md",
+ "n_sampled": 100,
+ "n_qc_pass": 99,
+ "replacements_used": [],
+ "qc_status": {
+  "pass": 99,
+  "qc_fail_full_file": 1
+ },
+ "G1_overall": {
+  "compared": 1596,
+  "matched": 1596,
+  "ours_only": 0,
+  "cryptic_only": 0,
+  "agreement": 1.0,
+  "pass_": true
+ },
+ "G2_five_gene": {
+  "compared": 156,
+  "matched": 156,
+  "ours_only": 0,
+  "cryptic_only": 0,
+  "agreement": 1.0,
+  "pass_": true
+ },
+ "G4_large_deletion_recall": {
+  "cryptic_large_del_gene_events": 12,
+  "detected": 12,
+  "pass_": true,
+  "missed": []
+ },
+ "G5_qc": {
+  "sampled": 100,
+  "qc_pass": 99,
+  "frac": 0.99,
+  "pass_": true
+ },
+ "scorer": {
+  "status": "OK",
+  "cmd": "PATH=/workspace/tg/scorer/venv/bin:$PATH /workspace/tg/scorer/studyh_scorer/score.sh {input} --out {output}",
+  "stage1_col": "stage1",
+  "r_values": [
+   "R"
+  ],
+  "missing_calls": 0
+ },
+ "report_only": {
+  "full_file_retry": [],
+  "genome_ordered_whole_mode": [
+   "ERR2184288",
+   "ERR2184543",
+   "ERR2510676",
+   "ERR3287511",
+   "ERR4811813"
+  ],
+  "pairing_fallback": [
+   "ERR4796270"
+  ],
+  "mixed_sites_median": 175.0,
+  "stage1_vs_cryptic_catalogue": {
+   "ours_agree": 97,
+   "cryptic_genotype_agree": 97,
+   "of": 99,
+   "rule_difference_isolates": [
+    {
+     "sample_id": "ERR3287781",
+     "stage1_cryptic_genotype": "rule_negative",
+     "pred_cryptic": "R"
+    },
+    {
+     "sample_id": "ERR4822406",
+     "stage1_cryptic_genotype": "rule_negative",
+     "pred_cryptic": "R"
+    }
+   ]
+  }
+ },
+ "G3_eth_catalogue": {
+  "definition": "locked Stage-1 on our genotypes vs locked Stage-1 on CRyPTIC genotypes (R vs non-R)",
+  "agree": 99,
+  "of": 99,
+  "agreement": 1.0,
+  "pass_": true,
+  "discordant": []
+ },
+ "PASS": true,
+ "VERDICT": "PASS",
+ "one_shot_rule": "If VERDICT is FAIL, Study H is exploratory; no further pipeline iteration for confirmatory claims (A47)."
+}
