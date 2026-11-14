@@ -1,0 +1,4 @@
+specificity,composite_sensitivity,rule_sensitivity,delta_sens,label,wt_rescued_r,wt_r,wt_delta_sens,reference_0.01_scaled
+0.931,0.741675368512908,0.808407994486561,-0.06673262597365293,"descriptive ROC readout, not a pre-registered threshold",,,,
+0.859,0.8984247486869935,0.808407994486561,0.09001675420043254,"descriptive ROC readout, not a pre-registered threshold",,,,
+,,,100.0,492.0,0.2032520325203252,0.029491869918699187

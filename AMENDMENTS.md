@@ -428,3 +428,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
   - `features/cryptic_key.py` `713896edf865464ae863f474d73fe64bfdda057915ad4496076c6516cf9460a3`
   - `scripts/studyf_run.py` `14a4f5ba7388a93aa92e9cbc8a088e1ea732bc91384e125314c4b58867f12160`
 - **Structure:** AlphaFold `AF-P9WNF9-F1` model v6 sha256 `cb30c9ff08571937c2f520caa94a8b489921d200d85972de70fe38dccc46b88f`, global pLDDT 94.81. UniProt P9WNF9 JSON sha256 `683f95bc0d999bbc966124da14dc1f2e5ce3fe141eea525d423f4126ad8a0cfe`. Binding residues confirmed in that JSON: FAD 15, 36, 44–47, 56, 104; NADP 54–56, 183–189, 207–208. RSA is FreeSASA 2.2.1 divided by the Tien 2013 Table 1 theoretical scale. Cα distance is the minimum distance to a binding-site Cα. This table used no ETH phenotype.
+
+## A44. Study G development result
+
+- **UTC:** 2026-11-14T11:30:28.455747+00:00
+- **IST:** 2026-11-14T17:00:28.455747+05:30
+- **What changed:** `outputs/studyG/` records the development run. Gate 0 passed. G1 failed: the specificity lower bound is -0.08498622151177297, which is not greater than -0.03. G2a and G2b were not tested. The selected rungs are B2 for L2 and B3 for L3 and L4. No margin, spend, or window was changed. Study F remains FAIL.
+- **Reason:** The pre-registered sequence says to report a failed G1 and not to test G2. The result is post-hoc-informed internal validation after Study F.
+- **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
+- **Effect on sealed data:** none.

@@ -1,0 +1,3 @@
+arm,tested,pass,reason
+G2a,False,False,"G1 did not pass, so the fixed sequence does not test G2a or G2b."
+G2b,False,False,G2a was not tested.

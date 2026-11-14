@@ -1,0 +1,48 @@
+{
+  "label": "post-hoc-informed internal validation after Study F",
+  "G0-a": {
+    "n": 54041,
+    "agreement": 0.997168816269129,
+    "r_recall": 0.9876276512175962,
+    "reference_r": 10184,
+    "pass": true
+  },
+  "G0-b": {
+    "n": 11373,
+    "n_failed_excluded": 0,
+    "sensitivity": 0.8018927444794953,
+    "specificity": 0.9267470371883939,
+    "tp": 1271,
+    "fn": 314,
+    "tn": 9071,
+    "fp": 717,
+    "pass_sensitivity": true,
+    "pass_specificity": true,
+    "pass_floor": true
+  },
+  "G0-c": {
+    "input_rows": 56312,
+    "routed_rows": 56312,
+    "pass_counts_equal": true
+  },
+  "G0-d": {
+    "sensitivity": 0.8018927444794953,
+    "pass": true
+  },
+  "G0-e": {
+    "gnomonicus_r_entries": 78,
+    "unexplained": 0,
+    "pass": true
+  },
+  "G0-f": {
+    "hashes": {
+      "eval/studyf.py": "573a6123aeeca8b1c5fc22b3b0857e761976e462fb90ff8c44abbbf71b0f4e61",
+      "features/blosum62.py": "b04c28ae15ddc17d4740de24a5c73bcd7361f1582b76c7b8abb0e484a5329f0c",
+      "features/consequence.py": "dc2c754eb3ca0081c792d28d1c12a1128fbcce8985bb76ee25beb724041058ee",
+      "features/cryptic_key.py": "713896edf865464ae863f474d73fe64bfdda057915ad4496076c6516cf9460a3",
+      "scripts/studyf_run.py": "14a4f5ba7388a93aa92e9cbc8a088e1ea732bc91384e125314c4b58867f12160"
+    },
+    "pass": true
+  },
+  "pass": true
+}
