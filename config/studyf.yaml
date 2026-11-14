@@ -1,0 +1,122 @@
+# Frozen before any Study F fit. Tag studyF-plan.
+status: preregistered_dev_only
+sealed_files_opened: false
+
+drugs:
+  primary: ETH
+  co_primary: CFZ
+  descriptive_joint: BDQ
+  ecoff_mg_l: {ETH: 4.0, CFZ: 0.25, BDQ: 0.25}
+
+cohort:
+  filters: "Same quality filters as data_build.labels.build_labels, then data_build.dedup.deduplicate."
+  endpoint: reported_binary_phenotype
+  mic: interval_censored_ukmyc
+  lineages: [L1, L2, L3, L4]
+
+split:
+  targets: [L2, L3, L4]
+  descriptive: [L1]
+  primary_pool: [L2, L3, L4]
+  each_isolate_once: true
+  l3_note: "L3 was already seen for EMB, MXF and LEV. It was not a Study E or Study E2 target for ETH, CFZ or BDQ."
+
+genes:
+  ETH: [ethA, ethR, mshA, inhA, fabG1]
+  CFZ: [Rv0678, pepQ, mmpL5, mmpS5, atpE, Rv1979c]
+  BDQ: [Rv0678, pepQ, mmpL5, mmpS5, atpE, Rv1979c]
+  forbidden: [katG, rpoB]
+  forbidden_labels: [INH]
+  lineage_id_as_feature: false
+
+catalogue:
+  min_source_carriers: 5
+  test: one_sided_fisher_exact
+  p_threshold: 0.05
+  direction: odds_ratio_greater_than_1
+  ppv_gate: false
+  clade:
+    frequency_in_one_group: 0.90
+    frequency_outside: 0.10
+    groups: [LINEAGE_CODE, SUBLINEAGE]
+    labels_used: false
+  expert_lof:
+    ETH: [ethA]
+    CFZ: [Rv0678, pepQ]
+    BDQ: [Rv0678, pepQ]
+  truncating: [nonsense, frameshift, start_loss]
+  leaky_reference: "WHO v2 grade 1 or 2 on the same candidate genes. Labelled leaky. Not a feature."
+
+af:
+  present_threshold: 0.75
+  missing_frs: "Consensus rows with missing FRS are kept only when not null and not minor, matching features.matrix.passes_allele_frequency. Dosage uses the recorded FRS, or 1.0 for those consensus rows."
+
+ladder:
+  families: [logistic, lightgbm]
+  primary_family: logistic
+  rungs: [B0, B1, B2, B3, B5]
+  B4: "Fit only if esm2_t12_35M_UR50D weights download. Otherwise the PLM claim is dropped and the full model is B5."
+  distance_term: dropped
+  distance_reason: "No functional-residue list was verified in this session."
+  blosum: features/blosum62.py
+  gate: "CFZ and BDQ only. Feature is Rv0678 burden times (1 minus any truncating LoF in mmpL5 or mmpS5). Compared with B5. No success rule."
+  optional_not_fit: [structure_smoothed_ridge, empirical_bayes_residue_prior, bivariate_ordinal_mic]
+
+training:
+  primary: binary_phenotype
+  comparison: proportional_odds_interval_mic
+  mic_family: logistic_ordinal_only
+  mic_success_rule: false
+
+hyperparameters:
+  inner: "3-fold stratified CV on source binary labels only. Seed 20261114. Criterion AUROC."
+  logistic_C: [0.1, 1.0, 10.0]
+  logistic_penalty: l2
+  lightgbm:
+    learning_rate: 0.05
+    n_estimators: 200
+    num_leaves: [15, 31]
+    min_child_samples: [20, 50]
+    feature_fraction: 1.0
+    bagging: false
+    n_jobs: 1
+    seed: 20261114
+  fallback: "C=1, num_leaves=31, min_child_samples=50, recorded if every inner fold fails."
+  full_model_choice: "Within a fold, B4 versus B5 by mean source inner-CV AUROC. Tie goes to B5. Target labels are not used. If B4 is absent, the full model is B5."
+
+margins:
+  delta_sensitivity: 0.03
+  delta_auroc: 0.02
+  delta_auprc: 0.02
+  lower_bound: "greater than 0"
+  sensitivity_intervals: [site_cluster_resample, wild_rademacher]
+  rank_interval: site_cluster_resample
+  same_margins_for_eth_and_cfz: true
+  tier2:
+    comparisons: ["B5_vs_B1", "B4_vs_B2"]
+    stratum: uncatalogued_non_truncating
+    metric: delta_auroc
+    point: 0.02
+    lower_bound: "greater than 0"
+  plm_drop: "If B4 is absent, or B4 versus B2 does not meet the Tier-2 rule, the PLM claim is dropped."
+
+bootstrap:
+  replicates: 2000
+  seed: 20261114
+  site_key: "lineage|site"
+  resample: "Sites are drawn with replacement inside each lineage. The same draw is applied to both arms."
+  wild: "Rademacher weights on sites for the sensitivity difference, using the Study E2 site-sum method. The threshold is fixed on the full pooled sample."
+  skip_replicate_if_fewer_than: {positives: 5, negatives: 5}
+  fewer_than_5_sites: "The test does not pass."
+
+operating_point:
+  specificity: "Specificity of the de-leaked rule on the pooled out-of-fold isolates."
+  model_threshold: "Lowest score threshold whose specificity is at least the rule specificity. Sensitivity is undefined, and the test fails, if no such threshold exists."
+
+secondary: [ppv, specificity, very_major_error, major_error, brier, calibration_slope, essential_agreement]
+error_definition: "VME is resistant isolates called susceptible divided by all resistant isolates. ME is susceptible isolates called resistant divided by all susceptible isolates."
+
+sealed_run:
+  execute: false
+  requires: ["Freeze 1 tag", "Dr Singh sign-off"]
+  spec: "One custodian run. Genes, catalogue rule, hyperparameters, rung-choice rule, margins, and the primary training target stay frozen. No retune. L1 stays descriptive."

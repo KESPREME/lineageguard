@@ -383,3 +383,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The plan asked whether the chosen candidate beats the strongest equal-information baseline by a relative ranked-probability reduction of 0.05, with the wild-cluster lower bound above 0.05, and whether its ECOFF Brier stays within 0.005 of both binary models. The wild-cluster lower bound is 0.04859101182471727, and both Brier intervals sit above 0.005.
 - **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
 - **Effect on sealed data:** none.
+
+## A40. Study F plan, before any Study F fit
+
+- **UTC:** 2026-11-14T07:23:18.102213+00:00
+- **IST:** 2026-11-14T12:53:18.102213+05:30
+- **What changed:** `config/studyf.yaml` and `prereg/StudyF_Plan.md` fix Study F. Ethionamide is primary and clofazimine is co-primary. Bedaquiline is descriptive. The primary training target is the binary phenotype. The full logistic model is compared with B0 on pooled L2+L3+L4 out-of-fold predictions. The margins are a sensitivity gain of 0.03 and AUROC and AUPRC gains of 0.02, each with a lower bound greater than 0. The distance-to-domain term is dropped. No Study F model has been fit. A39 remains the Study E2 result.
+- **Reason:** The catalogue rule, the ladder, the training target, and the margins have to be written down before a fit. The attached notes are claims. Their guessed margins are not the margins in this plan.
+- **Informed by dev pilot / U3 / veto:** yes. Studies A through E2 already used these lineages for other drugs. No Study F score exists.
+- **Effect on sealed data:** none. No sealed file is read.
