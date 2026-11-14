@@ -410,3 +410,21 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The development reference sensitivities were 0.03155680224403927 (ethionamide), 0.017994858611825194 (clofazimine) and 0.04065040650406504 (bedaquiline), from `outputs/stage11/leaky_reference.json` at `studyF-dev`. Of 81 parsed ethionamide grade 1+2 keys, 10 matched a CRyPTIC token. `fabG1 c-15t` alone is carried by 789 of 1548 ethionamide-resistant isolates in this cohort. The 495 ethionamide rows with no codon were frameshift indels. Within-lineage clofazimine B0 AUROC values were 0.5452023856510109, 0.5103936311366651 and 0.500987895761907, so the pooled value 0.4487349174367169 is not an inverted label. `mmpR5` has no rows; both tables use `Rv0678`. inhA and fabG1 are absent from the clofazimine gene list on purpose.
 - **Informed by dev pilot / U3 / veto:** yes. The audit read the development outputs and the development mutation table. No sealed file was opened.
 - **Effect on sealed data:** none.
+
+## A43. Study G pre-registration v2
+
+- **UTC:** 2026-11-14T10:41:47.329398+00:00
+- **IST:** 2026-11-14T16:11:47.329398+05:30
+- **What changed:** Study G pre-registration v2 (changes C1–C13 per plan §0); Study F remains FAIL; G labelled post-hoc-informed internal validation after Study F. `prereg/StudyG_Plan.md` and `prereg/StudyG_Plan_v2.md` are the same v2 text. `prereg/Gemini6_CrossCheck.md` is the design-choice note. The per-residue EthA table is `prereg/g_structure/AF-P9WNF9-F1_v6_residues.csv`. No Study G model has been fit.
+- **Reason:** The ladder, the gates, the margins, and the structure features have to be written down before a fit. Study F already failed. Study G is a new internal validation on the same development lineages, not a second look at a sealed test set.
+- **Informed by dev pilot / U3 / veto:** yes. The plan was written after Study F. No Study G score exists.
+- **Effect on sealed data:** none. No sealed file was read.
+- **Gate 0 lock:** `prereg/Gate0_tolerance_LOCK.md` was not in the handoff. sha256 `a98a15e5e7b47e17799e0074e291b3885852936ce516a269eb5219a44d65e9b1` could not be verified because the file was not present. Gate 0 uses the tolerances printed in plan §3, which cites that lock. No tolerance number was changed.
+- **g_sources:** the count scripts and their outputs were not in the handoff. The counts printed in the plan are the pre-registered figures. They were not recomputed for this amendment.
+- **Frozen Study F feature-code sha256** at `studyF-audit` `c164d098e03eb561faec01bd3f08bd870e9c3c9e`:
+  - `eval/studyf.py` `573a6123aeeca8b1c5fc22b3b0857e761976e462fb90ff8c44abbbf71b0f4e61`
+  - `features/blosum62.py` `b04c28ae15ddc17d4740de24a5c73bcd7361f1582b76c7b8abb0e484a5329f0c`
+  - `features/consequence.py` `dc2c754eb3ca0081c792d28d1c12a1128fbcce8985bb76ee25beb724041058ee`
+  - `features/cryptic_key.py` `713896edf865464ae863f474d73fe64bfdda057915ad4496076c6516cf9460a3`
+  - `scripts/studyf_run.py` `14a4f5ba7388a93aa92e9cbc8a088e1ea732bc91384e125314c4b58867f12160`
+- **Structure:** AlphaFold `AF-P9WNF9-F1` model v6 sha256 `cb30c9ff08571937c2f520caa94a8b489921d200d85972de70fe38dccc46b88f`, global pLDDT 94.81. UniProt P9WNF9 JSON sha256 `683f95bc0d999bbc966124da14dc1f2e5ce3fe141eea525d423f4126ad8a0cfe`. Binding residues confirmed in that JSON: FAD 15, 36, 44–47, 56, 104; NADP 54–56, 183–189, 207–208. RSA is FreeSASA 2.2.1 divided by the Tien 2013 Table 1 theoretical scale. Cα distance is the minimum distance to a binding-site Cα. This table used no ETH phenotype.
