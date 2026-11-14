@@ -437,3 +437,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The pre-registered sequence says to report a failed G1 and not to test G2. The result is post-hoc-informed internal validation after Study F.
 - **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
 - **Effect on sealed data:** none.
+
+## A45. Study H pre-registration, after FC4 passed
+
+- **UTC:** 2026-11-14T15:10:49.046160+00:00
+- **IST:** 2026-11-14T20:40:49.046160+05:30
+- **What changed:** Study H is frozen. `prereg/StudyH_Plan_v1.md` sha256 `5dd17d1be514a180dbfd26ef2e7fd1fbcd97c839dc87d0e20bd23994855cdd51`. FC4 passed on the masked convergent ethA exposure (pyseer 1.3.11 LMM β 0.16711861988518448, one-sided p 0.0; Firth β 2.5035549096948744, one-sided p 0.0; L2 and L4 slopes positive). The locked Fitch model τ is -0.22517993338392062, the maximum of the lineage 0.99 quantiles of rule-negative susceptible scores. Model sha256: `model_fitch.joblib` `f8509247abfb945c13f343fb6a304001da2f86937cdcbeeb1e54ee3f983cd28b`; `model_unsplit.joblib` `cbcbf8a1cb695bce2f925b0b9d7811f9a55c81ddccc8c42a53c4d43b6933702a`; `model_knn.joblib` `692aa469b2e63ddf560cc518b2c9d337eef0d74b106d811844e8b2947bb211fc`. Feature code `scripts/studyh_freeze.py` sha256 `5c98dbd6190d47790ae32476862fdf3b223502f70497effa83f92bc3ef75809f`. GEMME is not installed, so that sensitivity model was not fit. No margin from Study G was changed. Study F remains FAIL and Study G's primary remains FAIL.
+- **Honesty statement:** Study G failed its primary test. The Study H design was chosen after CRyPTIC ethionamide labels had been seen, including the four L2 clade-marker alleles. The phylogenetic mask uses genotypes and tree structure only, and its form was still chosen with that label knowledge. No CRyPTIC result in Part 2 is evidence of generalisation. The only confirmatory evidence would be the single external test, which is not run in this commit. Unlisted variants are not treated as neutral. The label-free cap is a secondary analysis and is not new theory.
+- **Step C pipeline, not started:** clockwork (`github.com/iqbal-lab-org/clockwork`) then minos, on H37Rv NC_000962.3 with the CRyPTIC mask. No container was pulled, so no image digest is recorded. QC: MTBC mapping ≥ 90%, median depth ≥ 15×, genome coverage ≥ 95%, ethA/ethR/inhA-promoter depth ≥ 5×, heterozygous call rate < 1%. Dedup: drop an external isolate within 2 SNPs of CRyPTIC; collapse external pairs within 2 SNPs, keeping the higher depth; flag pairs within 12 SNPs; bootstrap clusters are 12-SNP clusters.
+- **Reason:** The pre-registered gate FC4 passed, so Part 2 is frozen before any external read or label.
+- **Informed by dev pilot / U3 / veto:** yes. CRyPTIC development data only.
+- **Effect on sealed data:** none. External labels were not opened.
