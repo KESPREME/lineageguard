@@ -122,7 +122,9 @@ def _proteins(genes: list[str]) -> dict[str, str]:
         if str(coord["strand"]) == "-":
             seq = seq.translate(complement)[::-1]
         protein = _translate(seq)
-        if protein.startswith("M"):
+        # GTG and TTG are valid bacterial starts. CRyPTIC annotates the encoded
+        # residue, so a GTG start stays V rather than being rewritten as M.
+        if protein and "X" not in protein:
             proteins[gene] = protein
     return proteins
 
@@ -718,6 +720,7 @@ def _run_drug(plan: dict, drug: str, lengths: dict) -> dict:
         "leaky_error": leaky_error,
         "leaky_keys": len(leaky) if isinstance(leaky, set) else 0,
         "B4": esm_status,
+        "esm_genes": sorted(proteins),
         "plm_claim": plm,
         "full_model": "per_fold_source_cv",
         "primary_logistic_B5_vs_B0": primary,
