@@ -64,6 +64,16 @@ python3 scripts/studye_run.py run EMB
 
 `MXF` and `LEV` use the same command. The runner refuses to start unless the tag `studyE-plan` exists, and it does not read `data/sealed`.
 
+## Study E2
+
+Study E2 is the equal-information follow-up on the same development lineages. The plan is `prereg/StudyE2_Plan.md`. The dev result is `prereg/StudyE2_DevResult.md`.
+
+```bash
+python3 scripts/studye2_run.py run EMB
+```
+
+`MXF` and `LEV` use the same command. The runner refuses to start unless the tag `studyE2-plan` exists, and it does not read `data/sealed`.
+
 ## Custodian seal
 
 `data/custodian/seal.key` was shredded on 2026-11-11 at 18:12:13 IST after the custodian reported that the eight `.age2` files decrypt. The old `.lgseal` ciphertexts remain on disk and are retired. They are not in git. The age files and the re-seal manifest are. See `data/sealed/README.md`.

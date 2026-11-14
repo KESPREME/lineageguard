@@ -374,3 +374,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The equal-information ladder, the error definitions, and the triage thresholds have to be written down before a fit. The attached notes are claims. Their guessed effect sizes are not targets and are not copied.
 - **Informed by dev pilot / U3 / veto:** yes. Study E already scored these lineages. No Study E2 score exists.
 - **Effect on sealed data:** none. No sealed file is read.
+
+## A39. Study E2 dev result
+
+- **UTC:** 2026-11-14T05:50:05.088872+00:00
+- **IST:** 2026-11-14T11:20:05.088872+05:30
+- **What changed:** `outputs/stage10/` and `prereg/StudyE2_DevResult.md` record the development pilot. On L2 and L4 at k = 50 the strongest baseline is A2 and the candidate is the ECOFF-weighted arm, for ethambutol, moxifloxacin, and levofloxacin. Rho is 0 and omega is 20 for each drug. Ethambutol `clears_margin` is false: the ratio of mean masked ranked probability scores is 0.10950762292346226 and the wild-cluster 95% interval is [0.04859101182471727, 0.13209575408655977]. The co-primary non-inferiority test is false against both binary models. L3 is reported as already seen in Study E, not a clean confirmation. No outer prediction file was written.
+- **Reason:** The plan asked whether the chosen candidate beats the strongest equal-information baseline by a relative ranked-probability reduction of 0.05, with the wild-cluster lower bound above 0.05, and whether its ECOFF Brier stays within 0.005 of both binary models. The wild-cluster lower bound is 0.04859101182471727, and both Brier intervals sit above 0.005.
+- **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
+- **Effect on sealed data:** none.

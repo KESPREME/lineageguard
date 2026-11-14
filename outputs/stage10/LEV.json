@@ -1,0 +1,7267 @@
+{
+  "ablation_shares_L2_L4_k50": {
+    "A1": 0.36102089987700237,
+    "A2": 0.8933226284491677,
+    "A3": 0.3797039445284177
+  },
+  "brant_type": [
+    {
+      "binary_minus_ordinal": -0.022312615529498023,
+      "cut": 0.25,
+      "feature": "gyrA:A90V",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.004969763301238657,
+      "cut": 0.25,
+      "feature": "gyrA:D94A",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.027974709442559108,
+      "cut": 0.25,
+      "feature": "gyrA:D94G",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.002129758637496975,
+      "cut": 0.25,
+      "feature": "gyrA:D94H",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.007223422292994473,
+      "cut": 0.25,
+      "feature": "gyrA:D94N",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.0038617187782703246,
+      "cut": 0.25,
+      "feature": "gyrA:D94Y",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": 0.012657769545197152,
+      "cut": 0.25,
+      "feature": "plate_UKMYC6",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.03559645325965569,
+      "cut": 0.5,
+      "feature": "gyrA:A90V",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.007829905734248686,
+      "cut": 0.5,
+      "feature": "gyrA:D94A",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.04489024537934066,
+      "cut": 0.5,
+      "feature": "gyrA:D94G",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.003188579384580362,
+      "cut": 0.5,
+      "feature": "gyrA:D94H",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.011344063340464224,
+      "cut": 0.5,
+      "feature": "gyrA:D94N",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.006208914637583341,
+      "cut": 0.5,
+      "feature": "gyrA:D94Y",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": 0.022834175290629935,
+      "cut": 0.5,
+      "feature": "plate_UKMYC6",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.037294843303344816,
+      "cut": 1.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.007970889673035296,
+      "cut": 1.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.04703831664163173,
+      "cut": 1.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.0032151717864255776,
+      "cut": 1.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.011788250782435294,
+      "cut": 1.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.006564335926775554,
+      "cut": 1.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": 0.025027390429986876,
+      "cut": 1.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.034127237305864436,
+      "cut": 2.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.00690529471814582,
+      "cut": 2.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.046691851223660936,
+      "cut": 2.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.0032491201438602474,
+      "cut": 2.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.011905451014129799,
+      "cut": 2.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.00649084976948114,
+      "cut": 2.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": 0.022113024167292154,
+      "cut": 2.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.023707539989982863,
+      "cut": 4.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.005050555233088275,
+      "cut": 4.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.04248510345189971,
+      "cut": 4.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.0027371356916586704,
+      "cut": 4.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.011693743437571735,
+      "cut": 4.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.005903578007685886,
+      "cut": 4.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": 0.014988476927645593,
+      "cut": 4.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.01931381369388919,
+      "cut": 8.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.004490118313365008,
+      "cut": 8.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.031506890365804036,
+      "cut": 8.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.0019371020692929063,
+      "cut": 8.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.008602496970324119,
+      "cut": 8.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.00402044919446145,
+      "cut": 8.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": 0.012233010183369822,
+      "cut": 8.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L2"
+    },
+    {
+      "binary_minus_ordinal": -0.047177715529998644,
+      "cut": 0.25,
+      "feature": "gyrA:A90V",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.015461335512854989,
+      "cut": 0.25,
+      "feature": "gyrA:D94A",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.10414803021263833,
+      "cut": 0.25,
+      "feature": "gyrA:D94G",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.005114226596448952,
+      "cut": 0.25,
+      "feature": "gyrA:D94H",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.01575816491776075,
+      "cut": 0.25,
+      "feature": "gyrA:D94N",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.007803843480709203,
+      "cut": 0.25,
+      "feature": "gyrA:D94Y",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": 0.047004817218769944,
+      "cut": 0.25,
+      "feature": "plate_UKMYC6",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.06328158812623383,
+      "cut": 0.5,
+      "feature": "gyrA:A90V",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.02135387618321839,
+      "cut": 0.5,
+      "feature": "gyrA:D94A",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.137607303799937,
+      "cut": 0.5,
+      "feature": "gyrA:D94G",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.006847090943014618,
+      "cut": 0.5,
+      "feature": "gyrA:D94H",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.020916578340010233,
+      "cut": 0.5,
+      "feature": "gyrA:D94N",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.010333736313276694,
+      "cut": 0.5,
+      "feature": "gyrA:D94Y",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": 0.04898023853019223,
+      "cut": 0.5,
+      "feature": "plate_UKMYC6",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.06525354053694175,
+      "cut": 1.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.022310058949909797,
+      "cut": 1.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.14211745533930537,
+      "cut": 1.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.0071001655053709,
+      "cut": 1.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.021536517029987406,
+      "cut": 1.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.010704619106684236,
+      "cut": 1.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": 0.04878664722999809,
+      "cut": 1.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.0537799715867487,
+      "cut": 2.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.017261033636575426,
+      "cut": 2.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.14332042008941287,
+      "cut": 2.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.007056792471250606,
+      "cut": 2.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.02183186435423698,
+      "cut": 2.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.010537372324119276,
+      "cut": 2.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": 0.04749963853905091,
+      "cut": 2.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.03928412045119543,
+      "cut": 4.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.013559367625627764,
+      "cut": 4.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.12732550356702543,
+      "cut": 4.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.006387992722102888,
+      "cut": 4.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.020095731241405533,
+      "cut": 4.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.00865069135796488,
+      "cut": 4.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": 0.0423254867945755,
+      "cut": 4.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.03579081015671475,
+      "cut": 8.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.013228710826995973,
+      "cut": 8.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.09598107023487291,
+      "cut": 8.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.004963105587822623,
+      "cut": 8.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.015121156154626076,
+      "cut": 8.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.005820878387543317,
+      "cut": 8.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": 0.03716642286294042,
+      "cut": 8.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L4"
+    },
+    {
+      "binary_minus_ordinal": -0.031478297124600256,
+      "cut": 0.25,
+      "feature": "gyrA:A90V",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.009492618535245297,
+      "cut": 0.25,
+      "feature": "gyrA:D94A",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.05756221333691086,
+      "cut": 0.25,
+      "feature": "gyrA:D94G",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.003158907499421957,
+      "cut": 0.25,
+      "feature": "gyrA:D94H",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.009966593173685583,
+      "cut": 0.25,
+      "feature": "gyrA:D94N",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.004983486420855256,
+      "cut": 0.25,
+      "feature": "gyrA:D94Y",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": 0.016683198335263865,
+      "cut": 0.25,
+      "feature": "plate_UKMYC6",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.046719488140676786,
+      "cut": 0.5,
+      "feature": "gyrA:A90V",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.01469864047052474,
+      "cut": 0.5,
+      "feature": "gyrA:D94A",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.08535122362852618,
+      "cut": 0.5,
+      "feature": "gyrA:D94G",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.004593587880084144,
+      "cut": 0.5,
+      "feature": "gyrA:D94H",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.014822886772279102,
+      "cut": 0.5,
+      "feature": "gyrA:D94N",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.007338416475127464,
+      "cut": 0.5,
+      "feature": "gyrA:D94Y",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": 0.0282755857510266,
+      "cut": 0.5,
+      "feature": "plate_UKMYC6",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.04868912571561182,
+      "cut": 1.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.015269888533998589,
+      "cut": 1.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.08883046278234072,
+      "cut": 1.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.0047108040530882845,
+      "cut": 1.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.015341817338959108,
+      "cut": 1.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.007687766197702003,
+      "cut": 1.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": 0.031331850326586426,
+      "cut": 1.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.04290747144877184,
+      "cut": 2.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.012386370321911491,
+      "cut": 2.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.08858627574402354,
+      "cut": 2.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.004673167675347914,
+      "cut": 2.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.015450090132056542,
+      "cut": 2.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.007688316066742425,
+      "cut": 2.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": 0.03014653545229066,
+      "cut": 2.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.03174285571516335,
+      "cut": 4.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.009899589776869585,
+      "cut": 4.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.0797631723608146,
+      "cut": 4.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.004489915322349942,
+      "cut": 4.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.014738789889487241,
+      "cut": 4.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.006974595475938469,
+      "cut": 4.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": 0.02582157130587301,
+      "cut": 4.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.026967653695408836,
+      "cut": 8.0,
+      "feature": "gyrA:A90V",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.00911044995225543,
+      "cut": 8.0,
+      "feature": "gyrA:D94A",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.05980506223720103,
+      "cut": 8.0,
+      "feature": "gyrA:D94G",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.0031294620410550564,
+      "cut": 8.0,
+      "feature": "gyrA:D94H",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.011206824953060463,
+      "cut": 8.0,
+      "feature": "gyrA:D94N",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": -0.004698022399745597,
+      "cut": 8.0,
+      "feature": "gyrA:D94Y",
+      "target_source": "L3"
+    },
+    {
+      "binary_minus_ordinal": 0.02053370641303836,
+      "cut": 8.0,
+      "feature": "plate_UKMYC6",
+      "target_source": "L3"
+    }
+  ],
+  "by_k": {
+    "10": {
+      "descriptive_L3_already_seen_in_Study_E": {
+        "A0": {
+          "ci90": [
+            0.13648410536678338,
+            0.13680378929697865
+          ],
+          "ci95": [
+            0.13645647808277583,
+            0.13683523035739886
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17258891178720817,
+                0.1732224644070133
+              ],
+              "ci95": [
+                0.17254242336284747,
+                0.1732683056749144
+              ],
+              "mean": 0.172905577814851,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.749618320610687,
+                0.7503180661577609
+              ],
+              "ci95": [
+                0.7495547073791348,
+                0.7504452926208651
+              ],
+              "mean": 0.75,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13664613822237137,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.1427994388282093,
+            0.14892697556075982
+          ],
+          "ci95": [
+            0.14224125137952132,
+            0.14957713606591586
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.15,
+                0.45
+              ],
+              "ci95": [
+                0.1,
+                0.5
+              ],
+              "mean": 0.3,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17813401052236896,
+                0.19271952467422623
+              ],
+              "ci95": [
+                0.17709364686709522,
+                0.19473643041134095
+              ],
+              "mean": 0.1852508943592256,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7496819338422391,
+                0.7621501272264631
+              ],
+              "ci95": [
+                0.7495547073791349,
+                0.7632967557251908
+              ],
+              "mean": 0.7548982188295166,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.55,
+                0.85
+              ],
+              "ci95": [
+                0.5,
+                0.9
+              ],
+              "mean": 0.7,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.14580878651110785,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.10301700334297355,
+            0.1088072250472966
+          ],
+          "ci95": [
+            0.1026562851701254,
+            0.10956434857825305
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.415381679389313,
+                0.5560464376590332
+              ],
+              "ci95": [
+                0.40544211195928753,
+                0.5688374681933843
+              ],
+              "mean": 0.4857506361323155,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10104963062620437,
+                0.1129253668828171
+              ],
+              "ci95": [
+                0.1001859235544569,
+                0.11453430674185927
+              ],
+              "mean": 0.10644099812481862,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8057251908396947,
+                0.8230311704834606
+              ],
+              "ci95": [
+                0.8033715012722646,
+                0.8240473918575064
+              ],
+              "mean": 0.8149491094147583,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.11774820026819936,
+                0.2993481764722365
+              ],
+              "ci95": [
+                0.09874224052659483,
+                0.3227272432532251
+              ],
+              "mean": 0.2082004354259433,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.018419818162888582,
+                0.06927370186284482
+              ],
+              "ci95": [
+                0.016556670893209353,
+                0.07480712845851228
+              ],
+              "mean": 0.04042518265145409,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10566973893668274,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.13597275617157498,
+            0.137157575196279
+          ],
+          "ci95": [
+            0.13589884202720048,
+            0.13727676311694512
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.788295165394402,
+                0.9942111959287532
+              ],
+              "ci95": [
+                0.744147582697201,
+                0.9998743638676844
+              ],
+              "mean": 0.894147582697201,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.16954383910677365,
+                0.1720561388795701
+              ],
+              "ci95": [
+                0.16939220465300703,
+                0.17235161847199004
+              ],
+              "mean": 0.17071285891785465,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.749618320610687,
+                0.7503180661577609
+              ],
+              "ci95": [
+                0.7495547073791348,
+                0.7504452926208651
+              ],
+              "mean": 0.75,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0006472491909385113,
+                0.20129449838187705
+              ],
+              "ci95": [
+                0.0,
+                0.2506472491909385
+              ],
+              "mean": 0.10064724919093851,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13650993306624287,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.1334194920636559,
+            0.14049747755359776
+          ],
+          "ci95": [
+            0.13253876540562984,
+            0.14105230061959131
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.2744115776081425,
+                0.5751335877862597
+              ],
+              "ci95": [
+                0.24451494910941476,
+                0.6144656488549617
+              ],
+              "mean": 0.42258269720101777,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.15745128218542492,
+                0.1699084562938791
+              ],
+              "ci95": [
+                0.15612813791672323,
+                0.17066474967692805
+              ],
+              "mean": 0.16425191649815324,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7347932569974555,
+                0.7550922391857505
+              ],
+              "ci95": [
+                0.7320610687022902,
+                0.7564249363867684
+              ],
+              "mean": 0.7458651399491094,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3084463874107724,
+                0.6233134685058141
+              ],
+              "ci95": [
+                0.2764686363973551,
+                0.6497902468624407
+              ],
+              "mean": 0.4654454766567479,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.005927285855170471,
+                0.16591043148028442
+              ],
+              "ci95": [
+                0.0038672865595942517,
+                0.1815040923913944
+              ],
+              "mean": 0.06917534765385444,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1370023937786555,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.04462024570128817,
+          "ci90": [
+            0.04139858497462579,
+            0.04836188474562039
+          ],
+          "ci95": [
+            0.041006215987164606,
+            0.04951222719759706
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.04462024570128817,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.0448651342080935,
+          "ci90": [
+            0.041642885628008296,
+            0.048580216647873854
+          ],
+          "ci95": [
+            0.041156948026958316,
+            0.04968541796791306
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.0448651342080935,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.13343489325946978,
+            0.14049763116651978
+          ],
+          "ci95": [
+            0.1325496181192236,
+            0.1410584135580944
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.2744115776081425,
+                0.5751335877862597
+              ],
+              "ci95": [
+                0.24451494910941476,
+                0.6144656488549617
+              ],
+              "mean": 0.42258269720101777,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.15745924673739856,
+                0.16990871171093502
+              ],
+              "ci95": [
+                0.1561332649809413,
+                0.17066732321233424
+              ],
+              "mean": 0.16425702483927157,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7348568702290076,
+                0.7552194656488549
+              ],
+              "ci95": [
+                0.7320610687022902,
+                0.7565521628498728
+              ],
+              "mean": 0.7459287531806615,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3084463874107724,
+                0.6233134685058141
+              ],
+              "ci95": [
+                0.2764686363973551,
+                0.6497902468624407
+              ],
+              "mean": 0.4654454766567479,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.005927285855170471,
+                0.16591043148028442
+              ],
+              "ci95": [
+                0.0038672865595942517,
+                0.1815040923913944
+              ],
+              "mean": 0.06917534765385444,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13701034741887816,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.1419390056396374,
+            0.14790301824030058
+          ],
+          "ci95": [
+            0.1413815209032556,
+            0.14854481373925796
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.1453466921119593,
+                0.4484128498727736
+              ],
+              "ci95": [
+                0.09948950381679389,
+                0.49433842239185755
+              ],
+              "mean": 0.29484732824427484,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17643175464008112,
+                0.1906870338243456
+              ],
+              "ci95": [
+                0.175492773994651,
+                0.19261081593850907
+              ],
+              "mean": 0.18341647176477588,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7407760814249363,
+                0.7499363867684479
+              ],
+              "ci95": [
+                0.7391841603053434,
+                0.7501272264631043
+              ],
+              "mean": 0.7459287531806617,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.5502435064935065,
+                0.8513798701298703
+              ],
+              "ci95": [
+                0.5015401785714286,
+                0.900081168831169
+              ],
+              "mean": 0.701461038961039,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.14488984292044596,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.13623379535115251,
+            0.13662329406770446
+          ],
+          "ci95": [
+            0.13619033432115774,
+            0.13665993406685376
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17186761473704104,
+                0.1727184662837228
+              ],
+              "ci95": [
+                0.17179283714887597,
+                0.17278310666440408
+              ],
+              "mean": 0.17228846566033665,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.749618320610687,
+                0.7503180661577609
+              ],
+              "ci95": [
+                0.7495547073791348,
+                0.7504452926208651
+              ],
+              "mean": 0.75,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13642766299458015,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.13802653084958752,
+            0.14292225949528772
+          ],
+          "ci95": [
+            0.13766173776118318,
+            0.14358496929391393
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.1958555979643766,
+                0.534204834605598
+              ],
+              "ci95": [
+                0.17404580152671756,
+                0.5695388040712468
+              ],
+              "mean": 0.3653944020356234,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.16733758594221576,
+                0.1728501313494853
+              ],
+              "ci95": [
+                0.1669098363365037,
+                0.17356040903601555
+              ],
+              "mean": 0.16989310054852172,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7470101781170484,
+                0.7504452926208651
+              ],
+              "ci95": [
+                0.7468193384223918,
+                0.7505089058524173
+              ],
+              "mean": 0.7491094147582698,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.38995328154822106,
+                0.7525210666948405
+              ],
+              "ci95": [
+                0.36659196596143157,
+                0.7674141882485084
+              ],
+              "mean": 0.5704154053658782,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.15
+              ],
+              "ci95": [
+                0.0,
+                0.15
+              ],
+              "mean": 0.05,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.14035270508802147,
+          "n": 20
+        }
+      },
+      "selection_L2_L4": {
+        "A0": {
+          "ci90": [
+            0.13331707797247114,
+            0.13335781856080045
+          ],
+          "ci95": [
+            0.13331307666556647,
+            0.1333608008486071
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.9999107620917366,
+                0.9999107620917366
+              ],
+              "ci95": [
+                0.9999107620917366,
+                0.9999107620917366
+              ],
+              "mean": 0.9999107620917366,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.14514240056730424,
+                0.14521096644334344
+              ],
+              "ci95": [
+                0.1451344776663328,
+                0.14521602840280187
+              ],
+              "mean": 0.14517925116837044,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114122593473125,
+                0.811517823068843
+              ],
+              "ci95": [
+                0.8114035529519696,
+                0.81152654033396
+              ],
+              "mean": 0.8114606880104065,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13333829914343853,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.13011492590140455,
+            0.1347710254800047
+          ],
+          "ci95": [
+            0.12979459860423762,
+            0.13529738828192947
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.35,
+                0.475
+              ],
+              "ci95": [
+                0.35,
+                0.5
+              ],
+              "mean": 0.425,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1367346553973566,
+                0.14412370868413588
+              ],
+              "ci95": [
+                0.13606267788939808,
+                0.1450216916037773
+              ],
+              "mean": 0.1400321665402199,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7955086000243201,
+                0.810024509460605
+              ],
+              "ci95": [
+                0.7939315771981234,
+                0.8101851864038186
+              ],
+              "mean": 0.8033500267995752,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.525,
+                0.65
+              ],
+              "ci95": [
+                0.5,
+                0.65
+              ],
+              "mean": 0.575,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.132409540800278,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.11546165287324053,
+            0.12650476928739932
+          ],
+          "ci95": [
+            0.1147245868723413,
+            0.1279806857570524
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.16185381225425202,
+                0.2630440008223895
+              ],
+              "ci95": [
+                0.15249914963112568,
+                0.27286497719862157
+              ],
+              "mean": 0.21111318779289343,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11462573994524743,
+                0.13125169022481983
+              ],
+              "ci95": [
+                0.11330839590644602,
+                0.1331636539477912
+              ],
+              "mean": 0.12304410632310858,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7937811420205446,
+                0.8267141317193831
+              ],
+              "ci95": [
+                0.7905955411786765,
+                0.8288523581369909
+              ],
+              "mean": 0.8107299571587534,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.2994442977321306,
+                0.4644308428563094
+              ],
+              "ci95": [
+                0.28598391525696903,
+                0.4814661001502467
+              ],
+              "mean": 0.38182677421687117,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.12290995792018652,
+                0.2135136481376822
+              ],
+              "ci95": [
+                0.11496394820321255,
+                0.22123647788791612
+              ],
+              "mean": 0.16824838126750682,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12101201465061937,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.12453796709192053,
+            0.12654384819561668
+          ],
+          "ci95": [
+            0.12438322369240604,
+            0.12680705822165758
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.12662788435039715,
+                0.2960840852945187
+              ],
+              "ci95": [
+                0.11350370337319295,
+                0.3132731632772634
+              ],
+              "mean": 0.21134995262658635,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.13173277704090489,
+                0.13480934516979212
+              ],
+              "ci95": [
+                0.13155697223083185,
+                0.1351629570141035
+              ],
+              "mean": 0.13324473588006008,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114122593473125,
+                0.811517823068843
+              ],
+              "ci95": [
+                0.8114035529519696,
+                0.81152654033396
+              ],
+              "mean": 0.8114606880104065,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.30055880330123796,
+                0.55
+              ],
+              "ci95": [
+                0.2766764099037139,
+                0.575
+              ],
+              "mean": 0.42555880330123796,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.23235438965059707,
+                0.391627896948253
+              ],
+              "ci95": [
+                0.21858472467934545,
+                0.4050224734630694
+              ],
+              "mean": 0.3140556169836356,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12550475044043408,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.1365722394197021,
+            0.14313696276883292
+          ],
+          "ci95": [
+            0.13589938481108785,
+            0.14377524724514248
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.1623191810714481,
+                0.32208317853208085
+              ],
+              "ci95": [
+                0.1468890687193469,
+                0.3349893402474811
+              ],
+              "mean": 0.24109056667646395,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.15092563662169675,
+                0.1616162473032718
+              ],
+              "ci95": [
+                0.1498233462021943,
+                0.16273729510936857
+              ],
+              "mean": 0.15640237758082753,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7924064417971655,
+                0.8110104797666852
+              ],
+              "ci95": [
+                0.7897341483850383,
+                0.8119257434255728
+              ],
+              "mean": 0.8028855572358593,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3473944507126379,
+                0.5275885294251936
+              ],
+              "ci95": [
+                0.3308955245987524,
+                0.5459276384067233
+              ],
+              "mean": 0.4364695247258485,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.1664671669118855,
+                0.3451051062554265
+              ],
+              "ci95": [
+                0.15064345327172204,
+                0.36422195061763757
+              ],
+              "mean": 0.2582284677096251,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.14005355211615855,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.036476132392825794,
+          "ci90": [
+            0.03459731531175757,
+            0.038484456146532287
+          ],
+          "ci95": [
+            0.034308866713243166,
+            0.03891455869476267
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.036476132392825794,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.036077449768928654,
+          "ci90": [
+            0.034522259225832366,
+            0.03786370134435942
+          ],
+          "ci95": [
+            0.03429011838538231,
+            0.038146207359675104
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.036077449768928654,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.136439359298903,
+            0.1428884702821219
+          ],
+          "ci95": [
+            0.1357770187846072,
+            0.1435728553772156
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.15762924232009912,
+                0.315743354361078
+              ],
+              "ci95": [
+                0.14234452853288695,
+                0.3311000192964931
+              ],
+              "mean": 0.23602898640918646,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.15077211750592515,
+                0.1616572700700496
+              ],
+              "ci95": [
+                0.14977833947341168,
+                0.1625593393099356
+              ],
+              "mean": 0.15625323869046148,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7936097350238132,
+                0.8114467085994744
+              ],
+              "ci95": [
+                0.7918621607696242,
+                0.8123644479228767
+              ],
+              "mean": 0.8038063951499703,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.35375281228050526,
+                0.5329010713512361
+              ],
+              "ci95": [
+                0.3361022033755942,
+                0.5500972401329024
+              ],
+              "mean": 0.44286767370867225,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.1665446123042408,
+                0.3439878367143549
+              ],
+              "ci95": [
+                0.15057055381638493,
+                0.3593690139471882
+              ],
+              "mean": 0.2566156494424439,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13982424109439923,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.12935930501906837,
+            0.13372132932759828
+          ],
+          "ci95": [
+            0.12901469303277868,
+            0.13436121937302506
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.3461973496341246,
+                0.4724667588791719
+              ],
+              "ci95": [
+                0.3425882339817955,
+                0.4931392780653222
+              ],
+              "mean": 0.41966357308584684,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.13537016696872167,
+                0.14229122870829303
+              ],
+              "ci95": [
+                0.13487292252482178,
+                0.1432375667012435
+              ],
+              "mean": 0.138545838264556,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8032459739179004,
+                0.8124527665420218
+              ],
+              "ci95": [
+                0.8019158192042328,
+                0.813486393757229
+              ],
+              "mean": 0.8078326394147837,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.5264862492685781,
+                0.6520053149990248
+              ],
+              "ci95": [
+                0.5038662960795788,
+                0.654009776672518
+              ],
+              "mean": 0.5780134581626681,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                5.252100840336134e-05,
+                0.0035714285714285713
+              ],
+              "ci95": [
+                0.0,
+                0.0036777836134453718
+              ],
+              "mean": 0.0013130252100840337,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13153292706847428,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.13273980229084367,
+            0.13288567381982314
+          ],
+          "ci95": [
+            0.13272637877018464,
+            0.1328985009987967
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.9990853114403,
+                0.9998438336605391
+              ],
+              "ci95": [
+                0.9989737640549707,
+                0.9999107620917366
+              ],
+              "mean": 0.9995136533999645,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.14448326338593187,
+                0.1447678264515362
+              ],
+              "ci95": [
+                0.14445188314990492,
+                0.14478590546622838
+              ],
+              "mean": 0.14463859589520878,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114122593473125,
+                0.811517823068843
+              ],
+              "ci95": [
+                0.8114035529519696,
+                0.81152654033396
+              ],
+              "mean": 0.8114606880104065,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                9.750390015600624e-06,
+                5.850234009360375e-05
+              ],
+              "ci95": [
+                0.0,
+                5.850234009360375e-05
+              ],
+              "mean": 2.9251170046801874e-05,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13281763480796593,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.13207255610938443,
+            0.13712054717238611
+          ],
+          "ci95": [
+            0.13167000020218309,
+            0.1374673812283866
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.2504874375140749,
+                0.4179546625596704
+              ],
+              "ci95": [
+                0.23761126353733428,
+                0.43411186891324965
+              ],
+              "mean": 0.3347273914690064,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.14030106436566298,
+                0.14856238603142913
+              ],
+              "ci95": [
+                0.13955627762456121,
+                0.1495719793180192
+              ],
+              "mean": 0.14431771879975744,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7949256697226282,
+                0.8095671677659986
+              ],
+              "ci95": [
+                0.792881802257679,
+                0.8105388792785723
+              ],
+              "mean": 0.8029267695440068,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.27683414464069617,
+                0.4928404690561882
+              ],
+              "ci95": [
+                0.25780390011396415,
+                0.5213283987170322
+              ],
+              "mean": 0.3835415774881819,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.13218320032064382,
+                0.2731793691452051
+              ],
+              "ci95": [
+                0.12071252504467332,
+                0.2860538368680658
+              ],
+              "mean": 0.20412503614110186,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13459526224150525,
+          "n": 20
+        }
+      }
+    },
+    "100": {
+      "descriptive_L3_already_seen_in_Study_E": {
+        "A0": {
+          "ci90": [
+            0.1365417508604759,
+            0.13795867101342915
+          ],
+          "ci95": [
+            0.13638471929753426,
+            0.13812236172166614
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17272782028770625,
+                0.17530205150632885
+              ],
+              "ci95": [
+                0.1724251544623191,
+                0.1755979194928516
+              ],
+              "mean": 0.17401564735495753,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7463362068965518,
+                0.7505747126436781
+              ],
+              "ci95": [
+                0.7459752155172413,
+                0.7510775862068966
+              ],
+              "mean": 0.7484913793103447,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13723879192014668,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.1357239703998237,
+            0.13728875563762793
+          ],
+          "ci95": [
+            0.1355922994096955,
+            0.13745034549045348
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.29669540229885055,
+                0.6810416666666668
+              ],
+              "ci95": [
+                0.2882866379310345,
+                0.6962051005747126
+              ],
+              "mean": 0.4889367816091954,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1684782697240164,
+                0.17113161553726586
+              ],
+              "ci95": [
+                0.16821105163679217,
+                0.17133358885029512
+              ],
+              "mean": 0.16969513107819162,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7463362068965518,
+                0.7505747126436781
+              ],
+              "ci95": [
+                0.7459752155172413,
+                0.7510775862068966
+              ],
+              "mean": 0.7484913793103447,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3007339449541284,
+                0.7
+              ],
+              "ci95": [
+                0.3,
+                0.7005504587155963
+              ],
+              "mean": 0.5003669724770642,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13646590164505643,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.099523580930526,
+            0.10132496382123986
+          ],
+          "ci95": [
+            0.09935353491035874,
+            0.10148918220744402
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.5818965517241379,
+                0.632191091954023
+              ],
+              "ci95": [
+                0.5780872844827587,
+                0.636711566091954
+              ],
+              "mean": 0.6056034482758621,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1020459949806729,
+                0.10668008512051506
+              ],
+              "ci95": [
+                0.10160911913585549,
+                0.10721424471180871
+              ],
+              "mean": 0.10428922520494673,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8159482758620689,
+                0.8244252873563218
+              ],
+              "ci95": [
+                0.8150143678160922,
+                0.8254310344827583
+              ],
+              "mean": 0.8201867816091953,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.025374948023327067,
+                0.033679604600177514
+              ],
+              "ci95": [
+                0.02493698620239226,
+                0.035008713641770314
+              ],
+              "mean": 0.028836900513090246,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.020333159379450374,
+                0.03300708507795246
+              ],
+              "ci95": [
+                0.01926586290995733,
+                0.03414154125245503
+              ],
+              "mean": 0.026531553200534148,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10038030517108558,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.1359242285026589,
+            0.13766236285125302
+          ],
+          "ci95": [
+            0.1357539556027532,
+            0.13785622313912013
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17051391825701773,
+                0.1741115664592325
+              ],
+              "ci95": [
+                0.1701788874461344,
+                0.17444918260151995
+              ],
+              "mean": 0.17230089581371105,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7463362068965518,
+                0.7505747126436781
+              ],
+              "ci95": [
+                0.7459752155172413,
+                0.7510775862068966
+              ],
+              "mean": 0.7484913793103447,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13677100971735764,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.1025063701055857,
+            0.10623046363764582
+          ],
+          "ci95": [
+            0.10220222141261971,
+            0.10673717176265894
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.6899389367816091,
+                0.7351293103448275
+              ],
+              "ci95": [
+                0.683760775862069,
+                0.7384392959770115
+              ],
+              "mean": 0.713433908045977,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11002095364734991,
+                0.11766514153992758
+              ],
+              "ci95": [
+                0.10936326870179201,
+                0.11845210486002938
+              ],
+              "mean": 0.11374130855414033,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7857758620689657,
+                0.8036637931034483
+              ],
+              "ci95": [
+                0.7836907327586208,
+                0.8051005747126437
+              ],
+              "mean": 0.7952586206896551,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.03847090399285028,
+                0.056527561965837254
+              ],
+              "ci95": [
+                0.03687413848127791,
+                0.058999856710949185
+              ],
+              "mean": 0.047118217762364065,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.014254812888985391,
+                0.03603166949137361
+              ],
+              "ci95": [
+                0.01281481956743558,
+                0.03859646873439663
+              ],
+              "mean": 0.024657175214935816,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1043260352089251,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.04019786714763819,
+          "ci90": [
+            0.03892056696921103,
+            0.041317068015331845
+          ],
+          "ci95": [
+            0.038700411559530995,
+            0.04149614608076399
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.04019786714763819,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.040825732753770105,
+          "ci90": [
+            0.039911850404563666,
+            0.04170580682304162
+          ],
+          "ci95": [
+            0.039748853079784235,
+            0.04188352621288911
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.040825732753770105,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.10250934580784324,
+            0.10623678205189102
+          ],
+          "ci95": [
+            0.10220971559732336,
+            0.1067550929813287
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.6921659482758622,
+                0.7357794540229886
+              ],
+              "ci95": [
+                0.6860596264367816,
+                0.7390104166666666
+              ],
+              "mean": 0.7145833333333333,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11004595457457261,
+                0.11769164239506384
+              ],
+              "ci95": [
+                0.1093645154376976,
+                0.11847368469146886
+              ],
+              "mean": 0.11375664005043876,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7857004310344826,
+                0.8035237068965517
+              ],
+              "ci95": [
+                0.7835470545977012,
+                0.8051005747126437
+              ],
+              "mean": 0.7951867816091954,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.03825634413493954,
+                0.05649994819184107
+              ],
+              "ci95": [
+                0.036905840973057664,
+                0.059055899339540176
+              ],
+              "mean": 0.047023465262880745,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.014167037865659626,
+                0.0358188444381675
+              ],
+              "ci95": [
+                0.012687784785857673,
+                0.03798121571720642
+              ],
+              "mean": 0.024317039160514045,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10433206960051818,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.13523809710098889,
+            0.1369348082273046
+          ],
+          "ci95": [
+            0.1351070422612905,
+            0.13709647556997745
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.3391702586206896,
+                0.6850574712643678
+              ],
+              "ci95": [
+                0.304705459770115,
+                0.716381106321839
+              ],
+              "mean": 0.5073994252873563,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1676552737600666,
+                0.17056701561726795
+              ],
+              "ci95": [
+                0.1673960347040711,
+                0.1707840165437914
+              ],
+              "mean": 0.16901959987512094,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7463362068965518,
+                0.7505747126436781
+              ],
+              "ci95": [
+                0.7459752155172413,
+                0.7510775862068966
+              ],
+              "mean": 0.7484913793103447,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.29075607420102834,
+                0.6467414557919144
+              ],
+              "ci95": [
+                0.26069557583089686,
+                0.6863571596599118
+              ],
+              "mean": 0.4748210505091238,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13603808945276366,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.13576113364753392,
+            0.13738157573560786
+          ],
+          "ci95": [
+            0.13559545516762034,
+            0.1375688522807717
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17052960918563145,
+                0.17368340716221387
+              ],
+              "ci95": [
+                0.17019586078856733,
+                0.17398713456342596
+              ],
+              "mean": 0.17210756202963734,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7463362068965518,
+                0.7505747126436781
+              ],
+              "ci95": [
+                0.7459752155172413,
+                0.7510775862068966
+              ],
+              "mean": 0.7484913793103447,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13656189573410146,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.11412043444708862,
+            0.11821517379201198
+          ],
+          "ci95": [
+            0.1136371812083464,
+            0.11848191592027515
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.4979166666666667,
+                0.6016630747126437
+              ],
+              "ci95": [
+                0.4884267241379309,
+                0.608121408045977
+              ],
+              "mean": 0.5536637931034483,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12548910367800611,
+                0.13337442335070634
+              ],
+              "ci95": [
+                0.12468938611544018,
+                0.13387076214680854
+              ],
+              "mean": 0.1296008924635847,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7547413793103449,
+                0.7709087643678161
+              ],
+              "ci95": [
+                0.7536637931034484,
+                0.7724874281609196
+              ],
+              "mean": 0.7622844827586206,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.028613243906434178,
+                0.13569161508147462
+              ],
+              "ci95": [
+                0.026809622776028646,
+                0.14214103243700796
+              ],
+              "mean": 0.06980028027115234,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.039421977095580235,
+                0.08536355747716325
+              ],
+              "ci95": [
+                0.03675596262599668,
+                0.09254946086670816
+              ],
+              "mean": 0.05951162523573733,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11620861697200113,
+          "n": 20
+        }
+      },
+      "selection_L2_L4": {
+        "A0": {
+          "ci90": [
+            0.13327301073947254,
+            0.1334796663106224
+          ],
+          "ci95": [
+            0.13325328234095773,
+            0.13349809578081595
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.9999093052784328,
+                0.9999093052784328
+              ],
+              "ci95": [
+                0.9999093052784328,
+                0.9999093052784328
+              ],
+              "mean": 0.9999093052784328,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1451255796537582,
+                0.14549045787793125
+              ],
+              "ci95": [
+                0.145090351644374,
+                0.14552801168987942
+              ],
+              "mean": 0.14530617559955233,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8111593520692759,
+                0.8116240011041905
+              ],
+              "ci95": [
+                0.8111074234388043,
+                0.8116645203533682
+              ],
+              "mean": 0.8113982811600959,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1333754147851367,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.12227115021117452,
+            0.12292210464125718
+          ],
+          "ci95": [
+            0.12223704522440135,
+            0.12301947714322849
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.0,
+                0.075
+              ],
+              "ci95": [
+                0.0,
+                0.0754444041356793
+              ],
+              "mean": 0.02522220206783965,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12883629177803013,
+                0.12978985579967267
+              ],
+              "ci95": [
+                0.12878159214069865,
+                0.1298976123156944
+              ],
+              "mean": 0.12927520255920963,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8107126839907693,
+                0.8116014145832121
+              ],
+              "ci95": [
+                0.8105587934343186,
+                0.8116487649590631
+              ],
+              "mean": 0.811209449220522,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.425,
+                0.5
+              ],
+              "ci95": [
+                0.425,
+                0.5
+              ],
+              "mean": 0.475,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.49238660907127424,
+                0.5
+              ],
+              "ci95": [
+                0.49238660907127424,
+                0.5
+              ],
+              "mean": 0.49746220302375815,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12256716140937793,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.10730693833998461,
+            0.10987063563597403
+          ],
+          "ci95": [
+            0.10715298016848145,
+            0.11023336958403024
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.36090050157826425,
+                0.45092426429259014
+              ],
+              "ci95": [
+                0.34911126637991446,
+                0.4577331264452253
+              ],
+              "mean": 0.4085098659073526,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10378100820796103,
+                0.10941931740150261
+              ],
+              "ci95": [
+                0.10336911864622776,
+                0.11003350367949259
+              ],
+              "mean": 0.10644921397377052,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.842147747707787,
+                0.8483593488789354
+              ],
+              "ci95": [
+                0.8413560560635771,
+                0.8487219757714202
+              ],
+              "mean": 0.845623003498952,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.18867312600258998,
+                0.28231143786923274
+              ],
+              "ci95": [
+                0.18141623257531012,
+                0.29425816663180676
+              ],
+              "mean": 0.2314877885204388,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.09635774554675182,
+                0.12032697789346655
+              ],
+              "ci95": [
+                0.09453908050950394,
+                0.12251759415749079
+              ],
+              "mean": 0.1078942408912481,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10847709728364163,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.1226661704528151,
+            0.12294470411892211
+          ],
+          "ci95": [
+            0.12264725801650456,
+            0.12297071953891339
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                4.5347360783602395e-06,
+                0.001999818610556866
+              ],
+              "ci95": [
+                0.0,
+                0.0021086522764375117
+              ],
+              "mean": 0.0007436967168510793,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12900003664412976,
+                0.12949460672970362
+              ],
+              "ci95": [
+                0.1289609369359456,
+                0.12953560319762736
+              ],
+              "mean": 0.1292431691483082,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8111593520692759,
+                0.8116240011041905
+              ],
+              "ci95": [
+                0.8111074234388043,
+                0.8116645203533682
+              ],
+              "mean": 0.8113982811600959,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.5,
+                0.5
+              ],
+              "ci95": [
+                0.5,
+                0.5
+              ],
+              "mean": 0.5,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.4799823077983548,
+                0.4999465811965812
+              ],
+              "ci95": [
+                0.4787944028307522,
+                0.5
+              ],
+              "mean": 0.49248208048429776,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12280638429465345,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.10236469635432087,
+            0.1048220498367931
+          ],
+          "ci95": [
+            0.10217490919114586,
+            0.10510108178856381
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.3002155172160698,
+                0.40997089150831706
+              ],
+              "ci95": [
+                0.2891495817192225,
+                0.4203345081953336
+              ],
+              "mean": 0.35466604769823057,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.09891612078282855,
+                0.10327513739738801
+              ],
+              "ci95": [
+                0.09847540535806384,
+                0.1037425505367292
+              ],
+              "mean": 0.10109551992793078,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8334761405968315,
+                0.8455000997959992
+              ],
+              "ci95": [
+                0.8322565985608922,
+                0.8467091668607212
+              ],
+              "mean": 0.8395689999423098,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.127368527048494,
+                0.22006286232398733
+              ],
+              "ci95": [
+                0.12007636572293738,
+                0.2290135300105425
+              ],
+              "mean": 0.17232447899643868,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.07668140621672494,
+                0.1147272876164093
+              ],
+              "ci95": [
+                0.07365461029772057,
+                0.11882083764755857
+              ],
+              "mean": 0.09503698041556333,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10357527512233193,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.03307290223180731,
+          "ci90": [
+            0.032631044883266284,
+            0.03354138213575094
+          ],
+          "ci95": [
+            0.03253956099566391,
+            0.03363302308765452
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.03307290223180731,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.033354540974774596,
+          "ci90": [
+            0.032747276986435696,
+            0.033998297946587465
+          ],
+          "ci95": [
+            0.03265245679559547,
+            0.03412825525060976
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.033354540974774596,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.10236700006153224,
+            0.10482303865006816
+          ],
+          "ci95": [
+            0.10216363655019864,
+            0.1051044407827583
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.30034138366626967,
+                0.4102021090400593
+              ],
+              "ci95": [
+                0.28921836346329266,
+                0.42048081988909075
+              ],
+              "mean": 0.3547942998697783,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.09890201620703797,
+                0.10328249867412567
+              ],
+              "ci95": [
+                0.09845959909363379,
+                0.10375071005784112
+              ],
+              "mean": 0.1010975442238879,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8334803981965574,
+                0.8454885695536524
+              ],
+              "ci95": [
+                0.8322352973507308,
+                0.8467041858684461
+              ],
+              "mean": 0.8395620235193654,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.127345887841006,
+                0.2200001168312193
+              ],
+              "ci95": [
+                0.12005504716591524,
+                0.22895461968698888
+              ],
+              "mean": 0.17227323467347505,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.07642598223463183,
+                0.11424058730878721
+              ],
+              "ci95": [
+                0.07338899130995029,
+                0.1181259359611156
+              ],
+              "mean": 0.09469095896382283,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10357577433608844,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.1214863496951595,
+            0.1222703923765394
+          ],
+          "ci95": [
+            0.12143563193239344,
+            0.12236825319971471
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.0,
+                0.07502697599136768
+              ],
+              "ci95": [
+                0.0,
+                0.07505395198273537
+              ],
+              "mean": 0.025026975991367682,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12762991137835644,
+                0.12885571686499186
+              ],
+              "ci95": [
+                0.1275597911034656,
+                0.1289834502000944
+              ],
+              "mean": 0.12820940490241794,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8110088504543127,
+                0.8116071417212306
+              ],
+              "ci95": [
+                0.810915256688326,
+                0.8116539748900642
+              ],
+              "mean": 0.8113240971838348,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.42496468926553677,
+                0.5
+              ],
+              "ci95": [
+                0.42492937853107343,
+                0.5
+              ],
+              "mean": 0.4749646892655367,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.5,
+                0.5
+              ],
+              "ci95": [
+                0.5,
+                0.5
+              ],
+              "mean": 0.5,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12184372271736729,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.12797202647847689,
+            0.1283772812168776
+          ],
+          "ci95": [
+            0.1279345511976144,
+            0.1284156296195342
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1372275578704135,
+                0.13837481042930733
+              ],
+              "ci95": [
+                0.1371346924473943,
+                0.13846897233983585
+              ],
+              "mean": 0.13779445812344615,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8111593520692759,
+                0.8116240011041905
+              ],
+              "ci95": [
+                0.8111074234388043,
+                0.8116645203533682
+              ],
+              "mean": 0.8113982811600959,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12816957774633492,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.10299991768364303,
+            0.10741515311798525
+          ],
+          "ci95": [
+            0.10272235862817243,
+            0.10783115365064792
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.17491170133658135,
+                0.2828252962404726
+              ],
+              "ci95": [
+                0.16328043138196882,
+                0.2917027813480176
+              ],
+              "mean": 0.22754872596547063,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.0947778959550607,
+                0.1022797839257456
+              ],
+              "ci95": [
+                0.09424346035320331,
+                0.1030479303081138
+              ],
+              "mean": 0.09851436359628948,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.816770117713773,
+                0.826521174526248
+              ],
+              "ci95": [
+                0.816042461907116,
+                0.8275648822930777
+              ],
+              "mean": 0.8213628835509624,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.06860800510965158,
+                0.1873616982272361
+              ],
+              "ci95": [
+                0.059830429956739595,
+                0.19869369436772003
+              ],
+              "mean": 0.123413127705113,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.27157344475933126,
+                0.3438888961131348
+              ],
+              "ci95": [
+                0.26473815025079533,
+                0.3511624572284982
+              ],
+              "mean": 0.30712163156007677,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10516527371780518,
+          "n": 20
+        }
+      }
+    },
+    "25": {
+      "descriptive_L3_already_seen_in_Study_E": {
+        "A0": {
+          "ci90": [
+            0.13631522981053185,
+            0.13736174316222305
+          ],
+          "ci95": [
+            0.13621060191568407,
+            0.13743799746683122
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17279020889654303,
+                0.1745934835609596
+              ],
+              "ci95": [
+                0.1726443956390599,
+                0.1747712465049638
+              ],
+              "mean": 0.17371264263436917,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7479896238651105,
+                0.7502594033722441
+              ],
+              "ci95": [
+                0.7477302204928666,
+                0.7505188067444879
+              ],
+              "mean": 0.7490920881971468,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13684267807419165,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.1397521579731789,
+            0.14613439440874884
+          ],
+          "ci95": [
+            0.13938195997166147,
+            0.14696851516571732
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.20006485084306097,
+                0.5003242542153048
+              ],
+              "ci95": [
+                0.15019455252918287,
+                0.5501945525291829
+              ],
+              "mean": 0.35019455252918286,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17499870212756266,
+                0.18606161506174546
+              ],
+              "ci95": [
+                0.17419738973174964,
+                0.18732063812713004
+              ],
+              "mean": 0.18020946651983952,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7178339818417641,
+                0.7495460440985735
+              ],
+              "ci95": [
+                0.7171854734111542,
+                0.7497422178988329
+              ],
+              "mean": 0.7383916990920885,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3,
+                0.7
+              ],
+              "ci95": [
+                0.3,
+                0.7
+              ],
+              "mean": 0.5,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.049705882352941176,
+                0.29823529411764704
+              ],
+              "ci95": [
+                0.0,
+                0.29823529411764704
+              ],
+              "mean": 0.14911764705882352,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.14276417435726418,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.10220868933395529,
+            0.11305489970583223
+          ],
+          "ci95": [
+            0.10187146922323577,
+            0.11431019543064883
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.4370298313878081,
+                0.55681906614786
+              ],
+              "ci95": [
+                0.42288586251621263,
+                0.5666763942931258
+              ],
+              "mean": 0.4998054474708171,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10418051812153886,
+                0.12189232695775125
+              ],
+              "ci95": [
+                0.10338479024863068,
+                0.12349847034928715
+              ],
+              "mean": 0.11187099483962396,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7977950713359275,
+                0.8149805447470818
+              ],
+              "ci95": [
+                0.7959776264591442,
+                0.8164072632944229
+              ],
+              "mean": 0.8068741893644619,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.045666337365905585,
+                0.19139028468306593
+              ],
+              "ci95": [
+                0.021671079821943454,
+                0.20593685596572234
+              ],
+              "mean": 0.1061479589336793,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.032538881104793596,
+                0.17474023033447902
+              ],
+              "ci95": [
+                0.03053280182044031,
+                0.18078581407176927
+              ],
+              "mean": 0.08561197828747544,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10670305878742732,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.13606754809401583,
+            0.13711568103837948
+          ],
+          "ci95": [
+            0.1359691858273969,
+            0.13719948859292913
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.817639429312581,
+                1.0
+              ],
+              "ci95": [
+                0.8,
+                1.0
+              ],
+              "mean": 0.917639429312581,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1702062632999253,
+                0.17316465317305701
+              ],
+              "ci95": [
+                0.1698761126342495,
+                0.17345574529311783
+              ],
+              "mean": 0.17166331472596125,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7479896238651105,
+                0.7502594033722441
+              ],
+              "ci95": [
+                0.7477302204928666,
+                0.7505188067444879
+              ],
+              "mean": 0.7490920881971468,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.17873563218390803
+              ],
+              "ci95": [
+                0.0,
+                0.2
+              ],
+              "mean": 0.07873563218390804,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13657861627915607,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.12006733418300625,
+            0.1308407484239233
+          ],
+          "ci95": [
+            0.11888310922648172,
+            0.131996089464424
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.4778826199740596,
+                0.697094682230869
+              ],
+              "ci95": [
+                0.45605869001297017,
+                0.717070363164721
+              ],
+              "mean": 0.5884565499351492,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.13771655523307075,
+                0.15725641252064979
+              ],
+              "ci95": [
+                0.13580257096725382,
+                0.15886563004644855
+              ],
+              "mean": 0.14733988614801538,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.75784046692607,
+                0.7829474708171207
+              ],
+              "ci95": [
+                0.7553177691309989,
+                0.7848265239948121
+              ],
+              "mean": 0.7702334630350196,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.05886945895153149,
+                0.23244815182552844
+              ],
+              "ci95": [
+                0.04631793455644284,
+                0.24960097549491453
+              ],
+              "mean": 0.13864067137079217,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.06316772239569682,
+                0.2530296832876072
+              ],
+              "ci95": [
+                0.04892781098880271,
+                0.2727688251880199
+              ],
+              "mean": 0.14945142804060568,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12536829484123554,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.04311807382442082,
+          "ci90": [
+            0.041457548542432235,
+            0.045184208346559965
+          ],
+          "ci95": [
+            0.04116512874377454,
+            0.045538993760086674
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.04311807382442082,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.04343933051114783,
+          "ci90": [
+            0.04160341160876884,
+            0.04562895245178621
+          ],
+          "ci95": [
+            0.0413365770425543,
+            0.04598877265425792
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.04343933051114783,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.12005130923650141,
+            0.13085525395601733
+          ],
+          "ci95": [
+            0.11885638384552469,
+            0.1319765582897074
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.480405317769131,
+                0.7010278858625161
+              ],
+              "ci95": [
+                0.45680447470817126,
+                0.7194130998702983
+              ],
+              "mean": 0.5908560311284047,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.13770169324073167,
+                0.15722510295282283
+              ],
+              "ci95": [
+                0.1357832441649638,
+                0.15883852727580922
+              ],
+              "mean": 0.14731781374064018,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7579085603112843,
+                0.7829474708171207
+              ],
+              "ci95": [
+                0.7554474708171208,
+                0.7849578469520105
+              ],
+              "mean": 0.7703631647211415,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.05826813771862167,
+                0.2322682069547305
+              ],
+              "ci95": [
+                0.0451542785519228,
+                0.24901958014607734
+              ],
+              "mean": 0.13805927602195495,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.06409327075913972,
+                0.2545300116471968
+              ],
+              "ci95": [
+                0.04896112439148828,
+                0.27471053372483817
+              ],
+              "mean": 0.15097401466283578,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12535377296361025,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.13935746706794286,
+            0.14535920604494554
+          ],
+          "ci95": [
+            0.13898041010823595,
+            0.14611586594520085
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.2033041504539559,
+                0.5087581063553825
+              ],
+              "ci95": [
+                0.15745136186770425,
+                0.5529863813229572
+              ],
+              "mean": 0.35551232166018154,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17433963179632608,
+                0.18500357319736505
+              ],
+              "ci95": [
+                0.17363859111362234,
+                0.18624790846286862
+              ],
+              "mean": 0.17935032422452013,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7296368352788589,
+                0.7504539559014269
+              ],
+              "ci95": [
+                0.7284046692607007,
+                0.7508430609597927
+              ],
+              "mean": 0.7426070038910508,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.2989260234798314,
+                0.6932274027146844
+              ],
+              "ci95": [
+                0.2965272665699743,
+                0.6965309917355371
+              ],
+              "mean": 0.4962811285643916,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.03705882352941177,
+                0.2711764705882353
+              ],
+              "ci95": [
+                0.0,
+                0.2952941176470588
+              ],
+              "mean": 0.13558823529411765,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.14220271630337017,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.13600362348579495,
+            0.13729436135608175
+          ],
+          "ci95": [
+            0.13586107908480452,
+            0.13739556646060538
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17189399488079934,
+                0.1743495202195734
+              ],
+              "ci95": [
+                0.17166257081199765,
+                0.17455264712750043
+              ],
+              "mean": 0.17313165881067175,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7479896238651105,
+                0.7502594033722441
+              ],
+              "ci95": [
+                0.7477302204928666,
+                0.7505188067444879
+              ],
+              "mean": 0.7490920881971468,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1366466909917065,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.1342592520582467,
+            0.1406918272102762
+          ],
+          "ci95": [
+            0.13374917739065187,
+            0.1412883649748134
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.40778210116731517,
+                0.7340012970168612
+              ],
+              "ci95": [
+                0.3840402075226978,
+                0.7640466926070038
+              ],
+              "mean": 0.5789234760051881,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.16580311382874507,
+                0.1751036915722654
+              ],
+              "ci95": [
+                0.164896936908845,
+                0.17600405848423853
+              ],
+              "mean": 0.1703970304379838,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7493514915693906,
+                0.7563553826199743
+              ],
+              "ci95": [
+                0.7488975356679639,
+                0.7570687418936448
+              ],
+              "mean": 0.7525940337224386,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.059515491708580164,
+                0.3547358952768026
+              ],
+              "ci95": [
+                0.055044237943178975,
+                0.40125307945550137
+              ],
+              "mean": 0.20646185133951586,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.036066829098503304,
+                0.24726348764357817
+              ],
+              "ci95": [
+                0.03136094674556213,
+                0.2707553080403759
+              ],
+              "mean": 0.13711625478593806,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13733023073952802,
+          "n": 20
+        }
+      },
+      "selection_L2_L4": {
+        "A0": {
+          "ci90": [
+            0.13330982593600557,
+            0.133398282649436
+          ],
+          "ci95": [
+            0.1333006471156141,
+            0.13340660851881464
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.999910522548318,
+                0.999910522548318
+              ],
+              "ci95": [
+                0.999910522548318,
+                0.999910522548318
+              ],
+              "mean": 0.999910522548318,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1451418851979302,
+                0.14531926300097228
+              ],
+              "ci95": [
+                0.14512564319929938,
+                0.14533785496225604
+              ],
+              "mean": 0.145228576268814,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8112698242712059,
+                0.8115238304573108
+              ],
+              "ci95": [
+                0.8112475215077108,
+                0.8115528000243779
+              ],
+              "mean": 0.8113958879929681,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13335413990474415,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.12417188076790427,
+            0.12637201701407536
+          ],
+          "ci95": [
+            0.12396795764588296,
+            0.1266084641767636
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.08604697904533662,
+                0.2682289971910421
+              ],
+              "ci95": [
+                0.0708625447718481,
+                0.2900852101792691
+              ],
+              "mean": 0.17176887269199276,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1309013145836779,
+                0.1345211417818839
+              ],
+              "ci95": [
+                0.13057009196468572,
+                0.13496338528002472
+              ],
+              "mean": 0.13261743736419762,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8112634716560417,
+                0.8115225550132545
+              ],
+              "ci95": [
+                0.8112436459061629,
+                0.8115532506055698
+              ],
+              "mean": 0.8113958879929681,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3007774706288874,
+                0.45040601243953005
+              ],
+              "ci95": [
+                0.27646142881824465,
+                0.475
+              ],
+              "mean": 0.37614029025570145,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.330379746835443,
+                0.5041139240506329
+              ],
+              "ci95": [
+                0.31518723628691986,
+                0.5109731012658227
+              ],
+              "mean": 0.4151898734177215,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1251605086836654,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.10999596024324645,
+            0.11278636003808197
+          ],
+          "ci95": [
+            0.10982062095226056,
+            0.11302458897665306
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.30246377795661705,
+                0.4006024393559592
+              ],
+              "ci95": [
+                0.2922163099886929,
+                0.407611682681916
+              ],
+              "mean": 0.351720765904274,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1075568833022168,
+                0.11347825337033918
+              ],
+              "ci95": [
+                0.10709025630185072,
+                0.1141372500844697
+              ],
+              "mean": 0.11036652913613605,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8349482981445471,
+                0.8455610143951287
+              ],
+              "ci95": [
+                0.8336377117128303,
+                0.8462875032838367
+              ],
+              "mean": 0.8403761298953298,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.24540603077595938,
+                0.3338687483068778
+              ],
+              "ci95": [
+                0.2378605797523524,
+                0.34477416735041533
+              ],
+              "mean": 0.28991431969647713,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.08448502127050825,
+                0.1211973255793194
+              ],
+              "ci95": [
+                0.08128976268852442,
+                0.12491660850708615
+              ],
+              "mean": 0.10223852132357114,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11133053417082414,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.12308362506531266,
+            0.1242297403668035
+          ],
+          "ci95": [
+            0.12299135627884929,
+            0.12435865225507647
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.0750044738725841,
+                0.27500894774516815
+              ],
+              "ci95": [
+                0.05000447387258411,
+                0.3000045857193987
+              ],
+              "mean": 0.1750044738725841,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12955528404258565,
+                0.13139320869409213
+              ],
+              "ci95": [
+                0.12942206615104493,
+                0.13162759251689257
+              ],
+              "mean": 0.1304345637534276,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8112698242712059,
+                0.8115238304573108
+              ],
+              "ci95": [
+                0.8112475215077108,
+                0.8115528000243779
+              ],
+              "mean": 0.8113958879929681,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.35,
+                0.475
+              ],
+              "ci95": [
+                0.35,
+                0.5
+              ],
+              "mean": 0.425,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.32494747899159665,
+                0.47494747899159667
+              ],
+              "ci95": [
+                0.3,
+                0.475
+              ],
+              "mean": 0.39994747899159666,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12363389332611215,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.11215445295041702,
+            0.11905957634001384
+          ],
+          "ci95": [
+            0.11160913170388767,
+            0.11988060224559091
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.17300546692561342,
+                0.3099547016260575
+              ],
+              "ci95": [
+                0.16029190445303396,
+                0.32576446097098594
+              ],
+              "mean": 0.23908390704262777,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11329374170396067,
+                0.12461115565834265
+              ],
+              "ci95": [
+                0.11229524433146042,
+                0.12581931872891425
+              ],
+              "mean": 0.11866804938175261,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8273885191865018,
+                0.8394209491082917
+              ],
+              "ci95": [
+                0.8260789884089083,
+                0.8406544955605747
+              ],
+              "mean": 0.8334613020194743,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.25750194439067897,
+                0.3682348574499108
+              ],
+              "ci95": [
+                0.24740556220368923,
+                0.3786454744331833
+              ],
+              "mean": 0.3126544084958419,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.12633005622676932,
+                0.2226103565347295
+              ],
+              "ci95": [
+                0.11997719860581899,
+                0.23349256674895066
+              ],
+              "mean": 0.17128705629890334,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11546932750704346,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.0353722888585814,
+          "ci90": [
+            0.03416940954234721,
+            0.03667187179117309
+          ],
+          "ci95": [
+            0.033944939396761346,
+            0.03690643770345219
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.0353722888585814,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.036907612526139846,
+          "ci90": [
+            0.03541396804316733,
+            0.03852641471295443
+          ],
+          "ci95": [
+            0.035210831804716944,
+            0.03881263641962887
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.036907612526139846,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.11211521705362072,
+            0.11901570452906106
+          ],
+          "ci95": [
+            0.11157146781642292,
+            0.11986515276089375
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.17309946331982826,
+                0.30998810697509616
+              ],
+              "ci95": [
+                0.16046138106341037,
+                0.32600493623584104
+              ],
+              "mean": 0.23919454726018247,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11323377319098422,
+                0.12456357572693379
+              ],
+              "ci95": [
+                0.11227129743985802,
+                0.12578799563232754
+              ],
+              "mean": 0.11862142179776977,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8273488867320505,
+                0.8393805278705939
+              ],
+              "ci95": [
+                0.8260444654789273,
+                0.8406263025924896
+              ],
+              "mean": 0.833443004330122,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.2575672166721953,
+                0.3683184491220162
+              ],
+              "ci95": [
+                0.24740181180414175,
+                0.3786451076491457
+              ],
+              "mean": 0.31269263635866873,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.12687957507973502,
+                0.2229331666190704
+              ],
+              "ci95": [
+                0.11991865992108569,
+                0.23340567964698855
+              ],
+              "mean": 0.17172482427938723,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11543663397538875,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.12338539720642876,
+            0.12561154507932246
+          ],
+          "ci95": [
+            0.12321931427763495,
+            0.1258842759306358
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.08399482682162085,
+                0.26376674543773826
+              ],
+              "ci95": [
+                0.06854629566189088,
+                0.2850207550070464
+              ],
+              "mean": 0.16777111857129823,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1298073671223616,
+                0.13332750592216122
+              ],
+              "ci95": [
+                0.12946441759382346,
+                0.13381130709232336
+              ],
+              "mean": 0.13148494323233248,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8112926423226169,
+                0.8115506636378399
+              ],
+              "ci95": [
+                0.811269651443923,
+                0.8115792460883544
+              ],
+              "mean": 0.8114223290294568,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3009757256392537,
+                0.4505615065653076
+              ],
+              "ci95": [
+                0.27654565480304083,
+                0.475
+              ],
+              "mean": 0.3763217000691085,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.3543118036789456,
+                0.4987232731237851
+              ],
+              "ci95": [
+                0.34365901898734175,
+                0.5083806239036648
+              ],
+              "mean": 0.4282118475323567,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1244027726720182,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.13152879268701248,
+            0.13180746357822248
+          ],
+          "ci95": [
+            0.13149909256715733,
+            0.1318352808307668
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.9999821045096635,
+                1.0
+              ],
+              "ci95": [
+                0.9999776306370795,
+                1.0
+              ],
+              "mean": 0.9999910522548318,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1426545975501854,
+                0.14333037397964568
+              ],
+              "ci95": [
+                0.14258301774454613,
+                0.14338371420167972
+              ],
+              "mean": 0.14296333526528357,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8112698242712059,
+                0.8115238304573108
+              ],
+              "ci95": [
+                0.8112475215077108,
+                0.8115528000243779
+              ],
+              "mean": 0.8113958879929681,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1316610696253346,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.11590061373696779,
+            0.12117579903150483
+          ],
+          "ci95": [
+            0.11536324167255942,
+            0.12178476926531155
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.20107441812685414,
+                0.350683490501668
+              ],
+              "ci95": [
+                0.18726962336096806,
+                0.3672363777677443
+              ],
+              "mean": 0.2735951637886882,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1161138960054101,
+                0.12506275241197
+              ],
+              "ci95": [
+                0.11527749575054898,
+                0.12589800283273792
+              ],
+              "mean": 0.12064733660688316,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8117806500255325,
+                0.8187317402829665
+              ],
+              "ci95": [
+                0.8113748985867011,
+                0.8192289393571893
+              ],
+              "mean": 0.8149605755060987,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.1423599246262375,
+                0.32715707512569364
+              ],
+              "ci95": [
+                0.12591735197079137,
+                0.3466792842466657
+              ],
+              "mean": 0.23317921271044756,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.26610941308751573,
+                0.3785793203763282
+              ],
+              "ci95": [
+                0.25509853148705325,
+                0.3875287517131814
+              ],
+              "mean": 0.32311949562675646,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11854831045942105,
+          "n": 20
+        }
+      }
+    },
+    "50": {
+      "descriptive_L3_already_seen_in_Study_E": {
+        "A0": {
+          "ci90": [
+            0.13663695353550506,
+            0.13754635641284116
+          ],
+          "ci95": [
+            0.13657125812991608,
+            0.13763812391607672
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17318555700108781,
+                0.17486330115901136
+              ],
+              "ci95": [
+                0.1730395175109601,
+                0.17498998879222358
+              ],
+              "mean": 0.1739937469900362,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7468498659517426,
+                0.7492627345844505
+              ],
+              "ci95": [
+                0.7466487935656836,
+                0.7494638069705094
+              ],
+              "mean": 0.748123324396783,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13706875634821442,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.1366598022565992,
+            0.1382060668862041
+          ],
+          "ci95": [
+            0.13652677812141048,
+            0.13836890913820904
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.2,
+                0.6
+              ],
+              "ci95": [
+                0.2,
+                0.6
+              ],
+              "mean": 0.4,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1690673919617971,
+                0.17265955120535734
+              ],
+              "ci95": [
+                0.16884487896712957,
+                0.1731756687184412
+              ],
+              "mean": 0.17063824743603578,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7468498659517426,
+                0.7492627345844505
+              ],
+              "ci95": [
+                0.7466487935656836,
+                0.7494638069705094
+              ],
+              "mean": 0.748123324396783,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.4,
+                0.8
+              ],
+              "ci95": [
+                0.4,
+                0.8
+              ],
+              "mean": 0.6,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13733759163420273,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.10041522888097762,
+            0.10272430020904187
+          ],
+          "ci95": [
+            0.10026055475298794,
+            0.10303731709777277
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.4991923592493298,
+                0.6100569705093835
+              ],
+              "ci95": [
+                0.48926105898123334,
+                0.6190365281501341
+              ],
+              "mean": 0.5573726541554959,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.09968444276874906,
+                0.10655825537111586
+              ],
+              "ci95": [
+                0.09917899729406798,
+                0.10737973883511986
+              ],
+              "mean": 0.10300373767986584,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8084450402144773,
+                0.8225871313672922
+              ],
+              "ci95": [
+                0.80656836461126,
+                0.8234584450402144
+              ],
+              "mean": 0.8163538873994638,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0332176612841606,
+                0.1530454282011018
+              ],
+              "ci95": [
+                0.029673911672545607,
+                0.16697405347610011
+              ],
+              "mean": 0.08692634477590096,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.021368128768971234,
+                0.03627788736391736
+              ],
+              "ci95": [
+                0.020144537740670997,
+                0.037660558585899395
+              ],
+              "mean": 0.02875985437611116,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10147011302293105,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.13606001185080083,
+            0.13751831652463656
+          ],
+          "ci95": [
+            0.13593318870954121,
+            0.13767909230414876
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17133013424985832,
+                0.17424460352815943
+              ],
+              "ci95": [
+                0.17107967075353595,
+                0.17464881520882403
+              ],
+              "mean": 0.17270934842790883,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7468498659517426,
+                0.7492627345844505
+              ],
+              "ci95": [
+                0.7466487935656836,
+                0.7494638069705094
+              ],
+              "mean": 0.748123324396783,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1367446543643262,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.10856546828920913,
+            0.11702111444963922
+          ],
+          "ci95": [
+            0.10792622303393583,
+            0.11782767132318098
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.5611126005361929,
+                0.717372654155496
+              ],
+              "ci95": [
+                0.5429574396782841,
+                0.730837801608579
+              ],
+              "mean": 0.6398793565683646,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11874672641926601,
+                0.13479563198006655
+              ],
+              "ci95": [
+                0.1173734330525379,
+                0.1365530718360641
+              ],
+              "mean": 0.1259107790869743,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7728518766756032,
+                0.7938371313672924
+              ],
+              "ci95": [
+                0.7712466487935657,
+                0.7957791554959787
+              ],
+              "mean": 0.7838471849865952,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.06365178348756634,
+                0.17827144865258462
+              ],
+              "ci95": [
+                0.056898649531282174,
+                0.191240873583991
+              ],
+              "mean": 0.11591610178783687,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.030969022994950416,
+                0.05915685003682147
+              ],
+              "ci95": [
+                0.028876268756185656,
+                0.06229429221517189
+              ],
+              "mean": 0.04486723484796733,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11235940378784703,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.04112302699701264,
+          "ci90": [
+            0.040536331393140015,
+            0.041710845347719204
+          ],
+          "ci95": [
+            0.040450773473736684,
+            0.04182054618148096
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.04112302699701264,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.041519347040138196,
+          "ci90": [
+            0.04089383437180164,
+            0.042156192531661016
+          ],
+          "ci95": [
+            0.04076969375502808,
+            0.042266697579935134
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.041519347040138196,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.10853605392636027,
+            0.11701399827545016
+          ],
+          "ci95": [
+            0.10789084847270003,
+            0.11781371507780801
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.5607908847184988,
+                0.7173022788203754
+              ],
+              "ci95": [
+                0.5426910187667561,
+                0.7306317024128686
+              ],
+              "mean": 0.6396782841823055,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.11871266268727285,
+                0.1347958368454617
+              ],
+              "ci95": [
+                0.11734658279832004,
+                0.1365034538192151
+              ],
+              "mean": 0.12587006921013996,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7731903485254691,
+                0.794172252010724
+              ],
+              "ci95": [
+                0.7713806970509383,
+                0.7959802278820376
+              ],
+              "mean": 0.7841152815013405,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.06356778703487437,
+                0.178189315537536
+              ],
+              "ci95": [
+                0.056729846112478756,
+                0.19124052869385919
+              ],
+              "mean": 0.11583063170236678,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.030969022994950416,
+                0.05915685003682147
+              ],
+              "ci95": [
+                0.028876268756185656,
+                0.06229429221517189
+              ],
+              "mean": 0.04486723484796733,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11233338764293439,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.13618925492704204,
+            0.1378582379515773
+          ],
+          "ci95": [
+            0.13607259531222266,
+            0.13807375876870231
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.3126575067024129,
+                0.6412801608579087
+              ],
+              "ci95": [
+                0.2802345844504021,
+                0.6682372654155496
+              ],
+              "mean": 0.4755361930294907,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.16832247763378466,
+                0.17220808206215613
+              ],
+              "ci95": [
+                0.16811412942143958,
+                0.17272147195533874
+              ],
+              "mean": 0.16999504710939903,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7468498659517426,
+                0.7492627345844505
+              ],
+              "ci95": [
+                0.7466487935656836,
+                0.7494638069705094
+              ],
+              "mean": 0.748123324396783,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.3450384615384615,
+                0.675068376068376
+              ],
+              "ci95": [
+                0.3167435897435897,
+                0.705764957264957
+              ],
+              "mean": 0.5103418803418803,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.1369185873019964,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.13616628761126098,
+            0.13725993968511496
+          ],
+          "ci95": [
+            0.13608208299176605,
+            0.1373798100589868
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.17183483435005753,
+                0.1740670612598821
+              ],
+              "ci95": [
+                0.1716217711306716,
+                0.17419723458377265
+              ],
+              "mean": 0.17288672776497951,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7468498659517426,
+                0.7492627345844505
+              ],
+              "ci95": [
+                0.7466487935656836,
+                0.7494638069705094
+              ],
+              "mean": 0.748123324396783,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13668723142516537,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.12150720411722919,
+            0.12919015355925526
+          ],
+          "ci95": [
+            0.12072792885532814,
+            0.130025962848309
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.4470207774798928,
+                0.7142359249329759
+              ],
+              "ci95": [
+                0.42104557640750667,
+                0.7401524798927613
+              ],
+              "mean": 0.5814343163538875,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.14086682341139398,
+                0.15531432392397584
+              ],
+              "ci95": [
+                0.13937197837791915,
+                0.1567409383190271
+              ],
+              "mean": 0.14781861229101742,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.7509383378016085,
+                0.7623994638069704
+              ],
+              "ci95": [
+                0.7501340482573726,
+                0.7637416219839143
+              ],
+              "mean": 0.7565013404825738,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.05161576379595253,
+                0.2747195269148028
+              ],
+              "ci95": [
+                0.033899692905975484,
+                0.30429657932829834
+              ],
+              "mean": 0.1566511768621398,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.031740401382308395,
+                0.12928756158647833
+              ],
+              "ci95": [
+                0.024579286770461232,
+                0.13866522620611305
+              ],
+              "mean": 0.07751983191687087,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12521890787216608,
+          "n": 20
+        }
+      },
+      "selection_L2_L4": {
+        "A0": {
+          "ci90": [
+            0.13317758524065082,
+            0.13331185948309593
+          ],
+          "ci95": [
+            0.13316394978065124,
+            0.13332569171058128
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.9999101204386125,
+                0.9999236023728206
+              ],
+              "ci95": [
+                0.9999101204386125,
+                0.9999236023728206
+              ],
+              "mean": 0.9999146144166818,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.14498658892480887,
+                0.14518481623529333
+              ],
+              "ci95": [
+                0.14496682997752255,
+                0.14520183038458778
+              ],
+              "mean": 0.1450872615444384,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114706427204421,
+                0.8117806713464965
+              ],
+              "ci95": [
+                0.8114405980488407,
+                0.8118091060447724
+              ],
+              "mean": 0.8116314152344349,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.13324410671191167,
+          "n": 20
+        },
+        "A1": {
+          "ci90": [
+            0.1228556405476568,
+            0.12417013532470945
+          ],
+          "ci95": [
+            0.12276986702048606,
+            0.12433697551262082
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.009720474564084128,
+                0.11712527172598566
+              ],
+              "ci95": [
+                0.0,
+                0.12777344235753635
+              ],
+              "mean": 0.057404797161901534,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12930216254860238,
+                0.13107410094911387
+              ],
+              "ci95": [
+                0.12916980715595927,
+                0.1313096092792592
+              ],
+              "mean": 0.13012803269189283,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.811015736650445,
+                0.811734303708038
+              ],
+              "ci95": [
+                0.8109366024454034,
+                0.8117675686253296
+              ],
+              "mean": 0.8114251336267693,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.42612252001392276,
+                0.5
+              ],
+              "ci95": [
+                0.42612252001392276,
+                0.5
+              ],
+              "mean": 0.47537417333797427,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.40404255319148935,
+                0.5
+              ],
+              "ci95": [
+                0.3830851063829787,
+                0.5
+              ],
+              "mean": 0.45404255319148934,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12349435969207145,
+          "n": 20
+        },
+        "A2": {
+          "ci90": [
+            0.10846156163016131,
+            0.10983786094090452
+          ],
+          "ci95": [
+            0.1083102102933047,
+            0.10998439910124588
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.3584914319084453,
+                0.46110663916899136
+              ],
+              "ci95": [
+                0.34885142718312956,
+                0.47179047750688013
+              ],
+              "mean": 0.41199281863022214,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10546567361943043,
+                0.1086331037986501
+              ],
+              "ci95": [
+                0.10516787407985567,
+                0.10893299856562452
+              ],
+              "mean": 0.10700121349948166,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8426806589351263,
+                0.8501525800649381
+              ],
+              "ci95": [
+                0.8420045140376946,
+                0.8508052671922951
+              ],
+              "mean": 0.8464336510130458,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.1750433395203962,
+                0.29559454580505345
+              ],
+              "ci95": [
+                0.16504783029588224,
+                0.31034185672250203
+              ],
+              "mean": 0.231707338971432,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.08019542995275339,
+                0.11972334885873055
+              ],
+              "ci95": [
+                0.07833566366965045,
+                0.1245811511021295
+              ],
+              "mean": 0.0980953765107195,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10911899473793611,
+          "n": 20
+        },
+        "A3": {
+          "ci90": [
+            0.12273879862652172,
+            0.12327585571101442
+          ],
+          "ci95": [
+            0.12269929820543563,
+            0.12335269117844115
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.0019818443285996765,
+                0.10382886931511774
+              ],
+              "ci95": [
+                0.0011864102103181736,
+                0.12698184432859966
+              ],
+              "mean": 0.052067229911918034,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12888122469560304,
+                0.12977981494792026
+              ],
+              "ci95": [
+                0.1288271564502576,
+                0.12989449273955692
+              ],
+              "mean": 0.1293047460222712,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114706427204421,
+                0.8117806713464965
+              ],
+              "ci95": [
+                0.8114405980488407,
+                0.8118091060447724
+              ],
+              "mean": 0.8116314152344349,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.425,
+                0.5
+              ],
+              "ci95": [
+                0.425,
+                0.5
+              ],
+              "mean": 0.475,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.4069055541873284,
+                0.49096638655462177
+              ],
+              "ci95": [
+                0.39538373612566846,
+                0.4975053078556263
+              ],
+              "mean": 0.45360882521193596,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12298980452927136,
+          "n": 20
+        },
+        "A4": {
+          "ci90": [
+            0.10523117683078602,
+            0.10730060724989429
+          ],
+          "ci95": [
+            0.10503121503784006,
+            0.10752759748424592
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.1876964730848632,
+                0.3267931561008222
+              ],
+              "ci95": [
+                0.17521626752119152,
+                0.33627802698669124
+              ],
+              "mean": 0.2577124211448593,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10225283006141248,
+                0.1065238127652623
+              ],
+              "ci95": [
+                0.101863177771929,
+                0.10700425601501863
+              ],
+              "mean": 0.10435247999307795,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8400106264579112,
+                0.8476067691199568
+              ],
+              "ci95": [
+                0.8392661997981261,
+                0.848190136276745
+              ],
+              "mean": 0.8439666484387629,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.18910747241924172,
+                0.34332913410080185
+              ],
+              "ci95": [
+                0.17632047654144042,
+                0.3588028172703623
+              ],
+              "mean": 0.2624773033540909,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.09402078586653653,
+                0.15243663856983708
+              ],
+              "ci95": [
+                0.0907827121098083,
+                0.15896964650478415
+              ],
+              "mean": 0.12108055844482735,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10623806073739359,
+          "n": 20
+        },
+        "binary_frozen_head": {
+          "brier": 0.03304005301150843,
+          "ci90": [
+            0.03262984862738187,
+            0.03346277177078806
+          ],
+          "ci95": [
+            0.03253658510868702,
+            0.03356372876373074
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.03304005301150843,
+          "n": 20
+        },
+        "binary_l2sp": {
+          "brier": 0.03349438058306231,
+          "ci90": [
+            0.03292318063384016,
+            0.03408127571254778
+          ],
+          "ci95": [
+            0.03283707386254206,
+            0.03420337510570134
+          ],
+          "interval": "seed_bootstrap",
+          "mean": 0.03349438058306231,
+          "n": 20
+        },
+        "ecoff_weighted": {
+          "ci90": [
+            0.1052181653757588,
+            0.10728649160286627
+          ],
+          "ci95": [
+            0.10502151596288029,
+            0.10751550421971492
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.1877250698330939,
+                0.32668354651639303
+              ],
+              "ci95": [
+                0.175263821004076,
+                0.3361660882369447
+              ],
+              "mean": 0.2576959117263569,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10221788229975501,
+                0.10650920608905445
+              ],
+              "ci95": [
+                0.10185096221242626,
+                0.10698578324093312
+              ],
+              "mean": 0.10433062941718582,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8400713593359028,
+                0.8477229242187307
+              ],
+              "ci95": [
+                0.8393124010804495,
+                0.848359632813882
+              ],
+              "mean": 0.8440731163653,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.1892005922607805,
+                0.3434540697025912
+              ],
+              "ci95": [
+                0.17653939207725539,
+                0.35883444305428563
+              ],
+              "mean": 0.2625290621386072,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0939435513004158,
+                0.15233932580432996
+              ],
+              "ci95": [
+                0.09067757503666869,
+                0.1589114662272898
+              ],
+              "mean": 0.12099458293122067,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.10622337005025481,
+          "n": 20
+        },
+        "k_only": {
+          "ci90": [
+            0.12200782677970623,
+            0.12314390419805003
+          ],
+          "ci95": [
+            0.12193209050162912,
+            0.12326952186478307
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.00908232967823117,
+                0.09772353276580104
+              ],
+              "ci95": [
+                0.0,
+                0.10908826861917194
+              ],
+              "mean": 0.04772353276580104,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.12801484736173302,
+                0.12958946278309008
+              ],
+              "ci95": [
+                0.12789185009203774,
+                0.12980461222857992
+              ],
+              "mean": 0.12876534343932636,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114778125711867,
+                0.8124538784119245
+              ],
+              "ci95": [
+                0.8114490613387217,
+                0.8125323038614816
+              ],
+              "mean": 0.8118709680691435,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.45632613992342497,
+                0.5
+              ],
+              "ci95": [
+                0.45632613992342497,
+                0.5
+              ],
+              "mean": 0.4854420466411417,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.40946808510638294,
+                0.5
+              ],
+              "ci95": [
+                0.39393617021276595,
+                0.5
+              ],
+              "mean": 0.45946808510638293,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12255121269613778,
+          "n": 20
+        },
+        "pooled": {
+          "ci90": [
+            0.12977346982546298,
+            0.1301855023093429
+          ],
+          "ci95": [
+            0.12973543421104808,
+            0.13022283540762772
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                1.0,
+                1.0
+              ],
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "mean": 1.0,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.1399771747926524,
+                0.14080363025306544
+              ],
+              "ci95": [
+                0.13991406551550029,
+                0.14089868047067053
+              ],
+              "mean": 0.14036845629045575,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.8114706427204421,
+                0.8117806713464965
+              ],
+              "ci95": [
+                0.8114405980488407,
+                0.8118091060447724
+              ],
+              "mean": 0.8116314152344349,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.0,
+                0.0
+              ],
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "mean": 0.0,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.12997291408347827,
+          "n": 20
+        },
+        "ppo": {
+          "ci90": [
+            0.10808652783603033,
+            0.11350993662451973
+          ],
+          "ci95": [
+            0.10766270916258773,
+            0.11396486863070664
+          ],
+          "components": {
+            "abstention": {
+              "ci90": [
+                0.22361940549969136,
+                0.35842533634022766
+              ],
+              "ci95": [
+                0.21413694661331087,
+                0.3727908119655461
+              ],
+              "mean": 0.28757167578037923,
+              "n": 20
+            },
+            "brier": {
+              "ci90": [
+                0.10446257165314345,
+                0.11330019423666621
+              ],
+              "ci95": [
+                0.10360720506848273,
+                0.11407156025068603
+              ],
+              "mean": 0.1089089934444845,
+              "n": 20
+            },
+            "ea": {
+              "ci90": [
+                0.817836925748669,
+                0.8285376862704268
+              ],
+              "ci95": [
+                0.8168084344300969,
+                0.8295829192721251
+              ],
+              "mean": 0.8228088130869236,
+              "n": 20
+            },
+            "major_error": {
+              "ci90": [
+                0.12116558319511016,
+                0.250418969218117
+              ],
+              "ci95": [
+                0.11021755056321265,
+                0.2650762678740348
+              ],
+              "mean": 0.18551973567981148,
+              "n": 20
+            },
+            "very_major_error": {
+              "ci90": [
+                0.2529559840488484,
+                0.3704397806079123
+              ],
+              "ci95": [
+                0.24101937642692595,
+                0.37912115954374653
+              ],
+              "mean": 0.3147434298045295,
+              "n": 20
+            }
+          },
+          "interval": "seed_bootstrap",
+          "mean": 0.11086026834659254,
+          "n": 20
+        }
+      }
+    }
+  },
+  "cohort_rows": 10755,
+  "descriptive_L3_k50": {
+    "baseline": "A2",
+    "baseline_rps": 0.10147011302293105,
+    "candidate": "ecoff_weighted",
+    "candidate_rps": 0.11233338764293439,
+    "label": "already seen in Study E, not a clean confirmation",
+    "relative_reduction": -0.10705885995759534
+  },
+  "drug": "LEV",
+  "interaction": {
+    "association_only": true,
+    "coefficients": {
+      "L2": -0.2585152079210577,
+      "L3": -0.09710303315392563,
+      "L4": 0.059951035183520386,
+      "mutation": 3.57552132610046,
+      "mutation_L2": 0.03733410718208416,
+      "mutation_L3": -0.23313720963423365,
+      "mutation_L4": -0.3962060203859973,
+      "plate": -0.07211833995817298
+    },
+    "penalty": 0.0,
+    "sigma": 1.0554815476509503,
+    "status": "fit",
+    "success": false
+  },
+  "l3_label": "already seen in Study E, not a clean confirmation",
+  "label": "STUDY_E2",
+  "noninferiority_L2_L4": {
+    "binary_frozen_head": {
+      "binary": "binary_frozen_head",
+      "ci95": [
+        0.050348940846762266,
+        0.10296550535953555
+      ],
+      "interval": "wild_cluster_rademacher",
+      "mean": 0.07419050428550307,
+      "n": 20,
+      "n_sites": 22,
+      "point_mean": 0.0712905764056774,
+      "within_margin": false
+    },
+    "binary_l2sp": {
+      "binary": "binary_l2sp",
+      "ci95": [
+        0.05011124083499369,
+        0.10204139848394142
+      ],
+      "interval": "wild_cluster_rademacher",
+      "mean": 0.07366892235422999,
+      "n": 20,
+      "n_sites": 22,
+      "point_mean": 0.07083624883412351,
+      "within_margin": false
+    },
+    "passes": false
+  },
+  "omega": 20.0,
+  "omega_status": "source_loso",
+  "primary_L2_L4": {
+    "absolute_margin": 0.005455949736896806,
+    "absolute_reduction": 0.0028956246876813,
+    "baseline": "A2",
+    "candidate": "ecoff_weighted",
+    "ci95": [
+      -0.036309199253049845,
+      0.0696491767944287
+    ],
+    "clears_margin": false,
+    "interval": "wild_cluster_rademacher",
+    "leave_one_site_out": {
+      "max": 0.03403961608987134,
+      "min": -0.003102848450273125,
+      "n_sites": 22
+    },
+    "mean": 0.016179304446991463,
+    "n": 20,
+    "n_sites": 22,
+    "point_mean": 0.0180065999331672,
+    "point_reduction": 0.026536394462169773
+  },
+  "rho": 0.0,
+  "rho_status": "source_loso",
+  "sealed_files_opened": false,
+  "selection_k50": {
+    "A0": {
+      "ci90": [
+        0.13317758524065082,
+        0.13331185948309593
+      ],
+      "ci95": [
+        0.13316394978065124,
+        0.13332569171058128
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.9999101204386125,
+            0.9999236023728206
+          ],
+          "ci95": [
+            0.9999101204386125,
+            0.9999236023728206
+          ],
+          "mean": 0.9999146144166818,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.14498658892480887,
+            0.14518481623529333
+          ],
+          "ci95": [
+            0.14496682997752255,
+            0.14520183038458778
+          ],
+          "mean": 0.1450872615444384,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8114706427204421,
+            0.8117806713464965
+          ],
+          "ci95": [
+            0.8114405980488407,
+            0.8118091060447724
+          ],
+          "mean": 0.8116314152344349,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.13324410671191167,
+      "n": 20
+    },
+    "A1": {
+      "ci90": [
+        0.1228556405476568,
+        0.12417013532470945
+      ],
+      "ci95": [
+        0.12276986702048606,
+        0.12433697551262082
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.009720474564084128,
+            0.11712527172598566
+          ],
+          "ci95": [
+            0.0,
+            0.12777344235753635
+          ],
+          "mean": 0.057404797161901534,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.12930216254860238,
+            0.13107410094911387
+          ],
+          "ci95": [
+            0.12916980715595927,
+            0.1313096092792592
+          ],
+          "mean": 0.13012803269189283,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.811015736650445,
+            0.811734303708038
+          ],
+          "ci95": [
+            0.8109366024454034,
+            0.8117675686253296
+          ],
+          "mean": 0.8114251336267693,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.42612252001392276,
+            0.5
+          ],
+          "ci95": [
+            0.42612252001392276,
+            0.5
+          ],
+          "mean": 0.47537417333797427,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.40404255319148935,
+            0.5
+          ],
+          "ci95": [
+            0.3830851063829787,
+            0.5
+          ],
+          "mean": 0.45404255319148934,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.12349435969207145,
+      "n": 20
+    },
+    "A2": {
+      "ci90": [
+        0.10846156163016131,
+        0.10983786094090452
+      ],
+      "ci95": [
+        0.1083102102933047,
+        0.10998439910124588
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.3584914319084453,
+            0.46110663916899136
+          ],
+          "ci95": [
+            0.34885142718312956,
+            0.47179047750688013
+          ],
+          "mean": 0.41199281863022214,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.10546567361943043,
+            0.1086331037986501
+          ],
+          "ci95": [
+            0.10516787407985567,
+            0.10893299856562452
+          ],
+          "mean": 0.10700121349948166,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8426806589351263,
+            0.8501525800649381
+          ],
+          "ci95": [
+            0.8420045140376946,
+            0.8508052671922951
+          ],
+          "mean": 0.8464336510130458,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.1750433395203962,
+            0.29559454580505345
+          ],
+          "ci95": [
+            0.16504783029588224,
+            0.31034185672250203
+          ],
+          "mean": 0.231707338971432,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.08019542995275339,
+            0.11972334885873055
+          ],
+          "ci95": [
+            0.07833566366965045,
+            0.1245811511021295
+          ],
+          "mean": 0.0980953765107195,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.10911899473793611,
+      "n": 20
+    },
+    "A3": {
+      "ci90": [
+        0.12273879862652172,
+        0.12327585571101442
+      ],
+      "ci95": [
+        0.12269929820543563,
+        0.12335269117844115
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.0019818443285996765,
+            0.10382886931511774
+          ],
+          "ci95": [
+            0.0011864102103181736,
+            0.12698184432859966
+          ],
+          "mean": 0.052067229911918034,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.12888122469560304,
+            0.12977981494792026
+          ],
+          "ci95": [
+            0.1288271564502576,
+            0.12989449273955692
+          ],
+          "mean": 0.1293047460222712,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8114706427204421,
+            0.8117806713464965
+          ],
+          "ci95": [
+            0.8114405980488407,
+            0.8118091060447724
+          ],
+          "mean": 0.8116314152344349,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.425,
+            0.5
+          ],
+          "ci95": [
+            0.425,
+            0.5
+          ],
+          "mean": 0.475,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.4069055541873284,
+            0.49096638655462177
+          ],
+          "ci95": [
+            0.39538373612566846,
+            0.4975053078556263
+          ],
+          "mean": 0.45360882521193596,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.12298980452927136,
+      "n": 20
+    },
+    "A4": {
+      "ci90": [
+        0.10523117683078602,
+        0.10730060724989429
+      ],
+      "ci95": [
+        0.10503121503784006,
+        0.10752759748424592
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.1876964730848632,
+            0.3267931561008222
+          ],
+          "ci95": [
+            0.17521626752119152,
+            0.33627802698669124
+          ],
+          "mean": 0.2577124211448593,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.10225283006141248,
+            0.1065238127652623
+          ],
+          "ci95": [
+            0.101863177771929,
+            0.10700425601501863
+          ],
+          "mean": 0.10435247999307795,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8400106264579112,
+            0.8476067691199568
+          ],
+          "ci95": [
+            0.8392661997981261,
+            0.848190136276745
+          ],
+          "mean": 0.8439666484387629,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.18910747241924172,
+            0.34332913410080185
+          ],
+          "ci95": [
+            0.17632047654144042,
+            0.3588028172703623
+          ],
+          "mean": 0.2624773033540909,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.09402078586653653,
+            0.15243663856983708
+          ],
+          "ci95": [
+            0.0907827121098083,
+            0.15896964650478415
+          ],
+          "mean": 0.12108055844482735,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.10623806073739359,
+      "n": 20
+    },
+    "binary_frozen_head": {
+      "brier": 0.03304005301150843,
+      "ci90": [
+        0.03262984862738187,
+        0.03346277177078806
+      ],
+      "ci95": [
+        0.03253658510868702,
+        0.03356372876373074
+      ],
+      "interval": "seed_bootstrap",
+      "mean": 0.03304005301150843,
+      "n": 20
+    },
+    "binary_l2sp": {
+      "brier": 0.03349438058306231,
+      "ci90": [
+        0.03292318063384016,
+        0.03408127571254778
+      ],
+      "ci95": [
+        0.03283707386254206,
+        0.03420337510570134
+      ],
+      "interval": "seed_bootstrap",
+      "mean": 0.03349438058306231,
+      "n": 20
+    },
+    "ecoff_weighted": {
+      "ci90": [
+        0.1052181653757588,
+        0.10728649160286627
+      ],
+      "ci95": [
+        0.10502151596288029,
+        0.10751550421971492
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.1877250698330939,
+            0.32668354651639303
+          ],
+          "ci95": [
+            0.175263821004076,
+            0.3361660882369447
+          ],
+          "mean": 0.2576959117263569,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.10221788229975501,
+            0.10650920608905445
+          ],
+          "ci95": [
+            0.10185096221242626,
+            0.10698578324093312
+          ],
+          "mean": 0.10433062941718582,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8400713593359028,
+            0.8477229242187307
+          ],
+          "ci95": [
+            0.8393124010804495,
+            0.848359632813882
+          ],
+          "mean": 0.8440731163653,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.1892005922607805,
+            0.3434540697025912
+          ],
+          "ci95": [
+            0.17653939207725539,
+            0.35883444305428563
+          ],
+          "mean": 0.2625290621386072,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.0939435513004158,
+            0.15233932580432996
+          ],
+          "ci95": [
+            0.09067757503666869,
+            0.1589114662272898
+          ],
+          "mean": 0.12099458293122067,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.10622337005025481,
+      "n": 20
+    },
+    "k_only": {
+      "ci90": [
+        0.12200782677970623,
+        0.12314390419805003
+      ],
+      "ci95": [
+        0.12193209050162912,
+        0.12326952186478307
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.00908232967823117,
+            0.09772353276580104
+          ],
+          "ci95": [
+            0.0,
+            0.10908826861917194
+          ],
+          "mean": 0.04772353276580104,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.12801484736173302,
+            0.12958946278309008
+          ],
+          "ci95": [
+            0.12789185009203774,
+            0.12980461222857992
+          ],
+          "mean": 0.12876534343932636,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8114778125711867,
+            0.8124538784119245
+          ],
+          "ci95": [
+            0.8114490613387217,
+            0.8125323038614816
+          ],
+          "mean": 0.8118709680691435,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.45632613992342497,
+            0.5
+          ],
+          "ci95": [
+            0.45632613992342497,
+            0.5
+          ],
+          "mean": 0.4854420466411417,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.40946808510638294,
+            0.5
+          ],
+          "ci95": [
+            0.39393617021276595,
+            0.5
+          ],
+          "mean": 0.45946808510638293,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.12255121269613778,
+      "n": 20
+    },
+    "pooled": {
+      "ci90": [
+        0.12977346982546298,
+        0.1301855023093429
+      ],
+      "ci95": [
+        0.12973543421104808,
+        0.13022283540762772
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            1.0,
+            1.0
+          ],
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.1399771747926524,
+            0.14080363025306544
+          ],
+          "ci95": [
+            0.13991406551550029,
+            0.14089868047067053
+          ],
+          "mean": 0.14036845629045575,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.8114706427204421,
+            0.8117806713464965
+          ],
+          "ci95": [
+            0.8114405980488407,
+            0.8118091060447724
+          ],
+          "mean": 0.8116314152344349,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.12997291408347827,
+      "n": 20
+    },
+    "ppo": {
+      "ci90": [
+        0.10808652783603033,
+        0.11350993662451973
+      ],
+      "ci95": [
+        0.10766270916258773,
+        0.11396486863070664
+      ],
+      "components": {
+        "abstention": {
+          "ci90": [
+            0.22361940549969136,
+            0.35842533634022766
+          ],
+          "ci95": [
+            0.21413694661331087,
+            0.3727908119655461
+          ],
+          "mean": 0.28757167578037923,
+          "n": 20
+        },
+        "brier": {
+          "ci90": [
+            0.10446257165314345,
+            0.11330019423666621
+          ],
+          "ci95": [
+            0.10360720506848273,
+            0.11407156025068603
+          ],
+          "mean": 0.1089089934444845,
+          "n": 20
+        },
+        "ea": {
+          "ci90": [
+            0.817836925748669,
+            0.8285376862704268
+          ],
+          "ci95": [
+            0.8168084344300969,
+            0.8295829192721251
+          ],
+          "mean": 0.8228088130869236,
+          "n": 20
+        },
+        "major_error": {
+          "ci90": [
+            0.12116558319511016,
+            0.250418969218117
+          ],
+          "ci95": [
+            0.11021755056321265,
+            0.2650762678740348
+          ],
+          "mean": 0.18551973567981148,
+          "n": 20
+        },
+        "very_major_error": {
+          "ci90": [
+            0.2529559840488484,
+            0.3704397806079123
+          ],
+          "ci95": [
+            0.24101937642692595,
+            0.37912115954374653
+          ],
+          "mean": 0.3147434298045295,
+          "n": 20
+        }
+      },
+      "interval": "seed_bootstrap",
+      "mean": 0.11086026834659254,
+      "n": 20
+    }
+  },
+  "side_arm_negative_control": {
+    "L2": {
+      "bbse_prevalence": 0.27566973870520545,
+      "bbse_status": "solved",
+      "brier_bbse": 0.03349544962841791,
+      "brier_bcts_only": 0.036778093685290496,
+      "brier_identity": 0.037442629546558345,
+      "brier_mlls": 0.03335947014512154,
+      "mlls_prevalence": 0.2607304209183914,
+      "source_prevalence": 0.09959700633275763,
+      "true_target_prevalence": 0.23430522721302863
+    },
+    "L3": {
+      "bbse_prevalence": 0.21574694274099837,
+      "bbse_status": "solved",
+      "brier_bbse": 0.03922461033831189,
+      "brier_bcts_only": 0.03930054109287928,
+      "brier_identity": 0.041005346924902875,
+      "brier_mlls": 0.03921722485156265,
+      "mlls_prevalence": 0.2143014312886497,
+      "source_prevalence": 0.1417813033437092,
+      "true_target_prevalence": 0.21608040201005024
+    },
+    "L4": {
+      "bbse_prevalence": 0.07213719572836896,
+      "bbse_status": "solved",
+      "brier_bbse": 0.030199305217545113,
+      "brier_bcts_only": 0.029291374873886382,
+      "brier_identity": 0.029021364181021296,
+      "brier_mlls": 0.03076033358216479,
+      "mlls_prevalence": 0.06405782490253334,
+      "source_prevalence": 0.21509140412290936,
+      "true_target_prevalence": 0.08515945127382861
+    }
+  },
+  "stamps": {
+    "ist": "2026-11-14T11:14:35.929108+05:30",
+    "utc": "2026-11-14T05:44:35.929108+00:00"
+  },
+  "thresholds": {
+    "L2": {
+      "crossed": false,
+      "n_resistant": 692,
+      "n_susceptible": 6256,
+      "t_r": 0.16284604404839675,
+      "t_s": 0.08467314075391064
+    },
+    "L3": {
+      "crossed": false,
+      "n_resistant": 1412,
+      "n_susceptible": 8547,
+      "t_r": 0.21536815871666537,
+      "t_s": 0.08426345790254619
+    },
+    "L4": {
+      "crossed": false,
+      "n_resistant": 1106,
+      "n_susceptible": 4036,
+      "t_r": 0.23143402854259876,
+      "t_s": 0.15964216423928532
+    }
+  }
+}
