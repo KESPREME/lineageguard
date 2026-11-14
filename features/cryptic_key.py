@@ -86,6 +86,35 @@ def _coding_token(genome: str, locus: Locus, c_pos: int, ref: str, alt: str) -> 
     return locus.gene, f"{ref_aa}{amino}{alt_aa}"
 
 
+def call_matches_classified(
+    gene: str,
+    mutation: str,
+    kind: str,
+    codon: int | None,
+    classified: dict,
+) -> bool:
+    """True when one CRyPTIC row satisfies one classified WHO variant.
+
+    An amino-acid stop matches a coding indel at that codon. A loss-of-function
+    row matches nonsense, frameshift, or start loss in that gene. An ambiguous
+    ``X`` token is not a stop and does not match.
+    """
+    token = classified.get("token")
+    if token is not None and (str(gene), str(mutation)) == token:
+        return True
+    ter = classified.get("ter_codon")
+    if ter is not None and codon is not None and (str(gene), int(codon)) == ter:
+        if kind in {"frameshift", "inframe_indel"}:
+            return True
+    lof = classified.get("lof")
+    if lof is not None and str(gene) == lof and kind in {"nonsense", "frameshift", "start_loss"}:
+        return True
+    start = classified.get("start")
+    if start is not None and str(gene) == start and kind == "start_loss":
+        return True
+    return False
+
+
 def classify_who_variant(
     variant: str,
     loci: dict[str, Locus],

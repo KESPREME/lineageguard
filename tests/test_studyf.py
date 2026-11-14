@@ -13,7 +13,7 @@ from eval.studyf import (
 from features.alleles import Locus
 from features.catalogue import canonical_cryptic_key
 from features.consequence import coding_codon, consequence, is_confident_call
-from features.cryptic_key import classify_who_variant
+from features.cryptic_key import call_matches_classified, classify_who_variant
 
 _LOCI = {
     "inhA": Locus("inhA", 1674202, 1675011, "+"),
@@ -86,3 +86,13 @@ def test_inha_upstream_is_named_on_fabg1_and_a_stop_is_a_codon():
     assert stop["token"] is None
     assert stop["ter_codon"] == ("ethA", 131)
     assert classify_who_variant("ethA_LoF", _LOCI)["lof"] == "ethA"
+
+
+def test_stop_and_lof_match_a_frameshift_not_an_ambiguous_codon():
+    stop = classify_who_variant("ethA_p.Cys131Ter", _LOCI)
+    lof = classify_who_variant("ethA_LoF", _LOCI)
+    assert call_matches_classified("ethA", "391_del_c", "frameshift", 131, stop)
+    assert call_matches_classified("ethA", "391_del_c", "frameshift", 131, lof)
+    assert not call_matches_classified("ethA", "C131X", "other", 131, stop)
+    assert not call_matches_classified("ethA", "C131W", "missense", 131, stop)
+    assert call_matches_classified("fabG1", "c-15t", "promoter", None, {"token": ("fabG1", "c-15t"), "ter_codon": None, "lof": None, "start": None})

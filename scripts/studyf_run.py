@@ -232,6 +232,9 @@ def _calls(cohort: pd.DataFrame, genes: list[str]):
         kind = consequence(mutation, indel_length=indel)
         if kind == "other":
             continue
+        parsed = parse_protein(mutation)
+        amino = record.AMINO_ACID_NUMBER if pd.notna(record.AMINO_ACID_NUMBER) else None
+        codon = coding_codon(mutation, amino)
         if kind == "synonymous":
             # Kept only for the leaky reference. Not a model feature.
             rows.append(
@@ -247,9 +250,6 @@ def _calls(cohort: pd.DataFrame, genes: list[str]):
                 }
             )
             continue
-        parsed = parse_protein(mutation)
-        amino = record.AMINO_ACID_NUMBER if pd.notna(record.AMINO_ACID_NUMBER) else None
-        codon = coding_codon(mutation, amino)
         score = None
         if kind == "missense" and parsed is not None:
             score = blosum62(parsed[0], parsed[2])
@@ -303,7 +303,7 @@ def _leaky_mask(frame: pd.DataFrame, drug: str, who_name: str, genes: list[str],
     The mask is a reference. It is not a model feature. Ambiguous ``X`` codon
     rows are not treated as stops.
     """
-    from features.cryptic_key import classify_who_variant
+    from features.cryptic_key import call_matches_classified, classify_who_variant
     from features.who_map import load_genome
 
     catalogue = load_graded_list_named(
@@ -330,6 +330,7 @@ def _leaky_mask(frame: pd.DataFrame, drug: str, who_name: str, genes: list[str],
             starts.add(classified["start"])
     call = np.zeros(n_rows, dtype=bool)
     matched_keys = set()
+    present = []
     if not frame.empty:
         for record in frame.itertuples(index=False):
             pair = (str(record.gene), str(record.mutation))
@@ -338,6 +339,7 @@ def _leaky_mask(frame: pd.DataFrame, drug: str, who_name: str, genes: list[str],
                 codon = None
             else:
                 codon = int(raw_codon)
+            present.append((str(record.gene), str(record.mutation), str(record.kind), codon))
             hit = pair in tokens
             if (str(record.gene), codon) in ter and record.kind in {"frameshift", "inframe_indel"}:
                 hit = True
@@ -347,7 +349,35 @@ def _leaky_mask(frame: pd.DataFrame, drug: str, who_name: str, genes: list[str],
                 hit = True
             if hit:
                 call[int(record.row)] = True
-                matched_keys.add(pair if codon is None else pair)
+                matched_keys.add(pair)
+    present = list(dict.fromkeys(present))
+    matched_by = {"token": 0, "ter_codon": 0, "lof": 0, "start": 0}
+    unparsed = []
+    absent = []
+    matched_variants = []
+    for variant in keep["who_variant"].astype(str):
+        classified = classify_who_variant(variant, loci, genome)
+        if classified["token"] is None and classified["ter_codon"] is None and classified["lof"] is None and classified["start"] is None:
+            unparsed.append(variant)
+            continue
+        hit_class = None
+        for gene, mutation, kind, codon in present:
+            if not call_matches_classified(gene, mutation, kind, codon, classified):
+                continue
+            if classified["token"] is not None and (gene, mutation) == classified["token"]:
+                hit_class = "token"
+            elif classified["ter_codon"] is not None and codon is not None and (gene, codon) == classified["ter_codon"]:
+                hit_class = "ter_codon"
+            elif classified["lof"] is not None and gene == classified["lof"]:
+                hit_class = "lof"
+            elif classified["start"] is not None and gene == classified["start"]:
+                hit_class = "start"
+            break
+        if hit_class is None:
+            absent.append(variant)
+            continue
+        matched_by[hit_class] += 1
+        matched_variants.append(variant)
     audit = {
         "grade12_rows": int(len(keep)),
         "exact_tokens": len(tokens),
@@ -355,6 +385,13 @@ def _leaky_mask(frame: pd.DataFrame, drug: str, who_name: str, genes: list[str],
         "lof_genes": sorted(lof),
         "start_genes": sorted(starts),
         "matched_cryptic_tokens": len(matched_keys),
+        "catalogue_keys_matched": len(matched_variants),
+        "catalogue_keys_absent": len(absent),
+        "catalogue_keys_unparsed": len(unparsed),
+        "matched_by": matched_by,
+        "matched_variants": sorted(matched_variants),
+        "absent_variants": sorted(absent),
+        "unparsed_variants": sorted(unparsed),
     }
     return call, audit
 
