@@ -758,11 +758,13 @@ def _pool(records, targets):
         scores[family] = {}
         rungs = chosen[0]["raw_scores"][family]
         for rung in rungs:
-            scores[family][rung] = np.concatenate([record["raw_scores"][family][rung] for record in chosen])
+            if all(rung in record["raw_scores"][family] for record in chosen):
+                scores[family][rung] = np.concatenate([record["raw_scores"][family][rung] for record in chosen])
     if "ordinal" in chosen[0]["raw_scores"]:
         scores["ordinal"] = {}
         for rung in chosen[0]["raw_scores"]["ordinal"]:
-            scores["ordinal"][rung] = np.concatenate([record["raw_scores"]["ordinal"][rung] for record in chosen])
+            if all("ordinal" in record["raw_scores"] and rung in record["raw_scores"]["ordinal"] for record in chosen):
+                scores["ordinal"][rung] = np.concatenate([record["raw_scores"]["ordinal"][rung] for record in chosen])
     return {"y": y, "lineage": lineage, "site": site, "rule": rule, "strata": strata, "scores": scores}
 
 
