@@ -70,6 +70,7 @@ def build_matrix(
     loci: dict[str, Locus] | None = None,
     genome: str = "",
     collision_index: dict | None = None,
+    carrier_rows: np.ndarray | None = None,
 ) -> dict:
     if "SEALED" in cohort.columns and bool(cohort["SEALED"].fillna(False).any()):
         raise SealedPathError("Feature matrix refused rows marked SEALED.")
@@ -224,11 +225,13 @@ def build_matrix(
         if drug == "INH" and gene == "katG" and (catalogue_grade == "3"):
             katg_g3.add(row)
 
-    # Frequency filter on this source fold.
+    # Frequency filter. carrier_rows restricts the count to source rows.
+    carrier_set = None if carrier_rows is None else set(int(row) for row in np.asarray(carrier_rows).tolist())
     kept = []
     rare_pools: dict[str, set[int]] = defaultdict(set)
     for feature, rows in present.items():
-        if len(rows) >= min_carriers:
+        count = len(rows) if carrier_set is None else sum(1 for row in rows if row in carrier_set)
+        if count >= min_carriers:
             kept.append(feature)
         else:
             info = meta[feature]
