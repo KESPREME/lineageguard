@@ -66,12 +66,13 @@ def canonical_cryptic_key(variant: str) -> tuple[str, str] | None:
         return None
     nucleotide = _NUC.match(str(variant))
     if nucleotide:
-        pos = nucleotide.group("pos")
-        alt = nucleotide.group("alt").lower()
-        if pos.startswith("-"):
-            token = f"c{pos}{alt}"
-        else:
-            token = f"c{pos}{alt}"
+        # CRyPTIC writes the reference base, then the position, then the
+        # alternate: t-7c, not a hardcoded leading c.
+        token = (
+            f"{nucleotide.group('ref').lower()}"
+            f"{nucleotide.group('pos')}"
+            f"{nucleotide.group('alt').lower()}"
+        )
         return nucleotide.group("gene"), token
     return None
 

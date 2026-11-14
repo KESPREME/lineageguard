@@ -56,7 +56,7 @@ from eval.studyf import (  # noqa: E402
 )
 from features.blosum62 import blosum62  # noqa: E402
 from features.catalogue import load_graded_list_named  # noqa: E402
-from features.consequence import consequence, is_confident_call, parse_protein  # noqa: E402
+from features.consequence import coding_codon, consequence, is_confident_call, parse_protein  # noqa: E402
 from features.matrix import passes_allele_frequency  # noqa: E402
 from models.logistic import fit_logistic  # noqa: E402
 from scripts.stage2_pilot import _mutations  # noqa: E402
@@ -214,7 +214,7 @@ def _cohort(drug: str, ecoff: float):
     return cohort.reset_index(drop=True), counts
 
 
-def _calls(cohort: pd.DataFrame, genes: list[str]) -> pd.DataFrame:
+def _calls(cohort: pd.DataFrame, genes: list[str]):
     mutations = _mutations(genes, set(cohort["UNIQUEID"].astype(str)))
     index = {sample: i for i, sample in enumerate(cohort["UNIQUEID"].astype(str))}
     rows = []
@@ -230,12 +230,26 @@ def _calls(cohort: pd.DataFrame, genes: list[str]) -> pd.DataFrame:
             continue
         indel = float(record.INDEL_LENGTH) if pd.notna(record.INDEL_LENGTH) else None
         kind = consequence(mutation, indel_length=indel)
-        if kind in {"synonymous", "other"}:
+        if kind == "other":
+            continue
+        if kind == "synonymous":
+            # Kept only for the leaky reference. Not a model feature.
+            rows.append(
+                {
+                    "row": row,
+                    "gene": str(record.GENE),
+                    "mutation": mutation,
+                    "kind": kind,
+                    "codon": codon,
+                    "blosum": None,
+                    "dosage": 1.0 if frs != frs else frs,
+                    "reference_only": True,
+                }
+            )
             continue
         parsed = parse_protein(mutation)
-        codon = int(record.AMINO_ACID_NUMBER) if pd.notna(record.AMINO_ACID_NUMBER) else None
-        if codon is None and parsed is not None:
-            codon = parsed[1]
+        amino = record.AMINO_ACID_NUMBER if pd.notna(record.AMINO_ACID_NUMBER) else None
+        codon = coding_codon(mutation, amino)
         score = None
         if kind == "missense" and parsed is not None:
             score = blosum62(parsed[0], parsed[2])
@@ -248,28 +262,101 @@ def _calls(cohort: pd.DataFrame, genes: list[str]) -> pd.DataFrame:
                 "codon": codon,
                 "blosum": score,
                 "dosage": 1.0 if frs != frs else frs,
+                "reference_only": False,
             }
         )
     frame = pd.DataFrame(rows)
     if frame.empty:
-        return frame
+        return frame, frame
     frame["variant"] = frame["gene"] + ":" + frame["mutation"]
     frame = frame.sort_values("dosage").drop_duplicates(["row", "variant"], keep="last")
-    return frame.reset_index(drop=True)
+    frame = frame.reset_index(drop=True)
+    model = frame.loc[~frame["reference_only"]].reset_index(drop=True)
+    return model, frame
 
 
-def _leaky_keys(drug: str, who_name: str) -> set[tuple[str, str]]:
+def _study_loci(genes: list[str]):
+    from features.alleles import Locus
+
+    inventory = json.loads((ROOT / "outputs" / "stage6" / "inventory.json").read_text(encoding="utf-8"))
+    coordinates = {}
+    for drug in ("ETH", "CFZ", "BDQ"):
+        for gene, spec in inventory["drugs"][drug]["gene_coordinates"].items():
+            coord = spec.get("coordinates")
+            if isinstance(coord, dict):
+                coordinates[gene] = coord
+    study = yaml.safe_load((ROOT / "config" / "study.yaml").read_text(encoding="utf-8"))
+    for group in study.get("loci", {}).values():
+        for entry in group:
+            coordinates.setdefault(entry["gene"], entry)
+    loci = {}
+    for gene in genes:
+        coord = coordinates.get(gene)
+        if isinstance(coord, dict):
+            loci[gene] = Locus(gene, int(coord["start"]), int(coord["end"]), str(coord["strand"]))
+    return loci
+
+
+def _leaky_mask(frame: pd.DataFrame, drug: str, who_name: str, genes: list[str], n_rows: int) -> tuple[np.ndarray, dict]:
+    """Isolates carrying a reconstructed WHO v2 grade 1 or 2 allele.
+
+    The mask is a reference. It is not a model feature. Ambiguous ``X`` codon
+    rows are not treated as stops.
+    """
+    from features.cryptic_key import classify_who_variant
+    from features.who_map import load_genome
+
     catalogue = load_graded_list_named(
         assert_development_path(RAW / "who" / "web_annex_b.bin"),
         {who_name: drug},
     )
     grades = catalogue["grade_2nd_reconstructed"].astype(str)
     keep = catalogue[grades.isin(["1", "2"])]
-    keys = set()
-    for gene, mutation in zip(keep["cryptic_gene"].astype(str), keep["cryptic_mutation"].astype(str), strict=True):
-        if gene != "None" and mutation != "None":
-            keys.add((gene, mutation))
-    return keys
+    loci = _study_loci(genes)
+    genome = load_genome(assert_development_path(RAW / "cryptic" / "NC_000962.3.fasta"))
+    tokens = set()
+    ter = set()
+    lof = set()
+    starts = set()
+    for variant in keep["who_variant"].astype(str):
+        classified = classify_who_variant(variant, loci, genome)
+        if classified["token"] is not None:
+            tokens.add(classified["token"])
+        if classified["ter_codon"] is not None:
+            ter.add(classified["ter_codon"])
+        if classified["lof"] is not None:
+            lof.add(classified["lof"])
+        if classified["start"] is not None:
+            starts.add(classified["start"])
+    call = np.zeros(n_rows, dtype=bool)
+    matched_keys = set()
+    if not frame.empty:
+        for record in frame.itertuples(index=False):
+            pair = (str(record.gene), str(record.mutation))
+            raw_codon = record.codon
+            if raw_codon is None or (isinstance(raw_codon, float) and raw_codon != raw_codon):
+                codon = None
+            else:
+                codon = int(raw_codon)
+            hit = pair in tokens
+            if (str(record.gene), codon) in ter and record.kind in {"frameshift", "inframe_indel"}:
+                hit = True
+            if str(record.gene) in lof and record.kind in {"nonsense", "frameshift", "start_loss"}:
+                hit = True
+            if str(record.gene) in starts and record.kind == "start_loss":
+                hit = True
+            if hit:
+                call[int(record.row)] = True
+                matched_keys.add(pair if codon is None else pair)
+    audit = {
+        "grade12_rows": int(len(keep)),
+        "exact_tokens": len(tokens),
+        "ter_codons": len(ter),
+        "lof_genes": sorted(lof),
+        "start_genes": sorted(starts),
+        "matched_cryptic_tokens": len(matched_keys),
+    }
+    return call, audit
 
 
 def _clade_and_catalogue(frame: pd.DataFrame, source: np.ndarray, y: np.ndarray, lineage: np.ndarray, sublineage: np.ndarray):
@@ -557,7 +644,7 @@ def _run_drug(plan: dict, drug: str, lengths: dict) -> dict:
     lineage = cohort["LINEAGE_CODE"].astype(str).to_numpy()
     sublineage = cohort["SUBLINEAGE"].astype(str).to_numpy()
     site = cohort["SITEID"].astype(str).to_numpy()
-    frame = _calls(cohort, genes)
+    frame, observed = _calls(cohort, genes)
     print("calls", drug, len(frame), flush=True)
     proteins = _proteins(genes)
     try:
@@ -570,18 +657,12 @@ def _run_drug(plan: dict, drug: str, lengths: dict) -> dict:
     rungs = RUNGS_WITH_ESM if llr else RUNGS_NO_ESM
     who = {"ETH": "Ethionamide", "CFZ": "Clofazimine", "BDQ": "Bedaquiline"}
     try:
-        leaky = _leaky_keys(drug, who[drug])
-    except Exception as exc:
-        leaky = set()
-        leaky_error = str(exc)
-    else:
+        leaky_call, leaky_audit = _leaky_mask(observed, drug, who[drug], genes, len(cohort))
         leaky_error = None
-    leaky_call = np.zeros(len(cohort), dtype=bool)
-    if leaky and not frame.empty:
-        pairs = list(zip(frame["gene"], frame["mutation"], strict=True))
-        hit_rows = [int(row) for row, pair in zip(frame["row"], pairs, strict=True) if pair in leaky]
-        if hit_rows:
-            leaky_call[np.asarray(hit_rows, dtype=int)] = True
+    except Exception as exc:
+        leaky_call = np.zeros(len(cohort), dtype=bool)
+        leaky_audit = {}
+        leaky_error = str(exc)
     expert = plan["catalogue"]["expert_lof"][drug]
     from core.audit import assert_table_allowed
     import pandas as pd
@@ -684,8 +765,11 @@ def _run_drug(plan: dict, drug: str, lengths: dict) -> dict:
                 "raw_scores": raw_scores,
                 "ordinal": ordinal,
                 "n_catalogued": len(catalogued),
+                "n_alleles": len(carrier_count),
+                "n_alleles_at_least_5": int(sum(1 for count in carrier_count.values() if count >= 5)),
                 "n_clade": len(clade),
                 "missing_codon_weights": missing_codon,
+                "leaky_rows": leaky_call[target_rows],
                 "choices": choices,
                 "inner_scores": inner_scores,
                 "leaky_rate": float(leaky_call[target_rows].mean()) if len(target_rows) else None,
@@ -718,7 +802,8 @@ def _run_drug(plan: dict, drug: str, lengths: dict) -> dict:
             for record in fold_records
         },
         "leaky_error": leaky_error,
-        "leaky_keys": len(leaky) if isinstance(leaky, set) else 0,
+        "leaky_audit": leaky_audit,
+        "not_preregistered_operating_points": _not_preregistered(fold_records),
         "B4": esm_status,
         "esm_genes": sorted(proteins),
         "plm_claim": plm,
@@ -896,6 +981,37 @@ def _lineage_table(cohort):
     return table
 
 
+def _not_preregistered(records) -> dict:
+    """Sensitivity at a less extreme specificity. Not a success metric."""
+    chosen = [record for record in records if record["target"] in {"L2", "L3", "L4"}]
+    y = np.concatenate([record["y"] for record in chosen])
+    leaky = np.concatenate([record["leaky_rows"] for record in chosen]).astype(bool)
+    tp = int(((y == 1) & leaky).sum())
+    fn = int(((y == 1) & ~leaky).sum())
+    tn = int(((y == 0) & ~leaky).sum())
+    fp = int(((y == 0) & leaky).sum())
+    spec = tn / (tn + fp) if tn + fp else 1.0
+    out = {
+        "label": "not_preregistered",
+        "leaky_reference": {
+            "n": int(len(y)),
+            "resistant": int(y.sum()),
+            "sensitivity": None if tp + fn == 0 else tp / (tp + fn),
+            "specificity": spec,
+            "ppv": None if tp + fp == 0 else tp / (tp + fp),
+            "called_resistant": int(leaky.sum()),
+        },
+        "logistic": {},
+    }
+    for rung in ("B0", "full"):
+        scores = np.concatenate([record["raw_scores"]["logistic"][rung] for record in chosen])
+        out["logistic"][rung] = {
+            "sensitivity_at_specificity_0.90": operating_point(y, scores, 0.90),
+            "sensitivity_at_leaky_reference_specificity": operating_point(y, scores, spec),
+        }
+    return out
+
+
 def _public_fold(record):
     return {
         "target": record["target"],
@@ -903,6 +1019,8 @@ def _public_fold(record):
         "resistant": int(record["y"].sum()),
         "rule_specificity": record["rule_specificity"],
         "n_catalogued": record["n_catalogued"],
+        "n_alleles": record["n_alleles"],
+        "n_alleles_at_least_5": record["n_alleles_at_least_5"],
         "n_clade": record["n_clade"],
         "missing_codon_weights": record["missing_codon_weights"],
         "strata": {name: int(mask.sum()) for name, mask in record["strata"].items()},

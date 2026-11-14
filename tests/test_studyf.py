@@ -10,6 +10,16 @@ from eval.studyf import (
     safe_auroc,
     truncation_weight,
 )
+from features.alleles import Locus
+from features.catalogue import canonical_cryptic_key
+from features.consequence import coding_codon, consequence, is_confident_call
+from features.cryptic_key import classify_who_variant
+
+_LOCI = {
+    "inhA": Locus("inhA", 1674202, 1675011, "+"),
+    "fabG1": Locus("fabG1", 1673440, 1674183, "+"),
+    "ethA": Locus("ethA", 4326004, 4327473, "-"),
+}
 
 
 def test_fisher_requires_five_carriers_and_enrichment():
@@ -47,3 +57,32 @@ def test_very_major_error_uses_all_resistant_isolates():
     point = operating_point(y, scores, 1.0)
     assert point["very_major_error"] == 0.5
     assert point["major_error"] == 0.0
+
+
+def test_ambiguous_x_codon_is_not_a_stop():
+    assert not is_confident_call("N114X")
+    assert consequence("N114X") == "other"
+    assert is_confident_call("1343_del_a")
+    assert consequence("1343_del_a") == "frameshift"
+
+
+def test_promoter_key_keeps_the_reference_base():
+    assert canonical_cryptic_key("ethA_c.-7T>C") == ("ethA", "t-7c")
+    assert canonical_cryptic_key("inhA_c.-777C>T") == ("inhA", "c-777t")
+
+
+def test_indel_codon_uses_the_coding_coordinate():
+    assert coding_codon("1343_del_a", None) == 448
+    assert coding_codon("-8_ins_t", None) is None
+    assert coding_codon("S266R", None) == 266
+    assert coding_codon("1343_del_a", 10) == 10
+
+
+def test_inha_upstream_is_named_on_fabg1_and_a_stop_is_a_codon():
+    assert classify_who_variant("inhA_c.-777C>T", _LOCI)["token"] == ("fabG1", "c-15t")
+    assert classify_who_variant("inhA_c.-770T>A", _LOCI)["token"] == ("fabG1", "t-8a")
+    assert classify_who_variant("ethA_c.-7T>C", _LOCI)["token"] == ("ethA", "t-7c")
+    stop = classify_who_variant("ethA_p.Cys131Ter", _LOCI)
+    assert stop["token"] is None
+    assert stop["ter_codon"] == ("ethA", 131)
+    assert classify_who_variant("ethA_LoF", _LOCI)["lof"] == "ethA"

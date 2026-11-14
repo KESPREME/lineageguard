@@ -130,7 +130,12 @@ def test_position_join_of_the_named_variants():
         assert row["mapped"], (variant, row["reason"])
         got = {(item["gene"], item["mutation"]) for item in row["tokens"]}
         assert token in got, (variant, got)
-        assert row["string_join_rows"] == 0
+        # inhA upstream bases are stored under fabG1, so the WHO gene name
+        # still misses. katG_c.-10A>C is already the CRyPTIC token a-10c.
+        if variant == "katG_c.-10A>C":
+            assert row["string_join_rows"] > 0
+        else:
+            assert row["string_join_rows"] == 0
 
 
 def test_l203l_keeps_the_grade1_allele_when_a_second_allele_disagrees():

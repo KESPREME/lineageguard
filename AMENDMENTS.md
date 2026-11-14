@@ -401,3 +401,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The plan asked whether the full logistic model beats B0 on pooled L2+L3+L4 by a sensitivity gain of 0.03, an AUROC gain of 0.02, and an AUPRC gain of 0.02, with the stated lower bounds. Ethionamide misses sensitivity and AUPRC. Clofazimine misses all three point margins.
 - **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
 - **Effect on sealed data:** none.
+
+## A42. Study F audit fixes, before the rerun
+
+- **UTC:** 2026-11-14T09:02:27.137407+00:00
+- **IST:** 2026-11-14T14:32:27.137407+05:30
+- **What changed:** Two pipeline bugs. The WHO v2 string match wrote every promoter with a leading `c` and kept the gene named in the WHO string, so `inhA_c.-777C>T` did not become `fabG1 c-15t` and `ethA_c.-7T>C` did not become `t-7c`. Amino-acid stops were looked up as `C131*`, a token the mutation table does not contain. `C131X` rows are ambiguous codons (`IS_NULL`, alternate base `x`), not stops; they stay excluded. A stop now matches a coding indel at that codon, and an `ethA_LoF` / `Rv0678_LoF` / `pepQ_LoF` row matches a frameshift or start-loss in that gene. Separately, coding indels had a null amino-acid column, so the truncation weight fell back to 1. The codon is now `(c. position - 1) // 3 + 1`, the same conversion already used in `features/matrix.py`. Upstream indel coordinates stay missing. The Study F margins are unchanged. A39 and A40 are unchanged. No model has been refit under this amendment.
+- **Reason:** The development reference sensitivities were 0.03155680224403927 (ethionamide), 0.017994858611825194 (clofazimine) and 0.04065040650406504 (bedaquiline), from `outputs/stage11/leaky_reference.json` at `studyF-dev`. Of 81 parsed ethionamide grade 1+2 keys, 10 matched a CRyPTIC token. `fabG1 c-15t` alone is carried by 789 of 1548 ethionamide-resistant isolates in this cohort. The 495 ethionamide rows with no codon were frameshift indels. Within-lineage clofazimine B0 AUROC values were 0.5452023856510109, 0.5103936311366651 and 0.500987895761907, so the pooled value 0.4487349174367169 is not an inverted label. `mmpR5` has no rows; both tables use `Rv0678`. inhA and fabG1 are absent from the clofazimine gene list on purpose.
+- **Informed by dev pilot / U3 / veto:** yes. The audit read the development outputs and the development mutation table. No sealed file was opened.
+- **Effect on sealed data:** none.
