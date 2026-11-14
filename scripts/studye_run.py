@@ -141,15 +141,19 @@ def build_cohort(drug: str, ecoff: float, phenotypes, plates, genomes, wgs) -> t
     rows["LINEAGE_CODE"] = rows["LINEAGE"].map(LINEAGE_MAP)
     rows["ECOFF_CALL"] = [ecoff_call(value, ecoff) for value in rows["MIC"]]
     counts["straddle"] = int((rows["ECOFF_CALL"] == "straddle").sum())
-    counts["left_censored"] = int(rows["MIC"].astype(str).str.startswith("<=").sum() + rows["MIC"].astype(str).str.startswith("<").sum() - rows["MIC"].astype(str).str.startswith("<=").sum())
-    counts["left_censored"] = int(rows["MIC"].astype(str).str.startswith("<").sum())
-    counts["right_censored"] = int(rows["MIC"].astype(str).str.startswith(">").sum())
-    counts["exact"] = int(len(rows) - counts["left_censored"] - counts["right_censored"])
+    counts["left_censored_before_dedup"] = int(rows["MIC"].astype(str).str.startswith("<").sum())
+    counts["right_censored_before_dedup"] = int(rows["MIC"].astype(str).str.startswith(">").sum())
+    counts["exact_before_dedup"] = int(len(rows) - counts["left_censored_before_dedup"] - counts["right_censored_before_dedup"])
     rows["REPORTED_BINARY"] = rows["BINARY_PHENOTYPE"]
     rows["BINARY_PHENOTYPE"] = rows["ECOFF_CALL"]
     wgs_frame = wgs.reset_index() if "UNIQUEID" not in wgs.columns else wgs
     cohort, dedup_counts = deduplicate(rows, wgs_frame)
     counts.update(dedup_counts)
+    mic = cohort["MIC"].astype(str)
+    counts["left_censored"] = int(mic.str.startswith("<").sum())
+    counts["right_censored"] = int(mic.str.startswith(">").sum())
+    counts["exact"] = int(len(cohort) - counts["left_censored"] - counts["right_censored"])
+    counts["straddle"] = int((cohort["ECOFF_CALL"] == "straddle").sum())
     by_lineage = {}
     for code, part in cohort.groupby("LINEAGE_CODE"):
         by_lineage[str(code)] = {

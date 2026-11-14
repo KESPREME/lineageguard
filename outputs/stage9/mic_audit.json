@@ -1,0 +1,315 @@
+{
+  "drugs": {
+    "EMB": {
+      "counts": {
+        "by_lineage": {
+          "L1": {
+            "R": 71,
+            "S": 467,
+            "n": 538,
+            "straddle": 0,
+            "ukmyc5": 367,
+            "ukmyc6": 171
+          },
+          "L2": {
+            "R": 1035,
+            "S": 2797,
+            "n": 3832,
+            "straddle": 0,
+            "ukmyc5": 1824,
+            "ukmyc6": 2008
+          },
+          "L3": {
+            "R": 162,
+            "S": 623,
+            "n": 785,
+            "straddle": 0,
+            "ukmyc5": 539,
+            "ukmyc6": 246
+          },
+          "L4": {
+            "R": 762,
+            "S": 4661,
+            "n": 5423,
+            "straddle": 0,
+            "ukmyc5": 1881,
+            "ukmyc6": 3542
+          }
+        },
+        "exact": 10014,
+        "exact_before_dedup": 10252,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_unparsed": 55,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 163,
+        "excluded_no_genome": 4782,
+        "excluded_no_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 24,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 4283,
+        "excluded_untrusted": 0,
+        "left_censored": 30,
+        "left_censored_before_dedup": 37,
+        "phenotype_rows": 21681,
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 248,
+        "right_censored": 534,
+        "right_censored_before_dedup": 537,
+        "rows": 10578,
+        "rows_after_subject_dedup": 10578,
+        "rows_before_dedup": 10826,
+        "straddle": 0,
+        "subject_pairs": 10578,
+        "subject_pairs_with_discordant_phenotype": 33
+      },
+      "wells": {
+        "by_design": {
+          "UKMYC5": [
+            "<=0.06",
+            "0.12",
+            "0.25",
+            "0.5",
+            "1.0",
+            "2.0",
+            "4.0",
+            "8.0",
+            ">8"
+          ],
+          "UKMYC6": [
+            "<=0.25",
+            "0.5",
+            "1.0",
+            "2.0",
+            "4.0",
+            "8.0",
+            "16.0",
+            "32.0",
+            ">32"
+          ]
+        },
+        "designs_differ": true,
+        "points": [
+          0.12,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0,
+          8.0,
+          16.0,
+          32.0
+        ]
+      }
+    },
+    "LEV": {
+      "counts": {
+        "by_lineage": {
+          "L1": {
+            "R": 42,
+            "S": 497,
+            "n": 539,
+            "straddle": 0,
+            "ukmyc5": 367,
+            "ukmyc6": 172
+          },
+          "L2": {
+            "R": 892,
+            "S": 2915,
+            "n": 3807,
+            "straddle": 0,
+            "ukmyc5": 1757,
+            "ukmyc6": 2050
+          },
+          "L3": {
+            "R": 172,
+            "S": 624,
+            "n": 796,
+            "straddle": 0,
+            "ukmyc5": 550,
+            "ukmyc6": 246
+          },
+          "L4": {
+            "R": 478,
+            "S": 5135,
+            "n": 5613,
+            "straddle": 0,
+            "ukmyc5": 1891,
+            "ukmyc6": 3722
+          }
+        },
+        "exact": 10115,
+        "exact_before_dedup": 10350,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_unparsed": 24,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 173,
+        "excluded_no_genome": 4892,
+        "excluded_no_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 25,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3978,
+        "excluded_untrusted": 0,
+        "left_censored": 288,
+        "left_censored_before_dedup": 337,
+        "phenotype_rows": 21681,
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 286,
+        "right_censored": 352,
+        "right_censored_before_dedup": 354,
+        "rows": 10755,
+        "rows_after_subject_dedup": 10755,
+        "rows_before_dedup": 11041,
+        "straddle": 0,
+        "subject_pairs": 10755,
+        "subject_pairs_with_discordant_phenotype": 9
+      },
+      "wells": {
+        "by_design": {
+          "UKMYC5": [
+            "<=0.12",
+            "0.25",
+            "0.5",
+            "1.0",
+            "2.0",
+            "4.0",
+            "8.0",
+            ">8"
+          ],
+          "UKMYC6": [
+            "<=0.12",
+            "0.25",
+            "0.5",
+            "1.0",
+            "2.0",
+            "4.0",
+            "8.0",
+            ">8"
+          ]
+        },
+        "designs_differ": false,
+        "points": [
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0,
+          8.0
+        ]
+      }
+    },
+    "MXF": {
+      "counts": {
+        "by_lineage": {
+          "L1": {
+            "R": 30,
+            "S": 475,
+            "n": 505,
+            "straddle": 0,
+            "ukmyc5": 352,
+            "ukmyc6": 153
+          },
+          "L2": {
+            "R": 818,
+            "S": 2909,
+            "n": 3727,
+            "straddle": 0,
+            "ukmyc5": 1760,
+            "ukmyc6": 1967
+          },
+          "L3": {
+            "R": 91,
+            "S": 655,
+            "n": 746,
+            "straddle": 0,
+            "ukmyc5": 502,
+            "ukmyc6": 244
+          },
+          "L4": {
+            "R": 420,
+            "S": 4845,
+            "n": 5265,
+            "straddle": 0,
+            "ukmyc5": 1804,
+            "ukmyc6": 3461
+          }
+        },
+        "exact": 9022,
+        "exact_before_dedup": 9231,
+        "excluded_duplicated_image": 0,
+        "excluded_mic_unparsed": 27,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_n_lineages_ge_2": 165,
+        "excluded_no_genome": 4762,
+        "excluded_no_plate": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_not_day14": 1548,
+        "excluded_not_m_tuberculosis": 24,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 4639,
+        "excluded_untrusted": 0,
+        "left_censored": 599,
+        "left_censored_before_dedup": 657,
+        "phenotype_rows": 21681,
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_subject": 273,
+        "right_censored": 622,
+        "right_censored_before_dedup": 628,
+        "rows": 10243,
+        "rows_after_subject_dedup": 10243,
+        "rows_before_dedup": 10516,
+        "straddle": 0,
+        "subject_pairs": 10243,
+        "subject_pairs_with_discordant_phenotype": 5
+      },
+      "wells": {
+        "by_design": {
+          "UKMYC5": [
+            "<=0.06",
+            "0.12",
+            "0.25",
+            "0.5",
+            "1.0",
+            "2.0",
+            "4.0",
+            ">4"
+          ],
+          "UKMYC6": [
+            "<=0.06",
+            "0.12",
+            "0.25",
+            "0.5",
+            "1.0",
+            "2.0",
+            "4.0",
+            ">4"
+          ]
+        },
+        "designs_differ": false,
+        "points": [
+          0.12,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ]
+      }
+    }
+  },
+  "label": "STUDY_E",
+  "sealed_files_opened": false,
+  "stamps": {
+    "ist": "2026-11-14T09:51:09.442247+05:30",
+    "utc": "2026-11-14T04:21:09.442247+00:00"
+  }
+}

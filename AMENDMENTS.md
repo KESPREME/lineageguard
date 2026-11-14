@@ -357,5 +357,11 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. Study D and Stage 8 already used these lineages for a binary endpoint. No Study E score exists.
 - **Effect on sealed data:** none. No sealed file is read.
 
+## A37. Study E dev result
 
-
+- **UTC:** 2026-11-14T04:23:49.041486+00:00
+- **IST:** 2026-11-14T09:53:49.041486+05:30
+- **What changed:** `outputs/stage9/` and `prereg/StudyE_DevResult.md` record the development pilot. The arm selected on L2 and L4 is `ordinal_l2sp` for ethambutol, moxifloxacin, and levofloxacin. On ethambutol, k = 50, confirmation lineage L3, the site-cluster relative reduction has mean 0.15552403545910334 and 95% interval [0.08124318105699074, 0.25515595830310045]. `clears_margin` is true. On levofloxacin the same interval is [-0.007793985921797175, 0.21821580390908854] and `clears_margin` is false. No outer prediction file was written.
+- **Reason:** The plan called for one confirmation on the lineage that was not used to choose the arm. The ethambutol site-cluster lower bound is above 0.05. The levofloxacin lower bound is not.
+- **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
+- **Effect on sealed data:** none.
