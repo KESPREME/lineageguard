@@ -348,5 +348,14 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Informed by dev pilot / U3 / veto:** yes. Development pseudo-targets only. The sealed outer labels were not opened.
 - **Effect on sealed data:** none.
 
+## A36. Study E plan, before any Study E fit
+
+- **UTC:** 2026-11-14T03:55:28.475500+00:00
+- **IST:** 2026-11-14T09:25:28.475500+05:30
+- **What changed:** `config/studye.yaml` and `prereg/StudyE_Plan.md` fix Study E. Ethambutol is primary. Moxifloxacin and levofloxacin are secondary. The endpoint is a censoring-masked ordinal ranked probability score on UKMYC MIC intervals. Each dev isolate is evaluated once: selection on L2 and L4, confirmation on L3. The success rule is a relative ranked-probability reduction of at least 0.05 for the selected shift or L2-SP arm against the unadapted ordinal model at k = 50, with the site-cluster interval clearing 0.05. A separate side arm may use unlabelled target genotypes for a binary prior shift. No Study E model has been fit.
+- **Reason:** The dev MIC endpoint and the use of unlabelled target genotypes have to be written down before a fit. The attached notes are claims. Their guessed effect sizes are not targets and are not copied.
+- **Informed by dev pilot / U3 / veto:** yes. Study D and Stage 8 already used these lineages for a binary endpoint. No Study E score exists.
+- **Effect on sealed data:** none. No sealed file is read.
+
 
 

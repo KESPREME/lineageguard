@@ -1,0 +1,103 @@
+# Study E. Fixed before any Study E fit. Not an outer registration.
+status: preregistered_dev_only
+label: STUDY_E
+drug_primary: EMB
+drugs_secondary: [MXF, LEV]
+ecoff_mg_l:
+  EMB: 4.0
+  MXF: 1.0
+  LEV: 1.0
+ecoff_source: "config/stage6_screen.yaml plate-boundary rule. Not re-estimated."
+
+cohort:
+  reading_day: 14
+  plate_designs: [UKMYC5, UKMYC6]
+  phenotype_quality: HIGH
+  trust_phenotypes: true
+  duplicated_image: false
+  species: "M. tuberculosis"
+  lineages: [L1, L2, L3, L4]
+  exclude_mixed_and_n_lineages_ge_2: true
+  mic: "A row is kept when parse_mic_interval returns an interval. Censored wells stay in the ordinal cohort."
+  binary_straddle: "Straddles stay in the ordinal cohort. They are dropped only from binary Brier and from the triage denominator."
+  dedup: "data_build.dedup.deduplicate, with the ECOFF call used as the phenotype key."
+
+targets:
+  rule: "One evaluation per isolate. Target T in {L2, L3, L4}. Source is every other L1-L4 isolate. L1 is never a target. L2 is not evaluated twice."
+  selection: [L2, L4]
+  confirmation: [L3]
+  descriptive: [L1]
+  why_this_split: "L2 and L4 are the two larger dev lineages and are fixed as the selection pair. L3 is the confirmation lineage. The split is not chosen from a Study E score."
+
+k: [10, 25, 50, 100]
+seeds: 20
+seed_key: [20261114, seed, k, lineage_code]
+draw: "Uniform without replacement. Redraw unless the k set has at least 2 ECOFF-R, 2 ECOFF-S, and 2 distinct MIC bins. At most 50 redraws, then the seed is skipped and counted."
+primary_k: 50
+
+categories:
+  rule: "Sorted unique finite concentrations in PLATE_LAYOUT for that drug on UKMYC5 and on UKMYC6. The union is the ordinal grid. A plate that lacks a union well censors across the gap. Cutpoints are read from the file. They are not tuned."
+  censoring: "<= lowest well of that plate is left-censored. >= highest well of that plate is right-censored. An exact concentration is one category."
+
+models:
+  ordinal_source:
+    id: i
+    fit: "Proportional-odds cumulative logit on the B0 feature columns. Slopes have an L2 penalty of 0.5 * ||beta||^2. Thresholds are ordered and unpenalised. Fit on source MICs only."
+    penalty_note: "This is L2, not the binary elastic net. The limitation is recorded."
+  ordinal_shift:
+    id: ii
+    fit: "Source slopes and thresholds stay frozen. One scalar is added to the linear predictor and fit by censored ordinal likelihood on the k MICs only."
+  ordinal_l2sp:
+    id: iii
+    fit: "On the k MICs, slopes move under 0.5 * lambda * ||beta - beta_source||^2. The scalar shift is free. Thresholds stay at the source values."
+    lambdas: [0.01, 0.1, 1.0, 10.0, 100.0]
+    inner_cv: "Stratified 3-fold on the k ECOFF labels, random_state 20261114+seed. Lambda minimises mean masked RPS. If every fold fails, lambda 10 is used and the fallback is recorded."
+  eligible_to_win: [ordinal_shift, ordinal_l2sp]
+  tie_break: ordinal_shift
+
+comparators:
+  mode_signature: "Mode exact concentration among source isolates with the same binary feature pattern. Ties go to the lower concentration. No exact match uses the source-wide mode."
+  gaussian_interval: "Source-only L2 Gaussian interval model, the Stage 8 likelihood, mapped to the ordinal grid by normal CDF differences. It does not see k."
+  gaussian_shift: "Same Gaussian, plus one mean shift fit on the k log2 intervals. Equal-information comparator. It cannot win selection."
+  binary_frozen_head: "Elastic-net logistic, C=1, l1_ratio=0.5, max_iter=200, on source ECOFF labels. Intercept refit on the k ECOFF labels. Binary Brier only. It is not given an RPS."
+
+metrics:
+  primary: masked_rps
+  rps: "Mean over unmasked cutpoints of (F_pred(c) - I(MIC <= c))^2. A cutpoint inside a censoring interval is masked. The denominator is the unmasked count."
+  relative_reduction: "(RPS(i) - RPS(arm)) / RPS(i), recomputed inside each bootstrap replicate."
+  success: "On the confirmation lineage, at k=50, for the arm selected on L2 and L4: the relative reduction is at least 0.05 and the 95% site-cluster bootstrap lower bound is greater than 0.05."
+  absolute_margin: "The absolute form of the same rule: 0.05 times the confirmation point RPS of model (i). It is not a second bar and it is not an expected effect size."
+  bootstrap:
+    replicates: 2000
+    seed: 20261114
+    confirmation: "Resample SITEID clusters inside the confirmation lineage. Recompute each seed, then average seeds. If fewer than 5 sites have evaluation isolates, use a seed bootstrap and record the fallback."
+    descriptive_three_lineage: "Resample {L2, L3, L4} with replacement. This interval includes the selection lineages and is not the success test."
+  secondary:
+    essential_agreement: "Median category. Exact MIC agrees within one grid step. Left-censored at c agrees at or below one step above c. Right-censored at c agrees at or above one step below c."
+    binary_brier: "P(MIC > ECOFF) against the ECOFF call. Straddles are excluded."
+    triage:
+      zones: "Below the ECOFF well, the ECOFF well, and above the ECOFF well."
+      abstain: "Abstain when P(ECOFF well) >= tau."
+      tau_grid: [0.2, 0.3, 0.4, 0.5]
+      tau_rule: "On one stratified 20% source holdout, seed 20261114, the smallest tau with VME at most 0.05. Otherwise 0.5. Target labels are not used."
+      vme: "True ECOFF-R called S, divided by true ECOFF-R that received a call."
+      abstention: "Abstained divided by evaluation isolates with an ECOFF R or S call."
+
+side_arm:
+  name: zero_label_prior_shift
+  separate: true
+  amendment: "Unlabelled target-lineage genotypes are used. Target labels are not used by the estimator."
+  methods: [mlls_bcts, bbse]
+  citations_as_named: "Alexandari, Kundaje and Shrikumar 2020 for MLLS with bias-corrected calibration. Lipton, Wang and Smola 2018 for BBSE. Those papers were not re-read for this plan."
+  calibration: "20% stratified source holdout, seed 20261114. Temperature and a bias term are fit there. The logistic model is fit on the other source rows."
+  score: "Binary Brier on the target ECOFF labels versus the unadapted source model and versus calibration with no target genotypes."
+  not_the_rps_success_rule: true
+
+selection:
+  statistic: "Unweighted mean of the L2 and L4 mean masked RPS values at k=50, then the mean over seeds."
+  choose: "The eligible arm with the lower statistic."
+confirmation:
+  score: "The selected arm once on L3, at every k. The success test uses k=50 only. No retune."
+sealed: "No file under data/sealed is read. The outer run waits for Freeze 1 and Dr Singh's sign-off."
+reviews: "The attached notes are claims. Their guessed effect sizes are not targets and are not copied here."
+llm: "No LLM is used."
