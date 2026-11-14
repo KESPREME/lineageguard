@@ -502,3 +502,83 @@ def fit_gaussian_shift(
 
     result = minimize(nll, np.zeros(1), method="L-BFGS-B", options={"maxiter": 20})
     return float(result.x[0])
+
+
+def _ratio(left: float, right: float) -> float | None:
+    if left > 0:
+        return (left - right) / left
+    return None
+
+
+def site_cluster_relative(
+    per_seed: list[dict[str, tuple[int, float, float]]],
+    *,
+    seed: int = 20261114,
+    n_replicates: int = 2000,
+) -> dict:
+    """One site resample, applied to every seed, then the seeds are averaged.
+
+    ``per_seed`` maps a site id to ``(n, sum of model-i RPS, sum of arm RPS)``.
+    """
+    if not per_seed:
+        return {"mean": None, "ci95": [None, None], "n": 0, "interval": "empty"}
+    universe = sorted(set().union(*(item.keys() for item in per_seed)))
+    point = []
+    for sites in per_seed:
+        n = sum(value[0] for value in sites.values())
+        left = sum(value[1] for value in sites.values())
+        right = sum(value[2] for value in sites.values())
+        ratio = _ratio(left / n, right / n) if n else None
+        if ratio is not None:
+            point.append(ratio)
+    if len(universe) < 5:
+        from eval.studyd import bootstrap_intervals
+
+        summary = bootstrap_intervals(point, seed=seed) if point else {"mean": None, "ci95": [None, None], "n": 0}
+        summary["interval"] = "seed_bootstrap_fallback"
+        summary["n_sites"] = len(universe)
+        return summary
+    rng = np.random.default_rng(seed)
+    draws = []
+    for _ in range(n_replicates):
+        chosen = rng.choice(universe, size=len(universe), replace=True)
+        seed_values = []
+        for sites in per_seed:
+            n = 0
+            left = 0.0
+            right = 0.0
+            for site in chosen:
+                item = sites.get(str(site))
+                if item is None:
+                    continue
+                n += int(item[0])
+                left += float(item[1])
+                right += float(item[2])
+            ratio = _ratio(left / n, right / n) if n else None
+            if ratio is not None:
+                seed_values.append(ratio)
+        if seed_values:
+            draws.append(float(np.mean(seed_values)))
+    return {
+        "mean": float(np.mean(draws)) if draws else None,
+        "ci95": [float(np.quantile(draws, 0.025)), float(np.quantile(draws, 0.975))] if draws else [None, None],
+        "n": len(per_seed),
+        "n_sites": len(universe),
+        "interval": "site_cluster_shared_draw",
+        "point_mean_of_seed_ratios": float(np.mean(point)) if point else None,
+    }
+
+
+def lineage_cluster_relative(lineage_means: list[float], *, seed: int = 20261114, n_replicates: int = 2000) -> dict:
+    """Resample the lineage means with replacement. Descriptive only."""
+    values = np.asarray(lineage_means, dtype=float)
+    rng = np.random.default_rng(seed)
+    draws = rng.choice(values, size=(n_replicates, len(values)), replace=True).mean(axis=1)
+    return {
+        "mean": float(values.mean()) if len(values) else None,
+        "ci95": [float(np.quantile(draws, 0.025)), float(np.quantile(draws, 0.975))] if len(values) else [None, None],
+        "n_lineages": int(len(values)),
+        "lineage_means": [float(value) for value in values],
+        "interval": "lineage_cluster_descriptive",
+        "success_test": False,
+    }

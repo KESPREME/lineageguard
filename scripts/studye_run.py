@@ -25,6 +25,7 @@ from sklearn.model_selection import StratifiedKFold, train_test_split
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from core.audit import assert_table_allowed  # noqa: E402
 from core.paths import RAW, assert_development_path  # noqa: E402
 from core.timeutil import now_stamps  # noqa: E402
 from data_build.dedup import deduplicate  # noqa: E402
@@ -50,6 +51,7 @@ from eval.studye import (  # noqa: E402
     fit_source_ordinal,
     gaussian_cdf,
     gaussian_interval_model,
+    lineage_cluster_relative,
     mean_rps,
     median_category,
     mlls_prior,
@@ -57,6 +59,7 @@ from eval.studye import (  # noqa: E402
     predict_probs,
     ranked_probability_rows,
     shifted_binary,
+    site_cluster_relative,
     triage_calls,
     very_major_and_abstention,
     choose_lambda,
@@ -192,53 +195,13 @@ def _draw(y_binary: np.ndarray, bins: np.ndarray, k: int, rng) -> np.ndarray | N
     return None
 
 
-def _site_sums(sites: np.ndarray, scores: np.ndarray) -> list[tuple[int, float]]:
-    packed = []
+def _site_sums(sites: np.ndarray, scores: np.ndarray) -> dict[str, tuple[int, float]]:
+    packed = {}
     finite = np.isfinite(scores)
     for site in sorted(set(sites[finite].tolist())):
         mask = finite & (sites == site)
-        packed.append((int(mask.sum()), float(np.nansum(scores[mask]))))
+        packed[str(site)] = (int(mask.sum()), float(np.nansum(scores[mask])))
     return packed
-
-
-def _cluster_interval(per_seed: list[list[tuple[int, float, float]]]) -> dict:
-    usable = [sites for sites in per_seed if len(sites) >= 5]
-    if len(usable) != len(per_seed) or not per_seed:
-        values = []
-        for sites in per_seed:
-            n = sum(item[0] for item in sites)
-            if n == 0:
-                continue
-            left = sum(item[1] for item in sites) / n
-            right = sum(item[2] for item in sites) / n
-            if left > 0:
-                values.append((left - right) / left)
-        from eval.studyd import bootstrap_intervals
-
-        summary = bootstrap_intervals(values) if values else {"mean": None, "ci95": [None, None], "n": 0}
-        summary["interval"] = "seed_bootstrap_fallback"
-        return summary
-    rng = default_rng(20261114)
-    draws = []
-    for _ in range(2000):
-        seed_values = []
-        for sites in per_seed:
-            picked = rng.integers(0, len(sites), size=len(sites))
-            n = sum(sites[int(index)][0] for index in picked)
-            if n == 0:
-                continue
-            left = sum(sites[int(index)][1] for index in picked) / n
-            right = sum(sites[int(index)][2] for index in picked) / n
-            if left > 0:
-                seed_values.append((left - right) / left)
-        if seed_values:
-            draws.append(float(np.mean(seed_values)))
-    return {
-        "mean": float(np.mean(draws)) if draws else None,
-        "ci95": [float(np.quantile(draws, 0.025)), float(np.quantile(draws, 0.975))] if draws else [None, None],
-        "n": len(per_seed),
-        "interval": "site_cluster",
-    }
 
 
 def _prepare_drug(plan: dict, drug: str, cohort: pd.DataFrame, cuts: list[float]) -> list[dict]:
@@ -355,7 +318,7 @@ def _score_item(item: dict, plan: dict) -> list[dict]:
     k_values = [int(value) for value in plan["k"]]
     for k in k_values:
         for seed in range(1, int(plan["seeds"]) + 1):
-            rng = default_rng(SeedSequence([20261114, seed, k, item["target"]]))
+            rng = default_rng(SeedSequence([20261114, seed, k, int(item["target"][1])]))
             try:
                 chosen = _draw(y, bins, k, rng)
             except (RuntimeError, ValueError):
@@ -365,7 +328,7 @@ def _score_item(item: dict, plan: dict) -> list[dict]:
                 continue
             rows_k = target_rows[chosen]
             eval_rows = np.setdiff1d(target_rows, rows_k, assume_unique=False)
-            scored = _one_draw(item, rows_k, eval_rows)
+            scored = _one_draw(item, rows_k, eval_rows, seed)
             scored.update({"target": item["target"], "k": k, "seed": seed, "status": "ok", "n_eval": int(len(eval_rows))})
             records.append(scored)
             if seed == 1 or seed == 20:
@@ -373,7 +336,7 @@ def _score_item(item: dict, plan: dict) -> list[dict]:
     return records
 
 
-def _one_draw(item: dict, rows_k: np.ndarray, eval_rows: np.ndarray) -> dict:
+def _one_draw(item: dict, rows_k: np.ndarray, eval_rows: np.ndarray, seed: int) -> dict:
     X = item["X"]
     cuts = item["cuts"]
     alpha = item["ordinal"]["alpha"]
@@ -388,7 +351,7 @@ def _one_draw(item: dict, rows_k: np.ndarray, eval_rows: np.ndarray) -> dict:
     y_k = item["ecoff_y"][rows_k].astype(int)
     folds = None
     try:
-        folds = cv_folds(y_k, cap=3, seed=20261114 + int(rows_k[0]))
+        folds = cv_folds(y_k, cap=3, seed=20261114 + int(seed))
     except ValueError:
         folds = None
     lam, status = choose_lambda(
@@ -526,11 +489,33 @@ def _summarise(records: list[dict], targets: list[str], arms: list[str], k: int)
                 if len(comp[name]) == len(targets):
                     components[name].append(float(np.mean(comp[name])))
         if ok and per_seed:
-            summary = bootstrap_intervals(per_seed)
+            summary = bootstrap_intervals(per_seed, seed=20261114)
             summary["components"] = {
-                name: bootstrap_intervals(values) for name, values in components.items() if len(values) == 20
+                name: bootstrap_intervals(values, seed=20261114)
+                for name, values in components.items()
+                if len(values) == 20
             }
+            summary["interval"] = "seed_bootstrap"
             table[arm] = summary
+        elif arm == "binary_frozen_head":
+            briers = []
+            complete = True
+            for seed in range(1, 21):
+                values = []
+                for target in targets:
+                    row = next((item for item in records if item["target"] == target and item["k"] == k and item["seed"] == seed), None)
+                    if row is None or row.get("status") != "ok" or row.get(arm, {}).get("brier") is None:
+                        complete = False
+                        break
+                    values.append(float(row[arm]["brier"]))
+                if not complete:
+                    break
+                briers.append(float(np.mean(values)))
+            if complete and briers:
+                summary = bootstrap_intervals(briers, seed=20261114)
+                summary["interval"] = "seed_bootstrap"
+                summary["brier"] = summary["mean"]
+                table[arm] = summary
     return table
 
 
@@ -538,29 +523,26 @@ def _relative(records, targets, arm, k) -> dict:
     per_seed_sites = []
     point = []
     for seed in range(1, 21):
-        seed_sites = []
+        merged: dict[str, tuple[int, float, float]] = {}
         seed_point_i = []
         seed_point_a = []
         for target in targets:
             row = next(item for item in records if item["target"] == target and item["k"] == k and item["seed"] == seed)
             base = row["ordinal_source"]
             other = row[arm]
-            # Rebuild paired site sums from the stored per-row scores when present.
-            if "scores" in base and "scores" in other and "site_rows" in base:
-                sites = None
             seed_point_i.append(float(base["rps"]))
             seed_point_a.append(float(other["rps"]))
-            left = {site: (n, total) for n, total in [] }
-            # site_source is (n, sum) per site, aligned by sorted site label, so the pairs match.
-            for (n1, sum1), (n2, sum2) in zip(base["site_source"], other["site_source"], strict=True):
-                seed_sites.append((n1, sum1, sum2))
-        per_seed_sites.append(seed_sites)
+            for site, (n1, sum1) in base["site_source"].items():
+                if site not in other["site_source"]:
+                    continue
+                _n2, sum2 = other["site_source"][site]
+                merged[f"{target}:{site}"] = (n1, sum1, sum2)
+        per_seed_sites.append(merged)
         point.append((float(np.mean(seed_point_i)) - float(np.mean(seed_point_a))) / float(np.mean(seed_point_i)))
-    interval = _cluster_interval(per_seed_sites)
     from eval.studyd import bootstrap_intervals
 
-    seed_interval = bootstrap_intervals(point)
-    return {"point_mean_of_seed_ratios": seed_interval, "site_cluster": interval}
+    seed_interval = bootstrap_intervals(point, seed=20261114)
+    return {"point_mean_of_seed_ratios": seed_interval, "site_cluster": site_cluster_relative(per_seed_sites)}
 
 
 def _side(item: dict) -> dict:
@@ -624,7 +606,9 @@ def main() -> None:
     plates = read_table(assert_development_path(RAW / "cryptic" / "UKMYC_PLATES.parquet"))
     genomes = read_table(assert_development_path(RAW / "cryptic" / "GENOMES.parquet"))
     wgs = read_table(assert_development_path(RAW / "cryptic" / "WGS_SAMPLES.parquet"))
-    layout = read_table(assert_development_path(RAW / "cryptic" / "PLATE_LAYOUT.parquet"))
+    layout_path = assert_development_path(RAW / "cryptic" / "PLATE_LAYOUT.parquet")
+    assert_table_allowed(layout_path)
+    layout = pd.read_parquet(layout_path)
     if mode == "audit":
         payload = {"label": "STUDY_E", "sealed_files_opened": False, "stamps": now_stamps(), "drugs": {}}
         for drug in DRUGS:
@@ -644,7 +628,15 @@ def main() -> None:
     for item in items:
         if item["target"] in plan["targets"]["selection"]:
             selection_records.extend(_score_item(item, plan))
-    arms = ["ordinal_source", "ordinal_shift", "ordinal_l2sp", "mode_signature", "gaussian_interval", "gaussian_shift"]
+    arms = [
+        "ordinal_source",
+        "ordinal_shift",
+        "ordinal_l2sp",
+        "mode_signature",
+        "gaussian_interval",
+        "gaussian_shift",
+        "binary_frozen_head",
+    ]
     selection_table = _summarise(selection_records, plan["targets"]["selection"], arms, int(plan["primary_k"]))
     ranked = sorted(
         (name for name in plan["models"]["eligible_to_win"] if name in selection_table),
@@ -663,6 +655,27 @@ def main() -> None:
     cleared = False
     if relative and relative["site_cluster"]["ci95"][0] is not None:
         cleared = bool(relative["site_cluster"]["mean"] >= 0.05 and relative["site_cluster"]["ci95"][0] > 0.05)
+    source_rps = confirmation_table.get("ordinal_source", {}).get("mean")
+    winner_rps = confirmation_table.get(winner, {}).get("mean") if winner else None
+    absolute = None
+    if source_rps is not None and winner_rps is not None:
+        absolute = {
+            "source_rps": source_rps,
+            "winner_rps": winner_rps,
+            "absolute_reduction": source_rps - winner_rps,
+            "absolute_margin": 0.05 * source_rps,
+        }
+    lineage_means = []
+    pooled = selection_records + confirmation_records
+    if winner:
+        for target in ("L2", "L3", "L4"):
+            ratios = []
+            for seed in range(1, 21):
+                row = next(item for item in pooled if item["target"] == target and item["k"] == int(plan["primary_k"]) and item["seed"] == seed)
+                base = float(row["ordinal_source"]["rps"])
+                ratios.append((base - float(row[winner]["rps"])) / base)
+            lineage_means.append(float(np.mean(ratios)))
+    descriptive_lineages = lineage_cluster_relative(lineage_means) if lineage_means else None
     side = {item["target"]: _side(item) for item in items if item["target"] in ("L2", "L3", "L4")}
     by_k = {}
     all_records = selection_records + confirmation_records + descriptive_records
@@ -681,6 +694,8 @@ def main() -> None:
         "cohort": counts,
         "winner": winner,
         "confirmation_relative_reduction": relative,
+        "absolute_margin": absolute,
+        "descriptive_three_lineage": descriptive_lineages,
         "clears_margin": cleared,
         "selection_k50": selection_table,
         "confirmation_k50": confirmation_table,

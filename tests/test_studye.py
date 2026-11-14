@@ -3,6 +3,8 @@ import numpy as np
 from data_build.mic import parse_mic_interval
 from eval.studye import (
     bbse_prior,
+    lineage_cluster_relative,
+    site_cluster_relative,
     category_table,
     cdf_at_cuts,
     confusion_from_predictions,
@@ -118,3 +120,16 @@ def test_source_ordinal_fit_prefers_the_sign_of_a_feature():
     assert fitted["beta"][0] > 0
     probs = predict_probs(X, fitted["beta"], fitted["alpha"])
     assert essential_agreement(np.argmax(probs, axis=1), spans) > 0.5
+
+
+def test_site_cluster_uses_one_shared_draw_and_falls_back_under_five_sites():
+    perfect = {str(index): (1, 1.0, 0.0) for index in range(5)}
+    interval = site_cluster_relative([perfect, perfect], n_replicates=50)
+    assert interval["interval"] == "site_cluster_shared_draw"
+    assert interval["ci95"] == [1.0, 1.0]
+    short = {str(index): (1, 1.0, 0.5) for index in range(4)}
+    fallback = site_cluster_relative([short], n_replicates=20)
+    assert fallback["interval"] == "seed_bootstrap_fallback"
+    descriptive = lineage_cluster_relative([0.1, 0.2, 0.3], n_replicates=100)
+    assert descriptive["success_test"] is False
+    assert descriptive["n_lineages"] == 3
