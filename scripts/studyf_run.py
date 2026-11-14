@@ -666,6 +666,7 @@ def _run_drug(plan: dict, drug: str, lengths: dict) -> dict:
                 raw_scores["ordinal"][rung] = eta[target_rows]
                 if rung == full_rung:
                     raw_scores["ordinal"]["full"] = eta[target_rows]
+                    ordinal["full"] = ordinal[rung]
             except Exception as exc:
                 ordinal[rung] = {"status": "failed", "error": str(exc)}
         fold_records.append(
