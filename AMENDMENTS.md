@@ -365,3 +365,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The plan called for one confirmation on the lineage that was not used to choose the arm. The ethambutol site-cluster lower bound is above 0.05. The levofloxacin lower bound is not.
 - **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
 - **Effect on sealed data:** none.
+
+## A38. Study E2 plan, before any Study E2 fit
+
+- **UTC:** 2026-11-14T05:19:10.973372+00:00
+- **IST:** 2026-11-14T10:49:10.973372+05:30
+- **What changed:** `config/studye2.yaml` and `prereg/StudyE2_Plan.md` fix Study E2. The primary comparison is the chosen candidate against the strongest equal-information baseline on L2 and L4 at k = 50, not against the unadapted model. The non-inferiority margin on ECOFF Brier is 0.005. L3 is labelled already seen in Study E, not a clean confirmation. The sealed outer run is specified and is not executed. No Study E2 model has been fit.
+- **Reason:** The equal-information ladder, the error definitions, and the triage thresholds have to be written down before a fit. The attached notes are claims. Their guessed effect sizes are not targets and are not copied.
+- **Informed by dev pilot / U3 / veto:** yes. Study E already scored these lineages. No Study E2 score exists.
+- **Effect on sealed data:** none. No sealed file is read.

@@ -1,0 +1,114 @@
+# Study E2. Fixed before any Study E2 fit. Not an outer registration.
+status: preregistered_dev_only
+label: STUDY_E2
+drug_primary: EMB
+drugs_secondary: [MXF, LEV]
+ecoff_mg_l:
+  EMB: 4.0
+  MXF: 1.0
+  LEV: 1.0
+ecoff_source: "config/stage6_screen.yaml plate-boundary rule. Not re-estimated."
+noninferiority_margin_brier: 0.005
+noninferiority_margin_source: "Protocol v2 absolute delta floor, 0.005. The protocol's 'or 5% of source Brier, whichever is larger' clause is not applied, so the margin cannot move after a fit."
+
+cohort:
+  same_as: config/studye.yaml
+  plate_covariate: "UKMYC6 indicator, 1 against UKMYC5. Known at prediction. Appended after the carrier filter. It is not a mutation feature."
+  grid: "One log2 grid: the sorted union of finite UKMYC5 and UKMYC6 wells from PLATE_LAYOUT. A plate that lacks a union well censors across the gap."
+  likelihood: "Interval-censored cumulative logit. parse_mic_interval already maps '<=' to (-inf, bound) and '>' to (nextafter, +inf). That parser is not changed."
+
+targets:
+  selection: [L2, L4]
+  descriptive_already_seen: [L3]
+  descriptive_label: "already seen in Study E, not a clean confirmation"
+  not_a_target: [L1]
+  source: "Every other L1-L4 isolate. L3 stays in the source when the target is L2 or L4. L3 is excluded from hyperparameter search."
+
+k: [10, 25, 50, 100]
+seeds: 20
+seed_key: [20261114, seed, k, lineage_code]
+draw: "Same redraw rule as Study E. At least 2 ECOFF-R, 2 ECOFF-S, and 2 MIC bins. At most 50 redraws."
+primary_k: 50
+
+arms:
+  baselines: [A1, A2, A3, pooled, k_only]
+  candidates: [A4, ppo, ecoff_weighted]
+  reference_not_a_baseline: [A0]
+  tie_break_baseline: [A1, A2, A3, pooled, k_only]
+  tie_break_candidate: [A4, ppo, ecoff_weighted]
+  A0: "Source proportional-odds fit. No k labels."
+  A1: "Source slopes frozen, including the plate coefficient. All ordered thresholds refit on k. Unpenalised."
+  A2: "Thresholds and slopes frozen. Two parameters on k: location a and calibration slope b in a + b * (X beta_source)."
+  A3: "Thresholds and slopes frozen. Three parameters on k: location a, slope b, dispersion exp(c), in (alpha - a - b * X beta_source) / exp(c)."
+  A4: "Study E ordinal L2-SP. Thresholds frozen. Slopes move under 0.5 * lambda * ||beta - beta_source||^2. One free location shift. Lambda in {0.01, 0.1, 1, 10, 100} by 3-fold stratified inner CV on the k ECOFF labels, seed 20261114+seed, masked RPS."
+  pooled: "Source rows weight 1. The k rows weight omega. Omega in {1, 2, 5, 10, 20}."
+  k_only: "Ordinal model on the k rows only. Same L2 penalty 0.5 * ||beta||^2. Thresholds free. No source coefficients."
+  ppo: "Source slopes and thresholds frozen. On k, a free location shift plus a non-parallel slope vector gamma that turns on at the cumulative cut below the ECOFF and again at the ECOFF cut. Gamma is penalised by 0.5 * lambda * ||gamma||^2. Lambda uses the A4 grid and inner CV. Predicted CDFs are made nondecreasing before scoring."
+  ecoff_weighted: "Training loss (1 - rho) * interval NLL + rho * ECOFF log-loss. Rho in {0, 0.25, 0.5, 0.75, 1}. After the source fit, A4-style L2-SP on k uses the same weighted loss."
+
+hyperparameters:
+  omega_search: "One omega per drug. Leave-one-lineage-out on {L1, L2, L4} only. One k=50 draw per left-out lineage, SeedSequence([20261115, 1, 50, lineage_code]). Score the remainder. L3 is not a fold and not a training row in this search. Tie-break: smallest omega."
+  rho_search: "One rho per drug. Same lineages and the same exclusion of L3. No k draw: fit on two of {L1, L2, L4}, score the third, source rows only. Tie-break: smallest rho."
+  not_on_evaluation_draws: true
+
+metrics:
+  primary: masked_rps
+  relative_reduction: "(RPS of the strongest baseline - RPS of the chosen candidate) / RPS of the strongest baseline."
+  success: "Ethambutol only, k=50, on L2 and L4. Relative reduction at least 0.05, and the wild-cluster 95% lower bound greater than 0.05."
+  absolute_margin: "0.05 times the L2/L4 point RPS of the strongest baseline."
+  same_isolates: "RPS, ECOFF Brier, essential agreement, VME, ME, and abstention use the evaluation isolates. Binary metrics drop a row only when it has no ECOFF R or S call, and that count is reported."
+  per_cut_brier: "At each cut, mean squared error of the CDF on rows where that cut is unmasked."
+  noninferiority: "On the same L2/L4 isolates, Brier(candidate) - Brier(binary) has wild-cluster 95% upper bound at most 0.005, versus both the binary frozen head and binary L2-SP."
+  bootstrap:
+    replicates: 2000
+    seed: 20261114
+    wild: "One Rademacher weight per site, shared across seeds. Site sums are recentered, multiplied by the weight, and added back to the site mean. A seed is skipped in that replicate when the weighted baseline sum is not positive."
+    leave_one_site_out: "Minimum and maximum of the mean relative reduction after dropping one site. Reported beside the interval. It is not a substitute for the lower bound."
+    few_sites: "Fewer than 5 sites: seed bootstrap, and the wild-cluster test does not pass."
+
+binary_comparators:
+  frozen_head: "Elastic-net logistic, C=1, l1_ratio=0.5, max_iter=200, seed 20261110, on source ECOFF labels. Intercept refit on the k ECOFF labels."
+  l2sp: "Slopes move under 0.5 * lambda * ||beta - beta_source||^2. Intercept free. Lambda on the A4 grid by 3-fold CV on the k ECOFF labels. Inner score is Brier."
+
+vme_me:
+  definition: "VME = resistant isolates called susceptible / all resistant isolates. ME = susceptible isolates called resistant / all susceptible isolates. Abstentions stay in the denominator."
+  citation_note: "This is the definition named for Humphries et al. 2018 in the request. That paper was not re-read for this plan. FDA numeric acceptance targets are not used."
+
+triage:
+  score: "P(MIC > ECOFF) from that arm's CDF."
+  rule: "Susceptible if p <= t_S. Resistant if p >= t_R. Abstain strictly between them."
+  alpha: 0.05
+  beta: 0.05
+  calibration: "Leave-one-source-lineage-out predictions from the unadapted ordinal model. A row is scored only by a fit that excluded its lineage. The target lineage is not used. The same t_S and t_R are applied to every arm."
+  quantiles: "t_S is the alpha quantile of p among calibration resistant isolates. t_R is the 1-beta quantile of p among calibration susceptible isolates. If t_S >= t_R, t_R is raised to t_S and the crossing is recorded."
+
+diagnostics:
+  ablation_share: "On L2/L4 at k=50, (RPS(A0) - RPS(arm)) / (RPS(A0) - RPS(A4)) for A1, A2, and A3, when the A4 gain is positive. Descriptive."
+  brant_type: "Separate L2 binary fits at each unmasked cumulative cut on the source. Report the cut-specific coefficient minus the ordinal coefficient for the plate column and for the pre-specified mutation columns. No significance threshold is declared."
+  interaction: "Plate-adjusted interval model. EMB: embB amino acid 306. MXF and LEV: gyrA amino acid 90 or 94. Indicator is 1 if any matching column is 1. Lineage indicators L2, L3, L4 versus L1, each with a mutation interaction. Association only. Not used to choose an arm. Absent columns are reported as absent."
+  mlls_bbse: "Study E side arm, unchanged, negative-control diagnostic. Not a candidate and not a success metric."
+
+selection:
+  statistic: "Unweighted mean of the L2 and L4 mean masked RPS values at k=50."
+  baseline: "Lowest statistic among baselines. Tie-break follows tie_break_baseline."
+  candidate: "Lowest statistic among candidates. Tie-break follows tie_break_candidate."
+  label: "L2/L4 is where the baseline and the candidate are chosen. A pass there is a selected comparison. The interval does not include that selection."
+
+l3:
+  label: "already seen in Study E, not a clean confirmation"
+  retune: false
+
+sealed_run:
+  execute: false
+  when: "After Freeze 1 and Dr Singh's sign-off, and not in this study."
+  spec: "One custodian run of the protocol outer loop. The dev-chosen candidate, baseline, omega, rho, lambda rule, and triage rule stay frozen. k=50. Same metrics and wild-cluster interval. No retune. L1 remains the protocol's descriptive outer question and is not decided here."
+
+iteration_caps:
+  source_lbfgs: 40
+  pooled_lbfgs: 20
+  pooled_warm_start: true
+  k_only_lbfgs: 40
+  note: "Caps are fixed here. They are not raised or lowered after a score."
+
+reviews: "The attached notes are claims. Guessed recovery shares and guessed k=10 rankings are not targets and are not copied."
+llm: "No LLM is used."
