@@ -1,0 +1,203 @@
+{
+  "ETH": {
+    "leaky_keys": 82,
+    "label": "leaky_who_v2_grade_1_or_2",
+    "note": "Reference only. Not a model feature. Matched on cryptic gene and cryptic mutation for reconstructed second-edition grades 1 and 2.",
+    "pooled_L2_L3_L4": {
+      "n": 10444,
+      "resistant": 1426,
+      "called_resistant": 89,
+      "sensitivity": 0.03155680224403927,
+      "specificity": 0.9951208693723663,
+      "ppv": 0.5056179775280899,
+      "tp": 45,
+      "fp": 44,
+      "tn": 8974,
+      "fn": 1381
+    },
+    "by_lineage": {
+      "L1": {
+        "n": 570,
+        "resistant": 122,
+        "called_resistant": 11,
+        "sensitivity": 0.08196721311475409,
+        "specificity": 0.9977678571428571,
+        "ppv": 0.9090909090909091,
+        "tp": 10,
+        "fp": 1,
+        "tn": 447,
+        "fn": 112
+      },
+      "L2": {
+        "n": 3899,
+        "resistant": 610,
+        "called_resistant": 61,
+        "sensitivity": 0.036065573770491806,
+        "specificity": 0.9881422924901185,
+        "ppv": 0.36065573770491804,
+        "tp": 22,
+        "fp": 39,
+        "tn": 3250,
+        "fn": 588
+      },
+      "L3": {
+        "n": 829,
+        "resistant": 49,
+        "called_resistant": 2,
+        "sensitivity": 0.02040816326530612,
+        "specificity": 0.9987179487179487,
+        "ppv": 0.5,
+        "tp": 1,
+        "fp": 1,
+        "tn": 779,
+        "fn": 48
+      },
+      "L4": {
+        "n": 5716,
+        "resistant": 767,
+        "called_resistant": 26,
+        "sensitivity": 0.028683181225554105,
+        "specificity": 0.9991917559102849,
+        "ppv": 0.8461538461538461,
+        "tp": 22,
+        "fp": 4,
+        "tn": 4945,
+        "fn": 745
+      }
+    }
+  },
+  "CFZ": {
+    "leaky_keys": 17,
+    "label": "leaky_who_v2_grade_1_or_2",
+    "note": "Reference only. Not a model feature. Matched on cryptic gene and cryptic mutation for reconstructed second-edition grades 1 and 2.",
+    "pooled_L2_L3_L4": {
+      "n": 9269,
+      "resistant": 389,
+      "called_resistant": 15,
+      "sensitivity": 0.017994858611825194,
+      "specificity": 0.9990990990990991,
+      "ppv": 0.4666666666666667,
+      "tp": 7,
+      "fp": 8,
+      "tn": 8872,
+      "fn": 382
+    },
+    "by_lineage": {
+      "L1": {
+        "n": 538,
+        "resistant": 15,
+        "called_resistant": 0,
+        "sensitivity": 0.0,
+        "specificity": 1.0,
+        "ppv": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 523,
+        "fn": 15
+      },
+      "L2": {
+        "n": 3653,
+        "resistant": 198,
+        "called_resistant": 5,
+        "sensitivity": 0.010101010101010102,
+        "specificity": 0.9991316931982633,
+        "ppv": 0.4,
+        "tp": 2,
+        "fp": 3,
+        "tn": 3452,
+        "fn": 196
+      },
+      "L3": {
+        "n": 681,
+        "resistant": 35,
+        "called_resistant": 1,
+        "sensitivity": 0.02857142857142857,
+        "specificity": 1.0,
+        "ppv": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "tn": 646,
+        "fn": 34
+      },
+      "L4": {
+        "n": 4935,
+        "resistant": 156,
+        "called_resistant": 9,
+        "sensitivity": 0.02564102564102564,
+        "specificity": 0.9989537560159029,
+        "ppv": 0.4444444444444444,
+        "tp": 4,
+        "fp": 5,
+        "tn": 4774,
+        "fn": 152
+      }
+    }
+  },
+  "BDQ": {
+    "leaky_keys": 31,
+    "label": "leaky_who_v2_grade_1_or_2",
+    "note": "Reference only. Not a model feature. Matched on cryptic gene and cryptic mutation for reconstructed second-edition grades 1 and 2.",
+    "pooled_L2_L3_L4": {
+      "n": 10106,
+      "resistant": 123,
+      "called_resistant": 29,
+      "sensitivity": 0.04065040650406504,
+      "specificity": 0.9975959130521888,
+      "ppv": 0.1724137931034483,
+      "tp": 5,
+      "fp": 24,
+      "tn": 9959,
+      "fn": 118
+    },
+    "by_lineage": {
+      "L1": {
+        "n": 537,
+        "resistant": 4,
+        "called_resistant": 0,
+        "sensitivity": 0.0,
+        "specificity": 1.0,
+        "ppv": null,
+        "tp": 0,
+        "fp": 0,
+        "tn": 533,
+        "fn": 4
+      },
+      "L2": {
+        "n": 3902,
+        "resistant": 59,
+        "called_resistant": 9,
+        "sensitivity": 0.06779661016949153,
+        "specificity": 0.9986989331251627,
+        "ppv": 0.4444444444444444,
+        "tp": 4,
+        "fp": 5,
+        "tn": 3838,
+        "fn": 55
+      },
+      "L3": {
+        "n": 761,
+        "resistant": 25,
+        "called_resistant": 3,
+        "sensitivity": 0.04,
+        "specificity": 0.9972826086956522,
+        "ppv": 0.3333333333333333,
+        "tp": 1,
+        "fp": 2,
+        "tn": 734,
+        "fn": 24
+      },
+      "L4": {
+        "n": 5443,
+        "resistant": 39,
+        "called_resistant": 17,
+        "sensitivity": 0.0,
+        "specificity": 0.9968541820873427,
+        "ppv": 0.0,
+        "tp": 0,
+        "fp": 17,
+        "tn": 5387,
+        "fn": 39
+      }
+    }
+  }
+}

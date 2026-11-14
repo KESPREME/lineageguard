@@ -392,3 +392,12 @@ What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` 
 - **Reason:** The catalogue rule, the ladder, the training target, and the margins have to be written down before a fit. The attached notes are claims. Their guessed margins are not the margins in this plan.
 - **Informed by dev pilot / U3 / veto:** yes. Studies A through E2 already used these lineages for other drugs. No Study F score exists.
 - **Effect on sealed data:** none. No sealed file is read.
+
+## A41. Study F dev result
+
+- **UTC:** 2026-11-14T08:42:49.340667+00:00
+- **IST:** 2026-11-14T14:12:49.340667+05:30
+- **What changed:** `outputs/stage11/` and `prereg/StudyF_DevResult.md` record the development pilot. The ethionamide logistic primary test fails: the sensitivity difference is -0.0785413744740533, the AUROC difference is 0.04207768038801618, and the AUPRC difference is 0.018387191321218688. The clofazimine logistic co-primary test fails: the sensitivity difference is 0.028277634961439587, the AUROC difference is -0.041920985895921636, and the AUPRC difference is 0.01931590084624532. Bedaquiline is descriptive. The ethionamide protein-model comparison of B4 versus B2 fails, so that claim is dropped. No outer prediction file was written.
+- **Reason:** The plan asked whether the full logistic model beats B0 on pooled L2+L3+L4 by a sensitivity gain of 0.03, an AUROC gain of 0.02, and an AUPRC gain of 0.02, with the stated lower bounds. Ethionamide misses sensitivity and AUPRC. Clofazimine misses all three point margins.
+- **Informed by dev pilot / U3 / veto:** yes. Development lineages only. The sealed outer labels were not opened.
+- **Effect on sealed data:** none.
