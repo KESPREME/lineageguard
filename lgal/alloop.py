@@ -52,18 +52,25 @@ def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=Non
     D = pool_distance(pair, pool_idx, snp_sel); sim, sigma = similarity(D)
     Kpool = np.array([catK[i] for i in pool_idx])
     results = {a: {} for a in ARMS}
+    # Shared round-0 (source-only) committee: identical across arms for this (clade,seed).
+    Xsrc = fb.transform(src_idx); ysrc = pair.y[src_idx]
+    round0_com = Committee(cfg, seed * 131 + 0).fit(Xsrc, ysrc, np.zeros(len(src_idx), bool))
+    Xpool_all = fb.transform(pool_idx)   # cache pool features (fixed)
     for arm in ARMS:
         A_mask = np.zeros(len(pool_idx), bool)   # acquired (relative to pool)
         rng = np.random.default_rng(seed * 97 + hash(arm) % 1000)
         for rnd in range(cfg.n_rounds + 1):
             B = rnd * cfg.batch
-            # ---- train committee on L0 u A_r ----
+            # ---- train committee on L0 u A_r (reuse shared model at round 0) ----
             acq_idx = pool_idx[A_mask]
-            train_idx = np.concatenate([src_idx, acq_idx])
-            is_target = np.concatenate([np.zeros(len(src_idx), bool),
-                                        np.ones(len(acq_idx), bool)])
-            Xtr = fb.transform(train_idx); ytr = pair.y[train_idx]
-            com = Committee(cfg, seed * 131 + rnd).fit(Xtr, ytr, is_target)
+            if rnd == 0:
+                com = round0_com
+            else:
+                train_idx = np.concatenate([src_idx, acq_idx])
+                is_target = np.concatenate([np.zeros(len(src_idx), bool),
+                                            np.ones(len(acq_idx), bool)])
+                Xtr = fb.transform(train_idx); ytr = pair.y[train_idx]
+                com = Committee(cfg, seed * 131 + rnd).fit(Xtr, ytr, is_target)
             p_test = com.pbar(Xtest)
             thr = 0.5
             results[arm][B] = dict(
@@ -76,7 +83,7 @@ def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=Non
                 continue
             # ---- acquire next batch ----
             avail = list(np.where(~A_mask)[0])
-            pbar_pool = com.pbar(fb.transform(pool_idx))
+            pbar_pool = com.pbar(Xpool_all)
             if arm == "B1_random":
                 pick = acquire.select_random(rng, avail, cfg.batch)
             elif arm == "B3_margin":
@@ -87,20 +94,19 @@ def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=Non
                     pair.snp[pool_idx][:, snp_sel], avail, lab_rel, cfg.batch, seed)
             elif arm == "LICA_v5":
                 pick = _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool,
-                                    catpi, gamma, cfg, rnd)
+                                    catpi, gamma, cfg, rnd, Xpool_all)
             for p in pick:
                 A_mask[p] = True
     return results, dict(sigma=float(sigma), n_pool=len(pool_idx),
                          n_test=len(test_idx), n_source=len(src_idx))
 
-def _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma, cfg, rnd):
+def _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma, cfg, rnd, Xpool):
     n = len(pool_idx)
     unlab = ~A_mask
     # EPIG (round>=1) on 5 LGBM members; x* from unlabelled pool
     if rnd == 0:
         u_tilde = np.zeros(n)
     else:
-        Xpool = fb.transform(pool_idx)
         mp = com.member_probs(Xpool)                 # (K,n)
         xstar = np.where(unlab)[0]
         if len(xstar) > cfg.epig_xstar_max:
@@ -109,7 +115,6 @@ def _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma, cfg,
         u_tilde = np.zeros(n)
         u_tilde[unlab] = rank_norm(ep[unlab])
     # catalogue disagreement
-    Xpool = fb.transform(pool_idx)
     pbar = com.pbar(Xpool)
     d_raw = np.zeros(n); graded = np.array([k in ("R+", "N") for k in Kpool])
     for i in range(n):

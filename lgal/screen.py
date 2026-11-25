@@ -41,17 +41,24 @@ def screen_pair(pair, cfg, seed=11, max_clades=4):
                                         np.zeros(len(pool_idx), bool))
         po = com2.pbar(fb2.transform(test_idx))
         or_napr = M.nauprc(ytest, po)
+        # augmented oracle: source + full target pool labelled (fair AL ceiling)
+        aug_idx = np.concatenate([src_idx, pool_idx])
+        is_t = np.concatenate([np.zeros(len(src_idx), bool), np.ones(len(pool_idx), bool)])
+        fb3 = FeatureBuilder(pair, cfg.n_pangenome, cfg.n_snp).fit(aug_idx)
+        com3 = Committee(cfg, seed).fit(fb3.transform(aug_idx), pair.y[aug_idx], is_t)
+        aug_napr = M.nauprc(ytest, com3.pbar(fb3.transform(test_idx)))
         rows.append(dict(clade=c, n_pool=len(pool_idx), n_test=len(test_idx),
                          prev_test=float(ytest.mean()),
                          zs_auroc=zs_auroc, zs_nauprc=zs_napr,
-                         oracle_nauprc=or_napr,
-                         oracle_gap=(or_napr - zs_napr) if (np.isfinite(or_napr) and np.isfinite(zs_napr)) else np.nan))
+                         oracle_nauprc=or_napr, aug_oracle_nauprc=aug_napr,
+                         oracle_gap=(or_napr - zs_napr) if (np.isfinite(or_napr) and np.isfinite(zs_napr)) else np.nan,
+                         aug_gap=(aug_napr - zs_napr) if (np.isfinite(aug_napr) and np.isfinite(zs_napr)) else np.nan))
     if not rows:
         return dict(drug=pair.drug, eligible=False, rows=[])
     med = lambda k: float(np.nanmedian([r[k] for r in rows]))
     res = dict(drug=pair.drug, eligible=True, n_clades=len(rows), rows=rows,
                med_zs_auroc=med("zs_auroc"), med_zs_nauprc=med("zs_nauprc"),
-               med_oracle_gap=med("oracle_gap"))
+               med_oracle_gap=med("oracle_gap"), med_aug_gap=med("aug_gap"))
     res["pass_auroc"] = cfg.auroc_lo <= res["med_zs_auroc"] <= cfg.auroc_hi
     res["pass_nauprc"] = cfg.napr_lo <= res["med_zs_nauprc"] <= cfg.napr_hi
     res["pass_gap"] = res["med_oracle_gap"] >= cfg.oracle_gap_min
