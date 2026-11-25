@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lgal"
+version = "0.5.0"
+description = "LineageGuard-AL v5 pilot: phylogeny- and catalogue-guided active learning for WGS AMR phenotype prediction under lineage shift"
+requires-python = ">=3.10"
+dependencies = ["numpy","pandas","scipy","scikit-learn","lightgbm","matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["lgal*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider --import-mode=importlib --no-header"
+norecursedirs = ["../data", "../amrfinder_env", "../amrfinder_db", "../pilot_v5", "../assemblies", "../logs", "../lit", "*.egg", ".git"]
