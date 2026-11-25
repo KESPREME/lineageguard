@@ -26,62 +26,60 @@ def _catalogue_pi(K, y_source):
     return pi
 
 def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=None,
-              fb=None, snp_sel=None):
-    """Run all arms for one held-out clade and one seed. Returns dict arm->{B:metrics}."""
-    gamma = cfg.gamma if gamma is None else gamma
-    rng0 = np.random.default_rng(seed)
-    idx_all = np.arange(len(pair.y))
-    src_mask = pair.mask(source_clades)
-    held_mask = pair.mask([held_clade])
-    src_idx = idx_all[src_mask]
-    held_idx = idx_all[held_mask]
-    # grouped split of held clade
+              fb=None, snp_sel=None, clusters=None):
+    """Run all arms for one held-out clade and one seed (PLAN_v5.1). Returns (results, meta)."""
+    import copy, zlib
     from .split import grouped_split
-    pool_rel, test_rel = grouped_split(pair.snp[held_idx], cfg.test_frac, seed)
+    from .committee import target_weights
+    gamma = cfg.gamma if gamma is None else gamma
+    idx_all = np.arange(len(pair.y))
+    src_idx = idx_all[pair.mask(source_clades)]
+    held_idx = idx_all[pair.mask([held_clade])]
+    pool_rel, test_rel, sinfo = grouped_split(pair.snp[held_idx], cfg.test_frac, seed,
+                                              y=pair.y[held_idx], return_info=True, cl=clusters)
     pool_idx = held_idx[pool_rel]; test_idx = held_idx[test_rel]
-    if len(test_idx) < 10 or len(pool_idx) < cfg.batch:
+    if len(test_idx) < 10 or len(pool_idx) < cfg.batch or len(np.unique(pair.y[test_idx])) < 2:
         return None
-    # feature selector: fit on source L0 only (shared across arms; pilot simplification,
-    # acquired batch <=50 << |L0|; confirmatory refits on L0 u A_r). Never uses T'.
+    # round-0 selector on L0 only (weights 1). Never uses T'.
     if fb is None:
         fb = FeatureBuilder(pair, cfg.n_pangenome, cfg.n_snp).fit(src_idx)
-    Xtest = fb.transform(test_idx); ytest = pair.y[test_idx]
-    # pool distances (pool-only), snp_sel for distance = selector snp cols
     if snp_sel is None:
         snp_sel = fb.snp_sel
+    ytest = pair.y[test_idx]
+    # pool-only distance kernel, fixed at round 0 (PLAN_v5.1 C5)
     D = pool_distance(pair, pool_idx, snp_sel); sim, sigma = similarity(D)
     Kpool = np.array([catK[i] for i in pool_idx])
     results = {a: {} for a in ARMS}
-    # Shared round-0 (source-only) committee: identical across arms for this (clade,seed).
     Xsrc = fb.transform(src_idx); ysrc = pair.y[src_idx]
     round0_com = Committee(cfg, seed * 131 + 0).fit(Xsrc, ysrc, np.zeros(len(src_idx), bool))
-    Xpool_all = fb.transform(pool_idx)   # cache pool features (fixed)
+    X0test = fb.transform(test_idx); X0pool = fb.transform(pool_idx)
     for arm in ARMS:
-        A_mask = np.zeros(len(pool_idx), bool)   # acquired (relative to pool)
-        rng = np.random.default_rng(seed * 97 + hash(arm) % 1000)
+        A_mask = np.zeros(len(pool_idx), bool)
+        rng = np.random.default_rng(seed * 97 + zlib.crc32(arm.encode()) % 1000)   # C7
         for rnd in range(cfg.n_rounds + 1):
             B = rnd * cfg.batch
-            # ---- train committee on L0 u A_r (reuse shared model at round 0) ----
             acq_idx = pool_idx[A_mask]
             if rnd == 0:
-                com = round0_com
+                com = round0_com; Xtest = X0test; Xpool_all = X0pool
             else:
                 train_idx = np.concatenate([src_idx, acq_idx])
-                is_target = np.concatenate([np.zeros(len(src_idx), bool),
-                                            np.ones(len(acq_idx), bool)])
-                Xtr = fb.transform(train_idx); ytr = pair.y[train_idx]
+                is_target = np.concatenate([np.zeros(len(src_idx), bool), np.ones(len(acq_idx), bool)])
+                if getattr(cfg, "refit_filter", False):          # C5: weighted refit on L0 u A_r
+                    fbr = copy.copy(fb).fit(train_idx, target_weights(len(src_idx), is_target, cfg))
+                else:
+                    fbr = fb
+                Xtr = fbr.transform(train_idx); ytr = pair.y[train_idx]
                 com = Committee(cfg, seed * 131 + rnd).fit(Xtr, ytr, is_target)
+                Xtest = fbr.transform(test_idx); Xpool_all = fbr.transform(pool_idx)
             p_test = com.pbar(Xtest)
-            thr = 0.5
-            results[arm][B] = dict(
-                nauprc=M.nauprc(ytest, p_test), auroc=M.auroc(ytest, p_test),
-                brier=M.brier(ytest, p_test), fsr=M.fsr(ytest, p_test, thr),
-                n_pool=len(pool_idx), n_test=len(test_idx))
-            if arm == "B0_source" or rnd == cfg.n_rounds:
-                if arm == "B0_source":
-                    break
+            results[arm][B] = dict(nauprc=M.nauprc(ytest, p_test), auroc=M.auroc(ytest, p_test),
+                                   brier=M.brier(ytest, p_test), fsr=M.fsr(ytest, p_test, 0.5),
+                                   n_pool=len(pool_idx), n_test=len(test_idx),
+                                   n_acq_R=int(pair.y[acq_idx].sum()))
+            if arm == "B0_source":
+                break
+            if rnd == cfg.n_rounds:
                 continue
-            # ---- acquire next batch ----
             avail = list(np.where(~A_mask)[0])
             pbar_pool = com.pbar(Xpool_all)
             if arm == "B1_random":
@@ -89,16 +87,17 @@ def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=Non
             elif arm == "B3_margin":
                 pick = acquire.select_margin(pbar_pool, avail, cfg.batch)
             elif arm == "B6_typiclust":
-                lab_rel = list(np.where(A_mask)[0])
-                pick = acquire.select_typiclust_phylo(
-                    pair.snp[pool_idx][:, snp_sel], avail, lab_rel, cfg.batch, seed)
+                pick = acquire.select_typiclust_phylo(pair.snp[pool_idx][:, snp_sel], avail,
+                                                      list(np.where(A_mask)[0]), cfg.batch, seed)
             elif arm == "LICA_v5":
-                pick = _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool,
-                                    catpi, gamma, cfg, rnd, Xpool_all)
-            for p in pick:
-                A_mask[p] = True
-    return results, dict(sigma=float(sigma), n_pool=len(pool_idx),
-                         n_test=len(test_idx), n_source=len(src_idx))
+                pick = _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma,
+                                    cfg, rnd, Xpool_all)
+            for p_ in pick:
+                A_mask[p_] = True
+    return results, dict(sigma=float(sigma), n_pool=len(pool_idx), n_test=len(test_idx),
+                         n_source=len(src_idx), prev_test=float(ytest.mean()),
+                         prev_pool=float(pair.y[pool_idx].mean()), split=sinfo,
+                         test_ids=[pair.genome_ids[i] for i in test_idx])
 
 def _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma, cfg, rnd, Xpool):
     n = len(pool_idx)

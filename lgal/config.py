@@ -31,7 +31,8 @@ class Config:
     # Committee (PLAN_v5 section 2.1): 5 stratified-bootstrap LightGBM + 1 L2-logit.
     n_lgbm: int = 5
     # Locked update rule (PLAN_v5 section 2.5): W = n_S / m_0.
-    m0: int = 50                 # chosen from {25,50,100} on source-LOCO B1/B3
+    m0: int = 100                # LOCKED (v5 pilot grid; PLAN_v5.1 section 2)
+    w_cap: float = 10.0          # PLAN_v5.1 C6 per-sample target weight cap
     m0_grid: tuple = (25, 50, 100)
     update_family: str = "joint_weighted"  # vs "init_score_residual"
     # LICA v5 (PLAN_v5 section 2.3).
@@ -46,6 +47,9 @@ class Config:
     # Split rule.
     test_frac: float = 0.30      # grouped 70/30 pool/test
     min_pool: int = 150          # eligibility N_pool>=150 (PLAN_v5 section 3)
+    min_clade_n: int = 215       # PLAN_v5.1 C3: n>=215 so floor(0.7n)>=150
+    aug_gap_min: float = 0.10    # PLAN_v5.1 C1 headroom gate (augmented gap)
+    refit_filter: bool = True    # PLAN_v5.1 C5 refit on L0 u A_r each round
     # EPIG predictive-target subsample (for speed; x* drawn from pool).
     epig_xstar_max: int = 300
     lgbm: LGBMParams = field(default_factory=LGBMParams)

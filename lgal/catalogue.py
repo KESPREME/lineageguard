@@ -1,98 +1,81 @@
-"""Three-state catalogue prior K(x) in {R+, N, U?} (PLAN_v5 section 2.2b/2.4).
+"""Three-state catalogue prior K(x) in {R+, N, U?} (PLAN_v5 2.2b/2.4; PLAN_v5.1 C2).
 
-PILOT SUBSTITUTION (logged): the confirmatory plan calls AMRFinderPlus 4.2.7 on
-each genome's assembly. Annotating the full 4,576-genome E. coli pair (~26 s/genome
-at 1 thread, measured in this pilot's benchmark) exceeds the Days-1-2 window, and the
-assemblies are not held locally. For the pilot we derive the catalogue from the Yu
-pangenome gene annotations (presence of curated resistance-gene families) as a PROXY
-for the AMRFinderPlus acquired-resistance-gene block. Chromosomal point-mutation
-determinants (e.g. gyrA/parC for fluoroquinolones, pbp for beta-lactams) are NOT in
-the accessory pangenome and are therefore NOT captured by this proxy; such drugs are
-expected to look catalogue-poor here. This limitation is reported in PILOT_REPORT.md.
+PLAN_v5.1 requires real AMRFinderPlus 4.2.7 (--organism) calls for a QUALIFIED pilot. The Mendeley
+deposit has no per-genome assemblies, so for K. pneumoniae / S. aureus this module implements the
+pre-specified FALLBACK PROXY (PLAN_v5.1 C2): regex on Yu pangenome gene name + annotation text.
+Runs that use it are UNQUALIFIED (advisory). Logged in v51/DEVIATIONS.md.
 
-Rule (PLAN_v5 section 2.2b): absence of an R+ determinant maps to N only after the
-candidate-locus list has been screened; otherwise absence is U?, never N. Unlisted
-variants are never mapped to N.
+Absence of a listed determinant maps to N only for gene-acquisition-dominated drugs (N_ELIGIBLE);
+otherwise absence is U?. Unlisted variants are never N.
 """
-import numpy as np, pandas as pd
+import re, csv, numpy as np
+from .data import SPECIES
 
-BASE = "/workspace/lineageguard/al_redesign"
-ANNO = f"{BASE}/data/mendeley_ecoli/gene_presence_absence_name_to_anno.tsv"
-
-# Drug -> regex of resistance-gene-family name prefixes (acquired determinants).
+_AG = r"(aac|aph|ant|aad|arma|rmt|npma)"
 DRUG_DET = {
-    "ciprofloxacin":   r"(qnr|oqx|qep|aac\(6'\)-ib-cr|crpp)",
-    "trimethoprim":    r"(dfr)",
-    "trimethoprim_sulphamethoxazole": r"(dfr|sul)",
-    "tobramycin":      r"(aac|aph|ant|aad|arma|rmt)",
-    "gentamicin":      r"(aac|aph|ant|aad|arma|rmt)",
-    "amikacin":        r"(aac|aph|ant|aad|arma|rmt)",
-    "erythromycin":    r"(erm|mef|mph|ere|msr)",
-    "amoxicillin":     r"(bla|tem|shv|oxa|ctx|cmy|ampc|dha)",
-    "amoxicillin_clavulanate": r"(bla|tem|shv|oxa|ctx|cmy|ampc|dha)",
-    "amoxicillin_clavulanic_acid": r"(bla|tem|shv|oxa|ctx|cmy|ampc|dha)",
-    "ampicillin":      r"(bla|tem|shv|oxa|ctx|cmy|ampc|dha)",
-    "cefepime":        r"(bla|ctx|shv|tem|cmy|ampc|dha|oxa)",
-    "cefotaxime":      r"(bla|ctx|shv|tem|cmy|ampc|dha|oxa)",
-    "ceftazidime":     r"(bla|ctx|shv|tem|cmy|ampc|dha|oxa)",
-    "cefuroxime":      r"(bla|ctx|shv|tem|cmy|ampc|dha|oxa)",
-    "meropenem":       r"(kpc|ndm|vim|imp|oxa-48|oxa48|bla)",
-    "imipenem":        r"(kpc|ndm|vim|imp|oxa-48|oxa48|bla)",
+    "ecoli": {
+        "ciprofloxacin": r"(qnr|oqx|qep|aac\(6'\)-ib-cr|crpp)", "trimethoprim": r"(dfr)",
+        "trimethoprim_sulphamethoxazole": r"(dfr|sul)", "tobramycin": _AG, "gentamicin": _AG,
+        "amikacin": _AG, "ampicillin": r"(bla|tem|shv|oxa|ctx|cmy|ampc|dha)",
+        "amoxicillin_clavulanic_acid": r"(bla|tem|shv|oxa|ctx|cmy|ampc|dha)",
+        "cefotaxime": r"(bla|ctx|shv|tem|cmy|ampc|dha|oxa)", "ceftazidime": r"(bla|ctx|shv|tem|cmy|ampc|dha|oxa)"},
+    "kp": {
+        "amikacin": _AG, "gentamicin": _AG, "tobramycin": _AG,
+        "cefepime": r"(ctx-m|ctxm|kpc|ndm|vim|imp-|oxa-48|oxa48|cmy|dha)",
+        "cefoxitin": r"(cmy|dha|fox|acc|mox|act-|kpc|ndm|vim|imp-|oxa-48|oxa48)",
+        "imipenem": r"(kpc|ndm|vim|imp-|oxa-48|oxa48|oxa-181|oxa-232|carbapenem)",
+        "meropenem": r"(kpc|ndm|vim|imp-|oxa-48|oxa48|oxa-181|oxa-232|carbapenem)",
+        "piperacillin_tazobactam": r"(ctx-m|ctxm|kpc|ndm|vim|imp-|oxa-|tem|cmy|dha)",
+        "tetracycline": r"(tet)", "nitrofurantoin": r"(oqx)"},
+    "sa": {
+        "cefoxitin": r"(meca|mecc)", "methicillin": r"(meca|mecc)",
+        "erythromycin": r"(erm|msr|mph|mef|ere)", "clindamycin": r"(erm|lnu|lin[ab]|vga|lsa|cfr)",
+        "ciprofloxacin": r"(qnr)"},
 }
-# Generic acquired-AMR keywords (for the U? "AMR-related but not this drug" tier).
+N_ELIGIBLE = {
+    "ecoli": {"tobramycin", "gentamicin", "amikacin", "trimethoprim", "trimethoprim_sulphamethoxazole"},
+    "kp": {"amikacin", "gentamicin", "tobramycin", "tetracycline"},
+    "sa": {"cefoxitin", "methicillin", "erythromycin", "clindamycin"},
+}
 AMR_KEYWORDS = (r"(^bla|lactamase|^dfr|^sul[0-9]|^erm|^mef[ae]|^mph|^ere|^msr|"
-                r"^aac\(|^aph\(|^ant\(|^aad|^arma|^rmt|^qnr|^oqx|^tet\(|^cat[ab]|"
-                r"^cmy|^ctx-m|^shv|^tem|^oxa-|^kpc|^ndm|^vim|^imp-|^fosa|^van[abc])")
+                r"^aac\(|^aph\(|^ant\(|^aad|^arma|^rmt|^npma|^qnr|^oqx|^tet|^cat[ab]|"
+                r"^cmy|^ctx-m|^shv|^tem|^oxa-|^kpc|^ndm|^vim|^imp-|^fosa|^van[abc]|"
+                r"^mec[ac]|^lnu|^vga|^lsa|^cfr)")
 
-_anno = None
-def _load_anno():
-    global _anno
-    if _anno is None:
-        import csv
-        _anno = {}
-        with open(ANNO, newline="") as fh:
-            rd = csv.reader(fh)
-            header = next(rd, None)
+_anno = {}
+def _load_anno(species="ecoli"):
+    if species not in _anno:
+        d = {}
+        with open(SPECIES[species]["anno"], newline="") as fh:
+            rd = csv.reader(fh); next(rd, None)
             for row in rd:
-                if not row:
-                    continue
-                g = row[0].strip().lower()
-                a = row[-1].strip().lower() if len(row) > 1 else ""
-                _anno[g] = a
-    return _anno
+                if row:
+                    d[row[0].strip().lower()] = row[-1].strip().lower() if len(row) > 1 else ""
+        _anno[species] = d
+    return _anno[species]
 
 def three_state(pair, drug):
-    """Return K in {R+, N, U?} per genome using the pangenome-annotation proxy.
-
-    R+ : carries >=1 gene matching the drug's acquired-determinant families.
-    U? : carries an AMR-related gene not in this drug's R+ set (unlisted/ungraded),
-         OR the drug has no proxy determinant set (cannot be screened -> U?).
-    N  : no AMR-related gene present after screening the full AMR gene set.
-    """
-    import re
-    anno = _load_anno()
+    sp = getattr(pair, "species", "ecoli")
+    anno = _load_anno(sp)
     genes = [g.lower() for g in pair.pan_genes]
-    det_pat = DRUG_DET.get(drug)
-    amr_re = re.compile(AMR_KEYWORDS)
-    det_re = re.compile(det_pat) if det_pat else None
-
-    def gene_text(g):
-        return g + " " + anno.get(g, "")
-
-    det_cols = [i for i, g in enumerate(genes) if det_re and det_re.search(gene_text(g))]
-    amr_cols = [i for i, g in enumerate(genes) if amr_re.search(gene_text(g))]
+    det_pat = DRUG_DET[sp].get(drug)
+    amr_re = re.compile(AMR_KEYWORDS); det_re = re.compile(det_pat) if det_pat else None
+    text = lambda g: g + " " + anno.get(g, "")
+    # Determinant regex is matched at the START of the gene name (same anchoring as AMR_KEYWORDS).
+    # v5 matched it anywhere in name+annotation free text, which hit common words (logged deviation D3).
+    det_cols = [i for i, g in enumerate(genes) if det_re and det_re.match(g)]
+    amr_cols = [i for i, g in enumerate(genes) if amr_re.search(text(g))]
     PA = pair.pan
-    has_det = (PA[:, det_cols].sum(axis=1) > 0) if det_cols else np.zeros(PA.shape[0], bool)
-    has_amr = (PA[:, amr_cols].sum(axis=1) > 0) if amr_cols else np.zeros(PA.shape[0], bool)
+    has_det = PA[:, det_cols].sum(1) > 0 if det_cols else np.zeros(PA.shape[0], bool)
+    has_amr = PA[:, amr_cols].sum(1) > 0 if amr_cols else np.zeros(PA.shape[0], bool)
+    n_ok = drug in N_ELIGIBLE.get(sp, set())
     K = np.empty(PA.shape[0], dtype=object)
     for i in range(PA.shape[0]):
-        if det_re is None:
-            K[i] = "U?"                     # cannot screen this drug via proxy
-        elif has_det[i]:
-            K[i] = "R+"
-        elif has_amr[i]:
-            K[i] = "U?"                     # AMR-related but not a listed determinant
-        else:
-            K[i] = "N"                      # screened, no AMR determinant -> N
-    return K, {"n_det_cols": len(det_cols), "n_amr_cols": len(amr_cols),
-               "det_pattern": det_pat}
+        if det_re is None: K[i] = "U?"
+        elif has_det[i]: K[i] = "R+"
+        elif has_amr[i] or not n_ok: K[i] = "U?"
+        else: K[i] = "N"
+    return K, {"n_det_cols": len(det_cols), "n_amr_cols": len(amr_cols), "det_pattern": det_pat,
+               "n_eligible_drug": n_ok, "source": "pangenome-annotation proxy (UNQUALIFIED)",
+               "det_genes": [pair.pan_genes[i] for i in det_cols][:50],
+               "counts": {k: int((K == k).sum()) for k in ("R+", "N", "U?")}}

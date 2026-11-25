@@ -12,6 +12,13 @@ from sklearn.linear_model import LogisticRegression
 import warnings
 warnings.filterwarnings("ignore")
 
+def target_weights(n_s, is_target, cfg):
+    """PLAN_v5.1 C6: W = min(n_S/m0, w_cap); source weight 1."""
+    W = n_s / cfg.m0 if cfg.m0 > 0 else 1.0
+    if getattr(cfg, "w_cap", None):
+        W = min(W, cfg.w_cap)
+    return np.where(is_target, W, 1.0)
+
 class Committee:
     def __init__(self, cfg, seed):
         self.cfg = cfg; self.seed = seed
@@ -29,8 +36,7 @@ class Committee:
     def fit(self, X, y, is_target):
         """is_target: bool array marking acquired target rows (weight W); source weight 1."""
         n_s = int((~is_target).sum())
-        W = n_s / self.cfg.m0 if self.cfg.m0 > 0 else 1.0
-        w = np.where(is_target, W, 1.0)
+        w = target_weights(n_s, is_target, self.cfg)
         rng = np.random.default_rng(self.seed)
         src_idx = np.where(~is_target)[0]; tgt_idx = np.where(is_target)[0]
         pos = np.where(y == 1)[0]; neg = np.where(y == 0)[0]
