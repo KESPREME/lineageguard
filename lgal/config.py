@@ -66,3 +66,10 @@ class Config:
     al_margin: float = 0.005
 
 DEFAULT = Config()
+
+# PLAN_v6.0 seeds (do not reuse retired or confirmatory lists for new work).
+V6_SCREEN_SEEDS = [101, 103, 107, 109, 113]
+V6_EVAL_SEEDS = list(range(2001, 2061))
+V6_RETIRED_SEEDS = [11, 23, 37, 53, 71]
+V6_MAX_EVAL_PAIRS = 4
+V6_MIN_PASS_PAIRS = 3

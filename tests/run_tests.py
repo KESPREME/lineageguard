@@ -3,10 +3,11 @@ per-test import overhead in this environment). Runs every test_* function and re
 import time, traceback
 import test_disjointness as td
 import test_submodularity as ts
+import test_v6 as tv
 
 def main():
     tests = [(m.__name__, getattr(mod, m.__name__))
-             for mod in (td, ts)
+             for mod in (td, ts, tv)
              for m in [getattr(mod, n) for n in dir(mod) if n.startswith("test_")]]
     ok = 0
     for name, fn in tests:

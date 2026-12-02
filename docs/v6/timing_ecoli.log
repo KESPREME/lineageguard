@@ -1,0 +1,2 @@
+timing drug=ciprofloxacin held=clade_2 n=830 sources=['clade_3'] seed=3
+TIMING_DONE wall_s=108.9 total_s=110.3 rss=1.107GiB aulc={'B0_source': nan, 'B1_random': 0.4702555485802199, 'B1s_stratrandom': 0.3902232337874799, 'B3_margin': 0.5794108993656593, 'B6_typiclust': 0.6480355766278934, 'LICA_v5': 0.6160462643535936, 'PPLD': 0.38380951244362604}

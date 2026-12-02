@@ -5,7 +5,7 @@ Arms: B0 source-only, B1 random, B3 margin, B6 TypiClust-Phylo, LICA v5.
 Budget B in {0,10,20,30,40,50}, batch 10, 5 rounds. Returns per-budget metrics.
 
 LEAKAGE: T' never enters feature selection, pool distances, sigma, catalogue pi_K,
-EPIG, or facility location. Enforced by tests/test_disjointness.py.
+EPIG, PPLD, B1s strata, or facility location. Enforced by tests/test_disjointness.py.
 """
 import numpy as np
 from .features import FeatureBuilder
@@ -15,7 +15,7 @@ from .epig import epig, rank_norm
 from . import acquire, metrics as M
 from .catalogue import three_state
 
-ARMS = ["B0_source", "B1_random", "B3_margin", "B6_typiclust", "LICA_v5"]
+ARMS = ["B0_source", "B1_random", "B1s_stratrandom", "B3_margin", "B6_typiclust", "LICA_v5", "PPLD"]
 
 def _catalogue_pi(K, y_source):
     """pi_K = source P(R | catalogue tier) for graded tiers (PLAN_v5 section 2.2c)."""
@@ -26,16 +26,18 @@ def _catalogue_pi(K, y_source):
     return pi
 
 def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=None,
-              fb=None, snp_sel=None, clusters=None):
-    """Run all arms for one held-out clade and one seed (PLAN_v5.1). Returns (results, meta)."""
+              fb=None, snp_sel=None, clusters=None, catq=None, split_seed=None):
+    """Run all arms for one held-out clade and one seed (PLAN_v5.1 / v6.0). Returns (results, meta)."""
     import copy, zlib
     from .split import grouped_split
     from .committee import target_weights
+    from .seeds import assert_eval_rng_distinct, ARM_NAMES
     gamma = cfg.gamma if gamma is None else gamma
     idx_all = np.arange(len(pair.y))
     src_idx = idx_all[pair.mask(source_clades)]
     held_idx = idx_all[pair.mask([held_clade])]
-    pool_rel, test_rel, sinfo = grouped_split(pair.snp[held_idx], cfg.test_frac, seed,
+    use_seed = seed if split_seed is None else int(split_seed)
+    pool_rel, test_rel, sinfo = grouped_split(pair.snp[held_idx], cfg.test_frac, use_seed,
                                               y=pair.y[held_idx], return_info=True, cl=clusters)
     pool_idx = held_idx[pool_rel]; test_idx = held_idx[test_rel]
     if len(test_idx) < 10 or len(pool_idx) < cfg.batch or len(np.unique(pair.y[test_idx])) < 2:
@@ -49,7 +51,11 @@ def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=Non
     # pool-only distance kernel, fixed at round 0 (PLAN_v5.1 C5)
     D = pool_distance(pair, pool_idx, snp_sel); sim, sigma = similarity(D)
     Kpool = np.array([catK[i] for i in pool_idx])
+    qpool = np.array([catq[i] if catq is not None else 0.0 for i in pool_idx], float)
+    gids = [pair.genome_ids[i] for i in pool_idx]
+    strata, n_strata, expH = acquire.b1s_strata(gids, D, k=10)
     results = {a: {} for a in ARMS}
+    ppld_hi = { }  # filled per round for PPLD
     Xsrc = fb.transform(src_idx); ysrc = pair.y[src_idx]
     round0_com = Committee(cfg, seed * 131 + 0).fit(Xsrc, ysrc, np.zeros(len(src_idx), bool))
     X0test = fb.transform(test_idx); X0pool = fb.transform(pool_idx)
@@ -89,15 +95,27 @@ def run_clade(pair, held_clade, source_clades, cfg, seed, catK, catpi, gamma=Non
             elif arm == "B6_typiclust":
                 pick = acquire.select_typiclust_phylo(pair.snp[pool_idx][:, snp_sel], avail,
                                                       list(np.where(A_mask)[0]), cfg.batch, seed)
+            elif arm == "B1s_stratrandom":
+                pick = acquire.select_b1s(rng, strata, A_mask, cfg.batch)
             elif arm == "LICA_v5":
                 pick = _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma,
                                     cfg, rnd, Xpool_all)
+            elif arm == "PPLD":
+                pick = acquire.select_ppld(rng, pbar_pool, qpool, Kpool, strata, A_mask, cfg.batch)
+                # fraction of picks with pbar not in [0.1, 0.9]
+                if pick:
+                    pv = pbar_pool[np.array(pick)]
+                    ppld_hi.setdefault("frac_hi", []).append(float(np.mean((pv < 0.1) | (pv > 0.9))))
+            else:
+                raise ValueError(arm)
             for p_ in pick:
                 A_mask[p_] = True
     return results, dict(sigma=float(sigma), n_pool=len(pool_idx), n_test=len(test_idx),
                          n_source=len(src_idx), prev_test=float(ytest.mean()),
                          prev_pool=float(pair.y[pool_idx].mean()), split=sinfo,
-                         test_ids=[pair.genome_ids[i] for i in test_idx])
+                         test_ids=[pair.genome_ids[i] for i in test_idx],
+                         b1s_n_strata=int(n_strata), b1s_expH=float(expH),
+                         ppld_highconf=ppld_hi)
 
 def _lica_select(com, fb, pair, pool_idx, A_mask, sim, Kpool, catpi, gamma, cfg, rnd, Xpool):
     n = len(pool_idx)

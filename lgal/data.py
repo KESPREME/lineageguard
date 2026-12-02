@@ -107,3 +107,31 @@ class PairData:
     def mask(self, clades):
         s = set(clades)
         return np.array([cc in s for cc in self.clades])
+
+
+def attach_amr(pair, pack, drug):
+    """Align a species-level AMR pack (§3–§4) onto this pair's genomes. No new labels."""
+    idx = {g: i for i, g in enumerate(pack["genome_ids"])}
+    n = len(pair.genome_ids)
+    nf = len(pack["names"])
+    X = np.zeros((n, nf), dtype=np.uint8)
+    valid = np.zeros(n, dtype=bool)
+    K = np.empty(n, dtype=object)
+    q = np.full(n, np.nan)
+    c = np.zeros(n, dtype=np.int16)
+    for j, g in enumerate(pair.genome_ids):
+        i = idx.get(g)
+        if i is None or not pack["valid"][i]:
+            continue
+        valid[j] = True
+        X[j] = pack["X"][i]
+        K[j] = pack["K"][drug][i]
+        q[j] = pack["q"][drug][i]
+        c[j] = pack["c"][drug][i]
+    pair.amr = X
+    pair.amr_names = list(pack["names"])
+    pair.amr_valid = valid
+    pair.catK = K
+    pair.catq = q
+    pair.catc = c
+    return pair
