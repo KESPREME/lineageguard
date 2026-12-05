@@ -1,0 +1,358 @@
+{
+ "source": "biorxiv_epmc",
+ "utc": "2026-11-15T13:24:49.726569",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:antimicrobial OR ABSTRACT:antibiotic OR ABSTRACT:\"drug resistance\") AND (ABSTRACT:genom* OR ABSTRACT:sequencing) AND SRC:PPR",
+   "n": 1,
+   "top": [
+    [
+     "BioAct: Biomedical Knowledge Base Construction using Active Learning",
+     "2022",
+     "PPR",
+     "10.1101/2022.04.14.488416"
+    ]
+   ]
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:\"susceptibility testing\" OR ABSTRACT:\"phenotypic testing\") AND SRC:PPR",
+   "n": 0,
+   "top": []
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:tuberculosis OR ABSTRACT:mycobacter*) AND SRC:PPR",
+   "n": 2,
+   "top": [
+    [
+     "Improving Generalizability in Whole-Cell Antibiotic Discovery Through Active Learning",
+     "2026",
+     "PPR",
+     "10.64898/2026.07.04.736489"
+    ],
+    [
+     "Active Learning for Protein Structure Prediction",
+     "2025",
+     "PPR",
+     "10.1101/2025.04.01.646404"
+    ]
+   ]
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:genotyp*) AND (ABSTRACT:phenotyp*) AND (ABSTRACT:bacteri* OR ABSTRACT:viral OR ABSTRACT:pathogen*) AND SRC:PPR",
+   "n": 0,
+   "top": []
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:phylogen* OR ABSTRACT:clade* OR ABSTRACT:lineage*) AND SRC:PPR",
+   "n": 6,
+   "top": [
+    [
+     "An AI-Native Biofoundry for Autonomous Enzyme Engineering: Integrating Active Learning with Automated Experimentation",
+     "2026",
+     "PPR",
+     "10.64898/2026.02.01.703093"
+    ],
+    [
+     "Equivalent fitness increase achieved by active learning-navigated habitat reconstruction and evolution-induced genome mutation",
+     "2026",
+     "PPR",
+     "10.64898/2026.03.29.715165"
+    ],
+    [
+     "An Active-Learning Framework for Educating Medical Students on SARS-CoV-2 Variants and COVID-19 Epidemiology",
+     "2024",
+     "PPR",
+     "10.12688/mep.20540.1"
+    ],
+    [
+     "Prioritizing transcription factor perturbations from single-cell transcriptomics",
+     "2022",
+     "PPR",
+     "10.1101/2022.06.27.497786"
+    ],
+    [
+     "The SARS-CoV-2 Spike Protein Mutation Explorer: Using an Interactive Application to Improve the Public Understanding of SARS-CoV-2 Variants of Concern",
+     "2022",
+     "PPR",
+     "10.1101/2022.09.09.507349"
+    ],
+    [
+     "TeachEnG: a Teaching Engine for Genomics",
+     "2017",
+     "PPR",
+     "10.1101/111054"
+    ]
+   ]
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "(ABSTRACT:phylogen*) AND (ABSTRACT:\"representative isolates\" OR ABSTRACT:subsampling OR ABSTRACT:\"isolate selection\") AND (ABSTRACT:phenotyp*) AND (ABSTRACT:\"machine learning\" OR ABSTRACT:prediction) AND SRC:PPR",
+   "n": 1,
+   "top": [
+    [
+     "Population structure of Salmonella enterica serotype Mbandaka reveals similar virulence potential irrespective of source and phylogenomic stratification",
+     "2020",
+     "PPR",
+     "10.12688/f1000research.25540.1"
+    ]
+   ]
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:knowledge OR ABSTRACT:\"rule-based\" OR ABSTRACT:mechanistic) AND (ABSTRACT:disagree* OR ABSTRACT:inconsisten* OR ABSTRACT:violat*) AND SRC:PPR",
+   "n": 7,
+   "top": [
+    [
+     "Enhancing Lactation Counseling Skills in Dietetics Education Through Active Learning Strategies",
+     "2026",
+     "PPR",
+     "10.20944/preprints202607.2108.v1"
+    ],
+    [
+     "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+     "2026",
+     "PPR",
+     "10.1099/acmi.0.001304.v2"
+    ],
+    [
+     "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+     "2026",
+     "PPR",
+     "10.1099/acmi.0.001304.v1"
+    ],
+    [
+     "Teachers\u2019 Understanding and Implementation of Competency Based Teaching and Learning in Ethiopia A Qualitative Document Analysis",
+     "2026",
+     "PPR",
+     "10.21203/rs.3.rs-9888882/v1"
+    ],
+    [
+     "Escaping the OR: A Pilot Study of a Jigsaw-Based Workshop to Teach Preoperative Assessment in Internal Medicine Residency",
+     "2025",
+     "PPR",
+     "10.21203/rs.3.rs-7688150/v1"
+    ],
+    [
+     "Improving Learning Experience Through Implementing Standardized Team-Based Learning Process in Undergraduate Medical Education",
+     "2024",
+     "PPR",
+     "10.21203/rs.3.rs-4366580/v1"
+    ],
+    [
+     "Hybrid Learning Model Integrated Into Critical Care Practice in Nursing Students A Mixed Study.",
+     "2021",
+     "PPR",
+     "10.21203/rs.3.rs-283580/v1"
+    ]
+   ]
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "(ABSTRACT:discordan*) AND (ABSTRACT:\"whole genome sequencing\" OR ABSTRACT:WGS) AND (ABSTRACT:susceptibility) AND (ABSTRACT:prioriti* OR ABSTRACT:reflex) AND SRC:PPR",
+   "n": 0,
+   "top": []
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:\"distribution shift\" OR ABSTRACT:\"domain shift\" OR ABSTRACT:\"covariate shift\" OR ABSTRACT:\"domain adaptation\") AND (ABSTRACT:genom* OR ABSTRACT:bacteri* OR ABSTRACT:microb*) AND SRC:PPR",
+   "n": 0,
+   "top": []
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "(ABSTRACT:\"antimicrobial resistance\") AND (ABSTRACT:\"machine learning\") AND (ABSTRACT:\"population structure\" OR ABSTRACT:lineage*) AND (ABSTRACT:\"out-of-distribution\" OR ABSTRACT:\"domain adaptation\" OR ABSTRACT:\"distribution shift\") AND SRC:PPR",
+   "n": 0,
+   "top": []
+  },
+  "C1": {
+   "theme": "C",
+   "query": "ABSTRACT:\"selective phenotyping\" OR TITLE:\"selective phenotyping\" AND SRC:PPR",
+   "n": 1,
+   "top": [
+    [
+     "Optimization of selective phenotyping and population design for genomic prediction",
+     "2017",
+     "PPR",
+     "10.1101/172064"
+    ]
+   ]
+  },
+  "C2": {
+   "theme": "C",
+   "query": "(ABSTRACT:\"training population\" OR ABSTRACT:\"training set\") AND ABSTRACT:optimi* AND (ABSTRACT:\"genomic selection\" OR ABSTRACT:\"genomic prediction\") AND SRC:PPR",
+   "n": 20,
+   "top": [
+    [
+     "Phenotyping replication is a major determinant of genomic predictive ability in sweet sorghum (Sorghum bicolor [L.] Moench)",
+     "2026",
+     "PPR",
+     "10.64898/2026.06.15.731123"
+    ],
+    [
+     "TSOpt: Fast and robust training-set design for genomic selection and sparse testing",
+     "2026",
+     "PPR",
+     "10.21203/rs.3.rs-11450611/v1"
+    ],
+    [
+     "Comparing strategies for genomic predictions in interspecific biparental populations: a case study with the Rubus genus",
+     "2024",
+     "PPR",
+     "10.21203/rs.3.rs-4266086/v1"
+    ],
+    [
+     "Simulations of Genomic Selection Implementation Pathways in Common Bean (Phaseolus vulgaris L.) Using RRBLUP and Artificial Neural Networks",
+     "2024",
+     "PPR",
+     "10.21203/rs.3.rs-4735837/v1"
+    ],
+    [
+     "Performance of phenomic selection in rice: effects of population size and genotype-environment interactions on predictive ability",
+     "2024",
+     "PPR",
+     "10.1101/2024.08.15.608050"
+    ],
+    [
+     "Portability of genomic predictions trained on sparse factorial designs across two maize silage breeding cycles",
+     "2023",
+     "PPR",
+     "10.21203/rs.3.rs-3286945/v1"
+    ],
+    [
+     "Factors Influencing Phenomic Prediction: A Case Study on a Large Sorghum BCNAM Population",
+     "2025",
+     "PPR",
+     "10.1101/2025.02.04.636400"
+    ],
+    [
+     "Elite germplasm introduction, training set composition, and genetic optimization algorithms effect in genomic selection-based breeding programs: a stochastic simulation study in self-pollinated crops",
+     "2024",
+     "PPR",
+     "10.21203/rs.3.rs-4355565/v1"
+    ],
+    [
+     "Across-population genomic prediction in grapevine opens up promising prospects for breeding",
+     "2021",
+     "PPR",
+     "10.1101/2021.07.29.454290"
+    ],
+    [
+     "Combining genetic resources and elite material populations to improve the accuracy of genomic prediction in apple",
+     "2021",
+     "PPR",
+     "10.1101/2021.08.27.457920"
+    ],
+    [
+     "Enviromic-based Kernels Optimize Resource Allocation with Multi-trait Multi-environment Genomic Prediction for Tropical Maize",
+     "2021",
+     "PPR",
+     "10.1101/2021.06.11.448049"
+    ],
+    [
+     "<strong>Factors Influencing Genomic Prediction Accuracies of Tropical Maize Resistance to Fall Armyworm and Weevils</strong>",
+     "2020",
+     "PPR",
+     "10.20944/preprints202007.0336.v3"
+    ],
+    [
+     "Genomic selection for any dairy breeding program via optimized investment in phenotyping and genotyping",
+     "2020",
+     "PPR",
+     "10.1101/2020.08.16.252841"
+    ],
+    [
+     "Prediction of fruit texture with training population optimization for efficient genomic selection in apple",
+     "2019",
+     "PPR",
+     "10.1101/862193"
+    ],
+    [
+     "Optimizing Self-Pollinated Crop Breeding Employing Genomic Selection: from Schemes to Updating Training Sets",
+     "2022",
+     "PPR",
+     "10.21203/rs.3.rs-805463/v2"
+    ]
+   ]
+  },
+  "C3": {
+   "theme": "C",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:\"genomic selection\" OR ABSTRACT:\"genomic prediction\" OR ABSTRACT:GWAS OR ABSTRACT:\"association stud*\") AND SRC:PPR",
+   "n": 2,
+   "top": [
+    [
+     "Learning lifetime disease liability reveals and removes genetic confounding in electronic health records",
+     "2026",
+     "PPR",
+     "10.64898/2026.02.15.26346336"
+    ],
+    [
+     "TRACE: A FINE-TUNED BIOMEDICAL LANGUAGE MODEL FOR DIRECTIONALLY INFORMED DRUG REPURPOSING FROM TRANSCRIPTOME-WIDE ASSOCIATION STUDIES",
+     "2026",
+     "PPR",
+     "10.64898/2026.08.25.26361263"
+    ]
+   ]
+  },
+  "C4": {
+   "theme": "C",
+   "query": "(ABSTRACT:bacteri*) AND (ABSTRACT:GWAS OR ABSTRACT:\"genome-wide association\") AND (ABSTRACT:paired OR ABSTRACT:sister OR ABSTRACT:convergen*) AND ABSTRACT:phylogen* AND SRC:PPR",
+   "n": 3,
+   "top": [
+    [
+     "Mapping genetic and phenotypic diversity of  <i>Pseudomonas aeruginosa</i>  across clinical and environmental isolation sites",
+     "2025",
+     "PPR",
+     "10.1101/2025.09.22.677895"
+    ],
+    [
+     "Strain variation in  <i>Clostridioides difficile</i>  toxin activity associated with genomic variation at both PaLoc and non-PaLoc loci",
+     "2021",
+     "PPR",
+     "10.1101/2021.12.08.471880"
+    ],
+    [
+     "hogwash: Three Methods for Genome-Wide Association Studies in Bacteria",
+     "2020",
+     "PPR",
+     "10.1101/2020.04.19.048421"
+    ]
+   ]
+  },
+  "C5": {
+   "theme": "C",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:confound* OR ABSTRACT:spurious OR ABSTRACT:shortcut) AND SRC:PPR",
+   "n": 3,
+   "top": [
+    [
+     "Learning lifetime disease liability reveals and removes genetic confounding in electronic health records",
+     "2026",
+     "PPR",
+     "10.64898/2026.02.15.26346336"
+    ],
+    [
+     "Detecting Coordinated Inauthentic Behavior Under Symmetry Breaking: An Adaptive Memory-Guided Causal Framework",
+     "2026",
+     "PPR",
+     "10.20944/preprints202601.0547.v1"
+    ],
+    [
+     "The Efficacy of Inquiry-Based Learning on Clinical Performance Skills of Midwifery Students: A Quasi-Experimental Study in a Labor Ward Setting",
+     "2026",
+     "PPR",
+     "10.21203/rs.3.rs-10630726/v1"
+    ]
+   ]
+  },
+  "C6": {
+   "theme": "C",
+   "query": "(ABSTRACT:\"optimal design\" OR ABSTRACT:\"D-optimal\") AND (ABSTRACT:\"population structure\" OR ABSTRACT:kinship OR ABSTRACT:phylogen*) AND ABSTRACT:phenotyp* AND SRC:PPR",
+   "n": 0,
+   "top": []
+  }
+ }
+}

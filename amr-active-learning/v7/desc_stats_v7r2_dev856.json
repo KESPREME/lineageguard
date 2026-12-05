@@ -1,0 +1,2013 @@
+{
+ "n_dev": 856,
+ "st_groups": {
+  "ST258": 335,
+  "other": 305,
+  "ST16": 116,
+  "ST512": 42,
+  "ST17": 33,
+  "ST34": 25
+ },
+ "notes": "MIC rows: unit mg/L, non-disk methods; off-grid values rounded up to next doubling dilution (flagged); genomes with >1 conflicting interval dropped. Lineage proxy = MLST ST (dev genomes have no clade_k).",
+ "drugs": {
+  "gentamicin": {
+   "n_genomes": 686,
+   "n_conflicted_dropped": 5,
+   "n_offgrid_rounded": 1,
+   "censoring": {
+    "exact": 275,
+    "left": 248,
+    "right": 163
+   },
+   "left_bounds_mgL": {
+    "0.125": 5,
+    "0.25": 3,
+    "0.5": 10,
+    "1": 46,
+    "2": 181,
+    "4": 3
+   },
+   "right_bounds_mgL": {
+    "16": 128,
+    "32": 35
+   },
+   "platform": {
+    "bd_phoenix": 329,
+    "NA": 304,
+    "vitek_2": 53
+   },
+   "sets": {
+    "clsi_old": {
+     "S_le_R_ge_mgL": [
+      4,
+      16
+     ],
+     "cat3": {
+      "S": 415,
+      "R": 206,
+      "I": 65
+     },
+     "R_vs_notR": {
+      "notR": 480,
+      "R": 206
+     },
+     "S_vs_notS": {
+      "S": 415,
+      "notS": 271
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 109,
+       "R": 6,
+       "notR": 103,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 32,
+       "R": 5,
+       "notR": 27,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 243,
+       "R": 93,
+       "notR": 150,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 20,
+       "R": 10,
+       "notR": 10,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 1,
+       "notR": 41,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 240,
+       "R": 91,
+       "notR": 149,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    },
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      2,
+      8
+     ],
+     "cat3": {
+      "S": 339,
+      "R": 271,
+      "I": 73,
+      "U": 3
+     },
+     "R_vs_notR": {
+      "notR": 415,
+      "R": 271
+     },
+     "S_vs_notS": {
+      "notS": 344,
+      "S": 339,
+      "U": 3
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 99.6,
+     "per_ST": {
+      "ST16": {
+       "n": 109,
+       "R": 9,
+       "notR": 100,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 32,
+       "R": 5,
+       "notR": 27,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 243,
+       "R": 118,
+       "notR": 125,
+       "U_R": 0,
+       "U_S": 2
+      },
+      "ST34": {
+       "n": 20,
+       "R": 13,
+       "notR": 7,
+       "U_R": 0,
+       "U_S": 1
+      },
+      "ST512": {
+       "n": 42,
+       "R": 4,
+       "notR": 38,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 240,
+       "R": 122,
+       "notR": 118,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": {
+      "V": 0.134,
+      "perm_null_p95": 0.135,
+      "perm_p": 0.074,
+      "n": 686,
+      "levels": [
+       6,
+       2
+      ]
+     },
+     "V_platform_x_Sstraddle": {
+      "V": 0.074,
+      "perm_null_p95": 0.08,
+      "perm_p": 0.2029,
+      "n": 686,
+      "levels": [
+       3,
+       2
+      ]
+     }
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      2,
+      4
+     ],
+     "cat3": {
+      "R": 344,
+      "S": 339,
+      "U": 3
+     },
+     "R_vs_notR": {
+      "R": 344,
+      "notR": 339,
+      "U": 3
+     },
+     "S_vs_notS": {
+      "notS": 344,
+      "S": 339,
+      "U": 3
+     },
+     "pct_R_vs_notR_decidable": 99.6,
+     "pct_S_vs_notS_decidable": 99.6,
+     "per_ST": {
+      "ST16": {
+       "n": 109,
+       "R": 9,
+       "notR": 100,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 32,
+       "R": 6,
+       "notR": 26,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 243,
+       "R": 163,
+       "notR": 78,
+       "U_R": 2,
+       "U_S": 2
+      },
+      "ST34": {
+       "n": 20,
+       "R": 14,
+       "notR": 5,
+       "U_R": 1,
+       "U_S": 1
+      },
+      "ST512": {
+       "n": 42,
+       "R": 24,
+       "notR": 18,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 240,
+       "R": 128,
+       "notR": 112,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    }
+   },
+   "clsi_old_vs_cur": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 73
+    },
+    "R": {
+     "I": 65,
+     "R": 206,
+     "S": 0
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 339
+    },
+    "U": {
+     "I": 0,
+     "R": 0,
+     "S": 3
+    }
+   },
+   "R_vs_notR_flips_old_to_cur": {
+    "n_both_decidable": 686,
+    "n_flip": 65
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.261,
+    "perm_null_p95": 0.188,
+    "perm_p": 0.0025,
+    "n": 248,
+    "levels": [
+     6,
+     6
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.318,
+    "perm_null_p95": 0.117,
+    "perm_p": 0.0005,
+    "n": 686,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.773,
+    "perm_null_p95": 0.197,
+    "perm_p": 0.0005,
+    "n": 248,
+    "levels": [
+     3,
+     6
+    ]
+   }
+  },
+  "tobramycin": {
+   "n_genomes": 543,
+   "n_conflicted_dropped": 0,
+   "n_offgrid_rounded": 8,
+   "censoring": {
+    "right": 313,
+    "exact": 137,
+    "left": 93
+   },
+   "left_bounds_mgL": {
+    "0.125": 1,
+    "0.25": 5,
+    "0.5": 3,
+    "1": 17,
+    "2": 67
+   },
+   "right_bounds_mgL": {
+    "8": 3,
+    "16": 259,
+    "32": 51
+   },
+   "platform": {
+    "bd_phoenix": 328,
+    "NA": 179,
+    "vitek_2": 36
+   },
+   "sets": {
+    "clsi_old": {
+     "S_le_R_ge_mgL": [
+      4,
+      16
+     ],
+     "cat3": {
+      "R": 320,
+      "S": 125,
+      "I": 95,
+      "U": 3
+     },
+     "R_vs_notR": {
+      "R": 320,
+      "notR": 220,
+      "U": 3
+     },
+     "S_vs_notS": {
+      "notS": 418,
+      "S": 125
+     },
+     "pct_R_vs_notR_decidable": 99.4,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 100,
+       "R": 25,
+       "notR": 75,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 25,
+       "R": 4,
+       "notR": 21,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 233,
+       "R": 216,
+       "notR": 17,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 15,
+       "R": 11,
+       "notR": 4,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 16,
+       "R": 5,
+       "notR": 8,
+       "U_R": 3,
+       "U_S": 0
+      },
+      "other": {
+       "n": 154,
+       "R": 59,
+       "notR": 95,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    },
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      2,
+      8
+     ],
+     "cat3": {
+      "R": 418,
+      "S": 123,
+      "I": 2
+     },
+     "R_vs_notR": {
+      "R": 418,
+      "notR": 125
+     },
+     "S_vs_notS": {
+      "notS": 420,
+      "S": 123
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 100,
+       "R": 72,
+       "notR": 28,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 25,
+       "R": 8,
+       "notR": 17,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 233,
+       "R": 223,
+       "notR": 10,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 15,
+       "R": 13,
+       "notR": 2,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 16,
+       "R": 8,
+       "notR": 8,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 154,
+       "R": 94,
+       "notR": 60,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": null,
+     "V_platform_x_Sstraddle": null
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      2,
+      4
+     ],
+     "cat3": {
+      "R": 420,
+      "S": 123
+     },
+     "R_vs_notR": {
+      "R": 420,
+      "notR": 123
+     },
+     "S_vs_notS": {
+      "notS": 420,
+      "S": 123
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 100,
+       "R": 72,
+       "notR": 28,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 25,
+       "R": 8,
+       "notR": 17,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 233,
+       "R": 225,
+       "notR": 8,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 15,
+       "R": 13,
+       "notR": 2,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 16,
+       "R": 8,
+       "notR": 8,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 154,
+       "R": 94,
+       "notR": 60,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    }
+   },
+   "clsi_old_vs_cur": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 2,
+     "U": 0
+    },
+    "R": {
+     "I": 95,
+     "R": 320,
+     "S": 0,
+     "U": 3
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 123,
+     "U": 0
+    }
+   },
+   "R_vs_notR_flips_old_to_cur": {
+    "n_both_decidable": 540,
+    "n_flip": 95
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.277,
+    "perm_null_p95": 0.286,
+    "perm_p": 0.0635,
+    "n": 93,
+    "levels": [
+     5,
+     5
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.411,
+    "perm_null_p95": 0.127,
+    "perm_p": 0.0005,
+    "n": 543,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.81,
+    "perm_null_p95": 0.298,
+    "perm_p": 0.0005,
+    "n": 93,
+    "levels": [
+     3,
+     5
+    ]
+   }
+  },
+  "amikacin": {
+   "n_genomes": 585,
+   "n_conflicted_dropped": 4,
+   "n_offgrid_rounded": 1,
+   "censoring": {
+    "left": 298,
+    "exact": 196,
+    "right": 91
+   },
+   "left_bounds_mgL": {
+    "0.5": 7,
+    "1": 5,
+    "2": 48,
+    "4": 47,
+    "8": 184,
+    "16": 7
+   },
+   "right_bounds_mgL": {
+    "32": 3,
+    "64": 75,
+    "128": 13
+   },
+   "platform": {
+    "bd_phoenix": 329,
+    "NA": 202,
+    "vitek_2": 54
+   },
+   "sets": {
+    "clsi_old": {
+     "S_le_R_ge_mgL": [
+      16,
+      64
+     ],
+     "cat3": {
+      "S": 372,
+      "I": 118,
+      "R": 92,
+      "U": 3
+     },
+     "R_vs_notR": {
+      "notR": 490,
+      "R": 92,
+      "U": 3
+     },
+     "S_vs_notS": {
+      "S": 372,
+      "notS": 213
+     },
+     "pct_R_vs_notR_decidable": 99.5,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 98,
+       "R": 3,
+       "notR": 95,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 27,
+       "R": 1,
+       "notR": 26,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 238,
+       "R": 44,
+       "notR": 194,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 17,
+       "R": 13,
+       "notR": 4,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 24,
+       "notR": 15,
+       "U_R": 3,
+       "U_S": 0
+      },
+      "other": {
+       "n": 163,
+       "R": 7,
+       "notR": 156,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    },
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      4,
+      16
+     ],
+     "cat3": {
+      "R": 263,
+      "U": 191,
+      "S": 126,
+      "I": 5
+     },
+     "R_vs_notR": {
+      "notR": 315,
+      "R": 263,
+      "U": 7
+     },
+     "S_vs_notS": {
+      "notS": 268,
+      "U": 191,
+      "S": 126
+     },
+     "pct_R_vs_notR_decidable": 98.8,
+     "pct_S_vs_notS_decidable": 67.4,
+     "per_ST": {
+      "ST16": {
+       "n": 98,
+       "R": 7,
+       "notR": 91,
+       "U_R": 0,
+       "U_S": 81
+      },
+      "ST17": {
+       "n": 27,
+       "R": 2,
+       "notR": 25,
+       "U_R": 0,
+       "U_S": 16
+      },
+      "ST258": {
+       "n": 238,
+       "R": 188,
+       "notR": 45,
+       "U_R": 5,
+       "U_S": 24
+      },
+      "ST34": {
+       "n": 17,
+       "R": 13,
+       "notR": 4,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 29,
+       "notR": 12,
+       "U_R": 1,
+       "U_S": 1
+      },
+      "other": {
+       "n": 163,
+       "R": 24,
+       "notR": 138,
+       "U_R": 1,
+       "U_S": 69
+      }
+     },
+     "V_STgroup_x_Sstraddle": {
+      "V": 0.596,
+      "perm_null_p95": 0.138,
+      "perm_p": 0.0005,
+      "n": 585,
+      "levels": [
+       6,
+       2
+      ]
+     },
+     "V_platform_x_Sstraddle": {
+      "V": 0.563,
+      "perm_null_p95": 0.101,
+      "perm_p": 0.0005,
+      "n": 585,
+      "levels": [
+       3,
+       2
+      ]
+     }
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      8,
+      16
+     ],
+     "cat3": {
+      "S": 315,
+      "R": 263,
+      "U": 7
+     },
+     "R_vs_notR": {
+      "notR": 315,
+      "R": 263,
+      "U": 7
+     },
+     "S_vs_notS": {
+      "S": 315,
+      "notS": 263,
+      "U": 7
+     },
+     "pct_R_vs_notR_decidable": 98.8,
+     "pct_S_vs_notS_decidable": 98.8,
+     "per_ST": {
+      "ST16": {
+       "n": 98,
+       "R": 7,
+       "notR": 91,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 27,
+       "R": 2,
+       "notR": 25,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 238,
+       "R": 188,
+       "notR": 45,
+       "U_R": 5,
+       "U_S": 5
+      },
+      "ST34": {
+       "n": 17,
+       "R": 13,
+       "notR": 4,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 29,
+       "notR": 12,
+       "U_R": 1,
+       "U_S": 1
+      },
+      "other": {
+       "n": 163,
+       "R": 24,
+       "notR": 138,
+       "U_R": 1,
+       "U_S": 1
+      }
+     }
+    }
+   },
+   "clsi_old_vs_cur": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 5,
+     "U": 0
+    },
+    "R": {
+     "I": 118,
+     "R": 92,
+     "S": 50,
+     "U": 3
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 126,
+     "U": 0
+    },
+    "U": {
+     "I": 0,
+     "R": 0,
+     "S": 191,
+     "U": 0
+    }
+   },
+   "R_vs_notR_flips_old_to_cur": {
+    "n_both_decidable": 575,
+    "n_flip": 168
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.282,
+    "perm_null_p95": 0.177,
+    "perm_p": 0.0005,
+    "n": 298,
+    "levels": [
+     6,
+     6
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.425,
+    "perm_null_p95": 0.125,
+    "perm_p": 0.0005,
+    "n": 585,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.805,
+    "perm_null_p95": 0.178,
+    "perm_p": 0.0005,
+    "n": 298,
+    "levels": [
+     3,
+     6
+    ]
+   }
+  },
+  "piperacillin_tazobactam": {
+   "n_genomes": 614,
+   "n_conflicted_dropped": 0,
+   "n_offgrid_rounded": 0,
+   "censoring": {
+    "right": 349,
+    "exact": 249,
+    "left": 16
+   },
+   "left_bounds_mgL": {
+    "2": 11,
+    "4": 5
+   },
+   "right_bounds_mgL": {
+    "128": 278,
+    "256": 70,
+    "512": 1
+   },
+   "platform": {
+    "bd_phoenix": 328,
+    "NA": 250,
+    "vitek_2": 36
+   },
+   "sets": {
+    "clsi_old": {
+     "S_le_R_ge_mgL": [
+      16,
+      128
+     ],
+     "cat3": {
+      "R": 370,
+      "S": 172,
+      "I": 72
+     },
+     "R_vs_notR": {
+      "R": 370,
+      "notR": 244
+     },
+     "S_vs_notS": {
+      "notS": 442,
+      "S": 172
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 110,
+       "R": 46,
+       "notR": 64,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 28,
+       "R": 12,
+       "notR": 16,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 222,
+       "R": 204,
+       "notR": 18,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 16,
+       "R": 14,
+       "notR": 2,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 6,
+       "R": 6,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 232,
+       "R": 88,
+       "notR": 144,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    },
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      8,
+      32
+     ],
+     "cat3": {
+      "R": 442,
+      "S": 102,
+      "I": 70
+     },
+     "R_vs_notR": {
+      "R": 442,
+      "notR": 172
+     },
+     "S_vs_notS": {
+      "notS": 512,
+      "S": 102
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 110,
+       "R": 73,
+       "notR": 37,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 28,
+       "R": 12,
+       "notR": 16,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 222,
+       "R": 210,
+       "notR": 12,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 16,
+       "R": 14,
+       "notR": 2,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 6,
+       "R": 6,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 232,
+       "R": 127,
+       "notR": 105,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": null,
+     "V_platform_x_Sstraddle": null
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      8,
+      16
+     ],
+     "cat3": {
+      "R": 512,
+      "S": 102
+     },
+     "R_vs_notR": {
+      "R": 512,
+      "notR": 102
+     },
+     "S_vs_notS": {
+      "notS": 512,
+      "S": 102
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 110,
+       "R": 90,
+       "notR": 20,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 28,
+       "R": 16,
+       "notR": 12,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 222,
+       "R": 215,
+       "notR": 7,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 16,
+       "R": 15,
+       "notR": 1,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 6,
+       "R": 6,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 232,
+       "R": 170,
+       "notR": 62,
+       "U_R": 0,
+       "U_S": 0
+      }
+     }
+    }
+   },
+   "clsi_old_vs_cur": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 70
+    },
+    "R": {
+     "I": 72,
+     "R": 370,
+     "S": 0
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 102
+    }
+   },
+   "R_vs_notR_flips_old_to_cur": {
+    "n_both_decidable": 614,
+    "n_flip": 72
+   },
+   "V_STgroup_x_leftbound": null,
+   "V_STgroup_x_platform": {
+    "V": 0.275,
+    "perm_null_p95": 0.123,
+    "perm_p": 0.0005,
+    "n": 614,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": null
+  },
+  "meropenem": {
+   "n_genomes": 598,
+   "n_conflicted_dropped": 2,
+   "n_offgrid_rounded": 4,
+   "censoring": {
+    "left": 319,
+    "right": 214,
+    "exact": 65
+   },
+   "left_bounds_mgL": {
+    "0.0625": 3,
+    "0.125": 40,
+    "0.25": 37,
+    "1": 239
+   },
+   "right_bounds_mgL": {
+    "0.25": 1,
+    "4": 8,
+    "16": 193,
+    "32": 2,
+    "64": 10
+   },
+   "platform": {
+    "bd_phoenix": 328,
+    "NA": 216,
+    "vitek_2": 54
+   },
+   "sets": {
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      1,
+      4
+     ],
+     "cat3": {
+      "S": 329,
+      "R": 252,
+      "I": 16,
+      "U": 1
+     },
+     "R_vs_notR": {
+      "notR": 345,
+      "R": 252,
+      "U": 1
+     },
+     "S_vs_notS": {
+      "S": 329,
+      "notS": 268,
+      "U": 1
+     },
+     "pct_R_vs_notR_decidable": 99.8,
+     "pct_S_vs_notS_decidable": 99.8,
+     "per_ST": {
+      "ST16": {
+       "n": 100,
+       "R": 7,
+       "notR": 93,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 29,
+       "R": 3,
+       "notR": 26,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 245,
+       "R": 153,
+       "notR": 92,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 18,
+       "R": 13,
+       "notR": 5,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 42,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 164,
+       "R": 34,
+       "notR": 129,
+       "U_R": 1,
+       "U_S": 1
+      }
+     },
+     "V_STgroup_x_Sstraddle": {
+      "V": 0.067,
+      "perm_null_p95": 0.181,
+      "perm_p": 0.5982,
+      "n": 598,
+      "levels": [
+       6,
+       2
+      ]
+     },
+     "V_platform_x_Sstraddle": {
+      "V": 0.13,
+      "perm_null_p95": 0.13,
+      "perm_p": 0.1069,
+      "n": 598,
+      "levels": [
+       3,
+       2
+      ]
+     }
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      2,
+      16
+     ],
+     "cat3": {
+      "S": 345,
+      "R": 210,
+      "I": 34,
+      "U": 9
+     },
+     "R_vs_notR": {
+      "notR": 379,
+      "R": 210,
+      "U": 9
+     },
+     "S_vs_notS": {
+      "S": 345,
+      "notS": 252,
+      "U": 1
+     },
+     "pct_R_vs_notR_decidable": 98.5,
+     "pct_S_vs_notS_decidable": 99.8,
+     "per_ST": {
+      "ST16": {
+       "n": 100,
+       "R": 7,
+       "notR": 93,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 29,
+       "R": 3,
+       "notR": 26,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 245,
+       "R": 130,
+       "notR": 110,
+       "U_R": 5,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 18,
+       "R": 3,
+       "notR": 14,
+       "U_R": 1,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 42,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 164,
+       "R": 25,
+       "notR": 136,
+       "U_R": 3,
+       "U_S": 1
+      }
+     }
+    }
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.249,
+    "perm_null_p95": 0.153,
+    "perm_p": 0.01,
+    "n": 319,
+    "levels": [
+     5,
+     4
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.415,
+    "perm_null_p95": 0.122,
+    "perm_p": 0.0005,
+    "n": 598,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.744,
+    "perm_null_p95": 0.146,
+    "perm_p": 0.0005,
+    "n": 319,
+    "levels": [
+     3,
+     4
+    ]
+   }
+  },
+  "imipenem": {
+   "n_genomes": 638,
+   "n_conflicted_dropped": 4,
+   "n_offgrid_rounded": 0,
+   "censoring": {
+    "left": 287,
+    "exact": 194,
+    "right": 157
+   },
+   "left_bounds_mgL": {
+    "0.25": 32,
+    "0.5": 3,
+    "1": 252
+   },
+   "right_bounds_mgL": {
+    "4": 9,
+    "16": 125,
+    "32": 8,
+    "64": 10,
+    "128": 5
+   },
+   "platform": {
+    "bd_phoenix": 328,
+    "NA": 291,
+    "vitek_2": 19
+   },
+   "sets": {
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      1,
+      4
+     ],
+     "cat3": {
+      "S": 398,
+      "R": 230,
+      "I": 10
+     },
+     "R_vs_notR": {
+      "notR": 408,
+      "R": 230
+     },
+     "S_vs_notS": {
+      "S": 398,
+      "notS": 240
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 104,
+       "R": 7,
+       "notR": 97,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 29,
+       "R": 3,
+       "notR": 26,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 233,
+       "R": 143,
+       "notR": 90,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 19,
+       "R": 11,
+       "notR": 8,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 42,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 211,
+       "R": 24,
+       "notR": 187,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": null,
+     "V_platform_x_Sstraddle": null
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      2,
+      8
+     ],
+     "cat3": {
+      "S": 408,
+      "R": 200,
+      "I": 21,
+      "U": 9
+     },
+     "R_vs_notR": {
+      "notR": 429,
+      "R": 200,
+      "U": 9
+     },
+     "S_vs_notS": {
+      "S": 408,
+      "notS": 230
+     },
+     "pct_R_vs_notR_decidable": 98.6,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 104,
+       "R": 6,
+       "notR": 97,
+       "U_R": 1,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 29,
+       "R": 3,
+       "notR": 26,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 233,
+       "R": 127,
+       "notR": 102,
+       "U_R": 4,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 19,
+       "R": 3,
+       "notR": 15,
+       "U_R": 1,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 42,
+       "R": 42,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 211,
+       "R": 19,
+       "notR": 189,
+       "U_R": 3,
+       "U_S": 0
+      }
+     }
+    }
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.15,
+    "perm_null_p95": 0.165,
+    "perm_p": 0.1079,
+    "n": 287,
+    "levels": [
+     5,
+     3
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.306,
+    "perm_null_p95": 0.121,
+    "perm_p": 0.0005,
+    "n": 638,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.343,
+    "perm_null_p95": 0.135,
+    "perm_p": 0.0005,
+    "n": 287,
+    "levels": [
+     3,
+     3
+    ]
+   }
+  },
+  "cefepime": {
+   "n_genomes": 501,
+   "n_conflicted_dropped": 0,
+   "n_offgrid_rounded": 0,
+   "censoring": {
+    "right": 280,
+    "exact": 142,
+    "left": 79
+   },
+   "left_bounds_mgL": {
+    "0.25": 1,
+    "0.5": 25,
+    "1": 51,
+    "2": 2
+   },
+   "right_bounds_mgL": {
+    "16": 6,
+    "32": 196,
+    "64": 78
+   },
+   "platform": {
+    "bd_phoenix": 308,
+    "NA": 157,
+    "vitek_2": 36
+   },
+   "sets": {
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      2,
+      16
+     ],
+     "cat3": {
+      "R": 346,
+      "S": 104,
+      "I": 51
+     },
+     "R_vs_notR": {
+      "R": 346,
+      "notR": 155
+     },
+     "S_vs_notS": {
+      "notS": 397,
+      "S": 104
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 91,
+       "R": 68,
+       "notR": 23,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 23,
+       "R": 6,
+       "notR": 17,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 215,
+       "R": 171,
+       "notR": 44,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 15,
+       "R": 14,
+       "notR": 1,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 6,
+       "R": 6,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 151,
+       "R": 81,
+       "notR": 70,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": null,
+     "V_platform_x_Sstraddle": null
+    },
+    "eucast_v16_1": {
+     "S_le_R_ge_mgL": [
+      1,
+      8
+     ],
+     "cat3": {
+      "R": 371,
+      "S": 80,
+      "I": 48,
+      "U": 2
+     },
+     "R_vs_notR": {
+      "R": 371,
+      "notR": 130
+     },
+     "S_vs_notS": {
+      "notS": 419,
+      "S": 80,
+      "U": 2
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 99.6,
+     "per_ST": {
+      "ST16": {
+       "n": 91,
+       "R": 72,
+       "notR": 19,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 23,
+       "R": 8,
+       "notR": 15,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 215,
+       "R": 182,
+       "notR": 33,
+       "U_R": 0,
+       "U_S": 1
+      },
+      "ST34": {
+       "n": 15,
+       "R": 14,
+       "notR": 1,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 6,
+       "R": 6,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 151,
+       "R": 89,
+       "notR": 62,
+       "U_R": 0,
+       "U_S": 1
+      }
+     }
+    }
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.291,
+    "perm_null_p95": 0.304,
+    "perm_p": 0.064,
+    "n": 79,
+    "levels": [
+     5,
+     4
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.395,
+    "perm_null_p95": 0.139,
+    "perm_p": 0.0005,
+    "n": 501,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.442,
+    "perm_null_p95": 0.338,
+    "perm_p": 0.005,
+    "n": 79,
+    "levels": [
+     3,
+     4
+    ]
+   }
+  },
+  "cefoxitin": {
+   "n_genomes": 557,
+   "n_conflicted_dropped": 0,
+   "n_offgrid_rounded": 0,
+   "censoring": {
+    "exact": 232,
+    "right": 204,
+    "left": 121
+   },
+   "left_bounds_mgL": {
+    "2": 2,
+    "4": 117,
+    "8": 2
+   },
+   "right_bounds_mgL": {
+    "32": 177,
+    "64": 27
+   },
+   "platform": {
+    "bd_phoenix": 322,
+    "NA": 187,
+    "vitek_2": 48
+   },
+   "sets": {
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      8,
+      32
+     ],
+     "cat3": {
+      "S": 255,
+      "R": 232,
+      "I": 70
+     },
+     "R_vs_notR": {
+      "notR": 325,
+      "R": 232
+     },
+     "S_vs_notS": {
+      "notS": 302,
+      "S": 255
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 109,
+       "R": 27,
+       "notR": 82,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 27,
+       "R": 9,
+       "notR": 18,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 178,
+       "R": 115,
+       "notR": 63,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 17,
+       "R": 12,
+       "notR": 5,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 2,
+       "R": 2,
+       "notR": 0,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 224,
+       "R": 67,
+       "notR": 157,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": null,
+     "V_platform_x_Sstraddle": null
+    }
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.098,
+    "perm_null_p95": 0.25,
+    "perm_p": 0.94,
+    "n": 121,
+    "levels": [
+     4,
+     3
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.259,
+    "perm_null_p95": 0.129,
+    "perm_p": 0.0005,
+    "n": 557,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.63,
+    "perm_null_p95": 0.224,
+    "perm_p": 0.0005,
+    "n": 121,
+    "levels": [
+     3,
+     3
+    ]
+   }
+  },
+  "tetracycline": {
+   "n_genomes": 540,
+   "n_conflicted_dropped": 0,
+   "n_offgrid_rounded": 0,
+   "censoring": {
+    "exact": 269,
+    "right": 180,
+    "left": 91
+   },
+   "left_bounds_mgL": {
+    "1": 26,
+    "2": 48,
+    "4": 17
+   },
+   "right_bounds_mgL": {
+    "16": 158,
+    "64": 22
+   },
+   "platform": {
+    "bd_phoenix": 329,
+    "NA": 196,
+    "vitek_2": 15
+   },
+   "sets": {
+    "clsi_cur": {
+     "S_le_R_ge_mgL": [
+      4,
+      16
+     ],
+     "cat3": {
+      "S": 243,
+      "R": 241,
+      "I": 56
+     },
+     "R_vs_notR": {
+      "notR": 299,
+      "R": 241
+     },
+     "S_vs_notS": {
+      "notS": 297,
+      "S": 243
+     },
+     "pct_R_vs_notR_decidable": 100.0,
+     "pct_S_vs_notS_decidable": 100.0,
+     "per_ST": {
+      "ST16": {
+       "n": 107,
+       "R": 69,
+       "notR": 38,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST17": {
+       "n": 27,
+       "R": 10,
+       "notR": 17,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST258": {
+       "n": 178,
+       "R": 45,
+       "notR": 133,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST34": {
+       "n": 16,
+       "R": 14,
+       "notR": 2,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "ST512": {
+       "n": 2,
+       "R": 1,
+       "notR": 1,
+       "U_R": 0,
+       "U_S": 0
+      },
+      "other": {
+       "n": 210,
+       "R": 102,
+       "notR": 108,
+       "U_R": 0,
+       "U_S": 0
+      }
+     },
+     "V_STgroup_x_Sstraddle": null,
+     "V_platform_x_Sstraddle": null
+    }
+   },
+   "V_STgroup_x_leftbound": {
+    "V": 0.402,
+    "perm_null_p95": 0.267,
+    "perm_p": 0.0005,
+    "n": 91,
+    "levels": [
+     4,
+     3
+    ]
+   },
+   "V_STgroup_x_platform": {
+    "V": 0.252,
+    "perm_null_p95": 0.143,
+    "perm_p": 0.002,
+    "n": 540,
+    "levels": [
+     6,
+     3
+    ]
+   },
+   "V_platform_x_leftbound": {
+    "V": 0.557,
+    "perm_null_p95": 0.226,
+    "perm_p": 0.0005,
+    "n": 91,
+    "levels": [
+     3,
+     3
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1531 @@
+{
+ "pubmed:R2a": {
+  "query": "(\"adaptive design\"[tiab] OR \"experimental design\"[tiab] OR \"adaptive sampling\"[tiab] OR \"sequential design\"[tiab]) AND (GWAS[tiab] OR \"genome-wide association\"[tiab]) AND (bacteri*[tiab] OR microb*[tiab])",
+  "n": 5,
+  "top": [
+   [
+    "Bayesian adaptive experimental design for efficient microbial genome-wide association studies.",
+    "2026",
+    "PMID42922543"
+   ],
+   [
+    "Plant Microbiome-Based Genome-Wide Association Studies.",
+    "2022",
+    "PMID35641774"
+   ],
+   [
+    "Omics-Facilitated Crop Improvement for Climate Resilience and Superior Nutritive Value.",
+    "2021",
+    "PMID34925418"
+   ],
+   [
+    "Genome wide association identifies novel loci involved in fungal communication.",
+    "2013",
+    "PMID23935534"
+   ],
+   [
+    "Characterization of single-nucleotide polymorphisms relevant to inflammatory bowel disease in commonly used gastrointestinal cell lines.",
+    "2010",
+    "PMID19653290"
+   ]
+  ]
+ },
+ "pubmed:R2b": {
+  "query": "(\"which isolates\"[tiab] OR \"isolate selection\"[tiab] OR \"selecting isolates\"[tiab]) AND (phenotyp*[tiab]) AND (sequenc*[tiab])",
+  "n": 6,
+  "top": [
+   [
+    "Genomic insights into the genetic diversity, resistance determinants, and plasmid content of carbapenem-resistant Acinetobacter baumannii clinical isolates.",
+    "2026",
+    "PMID41627425"
+   ],
+   [
+    "Cultural techniques capture diverse phosphate-solubilizing bacteria in rock phosphate-enriched habitats.",
+    "2024",
+    "PMID38384267"
+   ],
+   [
+    "Diversity of Lactobacillus Species of Stilton Cheese Relates to Site of Isolation.",
+    "2020",
+    "PMID32477308"
+   ],
+   [
+    "Molecular Systematics of the Genus Acidithiobacillus: Insights into the Phylogenetic Structure and Diversification of the Taxon.",
+    "2017",
+    "PMID28154559"
+   ],
+   [
+    "Retention of virulence following adaptation to colistin in Acinetobacter baumannii reflects the mechanism of resistance.",
+    "2015",
+    "PMID25904728"
+   ],
+   [
+    "Effects of ceftiofur and chlortetracycline treatment strategies on antimicrobial susceptibility and on tet(A), tet(B), and bla CMY-2 resistance genes among E. coli isolated from the feces of feedlot cattle.",
+    "2013",
+    "PMID24260423"
+   ]
+  ]
+ },
+ "pubmed:R2c": {
+  "query": "(\"expected information gain\"[tiab] OR \"information gain\"[tiab] OR \"Bayesian optimal design\"[tiab]) AND (genotyp*[tiab]) AND (phenotyp*[tiab])",
+  "n": 7,
+  "top": [
+   [
+    "Detecting Genetic Interactions for Quantitative Traits Using m-Spacing Entropy Measure.",
+    "2015",
+    "PMID26339620"
+   ],
+   [
+    "Computational models reveal genotype-phenotype associations in Saccharomyces cerevisiae.",
+    "2014",
+    "PMID24752995"
+   ],
+   [
+    "Entropy-based information gain approaches to detect and to characterize gene-gene and gene-environment interactions/correlations of complex diseases.",
+    "2011",
+    "PMID22009792"
+   ],
+   [
+    "Genome-assisted prediction of a quantitative trait measured in parents and progeny: application to food conversion rate in chickens.",
+    "2009",
+    "PMID19284693"
+   ],
+   [
+    "Machine learning classification procedure for selecting SNPs in genomic selection: application to early mortality in broilers.",
+    "2008",
+    "PMID18817329"
+   ],
+   [
+    "Machine learning classification procedure for selecting SNPs in genomic selection: application to early mortality in broilers.",
+    "2007",
+    "PMID18076475"
+   ],
+   [
+    "Behavioral phenotyping enhanced--beyond (environmental) standardization.",
+    "2002",
+    "PMID12886944"
+   ]
+  ]
+ },
+ "pubmed:R2d": {
+  "query": "(\"active learning\"[tiab] OR \"adaptive sampling\"[tiab]) AND (\"antimicrobial resistance\"[tiab] OR \"antibiotic resistance\"[tiab])",
+  "n": 31,
+  "top": [
+   [
+    "Knowledge Gaps in Antimicrobial Resistance and Stewardship among Clinical Students in a Nigerian College of Health Sciences: A Cross-Sectional Study.",
+    "2026",
+    "PMID42605472"
+   ],
+   [
+    "Intra-amniotic infection: diagnosis, nomenclature, clinical significance, management, and microbiologic tools used for the diagnosis.",
+    "2026",
+    "PMID42535896"
+   ],
+   [
+    "Antimicrobial Peptides Against Antimicrobial-Resistant Bacteria: Focus on Machine Learning.",
+    "2026",
+    "PMID42370218"
+   ],
+   [
+    "Rapid and modular workflows for same-day sequencing-based detection of bloodstream infections and antimicrobial resistance determinants using culture-enriched samples.",
+    "2026",
+    "PMID42294714"
+   ],
+   [
+    "Enrichment techniques for clinical metagenomics.",
+    "2026",
+    "PMID42221583"
+   ],
+   [
+    "Engineering phage endolysins and receptor-binding proteins for foodborne pathogen control and detection: A review and AI-driven framework.",
+    "2026",
+    "PMID42001688"
+   ],
+   [
+    "Nanopore Sequencing in Veterinary Pathogen Detection: A Review of Technologies and Applications.",
+    "2026",
+    "PMID41893632"
+   ],
+   [
+    "Recovery and microbial host assignment of mobile genetic elements in complex microbiomes: insights from a spiked gut sample.",
+    "2026",
+    "PMID41586524"
+   ],
+   [
+    "Iterative discovery of potent polymeric antibiotics via multi-stage and multi-task learning against antimicrobial resistance.",
+    "2026",
+    "PMID41565665"
+   ],
+   [
+    "Harnessing Machine Learning Approaches for the Identification, Characterization, and Optimization of Novel Antimicrobial Peptides.",
+    "2025",
+    "PMID41463765"
+   ],
+   [
+    "Improving antibiotic stewardship skills through interdisciplinary online education: a multicenter teaching intervention for physicians and pharmacists.",
+    "2025",
+    "PMID41408631"
+   ],
+   [
+    "Cross-Molecular Active Learning for the Discovery of Antimicrobial Polyacrylamides.",
+    "2025",
+    "PMID41279833"
+   ],
+   [
+    "Clinical long-read metagenomic sequencing of culture-negative infective endocarditis reveals genomic features and antimicrobial resistance.",
+    "2025",
+    "PMID41087996"
+   ],
+   [
+    "Empiric: A Card Game for Guideline-Based Antibiotic Prescribing Used for Continuing Medical Education.",
+    "2025",
+    "PMID40496495"
+   ],
+   [
+    "Evaluating methods for genome sequencing of Chlamydia trachomatis and other sexually transmitted bacteria directly from clinical swabs.",
+    "2025",
+    "PMID39943872"
+   ],
+   [
+    "Exploring the Frontiers of Nanopore Sequencing in Food Safety and Food Microbiology.",
+    "2025",
+    "PMID39805043"
+   ],
+   [
+    "Comprehensive pathogen identification and antimicrobial resistance prediction from positive blood cultures using nanopore sequencing technology.",
+    "2024",
+    "PMID39617907"
+   ],
+   [
+    "Can patient education initiatives in primary care increase patient knowledge of appropriate antibiotic use and decrease expectations for unnecessary antibiotic prescriptions?",
+    "2025",
+    "PMID39295113"
+   ],
+   [
+    "Antibiotic resistance: Assessing knowledge and misconceptions among Portuguese students and science teachers.",
+    "2024",
+    "PMID38989854"
+   ],
+   [
+    "Deciphering the Coevolutionary Dynamics of L2 \u03b2-Lactamases via Deep Learning.",
+    "2024",
+    "PMID38687957"
+   ]
+  ]
+ },
+ "pubmed:R2e": {
+  "query": "(\"training set\"[tiab] OR \"training population\"[tiab]) AND (optimi*[tiab]) AND (bacteri*[tiab] OR pathogen*[tiab] OR antimicrob*[tiab])",
+  "n": 74,
+  "top": [
+   [
+    "Predictors of secondary streptococcus pneumoniae and/or haemophilus influenzae infection in children hospitalised with RSV, and development of a clinical prediction model to inform antibiotic decisions: a retrospective cohort study based on coloniser-pathogen distinction.",
+    "2026",
+    "PMID43016875"
+   ],
+   [
+    "An rRNA hybridization-based approach for rapid and accurate identification of diverse fungal pathogens.",
+    "2026",
+    "PMID42788766"
+   ],
+   [
+    "Development and internal-external validation of a machine learning-based risk prediction model for multidrug resistance in mechanically ventilated ICU patients with chronic obstructive pulmonary disease.",
+    "2026",
+    "PMID42694436"
+   ],
+   [
+    "A rRNA hybridization-based approach for rapid and accurate identification of diverse fungal pathogens.",
+    "2026",
+    "PMID42620097"
+   ],
+   [
+    "Predictive model of sarcopenia in chronic kidney disease: an integrated approach of bioinformatics, machine learning, and clinical validation.",
+    "2026",
+    "PMID42326999"
+   ],
+   [
+    "Rapid identification of carbapenem-resistant Acinetobacter baumannii based on MALDI-TOF mass spectrometry and machine learning.",
+    "2026",
+    "PMID42310521"
+   ],
+   [
+    "Etiological study of pulmonary infections following solid organ transplantation using metagenomic next-generation sequencing and development of a risk prediction model: a retrospective cohort study.",
+    "2026",
+    "PMID42292361"
+   ],
+   [
+    "Development and temporal validation of a multimodal post-test risk stratification model for pregnancies with abnormal prenatal findings.",
+    "2026",
+    "PMID42173988"
+   ],
+   [
+    "Development and validation of an artificial intelligence-based model for predicting teicoplanin plasma concentrations in intensive care unit patients with pulmonary infections: a retrospective study.",
+    "2026",
+    "PMID41849094"
+   ],
+   [
+    "Predictive modelling of the dynamics of antimicrobial resistance: creation of a bank of renewable models based on machine learning.",
+    "2026",
+    "PMID41737562"
+   ],
+   [
+    "Comparison and validation of multiple machine learning algorithms for predicting MDRO infection in catheter-related bloodstream patients: a multicenter cohort study.",
+    "2026",
+    "PMID41670376"
+   ],
+   [
+    "Machine learning identifies disulfidptosis-related gene signature for pancreatic cancer prognosis and immune infiltration.",
+    "2026",
+    "PMID41591656"
+   ],
+   [
+    "Integrative machine learning-guided in silico and in vitro approach reveals selective small molecule inhibitors targeting mutant IDH1.",
+    "2025",
+    "PMID41426059"
+   ],
+   [
+    "Development of QSAR Models and Web Applications for Predicting hDHFR Inhibitor Bioactivity Using Machine Learning.",
+    "2025",
+    "PMID41375213"
+   ],
+   [
+    "[Research on the rapid diagnosis of three common Gram-negative bacilli in bloodstream infections based on the CNN-Dinov2 hybrid model].",
+    "2025",
+    "PMID41287339"
+   ],
+   [
+    "RESP2: An Uncertainty Aware Multi-Target Multi-Property Optimization AI Pipeline for Antibody Discovery.",
+    "2025",
+    "PMID40908542"
+   ],
+   [
+    "RENOVO-NF1 accurately predicts NF1 missense variant pathogenicity.",
+    "2025",
+    "PMID40887659"
+   ],
+   [
+    "Complementary Predictors for Asthma Attack Prediction in Children: Salivary Microbiome, Serum Inflammatory Mediators, and Past Attack History.",
+    "2026",
+    "PMID40823900"
+   ],
+   [
+    "Construction and validation of HBV-ACLF bacterial infection diagnosis model based on machine learning.",
+    "2025",
+    "PMID40596896"
+   ],
+   [
+    "MALDI-TOF mass spectrometry combined with machine learning algorithms to identify protein profiles related to malaria infection in human sera from C\u00f4te d'Ivoire.",
+    "2025",
+    "PMID40251568"
+   ]
+  ]
+ },
+ "epmc:R2a": {
+  "query": "(ABSTRACT:\"adaptive design\" OR ABSTRACT:\"experimental design\" OR ABSTRACT:\"adaptive sampling\") AND (ABSTRACT:GWAS OR ABSTRACT:\"genome-wide association\") AND (ABSTRACT:bacteri* OR ABSTRACT:microb*)",
+  "n": 6,
+  "top": [
+   [
+    "Bayesian adaptive experimental design for efficient microbial genome-wide association studies",
+    "2026",
+    "10.64898/2026.08.26.747358",
+    "PPR"
+   ],
+   [
+    "Plant Microbiome-Based Genome-Wide Association Studies.",
+    "2022",
+    "10.1007/978-1-0716-2237-7_20",
+    "MED"
+   ],
+   [
+    "New resistance to bacterial wilt in heat-stressed tomato is revealed by two-reference Genome Wide Association",
+    "2025",
+    "10.1101/2025.07.28.667131",
+    "PPR"
+   ],
+   [
+    "Omics-Facilitated Crop Improvement for Climate Resilience and Superior Nutritive Value.",
+    "2021",
+    "10.3389/fpls.2021.774994",
+    "MED"
+   ],
+   [
+    "Genome wide association identifies novel loci involved in fungal communication.",
+    "2013",
+    "10.1371/journal.pgen.1003669",
+    "MED"
+   ],
+   [
+    "Characterization of single-nucleotide polymorphisms relevant to inflammatory bowel disease in commonly used gastrointestinal cell lines.",
+    "2010",
+    "10.1002/ibd.21043",
+    "MED"
+   ]
+  ]
+ },
+ "epmc:R2d": {
+  "query": "(ABSTRACT:\"active learning\" OR ABSTRACT:\"adaptive sampling\" OR ABSTRACT:\"adaptive experimental design\") AND (ABSTRACT:\"antimicrobial resistance\" OR ABSTRACT:\"antibiotic resistance\")",
+  "n": 35,
+  "top": [
+   [
+    "SuperBug Zone Galway: Using active learning to engage children in the science behind superbugs and how we can stop them",
+    "2026",
+    "10.1099/acmi.0.001228.v3",
+    "PPR"
+   ],
+   [
+    "SuperBug Zone Galway: Using active learning to engage children in the science behind superbugs and how we can stop them",
+    "2026",
+    "10.1099/acmi.0.001228.v1",
+    "PPR"
+   ],
+   [
+    "Bayesian adaptive experimental design for efficient microbial genome-wide association studies",
+    "2026",
+    "10.64898/2026.08.26.747358",
+    "PPR"
+   ],
+   [
+    "Nanopore adaptive sampling effectively enriches bacterial plasmids.",
+    "2024",
+    "10.1128/msystems.00945-23",
+    "MED"
+   ],
+   [
+    "Recovery and microbial host assignment of mobile genetic elements in complex microbiomes: insights from a spiked gut sample.",
+    "2026",
+    "10.1128/msystems.01282-25",
+    "MED"
+   ],
+   [
+    "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+    "2026",
+    "10.1099/acmi.0.001304.v2",
+    "PPR"
+   ],
+   [
+    "Engineering phage endolysins and receptor-binding proteins for foodborne pathogen control and detection: A review and AI-driven framework.",
+    "2026",
+    "10.1016/j.ijfoodmicro.2026.111802",
+    "MED"
+   ],
+   [
+    "Nanopore Sequencing in Veterinary Pathogen Detection: A Review of Technologies and Applications.",
+    "2026",
+    "10.3390/vetsci13030216",
+    "MED"
+   ],
+   [
+    "Antimicrobial Peptides Against Antimicrobial-Resistant Bacteria: Focus on Machine Learning.",
+    "2026",
+    "10.2147/idr.s602699",
+    "MED"
+   ],
+   [
+    "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+    "2026",
+    "10.1099/acmi.0.001304.v1",
+    "PPR"
+   ],
+   [
+    "Nanopore adaptive sampling enriches for antimicrobial resistance genes in microbial communities.",
+    "2023",
+    "10.46471/gigabyte.103",
+    "MED"
+   ],
+   [
+    "Exploring the Frontiers of Nanopore Sequencing in Food Safety and Food Microbiology.",
+    "2025",
+    "10.1146/annurev-food-072023-034549",
+    "MED"
+   ],
+   [
+    "Improving antibiotic stewardship skills through interdisciplinary online education: a multicenter teaching intervention for physicians and pharmacists.",
+    "2025",
+    "10.1186/s12909-025-08348-4",
+    "MED"
+   ],
+   [
+    "Nanopore Adaptive Sampling Enriches for Antimicrobial Resistance Genes in Microbial Communities",
+    "2023",
+    "10.1101/2023.06.27.546783",
+    "PPR"
+   ],
+   [
+    "Comprehensive pathogen identification and antimicrobial resistance prediction from positive blood cultures using nanopore sequencing technology.",
+    "2024",
+    "10.1186/s13073-024-01416-2",
+    "MED"
+   ],
+   [
+    "Future Prescribers and Antibiotic Prescribing: A Nationwide Cross-sectional Survey from Final Year Medical and Dental Students on the Preparedness to Prescribe Antibiotics",
+    "2025",
+    "10.21203/rs.3.rs-7491488/v1",
+    "PPR"
+   ],
+   [
+    "Harnessing Machine Learning Approaches for the Identification, Characterization, and Optimization of Novel Antimicrobial Peptides.",
+    "2025",
+    "10.3390/antibiotics14121263",
+    "MED"
+   ],
+   [
+    "Knowledge Gaps in Antimicrobial Resistance and Stewardship among Clinical Students in a Nigerian College of Health Sciences: A Cross-Sectional Study.",
+    "2026",
+    "42605472",
+    "MED"
+   ],
+   [
+    "Can patient education initiatives in primary care increase patient knowledge of appropriate antibiotic use and decrease expectations for unnecessary antibiotic prescriptions?",
+    "2025",
+    "10.1093/fampra/cmae047",
+    "MED"
+   ],
+   [
+    "Deep learning guided discovery of antibacterial polymeric nanoparticles",
+    "2025",
+    "10.1101/2025.05.13.653905",
+    "PPR"
+   ],
+   [
+    "Nanopore adaptive sampling effectively enriches bacterial plasmids",
+    "2022",
+    "10.1101/2022.10.03.510741",
+    "PPR"
+   ],
+   [
+    "Deciphering the Coevolutionary Dynamics of L2 \u03b2-Lactamases via Deep Learning.",
+    "2024",
+    "10.1021/acs.jcim.4c00189",
+    "MED"
+   ],
+   [
+    "Empiric: A Card Game for Guideline-Based Antibiotic Prescribing Used for Continuing Medical Education.",
+    "2025",
+    "10.15766/mep_2374-8265.11533",
+    "MED"
+   ],
+   [
+    "Rapid and modular workflows for same-day sequencing-based detection of bloodstream infections and antimicrobial resistance determinants",
+    "2024",
+    "10.21203/rs.3.rs-5238622/v1",
+    "PPR"
+   ],
+   [
+    "Rapid and modular workflows for same-day sequencing-based detection of bloodstream infections and antimicrobial resistance determinants",
+    "2024",
+    "10.1101/2024.10.09.24315014",
+    "PPR"
+   ]
+  ]
+ },
+ "epmc:R2f": {
+  "query": "(ABSTRACT:\"active learning\") AND (ABSTRACT:\"antimicrobial resistance\" OR ABSTRACT:\"antibiotic resistance\" OR ABSTRACT:\"resistance prediction\")",
+  "n": 19,
+  "top": [
+   [
+    "SuperBug Zone Galway: Using active learning to engage children in the science behind superbugs and how we can stop them",
+    "2026",
+    "10.1099/acmi.0.001228.v3",
+    "PPR"
+   ],
+   [
+    "SuperBug Zone Galway: Using active learning to engage children in the science behind superbugs and how we can stop them",
+    "2026",
+    "10.1099/acmi.0.001228.v1",
+    "PPR"
+   ],
+   [
+    "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+    "2026",
+    "10.1099/acmi.0.001304.v2",
+    "PPR"
+   ],
+   [
+    "Engineering phage endolysins and receptor-binding proteins for foodborne pathogen control and detection: A review and AI-driven framework.",
+    "2026",
+    "10.1016/j.ijfoodmicro.2026.111802",
+    "MED"
+   ],
+   [
+    "Antimicrobial Peptides Against Antimicrobial-Resistant Bacteria: Focus on Machine Learning.",
+    "2026",
+    "10.2147/idr.s602699",
+    "MED"
+   ],
+   [
+    "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+    "2026",
+    "10.1099/acmi.0.001304.v1",
+    "PPR"
+   ],
+   [
+    "Improving antibiotic stewardship skills through interdisciplinary online education: a multicenter teaching intervention for physicians and pharmacists.",
+    "2025",
+    "10.1186/s12909-025-08348-4",
+    "MED"
+   ],
+   [
+    "Future Prescribers and Antibiotic Prescribing: A Nationwide Cross-sectional Survey from Final Year Medical and Dental Students on the Preparedness to Prescribe Antibiotics",
+    "2025",
+    "10.21203/rs.3.rs-7491488/v1",
+    "PPR"
+   ],
+   [
+    "Harnessing Machine Learning Approaches for the Identification, Characterization, and Optimization of Novel Antimicrobial Peptides.",
+    "2025",
+    "10.3390/antibiotics14121263",
+    "MED"
+   ],
+   [
+    "Knowledge Gaps in Antimicrobial Resistance and Stewardship among Clinical Students in a Nigerian College of Health Sciences: A Cross-Sectional Study.",
+    "2026",
+    "42605472",
+    "MED"
+   ],
+   [
+    "Can patient education initiatives in primary care increase patient knowledge of appropriate antibiotic use and decrease expectations for unnecessary antibiotic prescriptions?",
+    "2025",
+    "10.1093/fampra/cmae047",
+    "MED"
+   ],
+   [
+    "Deep learning guided discovery of antibacterial polymeric nanoparticles",
+    "2025",
+    "10.1101/2025.05.13.653905",
+    "PPR"
+   ],
+   [
+    "Empiric: A Card Game for Guideline-Based Antibiotic Prescribing Used for Continuing Medical Education.",
+    "2025",
+    "10.15766/mep_2374-8265.11533",
+    "MED"
+   ],
+   [
+    "Effect of a virtual simulated participant experience on antibiotic stewardship knowledge among pre-licensure baccalaureate nursing students: A pilot study.",
+    "2022",
+    "10.1016/j.nedt.2022.105362",
+    "MED"
+   ],
+   [
+    "Using Implementation Mapping to develop an intervention program to support veterinarians' adherence to the guideline on Streptococcus suis clinical practice in weaned pigs.",
+    "2024",
+    "10.1371/journal.pone.0299905",
+    "MED"
+   ],
+   [
+    "BioAct: Biomedical Knowledge Base Construction using Active Learning",
+    "2022",
+    "10.1101/2022.04.14.488416",
+    "PPR"
+   ],
+   [
+    "Educating in antimicrobial resistance awareness: adaptation of the Small World Initiative program to service-learning.",
+    "2018",
+    "10.1093/femsle/fny161",
+    "MED"
+   ],
+   [
+    "1311. Incorporating an \u201cEscape Room\u201d Game Design in Infectious Diseases Instruction",
+    "2018",
+    "PMC6252427",
+    "PMC"
+   ],
+   [
+    "Active-learning implementation in an advanced elective course on infectious diseases.",
+    "2012",
+    "10.5688/ajpe76587",
+    "MED"
+   ]
+  ]
+ },
+ "openalex:R2a": {
+  "query": "bayesian adaptive experimental design bacterial GWAS phenotyping isolates",
+  "n": 560,
+  "top": [
+   [
+    "Bayesian adaptive experimental design for efficient microbial genome-wide association studies",
+    2026,
+    "https://doi.org/10.64898/2026.08.26.747358"
+   ],
+   [
+    "Bayesian bacterial GWAS model reveals threshold-dependent genetic changes in antimicrobial resistance phenotypes",
+    2026,
+    "https://doi.org/10.64898/2026.09.24.754083"
+   ],
+   [
+    "GWAS of resistance to three bacterial diseases in the Andean common bean diversity panel",
+    2024,
+    "https://doi.org/10.3389/fpls.2024.1469381"
+   ],
+   [
+    "Whole-genome phenotype prediction with machine learning: open problems in bacterial genomics",
+    2025,
+    "https://doi.org/10.1093/bioinformatics/btaf206"
+   ],
+   [
+    "Inferring the composition of a mixed culture of natural microbial isolates by deep sequencing",
+    2024,
+    "https://doi.org/10.1101/2024.08.05.606565"
+   ],
+   [
+    "Genetics of spot blotch resistance in bread wheat (Triticum aestivum L.) using five models for GWAS",
+    2023,
+    "https://doi.org/10.3389/fpls.2022.1036064"
+   ],
+   [
+    "Genome-Wide Association Analysis Identifies a Genetic Basis of Infectivity in a Model Bacterial Pathogen",
+    2020,
+    "https://doi.org/10.1093/molbev/msaa173"
+   ],
+   [
+    "Epistatic regulation of an adaptive phenotype increases population resilience to fluctuating environments",
+    2025,
+    "https://openalex.org/W7111527519"
+   ],
+   [
+    "Common bacterial blight of common bean: insights into host resistance and bacterial virulence mechanisms",
+    2023,
+    "https://doi.org/10.47328/ufvbbt.2024.022"
+   ],
+   [
+    "Genomic Loci for Sclerotinia Stem Rot Resistance and Chlorophyll Stability in Brassica napus : Integrating GWAS With Microbiome Insights",
+    2025,
+    "https://doi.org/10.1002/pei3.70092"
+   ],
+   [
+    "Molecular characterization of bacterial leaf streak resistance in hard winter wheat",
+    2019,
+    "https://doi.org/10.7717/peerj.7276"
+   ],
+   [
+    "The complex regulation of wheat grain storage protein synthesis unraveled through GWAS",
+    2014,
+    "https://openalex.org/W2408182172"
+   ],
+   [
+    "Genetic loci determining potato starch yield and granule morphology revealed by genome-wide association study (GWAS)",
+    2020,
+    "https://doi.org/10.7717/peerj.10286"
+   ],
+   [
+    "Horizontal gene transfer-mediated bacterial strain variation affects host fitness in Drosophila",
+    2021,
+    "https://doi.org/10.1186/s12915-021-01124-y"
+   ],
+   [
+    "Genome wide analyses reveal the role of mutator phenotypes in Mycobacterium tuberculosis drug resistance emergence",
+    2025,
+    "https://doi.org/10.1038/s44259-025-00107-1"
+   ],
+   [
+    "Statistical analysis tools for metabolic and genomic bacterial data",
+    2016,
+    "https://openalex.org/W2571070053"
+   ],
+   [
+    "The Genetic Architecture of Adaptation to Leaf and Root Bacterial Microbiota in Arabidopsis thaliana",
+    2023,
+    "https://doi.org/10.1093/molbev/msad093"
+   ],
+   [
+    "The Expanding Computational Toolbox for Engineering Microbial Phenotypes at the Genome Scale",
+    2020,
+    "https://doi.org/10.3390/microorganisms8122050"
+   ],
+   [
+    "From genotype to phenotype: computational approaches for inferring microbial traits relevant to the food industry",
+    2023,
+    "https://doi.org/10.1093/femsre/fuad030"
+   ],
+   [
+    "Phenotype prediction from evolutionary sequence covariation",
+    2016,
+    "https://openalex.org/W2750245856"
+   ]
+  ]
+ },
+ "openalex:R2d": {
+  "query": "active learning antimicrobial resistance prediction genomes",
+  "n": 16730,
+  "top": [
+   [
+    "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+    2021,
+    "https://doi.org/10.1093/bioinformatics/btab681"
+   ],
+   [
+    "Antimicrobial Resistance Prediction in PATRIC and RAST",
+    2016,
+    "https://doi.org/10.1038/srep27930"
+   ],
+   [
+    "Machine Learning for Antimicrobial Resistance Prediction",
+    2023,
+    "https://doi.org/10.5281/zenodo.19549061"
+   ],
+   [
+    "Genome-Based Prediction of Bacterial Antibiotic Resistance",
+    2018,
+    "https://doi.org/10.1128/jcm.01405-18"
+   ],
+   [
+    "Discovery of antimicrobial peptides in the global microbiome with machine learning",
+    2024,
+    "https://doi.org/10.1016/j.cell.2024.05.013"
+   ],
+   [
+    "Keeping up with the pathogens: improved antimicrobial resistance detection and prediction from Pseudomonas aeruginosa genomes",
+    2024,
+    "https://doi.org/10.1186/s13073-024-01346-z"
+   ],
+   [
+    "Machine learning methods in predicting antimicrobial resistance",
+    2026,
+    "https://doi.org/10.36488/cmac.2026.1.81-91"
+   ],
+   [
+    "Antibiogram Prediction from Whole-Genome Sequences: A Comparative Survey of Machine Learning Approaches for Clinical Antimicrobial Resistance Prediction",
+    2026,
+    "https://doi.org/10.5281/zenodo.20096593"
+   ],
+   [
+    "Deep-AmPEP30: Improve Short Antimicrobial Peptides Prediction with Deep Learning",
+    2020,
+    "https://doi.org/10.1016/j.omtn.2020.05.006"
+   ],
+   [
+    "Using Machine Learning to Predict Antimicrobial Resistance\u2015A Literature Review",
+    2023,
+    "https://doi.org/10.3390/antibiotics12030452"
+   ],
+   [
+    "Evaluation of Machine Learning and Rules-Based Approaches for Predicting Antimicrobial Resistance Profiles in Gram-negative Bacilli from Whole Genome Sequence Data",
+    2016,
+    "https://doi.org/10.3389/fmicb.2016.01887"
+   ],
+   [
+    "Antimicrobial resistance: a concise update",
+    2024,
+    "https://doi.org/10.1016/j.lanmic.2024.07.010"
+   ],
+   [
+    "Prediction of antimicrobial resistance of Klebsiella pneumoniae from genomic data through machine learning",
+    2024,
+    "https://doi.org/10.1371/journal.pone.0309333"
+   ],
+   [
+    "Machine learning with random subspace ensembles identifies antimicrobial resistance determinants from pan-genomes of three pathogens",
+    2020,
+    "https://doi.org/10.1371/journal.pcbi.1007608"
+   ],
+   [
+    "AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens",
+    2022,
+    "https://doi.org/10.1186/s12864-022-08310-4"
+   ],
+   [
+    "ALPAR: automated learning pipeline for antimicrobial resistance",
+    2026,
+    "https://doi.org/10.1093/bioinformatics/btag545"
+   ],
+   [
+    "A comparison of various feature extraction and machine learning methods for antimicrobial resistance prediction in streptococcus pneumoniae",
+    2023,
+    "https://doi.org/10.3389/frabi.2023.1126468"
+   ],
+   [
+    "Antimicrobial Resistance and Machine Learning: Challenges and Opportunities",
+    2022,
+    "https://doi.org/10.1109/access.2022.3160213"
+   ],
+   [
+    "Mechanism of antibacterial resistance, strategies and next-generation antimicrobials to contain antimicrobial resistance: a review",
+    2024,
+    "https://doi.org/10.3389/fphar.2024.1444781"
+   ],
+   [
+    "Genomic Prediction of Antimicrobial Resistance: Ready or Not, Here It Comes!",
+    2020,
+    "https://doi.org/10.1093/clinchem/hvaa172"
+   ]
+  ]
+ },
+ "openalex:R2g": {
+  "query": "sibling pair design phylogenetically matched isolates resistance mutation",
+  "n": 881,
+  "top": [
+   [
+    "Sequencing trait-associated mutations to clone wheat rust-resistance gene YrNAM",
+    2023,
+    "https://doi.org/10.1038/s41467-023-39993-2"
+   ],
+   [
+    "Resistance mutation conserved between insects and mites unravels the benzoylurea insecticide mode of action on chitin biosynthesis",
+    2016,
+    "https://doi.org/10.1073/pnas.1618258113"
+   ],
+   [
+    "Specificity of resistance to dengue virus isolates is associated with genotypes of the mosquito antiviral geneDicer-2",
+    2012,
+    "https://doi.org/10.1098/rspb.2012.2437"
+   ],
+   [
+    "Single-cell tumor phylogenetics",
+    2026,
+    "https://openalex.org/W7204511406"
+   ],
+   [
+    "An affective disorder in zebrafish with mutation of the glucocorticoid receptor",
+    2012,
+    "https://doi.org/10.1038/mp.2012.64"
+   ],
+   [
+    "The epidemiology of antimicrobial resistance in fecal escherichia coli isolates of feedlot cattle in western Canada",
+    2008,
+    "https://openalex.org/W1592471768"
+   ],
+   [
+    "Whole Genome Sequencing of Mycobacterium tuberculosis Reveals Slow Growth and Low Mutation Rates during Latent Infections in Humans",
+    2014,
+    "https://doi.org/10.1371/journal.pone.0091024"
+   ],
+   [
+    "MRSA Transmission on a Neonatal Intensive Care Unit: Epidemiological and Genome-Based Phylogenetic Analyses",
+    2013,
+    "https://doi.org/10.1371/journal.pone.0054898"
+   ],
+   [
+    "Biogeography and phylogenetics of the planktonic foraminifera",
+    2011,
+    "https://openalex.org/W1508399259"
+   ],
+   [
+    "A reproductive hierarchy controls mating fates among sibling yeast gametes",
+    2026,
+    "https://doi.org/10.64898/2026.10.17.759705"
+   ],
+   [
+    "Abundant Recurrent Mitochondrial Mutations and Widespread Mitonuclear Epistasis in Caenorhabditis elegans",
+    2025,
+    "https://doi.org/10.1093/molbev/msaf300"
+   ],
+   [
+    "Novel phylogenetic approaches to problems in microbial genomics",
+    2010,
+    "https://openalex.org/W1485344934"
+   ],
+   [
+    "Household Clustering of Escherichia coli Sequence Type 131 Clinical and Fecal Isolates According to Whole Genome Sequence Analysis",
+    2016,
+    "https://doi.org/10.1093/ofid/ofw129"
+   ],
+   [
+    "Whole genome sequence of the Treponema pallidum subsp. pallidum strain Amoy: An Asian isolate highly similar to SS14",
+    2017,
+    "https://doi.org/10.1371/journal.pone.0182768"
+   ],
+   [
+    "Arabidopsis thaliana RESISTANCE TO FUSARIUM OXYSPORUM 2 Implicates Tyrosine-Sulfated Peptide Signaling in Susceptibility and Resistance to Root Infection",
+    2013,
+    "https://doi.org/10.1371/journal.pgen.1003525"
+   ],
+   [
+    "A recombined Sr26 and Sr61 disease resistance gene stack in wheat encodes unrelated NLR genes",
+    2021,
+    "https://doi.org/10.1038/s41467-021-23738-0"
+   ],
+   [
+    "Phylogenetic reassessment and population biology of the Eucalyptus pathogen teratosphaeria suttonii isolated from diseased Eucalyptus leaves",
+    2013,
+    "https://openalex.org/W2513141687"
+   ],
+   [
+    "Deconvolving mutational patterns of poliovirus outbreaks reveals its intrinsic fitness landscape",
+    2020,
+    "https://doi.org/10.1038/s41467-019-14174-2"
+   ],
+   [
+    "Genomic Perspectives on Amphibian Evolution Across Multiple Phylogenetic Scales",
+    2017,
+    "https://doi.org/10.13023/etd.2017.284"
+   ],
+   [
+    "Genetic structure and insecticide resistance characteristics of fall armyworm populations invading China",
+    2020,
+    "https://doi.org/10.1111/1755-0998.13219"
+   ]
+  ]
+ },
+ "openalex:cites_Yu2025": {
+  "query": "filter=cites:W4417458415",
+  "n": 30,
+  "top": [
+   [
+    "Genomics for antimicrobial resistance\u2014progress and future directions",
+    2025,
+    "https://doi.org/10.1128/aac.01082-24"
+   ],
+   [
+    "Gene copy-number features generalize better than SNPs for antimicrobial resistance prediction in Staphylococcus aureus",
+    2025,
+    "https://doi.org/10.1038/s44259-025-00172-6"
+   ],
+   [
+    "Vancomycin resistance in gram-positive infections: evolutionary strategies of survival",
+    2026,
+    "https://doi.org/10.1007/s00203-025-04698-1"
+   ],
+   [
+    "Predicting antimicrobial resistance for precision medicine",
+    2026,
+    "https://doi.org/10.1016/j.chom.2026.05.031"
+   ],
+   [
+    "Machine learning in applied microbiology, from data quality to model validation and implementation",
+    2026,
+    "https://doi.org/10.1016/j.micres.2026.128588"
+   ],
+   [
+    "Genomic and socioeconomic drivers of antimicrobial resistance forecast to 2050",
+    2026,
+    "https://doi.org/10.1016/j.xgen.2026.101273"
+   ],
+   [
+    "Uncovering species- and drug-class-specific antimicrobial resistance mechanisms from large-scale whole-genome sequencing data using discordance analysis and machine learning",
+    2026,
+    "https://doi.org/10.1093/bib/bbag451"
+   ],
+   [
+    "Phylogenetic Dependence and Effective Information in Species-Level Model Evaluation",
+    2026,
+    "https://doi.org/10.64898/2026.05.22.727088"
+   ],
+   [
+    "ALPAR: automated learning pipeline for antimicrobial resistance",
+    2026,
+    "https://doi.org/10.1093/bioinformatics/btag545"
+   ],
+   [
+    "Genome-Wide in silico analysis reveals activation of a silent resistome driving imipenem resistance in Pseudomonas aeruginosa",
+    2026,
+    "https://doi.org/10.64898/2026.01.25.701575"
+   ],
+   [
+    "High-dimensional Characterization of Genome\u2013Environment Fitness Landscapes in Klebsiella pneumoniae",
+    2026,
+    "https://doi.org/10.7554/elife.112157"
+   ],
+   [
+    "A systematic analysis of machine learning pipelines for robust antimicrobial resistance prediction",
+    2026,
+    "https://doi.org/10.64898/2026.06.28.734076"
+   ],
+   [
+    "Antimicrobial Resistance Surveillance Using Artificial Intelligence and Big Data",
+    2026,
+    "https://doi.org/10.4018/979-8-3373-9033-8.ch014"
+   ],
+   [
+    "Data coherence over data volume drives generalisable genome-based prediction of microbial carbon utilisation",
+    2026,
+    "https://doi.org/10.64898/2026.08.06.743333"
+   ],
+   [
+    "Genomic Context as a Predictor of Multidrug Resistance in African Klebsiella pneumoniae: A Feasibility Study with Leave-One-Country-Out Validation",
+    2026,
+    "https://doi.org/10.64898/2026.08.25.747089"
+   ],
+   [
+    "Artificial Intelligence and Bioengineering Approaches for Antimicrobial Resistance Prediction",
+    2026,
+    "https://doi.org/10.3390/medicina62091651"
+   ],
+   [
+    "Convergent methodologies in prosthetic joint infection research: integrating transdisciplinary approaches to understand and prevent biofilm-driven failure of orthopaedic prostheses",
+    2026,
+    "https://doi.org/10.1099/jmm.0.002206"
+   ],
+   [
+    "Ruling resistance out, and reading the blank: genome-based antimicrobial susceptibility prediction in clinical Pseudomonas aeruginosa isolates",
+    2026,
+    "https://doi.org/10.64898/2026.09.10.26362730"
+   ],
+   [
+    "Research on the Use of Artificial Intelligence in Controlling Drug-Resistant Bacteria",
+    2026,
+    "https://doi.org/10.64904/20260908"
+   ],
+   [
+    "Black boxes and petri dishes: AI models for antimicrobial pharmacokinetics, drug properties, and resistance",
+    2026,
+    "https://doi.org/10.3389/fbrio.2026.1926678"
+   ],
+   [
+    "A comparative analysis of graph neural networks and classical machine learning for carbapenem-resistance prediction and genomic interpretation in Acinetobacter baumannii",
+    2026,
+    "https://doi.org/10.3389/fbinf.2026.1885813"
+   ],
+   [
+    "The benefits and biases of artificial intelligence in microbiology",
+    2026,
+    "https://doi.org/10.1016/j.compbiolchem.2026.109457"
+   ],
+   [
+    "Artificial Intelligence as a Multifaceted Toolkit for Antibacterial Drug Discovery against Resistance",
+    2026,
+    "https://doi.org/10.34133/research.1457"
+   ],
+   [
+    "Artificial intelligence approaches to resistome profiling and predictive antimicrobial resistance surveillance",
+    2026,
+    "https://doi.org/10.1007/s44163-026-02448-w"
+   ],
+   [
+    "Preservative tolerance in the clean-label era: Do natural bio-preservation strategies risk recreating an old antimicrobial resistance problem?",
+    2026,
+    "https://doi.org/10.1016/j.tifs.2026.106143"
+   ],
+   [
+    "Forecasting next-year change in antimicrobial resistance genes in Klebsiella pneumoniae and Acinetobacter baumannii from genomic surveillance data",
+    2026,
+    "https://doi.org/10.64898/2026.10.10.758085"
+   ],
+   [
+    "A data-quality audit of adeIJK calls in public Acinetobacter baumannii genome\u2013MIC data",
+    2026,
+    "https://doi.org/10.1016/j.diagmicrobio.2026.117704"
+   ],
+   [
+    "Population genomics of Candida albicans reveals genetic footprints that allow the prediction of antifungal resistance",
+    2026,
+    "https://doi.org/10.64898/2026.10.28.762049"
+   ],
+   [
+    "Molecular mechanisms of antimicrobial resistance and host pathogen interactions: emerging therapeutic strategies and future perspectives",
+    2026,
+    "https://doi.org/10.1016/j.nexres.2026.102654"
+   ],
+   [
+    "Reviewer #1 (Public review): High-dimensional Characterization of Genome\u2013Environment Fitness Landscapes in Klebsiella pneumoniae",
+    2026,
+    "https://doi.org/10.7554/elife.112157.1.sa1"
+   ]
+  ]
+ },
+ "openalex:cites_Yu2025_preprint": {
+  "query": "filter=cites:W4417458415",
+  "n": 30,
+  "top": [
+   [
+    "Genomics for antimicrobial resistance\u2014progress and future directions",
+    2025,
+    "https://doi.org/10.1128/aac.01082-24"
+   ],
+   [
+    "Gene copy-number features generalize better than SNPs for antimicrobial resistance prediction in Staphylococcus aureus",
+    2025,
+    "https://doi.org/10.1038/s44259-025-00172-6"
+   ],
+   [
+    "Vancomycin resistance in gram-positive infections: evolutionary strategies of survival",
+    2026,
+    "https://doi.org/10.1007/s00203-025-04698-1"
+   ],
+   [
+    "Predicting antimicrobial resistance for precision medicine",
+    2026,
+    "https://doi.org/10.1016/j.chom.2026.05.031"
+   ],
+   [
+    "Machine learning in applied microbiology, from data quality to model validation and implementation",
+    2026,
+    "https://doi.org/10.1016/j.micres.2026.128588"
+   ],
+   [
+    "Genomic and socioeconomic drivers of antimicrobial resistance forecast to 2050",
+    2026,
+    "https://doi.org/10.1016/j.xgen.2026.101273"
+   ],
+   [
+    "Uncovering species- and drug-class-specific antimicrobial resistance mechanisms from large-scale whole-genome sequencing data using discordance analysis and machine learning",
+    2026,
+    "https://doi.org/10.1093/bib/bbag451"
+   ],
+   [
+    "Phylogenetic Dependence and Effective Information in Species-Level Model Evaluation",
+    2026,
+    "https://doi.org/10.64898/2026.05.22.727088"
+   ],
+   [
+    "ALPAR: automated learning pipeline for antimicrobial resistance",
+    2026,
+    "https://doi.org/10.1093/bioinformatics/btag545"
+   ],
+   [
+    "Genome-Wide in silico analysis reveals activation of a silent resistome driving imipenem resistance in Pseudomonas aeruginosa",
+    2026,
+    "https://doi.org/10.64898/2026.01.25.701575"
+   ],
+   [
+    "High-dimensional Characterization of Genome\u2013Environment Fitness Landscapes in Klebsiella pneumoniae",
+    2026,
+    "https://doi.org/10.7554/elife.112157"
+   ],
+   [
+    "A systematic analysis of machine learning pipelines for robust antimicrobial resistance prediction",
+    2026,
+    "https://doi.org/10.64898/2026.06.28.734076"
+   ],
+   [
+    "Antimicrobial Resistance Surveillance Using Artificial Intelligence and Big Data",
+    2026,
+    "https://doi.org/10.4018/979-8-3373-9033-8.ch014"
+   ],
+   [
+    "Data coherence over data volume drives generalisable genome-based prediction of microbial carbon utilisation",
+    2026,
+    "https://doi.org/10.64898/2026.08.06.743333"
+   ],
+   [
+    "Genomic Context as a Predictor of Multidrug Resistance in African Klebsiella pneumoniae: A Feasibility Study with Leave-One-Country-Out Validation",
+    2026,
+    "https://doi.org/10.64898/2026.08.25.747089"
+   ],
+   [
+    "Artificial Intelligence and Bioengineering Approaches for Antimicrobial Resistance Prediction",
+    2026,
+    "https://doi.org/10.3390/medicina62091651"
+   ],
+   [
+    "Convergent methodologies in prosthetic joint infection research: integrating transdisciplinary approaches to understand and prevent biofilm-driven failure of orthopaedic prostheses",
+    2026,
+    "https://doi.org/10.1099/jmm.0.002206"
+   ],
+   [
+    "Ruling resistance out, and reading the blank: genome-based antimicrobial susceptibility prediction in clinical Pseudomonas aeruginosa isolates",
+    2026,
+    "https://doi.org/10.64898/2026.09.10.26362730"
+   ],
+   [
+    "Research on the Use of Artificial Intelligence in Controlling Drug-Resistant Bacteria",
+    2026,
+    "https://doi.org/10.64904/20260908"
+   ],
+   [
+    "Black boxes and petri dishes: AI models for antimicrobial pharmacokinetics, drug properties, and resistance",
+    2026,
+    "https://doi.org/10.3389/fbrio.2026.1926678"
+   ],
+   [
+    "A comparative analysis of graph neural networks and classical machine learning for carbapenem-resistance prediction and genomic interpretation in Acinetobacter baumannii",
+    2026,
+    "https://doi.org/10.3389/fbinf.2026.1885813"
+   ],
+   [
+    "The benefits and biases of artificial intelligence in microbiology",
+    2026,
+    "https://doi.org/10.1016/j.compbiolchem.2026.109457"
+   ],
+   [
+    "Artificial Intelligence as a Multifaceted Toolkit for Antibacterial Drug Discovery against Resistance",
+    2026,
+    "https://doi.org/10.34133/research.1457"
+   ],
+   [
+    "Artificial intelligence approaches to resistome profiling and predictive antimicrobial resistance surveillance",
+    2026,
+    "https://doi.org/10.1007/s44163-026-02448-w"
+   ],
+   [
+    "Preservative tolerance in the clean-label era: Do natural bio-preservation strategies risk recreating an old antimicrobial resistance problem?",
+    2026,
+    "https://doi.org/10.1016/j.tifs.2026.106143"
+   ],
+   [
+    "Forecasting next-year change in antimicrobial resistance genes in Klebsiella pneumoniae and Acinetobacter baumannii from genomic surveillance data",
+    2026,
+    "https://doi.org/10.64898/2026.10.10.758085"
+   ],
+   [
+    "A data-quality audit of adeIJK calls in public Acinetobacter baumannii genome\u2013MIC data",
+    2026,
+    "https://doi.org/10.1016/j.diagmicrobio.2026.117704"
+   ],
+   [
+    "Population genomics of Candida albicans reveals genetic footprints that allow the prediction of antifungal resistance",
+    2026,
+    "https://doi.org/10.64898/2026.10.28.762049"
+   ],
+   [
+    "Molecular mechanisms of antimicrobial resistance and host pathogen interactions: emerging therapeutic strategies and future perspectives",
+    2026,
+    "https://doi.org/10.1016/j.nexres.2026.102654"
+   ],
+   [
+    "Reviewer #1 (Public review): High-dimensional Characterization of Genome\u2013Environment Fitness Landscapes in Klebsiella pneumoniae",
+    2026,
+    "https://doi.org/10.7554/elife.112157.1.sa1"
+   ]
+  ]
+ },
+ "openalex:cites_BASSGWAS": {
+  "query": "filter=cites:W7204884435",
+  "n": 0,
+  "top": []
+ },
+ "openalex:cites_PARNAS": {
+  "query": "filter=cites:W4377086862",
+  "n": 50,
+  "top": [
+   [
+    "Emergence and interstate spread of highly pathogenic avian influenza A(H5N1) in dairy cattle in the United States",
+    2025,
+    "https://doi.org/10.1126/science.adq0900"
+   ],
+   [
+    "Detection and spread of high pathogenicity avian influenza virus H5N1 in the Antarctic Region",
+    2024,
+    "https://doi.org/10.1038/s41467-024-51490-8"
+   ],
+   [
+    "Eukaryotes\u2019 closest relatives are internally simple syntrophic peptidotrophic archaea",
+    2026,
+    "https://doi.org/10.1038/s41586-026-11170-7"
+   ],
+   [
+    "varVAMP: degenerate primer design for tiled full genome sequencing and qPCR",
+    2025,
+    "https://doi.org/10.1038/s41467-025-60175-9"
+   ],
+   [
+    "Rapid mortality in captive bush dogs ( Speothos venaticus ) caused by influenza A of avian origin (H5N1) at a wildlife collection in the United Kingdom",
+    2024,
+    "https://doi.org/10.1080/22221751.2024.2361792"
+   ],
+   [
+    "Investigating high pathogenicity avian influenza virus incursions to remote islands: detection of H5N1 on Gough Island in the South Atlantic Ocean",
+    2026,
+    "https://doi.org/10.1080/22221751.2026.2627076"
+   ],
+   [
+    "First detection of influenza A virus subtypes H1N1 and H3N8 in the Antarctic region: King George Island, 2023",
+    2024,
+    "https://doi.org/10.36233/0507-4088-257"
+   ],
+   [
+    "High pathogenicity avian influenza H5N1 clade 2.3.4.4b natural infection in captive Humboldt penguins ( Spheniscus humboldti )",
+    2025,
+    "https://doi.org/10.1080/03079457.2025.2513338"
+   ],
+   [
+    "Sources and sinks of influenza A virus genomic diversity in swine from 2009 to 2022 in the United States",
+    2025,
+    "https://doi.org/10.1128/jvi.00541-25"
+   ],
+   [
+    "Immunogenicity of an Inactivated Senecavirus A Vaccine with a Contemporary Brazilian Strain in Mice",
+    2024,
+    "https://doi.org/10.3390/vaccines12080845"
+   ],
+   [
+    "Active surveillance for influenza A virus in swine reveals within-farm reassortment and cocirculation of distinct subtypes and genetic clades",
+    2025,
+    "https://doi.org/10.1016/j.vetmic.2025.110681"
+   ],
+   [
+    "Genomic diversity and reassortment of highly pathogenic avian influenza A/H5N1 virus (clade 2.3.4.4b) in Brazil: Evidence of multiple introductions and intra-epidemic reassortment in 2025",
+    2025,
+    "https://doi.org/10.1016/j.virol.2025.110751"
+   ],
+   [
+    "Benchmarking the impact of reference genome selection on taxonomic profiling accuracy",
+    2026,
+    "https://doi.org/10.1186/s12864-026-12874-w"
+   ],
+   [
+    "Phylo-rs: an extensible phylogenetic analysis library in rust",
+    2025,
+    "https://doi.org/10.1186/s12859-025-06234-w"
+   ],
+   [
+    "Evaluation of the Increased Genetic Resolution and Utility for Source Tracking of a Recently Developed Method for Genotyping Cyclospora cayetanensis",
+    2024,
+    "https://doi.org/10.3390/microorganisms12050848"
+   ],
+   [
+    "Genetic characterization of Plasmodium vivax linked to autochthonous malaria transmission in the US (2023) using Illumina AmpliSeq technology: a genetic epidemiology study",
+    2025,
+    "https://doi.org/10.1016/j.lana.2025.101159"
+   ],
+   [
+    "Eurasian 1C swine influenza A virus exhibits high pandemic risk traits",
+    2025,
+    "https://doi.org/10.1080/22221751.2025.2492210"
+   ],
+   [
+    "Transmission and Pathologic Findings of Divergent Human Seasonal H1N1pdm09 Influenza A Viruses Following Spillover Into Pigs in the United States",
+    2025,
+    "https://doi.org/10.1111/irv.70128"
+   ],
+   [
+    "Contemporary United States PRRSV 1-4-4 L1C.5 isolate causes severe disease comparable to historic highly pathogenic PRRSV",
+    2025,
+    "https://doi.org/10.1016/j.virol.2025.110748"
+   ],
+   [
+    "Molecular characterization of Ebola virus glycoprotein V75A substitution in the 2018\u20132020 epidemic",
+    2026,
+    "https://doi.org/10.1016/j.cell.2025.12.022"
+   ],
+   [
+    "An improved framework for detecting discrete epidemiologically meaningful partitions in hierarchically clustered genetic data",
+    2023,
+    "https://doi.org/10.1093/bioadv/vbad118"
+   ],
+   [
+    "A Guide to Phylogenomic Inference",
+    2024,
+    "https://doi.org/10.1007/978-1-0716-3838-5_11"
+   ],
+   [
+    "Influenza A virus shedding and reinfection during the post-weaning period in swine: longitudinal study of two nurseries",
+    2024,
+    "https://doi.org/10.3389/fvets.2024.1482225"
+   ],
+   [
+    "2018-2019 human seasonal H3N2 influenza A virus spillovers into swine with demonstrated virus transmission in pigs were not sustained in the pig population",
+    2024,
+    "https://doi.org/10.1128/jvi.00087-24"
+   ],
+   [
+    "Carbon substrates utilization determine antagonistic fungal-fungal interactions among root-associated fungi",
+    2025,
+    "https://doi.org/10.3389/fmicb.2025.1645107"
+   ],
+   [
+    "Progress and persistence of diseases of high consequence to livestock in the United States",
+    2024,
+    "https://doi.org/10.1016/j.onehlt.2024.100865"
+   ],
+   [
+    "Genomic characterization of novel bat kobuviruses in Madagascar: Implications for viral evolution and zoonotic risk",
+    2025,
+    "https://doi.org/10.1371/journal.pone.0331736"
+   ],
+   [
+    "A tiled amplicon protocol for culture-free whole-genome sequencing of M. tuberculosis from clinical specimens",
+    2026,
+    "https://doi.org/10.1128/jcm.01823-25"
+   ],
+   [
+    "Diverse genomic landscape of swine influenza A virus in England (2014\u20132021)",
+    2026,
+    "https://doi.org/10.1099/mgen.0.001668"
+   ],
+   [
+    "Exploring thylakoid emergence: evolution of membrane biogenesis and photosystem II assembly in early\u2010diverging cyanobacteria",
+    2026,
+    "https://doi.org/10.1111/nph.71284"
+   ],
+   [
+    "Emergence of a Novel Reassortant Clade 2.3.2.1c Avian Influenza A/H5N1 Virus Associated with Human Cases in Cambodia",
+    2024,
+    "https://doi.org/10.1101/2024.11.04.24313747"
+   ],
+   [
+    "Immune History Modifies Disease Severity to HPAI H5N1 Clade 2.3.4.4b Viral Challenge",
+    2024,
+    "https://doi.org/10.1101/2024.10.23.619695"
+   ],
+   [
+    "Effects of Oral Exposure to HPAI H5N1 Pasteurized in Milk on Immune Response and Mortality in Mice",
+    2024,
+    "https://doi.org/10.1101/2024.10.03.616493"
+   ],
+   [
+    "Disease ecology and zoonotic risk of clade 2.3.4.4b H5N1 high pathogenicity avian influenza in the sub-Antarctic region",
+    2025,
+    "https://doi.org/10.21203/rs.3.rs-8029950/v1"
+   ],
+   [
+    "Tiled Amplicon Sequencing Enables Culture-free Whole-Genome Sequencing of Pathogenic Bacteria From Clinical Specimens",
+    2024,
+    "https://doi.org/10.1101/2024.12.19.629550"
+   ],
+   [
+    "Phylogenetic Dependence and Effective Information in Species-Level Model Evaluation",
+    2026,
+    "https://doi.org/10.64898/2026.05.22.727088"
+   ],
+   [
+    "Splicer: Phylogenetic Placement in Sub-Linear Time",
+    2026,
+    "https://doi.org/10.64898/2026.02.10.705130"
+   ],
+   [
+    "Pathogenesis and Transmission of a Reassorted H1 Influenza A Virus Detected in North American Swine",
+    2026,
+    "https://doi.org/10.1111/irv.70228"
+   ],
+   [
+    "Identit\u00e9s taxonomiques et fonctionnelles pour comprendre et pr\u00e9dire les interactions champignons \u2013 champignons pour la sant\u00e9 des plantes cultiv\u00e9es",
+    2025,
+    "https://doi.org/10.70675/ff78455fz2f0dz4c91z9ae9zbc6ccff00a94"
+   ],
+   [
+    "A multivalent mRNA-lipid nanoparticle vaccine containing eight hemagglutinin antigens elicited broad neutralizing antibody responses and protected against influenza A virus challenge in swine",
+    2026,
+    "https://doi.org/10.1128/jvi.00848-26"
+   ],
+   [
+    "ReSeT: a taxonomy-aware reference genome selection tool",
+    2026,
+    "https://doi.org/10.64898/2026.06.17.732946"
+   ],
+   [
+    "Identifying membrane-bound transcriptional regulatory proteins from rare but evolutionarily conserved domain combinations",
+    2026,
+    "https://doi.org/10.1093/nar/gkag635"
+   ],
+   [
+    "Occupationally Exposed and General Population Antibody Profiles to Influenza A Viruses Circulating in Swine as Indication of Zoonotic Risk",
+    2026,
+    "https://doi.org/10.3201/eid3208.251995"
+   ],
+   [
+    "Hidden but Expanding Sampling Bias Distorts Prokaryotic Genome Collections",
+    2026,
+    "https://doi.org/10.64898/2026.09.29.755372"
+   ],
+   [
+    "Evolutionary reconstruction of bat influenza A viruses reveals segment-specific histories and host-associated selection",
+    2026,
+    "https://doi.org/10.64898/2026.10.14.754429"
+   ],
+   [
+    "Molecular Evolution of the HMPV-A Fusion Gene Reveals Lineage-Specific Diversification and Structural Conservation",
+    2026,
+    "https://doi.org/10.3390/microorganisms14102386"
+   ],
+   [
+    "Calibrating public genome archives for AMR surveillance: Four decades of redundancy-aware phylogenomics of pandemic Escherichia coli ST131",
+    2026,
+    "https://doi.org/10.1016/j.drup.2026.101497"
+   ],
+   [
+    "Outbreak investigations of PRRSV L1C.5 in Southeast Iowa during late 2024 and early 2025",
+    2026,
+    "https://doi.org/10.3389/fvets.2026.1917506"
+   ],
+   [
+    "Variation among dengue virus-1 lineages affects the neutralization breadth of antibody responses elicited by infection and vaccination",
+    2026,
+    "https://doi.org/10.21203/rs.3.rs-11323756/v1"
+   ],
+   [
+    "A framework for ongoing curation and expansion of PRRSV-2 lineage nomenclature",
+    2026,
+    "https://doi.org/10.3389/fvets.2026.2000033"
+   ]
+  ]
+ }
+}

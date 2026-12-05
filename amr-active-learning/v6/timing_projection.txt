@@ -1,0 +1,10 @@
+# Evaluation-time projection from the E. coli shakedown (PLAN_v6.0 §8.4 / §10 item 3).
+# Measured: 1 clade (clade_2, n=830) x 1 seed (3), 7 arms, weighted chi2 refit.
+# wall_s=108.913496  total_wall_s=110.295520  peak_rss_gib=1.107445
+# B0 AULC is undefined (only B=0 is computed). RSS is under the 2.5 GiB gate.
+# Projection = wall_s x n_cells x 60 seeds. This is a projection, not a measurement on Kp/Sa.
+cells	seconds	hours
+8	52278.5	14.52
+9	58813.3	16.34
+12	78417.7	21.78
+pair_cap_reduction_needed: no (12-cell projection 21.78 h < 40 h; RSS 1.107 GiB < 2.5)

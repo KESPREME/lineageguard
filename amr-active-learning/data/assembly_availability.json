@@ -1,0 +1,127 @@
+{
+  "E_coli": {
+    "n_unique_ids": 5836,
+    "n_bvbrc_records": 4155,
+    "n_with_genome_length": 4155,
+    "n_length_ge_1e6": 4155,
+    "n_length_ge_5e5": 4155,
+    "n_missing_from_bvbrc": 1681,
+    "failed_batches": 0,
+    "example_missing": [
+      "ERR1218534",
+      "ERR1218535",
+      "ERR1218536",
+      "ERR1218537",
+      "ERR1218538",
+      "ERR1218539",
+      "ERR1218540",
+      "ERR1218541"
+    ],
+    "length_stats": {
+      "min": 4406701,
+      "median": 5097319,
+      "max": 6192641,
+      "n": 4155
+    }
+  },
+  "K_pneumoniae": {
+    "n_unique_ids": 3204,
+    "n_bvbrc_records": 3042,
+    "n_with_genome_length": 3042,
+    "n_length_ge_1e6": 3042,
+    "n_length_ge_5e5": 3042,
+    "n_missing_from_bvbrc": 162,
+    "failed_batches": 0,
+    "example_missing": [
+      "573.1278",
+      "573.1286",
+      "573.1287",
+      "573.1288",
+      "573.1289",
+      "573.129",
+      "573.1291",
+      "573.1292"
+    ],
+    "length_stats": {
+      "min": 4187196,
+      "median": 5530151,
+      "max": 6575412,
+      "n": 3042
+    }
+  },
+  "S_enterica": {
+    "n_unique_ids": 3924,
+    "n_bvbrc_records": 3764,
+    "n_with_genome_length": 3764,
+    "n_length_ge_1e6": 3764,
+    "n_length_ge_5e5": 3764,
+    "n_missing_from_bvbrc": 160,
+    "failed_batches": 0,
+    "example_missing": [
+      "108619.1",
+      "108619.14",
+      "108619.15",
+      "108619.16",
+      "108619.2",
+      "108619.4",
+      "108619.5",
+      "108619.9"
+    ],
+    "length_stats": {
+      "min": 3354469,
+      "median": 4841533,
+      "max": 5787535,
+      "n": 3764
+    }
+  },
+  "S_aureus": {
+    "n_unique_ids": 3796,
+    "n_bvbrc_records": 3481,
+    "n_with_genome_length": 3481,
+    "n_length_ge_1e6": 3481,
+    "n_length_ge_5e5": 3481,
+    "n_missing_from_bvbrc": 315,
+    "failed_batches": 0,
+    "example_missing": [
+      "1280.1",
+      "1280.1001",
+      "1280.1002",
+      "1280.1003",
+      "1280.1004",
+      "1280.1103",
+      "1280.1104",
+      "1280.1105"
+    ],
+    "length_stats": {
+      "min": 2645129,
+      "median": 2787477,
+      "max": 3176945,
+      "n": 3481
+    }
+  },
+  "S_pneumoniae": {
+    "n_unique_ids": 7188,
+    "n_bvbrc_records": 6480,
+    "n_with_genome_length": 6480,
+    "n_length_ge_1e6": 6480,
+    "n_length_ge_5e5": 6480,
+    "n_missing_from_bvbrc": 708,
+    "failed_batches": 0,
+    "example_missing": [
+      "1313.1001",
+      "1313.1002",
+      "1313.1003",
+      "1313.1004",
+      "1313.1005",
+      "1313.1006",
+      "1313.1007",
+      "1313.1008"
+    ],
+    "length_stats": {
+      "min": 1817306,
+      "median": 2094406,
+      "max": 2395093,
+      "n": 6480
+    }
+  }
+}

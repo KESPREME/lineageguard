@@ -1,0 +1,399 @@
+{
+ "arxiv:C7": {
+  "query": "abs:\"active learning\" AND abs:confound*",
+  "n": 9,
+  "top": [
+   [
+    "FOCAL: A Cost-Aware Video Dataset for Active Learning",
+    "2023",
+    "http://arxiv.org/abs/2311.10591v1"
+   ],
+   [
+    "Mind the Gap: A Framework for Assessing Pitfalls in Multimodal Active Learning",
+    "2026",
+    "http://arxiv.org/abs/2603.29677v1"
+   ],
+   [
+    "Integrating Active Learning in Causal Inference with Interference: A Novel Approach in Online Experiments",
+    "2024",
+    "http://arxiv.org/abs/2402.12710v1"
+   ],
+   [
+    "Uncovering Bias Paths with LLM-guided Causal Discovery: An Active Learning and Dynamic Scoring Approach",
+    "2025",
+    "http://arxiv.org/abs/2506.12227v2"
+   ],
+   [
+    "When Contrastive Learning Meets Active Learning: A Novel Graph Active Learning Paradigm with Self-Supervision",
+    "2020",
+    "http://arxiv.org/abs/2010.16091v2"
+   ],
+   [
+    "Point-Identification of a Robust Predictor Under Latent Shift with Imperfect Proxies",
+    "2026",
+    "http://arxiv.org/abs/2603.15158v3"
+   ],
+   [
+    "Counterfactual Contextual Multi-Armed Bandit: a Real-World Application to Diagnose Apple Diseases",
+    "2021",
+    "http://arxiv.org/abs/2102.04214v1"
+   ],
+   [
+    "Causal Understanding of Fake News Dissemination on Social Media",
+    "2020",
+    "http://arxiv.org/abs/2010.10580v2"
+   ],
+   [
+    "Causal Discovery and Prediction: Methods and Algorithms",
+    "2023",
+    "http://arxiv.org/abs/2309.09416v1"
+   ]
+  ]
+ },
+ "arxiv:C8": {
+  "query": "abs:\"active learning\" AND abs:\"causal effect\"",
+  "n": 7,
+  "top": [
+   [
+    "Polynomial-Time Algorithms for Counting and Sampling Markov Equivalent DAGs with Applications",
+    "2022",
+    "http://arxiv.org/abs/2205.02654v3"
+   ],
+   [
+    "Bayesian Sequential Experimental Design for a Partially Linear Model with a Gaussian Process Prior",
+    "2022",
+    "http://arxiv.org/abs/2211.02230v1"
+   ],
+   [
+    "Active Bayesian Causal Inference",
+    "2022",
+    "http://arxiv.org/abs/2206.02063v2"
+   ],
+   [
+    "Multi-task Causal Learning with Gaussian Processes",
+    "2020",
+    "http://arxiv.org/abs/2009.12821v1"
+   ],
+   [
+    "Active Learning vs Traditional Lecturing in Introductory Mechanics: A Pooled Pass-Rate Benchmark Under Common Departmental Assessments from a Latin American Institutional Change Initiative",
+    "2026",
+    "http://arxiv.org/abs/2601.22428v1"
+   ],
+   [
+    "Progressive Generalization Risk Reduction for Data-Efficient Causal Effect Estimation",
+    "2024",
+    "http://arxiv.org/abs/2411.11256v1"
+   ],
+   [
+    "Causal Discovery and Prediction: Methods and Algorithms",
+    "2023",
+    "http://arxiv.org/abs/2309.09416v1"
+   ]
+  ]
+ },
+ "arxiv:C9": {
+  "query": "abs:\"experimental design\" AND abs:phylogen*",
+  "n": 4,
+  "top": [
+   [
+    "On the distribution of interspecies correlation for Markov models of character evolution on Yule trees",
+    "2014",
+    "http://arxiv.org/abs/1403.4223v3"
+   ],
+   [
+    "ESL-PSC Toolkit: a graphical software environment for linking shared genetic changes to convergent phenotypes",
+    "2026",
+    "http://arxiv.org/abs/2605.27677v1"
+   ],
+   [
+    "Robust identification of noncoding RNA from transcriptomes requires phylogenetically-informed sampling",
+    "2014",
+    "http://arxiv.org/abs/1406.7133v3"
+   ],
+   [
+    "How to make any method \"fail\": BAMM at the kangaroo court of false equivalency",
+    "2017",
+    "http://arxiv.org/abs/1711.03253v1"
+   ]
+  ]
+ },
+ "arxiv:C10": {
+  "query": "abs:\"active learning\" AND abs:\"population structure\"",
+  "n": 0,
+  "top": []
+ },
+ "arxiv:C11": {
+  "query": "abs:\"active learning\" AND abs:counterfactual AND abs:pairs",
+  "n": 0,
+  "top": []
+ },
+ "arxiv:C12": {
+  "query": "abs:\"batch active learning\" AND abs:\"log-determinant\"",
+  "n": 0,
+  "top": []
+ },
+ "arxiv:T1e": {
+  "query": "abs:\"active learning\" AND (abs:bacterial OR abs:bacteria) AND abs:genome",
+  "n": 1,
+  "top": [
+   [
+    "Active learning of digenic functions with boolean matrix logic programming",
+    "2024",
+    "http://arxiv.org/abs/2408.14487v3"
+   ]
+  ]
+ },
+ "epmc:C7": {
+  "query": "(ABSTRACT:\"active learning\") AND (ABSTRACT:confound* OR ABSTRACT:\"population structure\" OR ABSTRACT:\"lineage effect*\")",
+  "n": 18,
+  "top": [
+   [
+    "Impact of Attendance at Flipped Classroom Sessions on Renal Pathophysiology Scores.",
+    "2026",
+    "10.7759/cureus.108754"
+   ],
+   [
+    "Learning lifetime disease liability reveals and removes genetic confounding in electronic health records",
+    "2026",
+    "10.64898/2026.02.15.26346336"
+   ],
+   [
+    "The Efficacy of Inquiry-Based Learning on Clinical Performance Skills of Midwifery Students: A Quasi-Experimental Study in a Labor Ward Setting",
+    "2026",
+    "10.21203/rs.3.rs-10630726/v1"
+   ],
+   [
+    "Academic performance and progression among near-peer tutors: A comparative analysis in undergraduate medical education.",
+    "2026",
+    "10.1080/0142159x.2025.2553658"
+   ],
+   [
+    "The Utility of Multiple-Choice Assessment in Current Medical Education: A Critical Review.",
+    "2024",
+    "10.7759/cureus.59778"
+   ],
+   [
+    "Live and learn: Utilizing MyDispense to increase student knowledge and confidence in caring for patients with diverse religious backgrounds.",
+    "2025",
+    "10.1016/j.cptl.2024.102232"
+   ],
+   [
+    "Use of Integrated Metabolic Maps as a Framework for Teaching Biochemical Pathways in the Pre-clinical Medical Curriculum.",
+    "2024",
+    "10.1007/s40670-024-02073-1"
+   ],
+   [
+    "You Wnt some, you lose none: lessons learnt from a non-canonical immunology educator.",
+    "2023",
+    "10.1111/imcb.12663"
+   ],
+   [
+    "Impact of Varying Active Learning Time on Student Performance on a Standardized Exam in the Psychiatry Clerkship.",
+    "2020",
+    "10.1007/s40596-019-01147-2"
+   ],
+   [
+    "Motor engagement enhances incidental memory for task-irrelevant items.",
+    "2022",
+    "10.3389/fpsyg.2022.914877"
+   ],
+   [
+    "An Active Learning Intervention Based on Evaluating Alternative Hypotheses Increases Scientific Literacy of Controlled Experiments in Introductory Biology.",
+    "2021",
+    "10.1128/jmbe.00172-21"
+   ],
+   [
+    "A cluster randomized control trial to assess the impact of active learning on child activity, attention control, and academic outcomes: The Texas I-CAN trial.",
+    "2017",
+    "10.1016/j.cct.2017.07.023"
+   ],
+   [
+    "The active learning hypothesis of the job-demand-control model: an experimental examination.",
+    "2014",
+    "10.1080/00140139.2013.854929"
+   ],
+   [
+    "Increasing patient recall of nurse leader rounding.",
+    "2017",
+    "10.1016/j.apnr.2017.10.013"
+   ],
+   [
+    "Work Characteristics Associated with Physical Functioning in Women.",
+    "2017",
+    "10.3390/ijerph14040424"
+   ],
+   [
+    "Increased course structure improves performance in introductory biology.",
+    "2011",
+    "10.1187/cbe.10-08-0105"
+   ],
+   [
+    "The effect of an interactive delirium e-learning tool on healthcare workers' delirium recognition, knowledge and strain in caring for delirious patients: a pilot pre-test/post-test study.",
+    "2016",
+    "10.1186/s12909-016-0537-0"
+   ],
+   [
+    "Teaching: the role of active manipulation of three-dimensional scatter plots in understanding the concept of confounding.",
+    "2005",
+    "10.1186/1742-5573-2-6"
+   ]
+  ]
+ },
+ "epmc:C9": {
+  "query": "(ABSTRACT:\"experimental design\" OR ABSTRACT:\"optimal design\") AND ABSTRACT:phylogen* AND (ABSTRACT:phenotyp* OR ABSTRACT:trait*) AND (ABSTRACT:select* OR ABSTRACT:sampling)",
+  "n": 11,
+  "top": [
+   [
+    "ESL-PSC Toolkit: a graphical software environment for linking shared genetic changes to convergent phenotypes.",
+    "2026",
+    "10.1093/molbev/msag205"
+   ],
+   [
+    "Physiological characterization of bael genotypes of sub-tropical region of India for cold hardiness and fruit quality",
+    "2025",
+    "IND609027852"
+   ],
+   [
+    "TraitTrainR: accelerating large-scale simulation under models of continuous trait evolution.",
+    "2025",
+    "10.1093/bioadv/vbae196"
+   ],
+   [
+    "Testing for genetic assimilation with phylogenetic comparative analysis: Conceptual, methodological, and statistical considerations.",
+    "2022",
+    "10.1111/evo.14570"
+   ],
+   [
+    "Testing for genetic assimilation with phylogenetic comparative analysis: Conceptual, methodological, and statistical considerations",
+    "2021",
+    "10.1101/2021.12.28.473512"
+   ],
+   [
+    "Genomic Prediction of Drought Tolerance during Seedling Stage in Maize using Low-Cost Markers",
+    "2021",
+    "10.21203/rs.3.rs-1172460/v1"
+   ],
+   [
+    "Phylogenetic Synecdoche Demonstrates Optimality of Subsampling and Improves Recovery of the Blaberoidea Phylogeny",
+    "2019",
+    "10.1101/601237"
+   ],
+   [
+    "Assessing support for Blaberoidea phylogeny suggests optimal locus quality",
+    "2021",
+    "10.1111/syen.12454"
+   ],
+   [
+    "An Epithelial-to-Mesenchymal Transcriptional Switch Triggers Evolution of Pulmonary Sarcomatoid Carcinoma (PSC) and Identifies Dasatinib as New Therapeutic Option.",
+    "2019",
+    "10.1158/1078-0432.ccr-18-2364"
+   ],
+   [
+    "Quantitative conservation genetics of wild and managed bees",
+    "2017",
+    "10.1007/s10592-016-0904-8"
+   ],
+   [
+    "Eukaryotic transcriptomics in silico: optimizing cDNA-AFLP efficiency.",
+    "2009",
+    "10.1186/1471-2164-10-565"
+   ]
+  ]
+ },
+ "epmc:C13": {
+  "query": "(ABSTRACT:\"phylogenetically independent contrasts\" OR ABSTRACT:\"pairwise comparisons\" OR ABSTRACT:\"sister pairs\" OR ABSTRACT:\"matched pairs\") AND (ABSTRACT:\"antimicrobial resistance\" OR ABSTRACT:\"drug resistance\") AND (ABSTRACT:genom*)",
+  "n": 18,
+  "top": [
+   [
+    "Whole-genome sequencing reveals inter-household networks of gut-colonising ESBL-producing Escherichia coli in two rural Malawian districts.",
+    "2026",
+    "10.1038/s41467-026-78449-1"
+   ],
+   [
+    "Genomic insights into methicillin-resistant  <i>Staphylococcus aureus</i>  from Swiss wastewater and clinical samples",
+    "2026",
+    "10.64898/2026.09.17.26361412"
+   ],
+   [
+    "Detection and antimicrobial resistance of &lt;i&gt;Campylobacter&lt;/i&gt; spp. from retail chicken parts in the Southeastern U.S.: A molecular approach.",
+    "2026",
+    "10.1128/spectrum.01745-26"
+   ],
+   [
+    "Bayesian bacterial GWAS model reveals threshold-dependent genetic changes in antimicrobial resistance phenotypes",
+    "2026",
+    "10.64898/2026.09.24.754083"
+   ],
+   [
+    "Genomic Epidemiology of Multidrug-Resistant Clinical Klebsiella pneumoniae From Pakistan.",
+    "2026",
+    "10.1002/mbo3.70381"
+   ],
+   [
+    "Whole-genome sequencing reveals inter-household networks of gut-colonising ESBL- producing  <i>Escherichia coli</i>  in two rural Malawian districts",
+    "2026",
+    "10.64898/2026.02.11.705350"
+   ],
+   [
+    "Hybrid sequencing of chromosome and plasmids from multidrug-resistant Escherichia coli isolated in Cambodia: Are megaplasmids vectors of antibiotic resistance genes?",
+    "2025",
+    "10.1016/j.jgar.2025.09.003"
+   ],
+   [
+    "Transcriptome Profiling of &lt;i&gt;Escherichia coli&lt;/i&gt; B During Sequential Adaptation to T4 Phage and Iron(III) Stress.",
+    "2026",
+    "10.3390/antibiotics15070684"
+   ],
+   [
+    "Plasmids of co-circulating Staphylococcus aureus serve as vehicles for antimicrobial resistance sharing across diseased host-species at short timescales.",
+    "2026",
+    "10.1186/s12866-026-05381-1"
+   ],
+   [
+    "&lt;i&gt;Streptomyces antarcticus&lt;/i&gt; sp. nov., isolated from Horseshoe Island, Antarctica.",
+    "2025",
+    "10.1099/ijsem.0.006856"
+   ],
+   [
+    "Genome mining of Escherichia coli WG5D from drinking water source: unraveling antibiotic resistance genes, virulence factors, and pathogenicity.",
+    "2024",
+    "10.1186/s12864-024-10110-x"
+   ],
+   [
+    "Emergence of KPC-3- and OXA-181-producing ST13 and ST17 Klebsiella pneumoniae in Portugal: genomic insights on national and international dissemination.",
+    "2023",
+    "10.1093/jac/dkad093"
+   ],
+   [
+    "Design of Multidrug-Resistant Tuberculosis Treatment Regimens Based on DNA Sequencing.",
+    "2021",
+    "10.1093/cid/ciab359"
+   ],
+   [
+    "Comparative Genomic Analysis Reveals Genetic Diversity and Pathogenic Potential of Haemophilus seminalis and Emended Description of Haemophilus seminalis.",
+    "2023",
+    "10.1128/spectrum.04772-22"
+   ],
+   [
+    "A barcode of multilocus nuclear DNA identifies genetic relatedness in pre- and post-Artemether/Lumefantrine treated Plasmodium falciparum in Nigeria.",
+    "2018",
+    "10.1186/s12879-018-3314-3"
+   ],
+   [
+    "Extreme-QTL mapping of monepantel resistance in Haemonchus contortus.",
+    "2019",
+    "10.1186/s13071-019-3663-9"
+   ],
+   [
+    "Genomes of  <i>Leishmania</i>  parasites directly sequenced from patients with visceral leishmaniasis in the Indian subcontinent",
+    "2019",
+    "10.1101/676163"
+   ],
+   [
+    "Identification of Novel Mobilized Colistin Resistance Gene <i>mcr-9</i> in a Multidrug-Resistant, Colistin-Susceptible Salmonella enterica Serotype Typhimurium Isolate.",
+    "2019",
+    "10.1128/mbio.00853-19"
+   ]
+  ]
+ }
+}

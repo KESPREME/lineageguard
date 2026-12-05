@@ -1,0 +1,912 @@
+{
+ "jobs": [
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 6.0,
+   "n_train": 1824,
+   "pos_train": 1045,
+   "rss_mb": 141.30078125
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 7.0,
+   "n_train": 1773,
+   "pos_train": 1005,
+   "rss_mb": 141.0
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 8.0,
+   "n_train": 1233,
+   "pos_train": 636,
+   "rss_mb": 139.25
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 10.0,
+   "n_train": 1776,
+   "pos_train": 1023,
+   "rss_mb": 141.05078125
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 11.0,
+   "n_train": 1707,
+   "pos_train": 977,
+   "rss_mb": 140.87890625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 12.0,
+   "n_train": 1348,
+   "pos_train": 777,
+   "rss_mb": 139.50390625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 13.0,
+   "n_train": 1751,
+   "pos_train": 1012,
+   "rss_mb": 141.25390625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 14.0,
+   "n_train": 1754,
+   "pos_train": 1016,
+   "rss_mb": 141.125
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 4,
+   "cluster": 15.0,
+   "n_train": 1538,
+   "pos_train": 925,
+   "rss_mb": 140.87890625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 6.0,
+   "n_train": 1829,
+   "pos_train": 872,
+   "rss_mb": 143.0234375
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 7.0,
+   "n_train": 1778,
+   "pos_train": 832,
+   "rss_mb": 141.2109375
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 8.0,
+   "n_train": 1238,
+   "pos_train": 468,
+   "rss_mb": 141.44921875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 10.0,
+   "n_train": 1780,
+   "pos_train": 852,
+   "rss_mb": 141.52734375
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 11.0,
+   "n_train": 1711,
+   "pos_train": 806,
+   "rss_mb": 141.25
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 12.0,
+   "n_train": 1351,
+   "pos_train": 757,
+   "rss_mb": 141.57421875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 13.0,
+   "n_train": 1756,
+   "pos_train": 841,
+   "rss_mb": 142.50390625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 14.0,
+   "n_train": 1758,
+   "pos_train": 843,
+   "rss_mb": 141.3359375
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 8,
+   "cluster": 15.0,
+   "n_train": 1543,
+   "pos_train": 761,
+   "rss_mb": 143.1484375
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 6.0,
+   "n_train": 1607,
+   "pos_train": 1081,
+   "rss_mb": 141.69921875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 7.0,
+   "n_train": 1568,
+   "pos_train": 1046,
+   "rss_mb": 141.52734375
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 8.0,
+   "n_train": 1020,
+   "pos_train": 795,
+   "rss_mb": 141.37890625
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 10.0,
+   "n_train": 1564,
+   "pos_train": 1063,
+   "rss_mb": 142.62890625
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 11.0,
+   "n_train": 1523,
+   "pos_train": 1021,
+   "rss_mb": 143.1484375
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 12.0,
+   "n_train": 1175,
+   "pos_train": 671,
+   "rss_mb": 141.3359375
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 13.0,
+   "n_train": 1540,
+   "pos_train": 1037,
+   "rss_mb": 141.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 14.0,
+   "n_train": 1552,
+   "pos_train": 1047,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 4,
+   "cluster": 15.0,
+   "n_train": 1403,
+   "pos_train": 975,
+   "rss_mb": 141.828125
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 6.0,
+   "n_train": 1609,
+   "pos_train": 1055,
+   "rss_mb": 141.76171875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 7.0,
+   "n_train": 1570,
+   "pos_train": 1020,
+   "rss_mb": 143.015625
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 8.0,
+   "n_train": 1022,
+   "pos_train": 777,
+   "rss_mb": 143.44921875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 10.0,
+   "n_train": 1566,
+   "pos_train": 1039,
+   "rss_mb": 141.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 11.0,
+   "n_train": 1525,
+   "pos_train": 997,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 12.0,
+   "n_train": 1176,
+   "pos_train": 649,
+   "rss_mb": 143.44921875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 13.0,
+   "n_train": 1542,
+   "pos_train": 1012,
+   "rss_mb": 141.828125
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 14.0,
+   "n_train": 1554,
+   "pos_train": 1022,
+   "rss_mb": 143.015625
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 8,
+   "cluster": 15.0,
+   "n_train": 1404,
+   "pos_train": 957,
+   "rss_mb": 141.76171875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 6.0,
+   "n_train": 1651,
+   "pos_train": 518,
+   "rss_mb": 143.44921875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 7.0,
+   "n_train": 1610,
+   "pos_train": 509,
+   "rss_mb": 143.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 8.0,
+   "n_train": 1059,
+   "pos_train": 471,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 10.0,
+   "n_train": 1605,
+   "pos_train": 506,
+   "rss_mb": 141.828125
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 11.0,
+   "n_train": 1564,
+   "pos_train": 499,
+   "rss_mb": 141.76171875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 12.0,
+   "n_train": 1204,
+   "pos_train": 118,
+   "rss_mb": 143.015625
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 13.0,
+   "n_train": 1582,
+   "pos_train": 512,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 14.0,
+   "n_train": 1598,
+   "pos_train": 511,
+   "rss_mb": 143.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 16,
+   "cluster": 15.0,
+   "n_train": 1431,
+   "pos_train": 500,
+   "rss_mb": 143.44921875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 6.0,
+   "n_train": 1829,
+   "pos_train": 827,
+   "rss_mb": 143.140625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 7.0,
+   "n_train": 1778,
+   "pos_train": 787,
+   "rss_mb": 142.203125
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 8.0,
+   "n_train": 1238,
+   "pos_train": 435,
+   "rss_mb": 141.76171875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 10.0,
+   "n_train": 1780,
+   "pos_train": 809,
+   "rss_mb": 143.57421875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 11.0,
+   "n_train": 1711,
+   "pos_train": 761,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 12.0,
+   "n_train": 1351,
+   "pos_train": 737,
+   "rss_mb": 143.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 13.0,
+   "n_train": 1756,
+   "pos_train": 796,
+   "rss_mb": 141.76171875
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 14.0,
+   "n_train": 1758,
+   "pos_train": 799,
+   "rss_mb": 143.140625
+  },
+  {
+   "arm": "a",
+   "drug": "gentamicin",
+   "t": 16,
+   "cluster": 15.0,
+   "n_train": 1543,
+   "pos_train": 721,
+   "rss_mb": 142.203125
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 6.0,
+   "n_train": 1606,
+   "pos_train": 749,
+   "rss_mb": 143.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 7.0,
+   "n_train": 1567,
+   "pos_train": 715,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 8.0,
+   "n_train": 1019,
+   "pos_train": 639,
+   "rss_mb": 143.57421875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 10.0,
+   "n_train": 1563,
+   "pos_train": 738,
+   "rss_mb": 142.203125
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 11.0,
+   "n_train": 1522,
+   "pos_train": 699,
+   "rss_mb": 141.76171875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 12.0,
+   "n_train": 1175,
+   "pos_train": 352,
+   "rss_mb": 143.140625
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 13.0,
+   "n_train": 1539,
+   "pos_train": 717,
+   "rss_mb": 143.57421875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 14.0,
+   "n_train": 1552,
+   "pos_train": 734,
+   "rss_mb": 143.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "tobramycin",
+   "t": 16,
+   "cluster": 15.0,
+   "n_train": 1401,
+   "pos_train": 697,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 6.0,
+   "n_train": 1667,
+   "pos_train": 186,
+   "rss_mb": 143.140625
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 7.0,
+   "n_train": 1626,
+   "pos_train": 182,
+   "rss_mb": 143.13671875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 8.0,
+   "n_train": 1075,
+   "pos_train": 180,
+   "rss_mb": 142.203125
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 10.0,
+   "n_train": 1621,
+   "pos_train": 177,
+   "rss_mb": 143.6796875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 11.0,
+   "n_train": 1580,
+   "pos_train": 170,
+   "rss_mb": 143.57421875
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 12.0,
+   "n_train": 1205,
+   "pos_train": 46,
+   "rss_mb": 142.0
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 13.0,
+   "n_train": 1598,
+   "pos_train": 183,
+   "rss_mb": 142.203125
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 14.0,
+   "n_train": 1613,
+   "pos_train": 185,
+   "rss_mb": 143.140625
+  },
+  {
+   "arm": "a",
+   "drug": "amikacin",
+   "t": 64,
+   "cluster": 15.0,
+   "n_train": 1447,
+   "pos_train": 179,
+   "rss_mb": 143.13671875
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 6.0,
+   "n_train": 2182,
+   "pos_train": 1140,
+   "rss_mb": 144.25
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 7.0,
+   "n_train": 2174,
+   "pos_train": 1140,
+   "rss_mb": 145.4296875
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 8.0,
+   "n_train": 1641,
+   "pos_train": 782,
+   "rss_mb": 143.57421875
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 10.0,
+   "n_train": 2174,
+   "pos_train": 1169,
+   "rss_mb": 143.078125
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 11.0,
+   "n_train": 2035,
+   "pos_train": 1051,
+   "rss_mb": 143.76171875
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 12.0,
+   "n_train": 1679,
+   "pos_train": 965,
+   "rss_mb": 143.140625
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 13.0,
+   "n_train": 2155,
+   "pos_train": 1155,
+   "rss_mb": 147.19921875
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 14.0,
+   "n_train": 2139,
+   "pos_train": 1144,
+   "rss_mb": 144.375
+  },
+  {
+   "arm": "c",
+   "drug": "gentamicin",
+   "t": 0,
+   "cluster": 15.0,
+   "n_train": 1829,
+   "pos_train": 1046,
+   "rss_mb": 145.4296875
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 6.0,
+   "n_train": 1754,
+   "pos_train": 1155,
+   "rss_mb": 145.765625
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 7.0,
+   "n_train": 1769,
+   "pos_train": 1173,
+   "rss_mb": 143.078125
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 8.0,
+   "n_train": 1222,
+   "pos_train": 925,
+   "rss_mb": 143.88671875
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 10.0,
+   "n_train": 1762,
+   "pos_train": 1191,
+   "rss_mb": 147.19921875
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 11.0,
+   "n_train": 1719,
+   "pos_train": 1147,
+   "rss_mb": 145.4296875
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 12.0,
+   "n_train": 1314,
+   "pos_train": 742,
+   "rss_mb": 144.375
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 13.0,
+   "n_train": 1738,
+   "pos_train": 1164,
+   "rss_mb": 143.88671875
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 14.0,
+   "n_train": 1743,
+   "pos_train": 1170,
+   "rss_mb": 145.765625
+  },
+  {
+   "arm": "c",
+   "drug": "tobramycin",
+   "t": 0,
+   "cluster": 15.0,
+   "n_train": 1547,
+   "pos_train": 1093,
+   "rss_mb": 143.078125
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 6.0,
+   "n_train": 1949,
+   "pos_train": 585,
+   "rss_mb": 144.375
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 7.0,
+   "n_train": 1946,
+   "pos_train": 570,
+   "rss_mb": 145.4296875
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 8.0,
+   "n_train": 1404,
+   "pos_train": 550,
+   "rss_mb": 147.19921875
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 10.0,
+   "n_train": 1942,
+   "pos_train": 577,
+   "rss_mb": 146.265625
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 11.0,
+   "n_train": 1842,
+   "pos_train": 513,
+   "rss_mb": 143.88671875
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 12.0,
+   "n_train": 1472,
+   "pos_train": 173,
+   "rss_mb": 143.078125
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 13.0,
+   "n_train": 1924,
+   "pos_train": 581,
+   "rss_mb": 147.19921875
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 14.0,
+   "n_train": 1922,
+   "pos_train": 570,
+   "rss_mb": 144.375
+  },
+  {
+   "arm": "c",
+   "drug": "amikacin",
+   "t": 0,
+   "cluster": 15.0,
+   "n_train": 1687,
+   "pos_train": 569,
+   "rss_mb": 143.078125
+  }
+ ],
+ "sir_counts": {
+  "gentamicin": {
+   "n": 2251,
+   "R": 1199
+  },
+  "tobramycin": {
+   "n": 1821,
+   "R": 1220
+  },
+  "amikacin": {
+   "n": 2011,
+   "R": 586
+  }
+ },
+ "seconds": 31.86653709411621,
+ "peak_worker_rss_mb": 147.19921875,
+ "main_rss_mb": 172.00390625
+}

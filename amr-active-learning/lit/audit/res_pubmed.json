@@ -1,0 +1,860 @@
+{
+ "source": "pubmed",
+ "utc": "2026-11-15T13:24:00.379756",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "\"active learning\"[tiab] AND (antimicrobial[tiab] OR antibiotic[tiab] OR \"drug resistance\"[tiab]) AND (genom*[tiab] OR sequencing[tiab])",
+   "n": 2,
+   "top": [
+    [
+     "A practical low-cost course module for teaching bacteriophage isolation to undergraduate students.",
+     "2026",
+     "J Microbiol Biol Educ",
+     "PMID42214377"
+    ],
+    [
+     "Harnessing Machine Learning Approaches for the Identification, Characterization, and Optimization of Novel Antimicrobial Peptides.",
+     "2025",
+     "Antibiotics (Basel)",
+     "PMID41463765"
+    ]
+   ]
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "\"active learning\"[tiab] AND (\"susceptibility testing\"[tiab] OR \"phenotypic testing\"[tiab] OR \"AST\"[tiab])",
+   "n": 0,
+   "top": []
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "\"active learning\"[tiab] AND (tuberculosis[tiab] OR mycobacter*[tiab])",
+   "n": 10,
+   "top": [
+    [
+     "Leveraging Uncertainty in Machine Learning Accelerates Biological Discovery and Design.",
+     "2020",
+     "Cell Syst",
+     "PMID33065027"
+    ],
+    [
+     "On Combining Multiple-Instance Learning and Active Learning for Computer-Aided Detection of Tuberculosis.",
+     "2016",
+     "IEEE Trans Med Imaging",
+     "PMID26660889"
+    ],
+    [
+     "Integrating Disease Investigation Escape Room and Preparedness Simulation into Nursing Education.",
+     "2025",
+     "Disaster Med Public Health Prep",
+     "PMID39949207"
+    ],
+    [
+     "Deep Batch Active Learning for Protein Structure Modeling.",
+     "2026",
+     "J Comput Biol",
+     "PMID41614412"
+    ],
+    [
+     "Interactive computerized learning program exposes veterinary students to challenging international animal-health problems.",
+     "2007",
+     "J Vet Med Educ",
+     "PMID18287479"
+    ],
+    [
+     "Improving Generalizability in Whole-Cell Antibiotic Discovery Through Active Learning.",
+     "2026",
+     "bioRxiv",
+     "PMID42427732"
+    ],
+    [
+     "Knowledge and practices of medical students to prevent tuberculosis transmission in Rio de Janeiro, Brazil.",
+     "2008",
+     "Rev Panam Salud Publica",
+     "PMID19133175"
+    ],
+    [
+     "A CNN-based active learning framework to identify mycobacteria in digitized Ziehl-Neelsen stained human tissues.",
+     "2020",
+     "Comput Med Imaging Graph",
+     "PMID32758706"
+    ],
+    [
+     "Afri-Can Forum 2 : Johannesburg, South Africa. 16-18 February 2015.",
+     "2016",
+     "BMC Infect Dis",
+     "PMID27410689"
+    ],
+    [
+     "Rethinking How National Health Programmes Are Taught: Team-Based Decision Learning Versus Mini-Interactive Lectures Among Undergraduate Medical Students.",
+     "2026",
+     "Cureus",
+     "PMID43017708"
+    ]
+   ]
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "\"active learning\"[tiab] AND (genotype[tiab] OR genotypic[tiab]) AND (phenotype[tiab] OR phenotypic[tiab]) AND (bacteri*[tiab] OR virus[tiab] OR viral[tiab] OR pathogen*[tiab])",
+   "n": 0,
+   "top": []
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "\"active learning\"[tiab] AND (phylogen*[tiab] OR clade*[tiab] OR lineage*[tiab])",
+   "n": 10,
+   "top": [
+    [
+     "Volitional learning promotes theta phase coding in the human hippocampus.",
+     "2021",
+     "Proc Natl Acad Sci U S A",
+     "PMID33674388"
+    ],
+    [
+     "Machine learning applications in cell image analysis.",
+     "2017",
+     "Immunol Cell Biol",
+     "PMID28294138"
+    ],
+    [
+     "Using active learning methodologies to teach sequence analysis and molecular phylogeny.",
+     "2025",
+     "Biochem Mol Biol Educ",
+     "PMID39400490"
+    ],
+    [
+     "Exploratory Activities for Understanding Evolutionary Relationships Depicted by Phylogenetic Trees: United but Diverse.",
+     "2020",
+     "Am Biol Teach",
+     "PMID34305148"
+    ],
+    [
+     "An Active-Learning Framework for Educating Medical Students on SARS-CoV-2 Variants and COVID-19 Epidemiology.",
+     "2024",
+     "MedEdPublish (2016)",
+     "PMID39931307"
+    ],
+    [
+     "The Batrachian Barf Bowl: An authentic research experience using ecological data from frog diets.",
+     "2022",
+     "Ecol Evol",
+     "PMID35866014"
+    ],
+    [
+     "TeachEnG: a Teaching Engine for Genomics.",
+     "2017",
+     "Bioinformatics",
+     "PMID29028264"
+    ],
+    [
+     "AN ACTIVE LEARNING PROJECT FOR TEACHING BIOINFORMATICS, PHYLOGENETICS, AND PARASITOLOGY.",
+     "2026",
+     "J Parasitol",
+     "PMID42002290"
+    ],
+    [
+     "Walking and talking the tree of life: Why and how to teach about biodiversity.",
+     "2017",
+     "PLoS Biol",
+     "PMID28319149"
+    ],
+    [
+     "Genome-Wide Locations of Potential Epimutations Associated with Environmentally Induced Epigenetic Transgenerational Inheritance of Disease Using a Sequential Machine Learning Prediction Approach.",
+     "2015",
+     "PLoS One",
+     "PMID26571271"
+    ]
+   ]
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "(phylogen*[tiab]) AND (\"representative\" [tiab] OR \"subsampling\"[tiab] OR \"selection of isolates\"[tiab]) AND (phenotyp*[tiab]) AND (bacteri*[tiab]) AND (\"machine learning\"[tiab] OR prediction[tiab])",
+   "n": 6,
+   "top": [
+    [
+     "Convergent reductive evolution in bee-associated lactic acid bacteria.",
+     "2024",
+     "bioRxiv",
+     "PMID39005388"
+    ],
+    [
+     "Convergent reductive evolution in bee-associated lactic acid bacteria.",
+     "2024",
+     "Appl Environ Microbiol",
+     "PMID39440949"
+    ],
+    [
+     "Distribution and preservation of the components of the engulfment. What is beyond representative genomes?",
+     "2021",
+     "PLoS One",
+     "PMID33651833"
+    ],
+    [
+     "Multi-strain Analysis of Pseudomonas putida Reveals the Metabolic and Genetic Diversity of the Species.",
+     "2025",
+     "bioRxiv",
+     "PMID41332517"
+    ],
+    [
+     "Multi-strain analysis of Pseudomonas putida reveals the metabolic and genetic diversity of the species.",
+     "2026",
+     "mSystems",
+     "PMID41919942"
+    ],
+    [
+     "Integrated morpho-biochemical, molecular, phylogenetic, and thermodynamic characterization of Bacillus isolates from ecologically distinct Indian soils.",
+     "2026",
+     "Mol Biol Rep",
+     "PMID42853495"
+    ]
+   ]
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "\"active learning\"[tiab] AND (\"knowledge\"[tiab] OR \"rule-based\"[tiab] OR \"expert rules\"[tiab] OR mechanistic[tiab]) AND (disagree*[tiab] OR inconsisten*[tiab] OR violat*[tiab])",
+   "n": 41,
+   "top": [
+    [
+     "Do low-tech active-learning exercises influence biomechanics student's epistemology of learning?",
+     "2022",
+     "Sports Biomech",
+     "PMID31744391"
+    ],
+    [
+     "Investigating Active Learning and Meta-Learning for Iterative Peptide Design.",
+     "2021",
+     "J Chem Inf Model",
+     "PMID33350829"
+    ],
+    [
+     "Interventions addressing student bullying in the clinical workplace: a narrative review.",
+     "2019",
+     "BMC Med Educ",
+     "PMID31226986"
+    ],
+    [
+     "[Why Did the Sports Pharmacists Create the Card Game?].",
+     "2022",
+     "Yakugaku Zasshi",
+     "PMID35110446"
+    ],
+    [
+     "A case study on genomic imprinting facilitates student learning.",
+     "2023",
+     "Adv Physiol Educ",
+     "PMID36602992"
+    ],
+    [
+     "Intensive Care Unit-Based Medical Education for Medical Students: A Scoping Review.",
+     "2025",
+     "Cureus",
+     "PMID40703327"
+    ],
+    [
+     "Evaluation of abstract rule-based associations in the human premotor cortex during passive observation.",
+     "2023",
+     "bioRxiv",
+     "PMID37333191"
+    ],
+    [
+     "Embracing the illusion of explanatory depth: A strategic framework for using\u00a0iterative prompting for integrating large language models in healthcare\u00a0education.",
+     "2025",
+     "Med Teach",
+     "PMID39058399"
+    ],
+    [
+     "Current approaches in development and implementation of medical education strategies among pediatric hematology/oncology fellowship programs.",
+     "2025",
+     "Pediatr Hematol Oncol",
+     "PMID39648352"
+    ],
+    [
+     "\"I Think I Was Losing the Forest for the Trees\": Evaluation of an Internal Medicine Residency Quality Improvement Curriculum.",
+     "2020",
+     "Med Sci Educ",
+     "PMID34457659"
+    ],
+    [
+     "The effectiveness of team-based learning on learning outcomes in health professions education: BEME Guide No. 30.",
+     "2013",
+     "Med Teach",
+     "PMID24245519"
+    ],
+    [
+     "Evaluation of online active learning strategies in first year medical students.",
+     "2024",
+     "Natl Med J India",
+     "PMID39953874"
+    ],
+    [
+     "Module-Based Teaching Versus Conventional Lectures in Undergraduate Teaching in Pediatrics: A Quasi-Experimental Study.",
+     "2026",
+     "Indian Pediatr",
+     "PMID41066067"
+    ],
+    [
+     "A systematic review of online team based learning approaches in health professional education.",
+     "2024",
+     "Nurse Educ Today",
+     "PMID38547542"
+    ],
+    [
+     "Adversarial active learning for the identification of medical concepts and annotation inconsistency.",
+     "2020",
+     "J Biomed Inform",
+     "PMID32687985"
+    ]
+   ]
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "(discordan*[tiab]) AND (\"whole genome sequencing\"[tiab] OR WGS[tiab]) AND (\"susceptibility\"[tiab]) AND (prioriti*[tiab] OR \"targeted\"[tiab] OR \"reflex\"[tiab])",
+   "n": 16,
+   "top": [
+    [
+     "Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities.",
+     "2026",
+     "Biomedicines",
+     "PMID41595629"
+    ],
+    [
+     "Transition of allele-specific DNA hydroxymethylation at regulatory loci is associated with phenotypic variation in monozygotic twins discordant for psychiatric disorders.",
+     "2023",
+     "BMC Med",
+     "PMID38082312"
+    ],
+    [
+     "Multicentre field evaluation of Xpert MTB/XDR in sub-Saharan Africa.",
+     "2026",
+     "ERJ Open Res",
+     "PMID41809859"
+    ],
+    [
+     "Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs.",
+     "2021",
+     "Eur Respir J",
+     "PMID32943401"
+    ],
+    [
+     "Comparison of phenotypic and WGS-derived antimicrobial resistance profiles of Salmonella enterica serovars Typhi and Paratyphi.",
+     "2018",
+     "J Antimicrob Chemother",
+     "PMID29216342"
+    ],
+    [
+     "Genomic characterization of a mobile-element-associated resistance island in trimethoprim-sulfamethoxazole-resistant Stenotrophomonas maltophilia isolates sharing the same PFGE genotype.",
+     "2026",
+     "Front Cell Infect Microbiol",
+     "PMID42798368"
+    ],
+    [
+     "Genomic epidemiology and antimicrobial resistance prevalence of Staphylococcus aureus isolated from bloodstream infections in a tertiary hospital in central China: a 5-year retrospective study.",
+     "2026",
+     "Front Public Health",
+     "PMID42058087"
+    ],
+    [
+     "Targeted next-generation sequencing: a promising approach for pathogen and antimicrobial resistance gene detection in urinary tract infections.",
+     "2026",
+     "Front Microbiol",
+     "PMID42877015"
+    ],
+    [
+     "Emergence of SCCmec variants causing false-negative MRSA results by Xpert SA Nasal Complete: a need for culture back-up?",
+     "2026",
+     "ASM Case Rep",
+     "PMID42683400"
+    ],
+    [
+     "Unveiling the complexity of rifampicin drug susceptibility testing in Mycobacterium tuberculosis: comparative analysis with next-generation sequencing.",
+     "2024",
+     "J Med Microbiol",
+     "PMID39229883"
+    ],
+    [
+     "Phenotypic, PCR, and whole-genome sequencing characterization of carbapenem-resistant Acinetobacter baumannii in Makkah and Riyadh, Saudi Arabia: AST discordance and local genomic micro-clusters.",
+     "2026",
+     "Front Microbiol",
+     "PMID42440536"
+    ],
+    [
+     "Evaluating the Performance of Sputum-Based Targeted Sequencing Against Mycobacterial Whole-Genome Sequencing in Predicting Tuberculosis Drug Resistance.",
+     "2026",
+     "Int J Mol Sci",
+     "PMID42353111"
+    ],
+    [
+     "Emerging Antifungal Resistance in Tropical Mycoses: A Genomic and Clinical Perspective From Endemic Zones.",
+     "2026",
+     "J R Soc N Z",
+     "PMID42578214"
+    ],
+    [
+     "bla(IMP-4)-associated imipenem susceptibility discordance in the Klebsiella pneumoniae complex: characterization and a phenotype-guided confirmatory workflow.",
+     "2026",
+     "Microbiol Spectr",
+     "PMID42872838"
+    ],
+    [
+     "Genomic characterization of drug-resistant Mycobacterium tuberculosis complex in western Kenya reveals predominance of isoniazid resistance and discordance with routine susceptibility testing.",
+     "2026",
+     "Front Tuberc",
+     "PMID42638759"
+    ]
+   ]
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "\"active learning\"[tiab] AND (\"distribution shift\"[tiab] OR \"domain shift\"[tiab] OR \"covariate shift\"[tiab] OR \"domain adaptation\"[tiab]) AND (genom*[tiab] OR bacteri*[tiab] OR microb*[tiab])",
+   "n": 1,
+   "top": [
+    [
+     "Engineering phage endolysins and receptor-binding proteins for foodborne pathogen control and detection: A review and AI-driven framework.",
+     "2026",
+     "Int J Food Microbiol",
+     "PMID42001688"
+    ]
+   ]
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "(\"antimicrobial resistance\"[tiab]) AND (\"machine learning\"[tiab]) AND (\"population structure\"[tiab] OR lineage*[tiab]) AND (generali*[tiab] OR \"out-of-distribution\"[tiab] OR \"domain adaptation\"[tiab] OR \"distribution shift\"[tiab])",
+   "n": 7,
+   "top": [
+    [
+     "Uncovering species- and drug-class-specific antimicrobial resistance mechanisms from large-scale whole-genome sequencing data using discordance analysis and machine learning.",
+     "2026",
+     "Brief Bioinform",
+     "PMID42658718"
+    ],
+    [
+     "Machine learning in applied microbiology, from data quality to model validation and implementation.",
+     "2026",
+     "Microbiol Res",
+     "PMID42275736"
+    ],
+    [
+     "The advantage of intergenic regions as genomic features for machine-learning-based host attribution of Salmonella Typhimurium from the USA.",
+     "2023",
+     "Microb Genom",
+     "PMID37843883"
+    ],
+    [
+     "Rapid prediction of vancomycin-resistant Enterococcus faecium using MALDI-TOF mass spectrometry and machine learning.",
+     "2026",
+     "Front Microbiol",
+     "PMID42382340"
+    ],
+    [
+     "A leakage-aware genomic prediction pipeline for meropenem resistance in Klebsiella pneumoniae using transformer-based resistome representation learning.",
+     "2026",
+     "Bioinform Adv",
+     "PMID42683100"
+    ],
+    [
+     "Comprehensive in silico genomic surveillance of \u03b2-lactam and methicillin resistance in Staphylococcus aureus: Machine learning-based analysis of lineage dynamics and global evolution.",
+     "2026",
+     "Infect Genet Evol",
+     "PMID41423186"
+    ],
+    [
+     "From genome to phenotype: advances, challenges and One Health perspectives in the genomic prediction of antimicrobial resistance.",
+     "2026",
+     "Front Cell Infect Microbiol",
+     "PMID42985334"
+    ]
+   ]
+  },
+  "C1": {
+   "theme": "C",
+   "query": "\"selective phenotyping\"[tiab]",
+   "n": 23,
+   "top": [
+    [
+     "Selective Genotyping and Phenotyping for Optimization of Genomic Prediction Models for Populations with Different Diversity.",
+     "2024",
+     "Plants (Basel)",
+     "PMID38611503"
+    ],
+    [
+     "Use of selective phenotyping and genotyping to identify rare blood donors in Canada.",
+     "2023",
+     "Vox Sang",
+     "PMID36896484"
+    ],
+    [
+     "Bulked sample analysis in genetics, genomics and crop improvement.",
+     "2016",
+     "Plant Biotechnol J",
+     "PMID26990124"
+    ],
+    [
+     "Sample size determination for training set optimization in genomic prediction.",
+     "2023",
+     "Theor Appl Genet",
+     "PMID36912999"
+    ],
+    [
+     "Design of training populations for selective phenotyping in genomic prediction.",
+     "2019",
+     "Sci Rep",
+     "PMID30723226"
+    ],
+    [
+     "Evaluation of drug-metabolizing enzyme hydroxylation phenotypes in Hispanic populations: the CEIBA cocktail.",
+     "2013",
+     "Drug Metabol Drug Interact",
+     "PMID23787463"
+    ],
+    [
+     "Selective phenotyping for increased efficiency in genetic mapping studies.",
+     "2004",
+     "Genetics",
+     "PMID15611192"
+    ],
+    [
+     "Phenotyping of \u03b1-1-Antitrypsin by liquid chromatography-high resolution mass spectrometry.",
+     "2016",
+     "Clin Mass Spectrom",
+     "PMID39192843"
+    ],
+    [
+     "Candidate resistance genes to foliar phylloxera identified at Rdv3 of hybrid grape.",
+     "2022",
+     "Hortic Res",
+     "PMID35184180"
+    ],
+    [
+     "High-resolution quantitative trait locus mapping reveals sign epistasis controlling ovariole number between two Drosophila species.",
+     "2006",
+     "Genetics",
+     "PMID16489225"
+    ],
+    [
+     "Selective phenotyping, entropy reduction, and the mastermind game.",
+     "2011",
+     "BMC Bioinformatics",
+     "PMID22014271"
+    ],
+    [
+     "Enviromic Assembly Increases Accuracy and Reduces Costs of the Genomic Prediction for Yield Plasticity in Maize.",
+     "2021",
+     "Front Plant Sci",
+     "PMID34691099"
+    ],
+    [
+     "Selective genotyping and phenotypic data inclusion strategies of crossbred progeny for combined crossbred and purebred selection in swine breeding.",
+     "2021",
+     "J Anim Sci",
+     "PMID33560334"
+    ],
+    [
+     "Design of microarray experiments for genetical genomics studies.",
+     "2006",
+     "Genetics",
+     "PMID16888340"
+    ],
+    [
+     "Genome Regions Associated with Functional Performance of Soybean Stem Fibers in Polypropylene Thermoplastic Composites.",
+     "2015",
+     "PLoS One",
+     "PMID26167917"
+    ]
+   ]
+  },
+  "C2": {
+   "theme": "C",
+   "query": "(\"training population\"[tiab] OR \"training set\"[tiab]) AND (optimi*[tiab]) AND (\"genomic selection\"[tiab] OR \"genomic prediction\"[tiab])",
+   "n": 114,
+   "top": [
+    [
+     "Genomic selection in plant breeding: Key factors shaping two decades of progress.",
+     "2024",
+     "Mol Plant",
+     "PMID38475993"
+    ],
+    [
+     "Selective Genotyping and Phenotyping for Optimization of Genomic Prediction Models for Populations with Different Diversity.",
+     "2024",
+     "Plants (Basel)",
+     "PMID38611503"
+    ],
+    [
+     "Maximizing efficiency in sunflower breeding through historical data optimization.",
+     "2024",
+     "Plant Methods",
+     "PMID38493115"
+    ],
+    [
+     "Sample size determination for training set optimization in genomic prediction.",
+     "2023",
+     "Theor Appl Genet",
+     "PMID36912999"
+    ],
+    [
+     "Review of applications of artificial intelligence (AI) methods in crop research.",
+     "2024",
+     "J Appl Genet",
+     "PMID38216788"
+    ],
+    [
+     "Genomic selection in tropical perennial crops and plantation trees: a review.",
+     "2022",
+     "Mol Breed",
+     "PMID37313015"
+    ],
+    [
+     "Genomic prediction and training set optimization in a structured Mediterranean oat population.",
+     "2021",
+     "Theor Appl Genet",
+     "PMID34341832"
+    ],
+    [
+     "Oracle selection provides insight into how far off practice is from Utopia in plant breeding.",
+     "2023",
+     "Front Plant Sci",
+     "PMID37546253"
+    ],
+    [
+     "Training Population Optimization for Genomic Selection.",
+     "2019",
+     "Plant Genome",
+     "PMID33016595"
+    ],
+    [
+     "Genomic prediction in hybrid breeding: I. Optimizing the training set design.",
+     "2023",
+     "Theor Appl Genet",
+     "PMID37532821"
+    ],
+    [
+     "Enhancing Across-Population Genomic Prediction for Maize Hybrids.",
+     "2024",
+     "Plants (Basel)",
+     "PMID39520023"
+    ],
+    [
+     "Sparse Phenotyping and Haplotype-Based Models for Genomic Prediction in Rice.",
+     "2023",
+     "Rice (N Y)",
+     "PMID37284992"
+    ],
+    [
+     "Genomic selection optimization in blueberry: Data-driven methods for marker and training population design.",
+     "2024",
+     "Plant Genome",
+     "PMID39087863"
+    ],
+    [
+     "Training set optimization of genomic prediction by means of EthAcc.",
+     "2019",
+     "PLoS One",
+     "PMID30779753"
+    ],
+    [
+     "Training Population Optimization for Genomic Selection in Miscanthus.",
+     "2020",
+     "G3 (Bethesda)",
+     "PMID32457095"
+    ]
+   ]
+  },
+  "C3": {
+   "theme": "C",
+   "query": "\"active learning\"[tiab] AND (\"genomic selection\"[tiab] OR \"genomic prediction\"[tiab] OR GWAS[tiab] OR \"association study\"[tiab])",
+   "n": 1,
+   "top": [
+    [
+     "A neuron-distributed DEK integrates ac4C modification and neuroinflammation in pathogenesis of Parkinson disease: evidence from Mendelian randomization, multi-omics and in vitro validation.",
+     "2026",
+     "Front Neurosci",
+     "PMID42745872"
+    ]
+   ]
+  },
+  "C4": {
+   "theme": "C",
+   "query": "(bacteri*[tiab]) AND (GWAS[tiab] OR \"genome-wide association\"[tiab]) AND (\"paired\"[tiab] OR \"sister\"[tiab] OR \"matched pairs\"[tiab] OR convergen*[tiab]) AND (phylogen*[tiab])",
+   "n": 5,
+   "top": [
+    [
+     "Hogwash: three methods for genome-wide association studies in bacteria.",
+     "2020",
+     "Microb Genom",
+     "PMID33206035"
+    ],
+    [
+     "Bacterial Genome Wide Association Studies (bGWAS) and Transcriptomics Identifies Cryptic Antimicrobial Resistance Mechanisms in Acinetobacter baumannii.",
+     "2020",
+     "Front Public Health",
+     "PMID33014966"
+    ],
+    [
+     "Comprehensive Genomic Investigation of Adaptive Mutations Driving the Low-Level Oxacillin Resistance Phenotype in Staphylococcus aureus.",
+     "2020",
+     "mBio",
+     "PMID33293382"
+    ],
+    [
+     "Pathological convergence of a bacterial plant pathogen is associated with the horizontal transfer of an effector-containing mobile element.",
+     "2026",
+     "BMC Genomics",
+     "PMID41826811"
+    ],
+    [
+     "Strain Variation in Clostridioides difficile Cytotoxicity Associated with Genomic Variation at Both Pathogenic and Nonpathogenic Loci.",
+     "2022",
+     "mSphere",
+     "PMID35766503"
+    ]
+   ]
+  },
+  "C5": {
+   "theme": "C",
+   "query": "\"active learning\"[tiab] AND (confound*[tiab] OR spurious[tiab] OR \"shortcut\"[tiab])",
+   "n": 23,
+   "top": [
+    [
+     "Increasing patient recall of nurse leader rounding.",
+     "2017",
+     "Appl Nurs Res",
+     "PMID29241511"
+    ],
+    [
+     "The Utility of Multiple-Choice Assessment in Current Medical Education: A Critical Review.",
+     "2024",
+     "Cureus",
+     "PMID38846235"
+    ],
+    [
+     "You Wnt some, you lose none: lessons learnt from a non-canonical immunology educator.",
+     "2023",
+     "Immunol Cell Biol",
+     "PMID37394767"
+    ],
+    [
+     "Deep Unsupervised Active Learning on Learnable Graphs.",
+     "2024",
+     "IEEE Trans Neural Netw Learn Syst",
+     "PMID35895649"
+    ],
+    [
+     "Use of Integrated Metabolic Maps as a Framework for Teaching Biochemical Pathways in the Pre-clinical Medical Curriculum.",
+     "2024",
+     "Med Sci Educ",
+     "PMID39099863"
+    ],
+    [
+     "Motor engagement enhances incidental memory for task-irrelevant items.",
+     "2022",
+     "Front Psychol",
+     "PMID36092058"
+    ],
+    [
+     "Improving the Applicability of AI for Psychiatric Applications through Human-in-the-loop Methodologies.",
+     "2022",
+     "Schizophr Bull",
+     "PMID35639561"
+    ],
+    [
+     "Leveraging Uncertainty in Machine Learning Accelerates Biological Discovery and Design.",
+     "2020",
+     "Cell Syst",
+     "PMID33065027"
+    ],
+    [
+     "Work Characteristics Associated with Physical Functioning in Women.",
+     "2017",
+     "Int J Environ Res Public Health",
+     "PMID28420131"
+    ],
+    [
+     "Impact of Attendance at Flipped Classroom Sessions on Renal Pathophysiology Scores.",
+     "2026",
+     "Cureus",
+     "PMID42291941"
+    ],
+    [
+     "Active and passive spatial learning in human navigation: acquisition of survey knowledge.",
+     "2013",
+     "J Exp Psychol Learn Mem Cogn",
+     "PMID23565781"
+    ],
+    [
+     "scALGSL: Active Learning and Graph Structure Learning for Cell Type Annotation From Single-Cell RNA-Seq Data.",
+     "2026",
+     "IEEE Trans Comput Biol Bioinform",
+     "PMID42133522"
+    ],
+    [
+     "Increased course structure improves performance in introductory biology.",
+     "2011",
+     "CBE Life Sci Educ",
+     "PMID21633066"
+    ],
+    [
+     "Teaching: the role of active manipulation of three-dimensional scatter plots in understanding the concept of confounding.",
+     "2005",
+     "Epidemiol Perspect Innov",
+     "PMID15953393"
+    ],
+    [
+     "The active learning hypothesis of the job-demand-control model: an experimental examination.",
+     "2014",
+     "Ergonomics",
+     "PMID24274148"
+    ]
+   ]
+  },
+  "C6": {
+   "theme": "C",
+   "query": "(\"optimal design\"[tiab] OR \"D-optimal\"[tiab] OR \"experimental design\"[tiab]) AND (\"population structure\"[tiab] OR kinship[tiab] OR phylogen*[tiab]) AND (phenotyp*[tiab]) AND (select*[tiab])",
+   "n": 7,
+   "top": [
+    [
+     "Evolutionary relationships among protein lysine deacetylases of parasites causing neglected diseases.",
+     "2017",
+     "Infect Genet Evol",
+     "PMID28506839"
+    ],
+    [
+     "ESL-PSC Toolkit: a graphical software environment for linking shared genetic changes to convergent phenotypes.",
+     "2026",
+     "Mol Biol Evol",
+     "PMID42585597"
+    ],
+    [
+     "Testing for genetic assimilation with phylogenetic comparative analysis: Conceptual, methodological, and statistical considerations.",
+     "2022",
+     "Evolution",
+     "PMID35851667"
+    ],
+    [
+     "Genomic studies of the additive and dominant genetic control on production traits of Euterpe edulis fruits.",
+     "2023",
+     "Sci Rep",
+     "PMID37328527"
+    ],
+    [
+     "Landscape genetic analyses reveal cryptic population structure and putative selection gradients in a large-scale estuarine environment.",
+     "2008",
+     "Mol Ecol",
+     "PMID18662229"
+    ],
+    [
+     "An Epithelial-to-Mesenchymal Transcriptional Switch Triggers Evolution of Pulmonary Sarcomatoid Carcinoma (PSC) and Identifies Dasatinib as New Therapeutic Option.",
+     "2019",
+     "Clin Cancer Res",
+     "PMID30587547"
+    ],
+    [
+     "Identification of single nucleotide polymorphisms and analysis of linkage disequilibrium in sunflower elite inbred lines using the candidate gene approach.",
+     "2008",
+     "BMC Plant Biol",
+     "PMID18215288"
+    ]
+   ]
+  }
+ }
+}

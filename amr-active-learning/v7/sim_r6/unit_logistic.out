@@ -1,0 +1,10 @@
+== logistic truth, scale 0.5; reported-latent mean gap 0.5005; resid sd 0.9536; s_b 0.5257; true scale 0.5000
+ m=1 oracle 0.09714 matched 0.09718 gap +0.00004 | nomatch 0.10682 gap +0.00968
+ m=2 oracle 0.11469 matched 0.11475 gap +0.00006 | nomatch 0.12530 gap +0.01061
+ m=3 oracle 0.09749 matched 0.09753 gap +0.00004 | nomatch 0.10721 gap +0.00973
+ m=4 oracle 0.05915 matched 0.05918 gap +0.00003 | nomatch 0.06671 gap +0.00756
+== normal truth, scale 0.8; reported-latent mean gap 0.4998; resid sd 0.8501; s_b 0.8501; true scale 0.8000
+ m=1 oracle 0.08997 matched 0.09005 gap +0.00009 | nomatch 0.09005 gap +0.00009
+ m=2 oracle 0.10757 matched 0.10767 gap +0.00010 | nomatch 0.10767 gap +0.00010
+ m=3 oracle 0.09067 matched 0.09074 gap +0.00007 | nomatch 0.09074 gap +0.00007
+ m=4 oracle 0.05256 matched 0.05262 gap +0.00006 | nomatch 0.05262 gap +0.00006

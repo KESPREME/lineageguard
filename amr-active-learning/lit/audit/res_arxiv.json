@@ -1,0 +1,423 @@
+{
+ "source": "arxiv",
+ "utc": "2026-11-15T13:24:00.984084",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "['active learning', 'antimicrobial resistance']",
+   "n": 0,
+   "top": []
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "['active learning', 'susceptibility']",
+   "n": 13,
+   "top": [
+    [
+     "Neural Active Learning Beyond Bandits",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2404.12522v1"
+    ],
+    [
+     "Minimax Active Learning",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2012.10467v2"
+    ],
+    [
+     "Class-Balanced and Reinforced Active Learning on Graphs",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2402.10074v3"
+    ],
+    [
+     "Conditional Normalizing Flows for Active Learning of Coarse-Grained Molecular Representations",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2402.01195v2"
+    ],
+    [
+     "Exploiting Counter-Examples for Active Learning with Partial labels",
+     "2023",
+     "arXiv",
+     "http://arxiv.org/abs/2307.07413v1"
+    ],
+    [
+     "Exploring and Addressing Reward Confusion in Offline Preference Learning",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2407.16025v2"
+    ],
+    [
+     "Adversarial Vulnerability of Active Transfer Learning",
+     "2021",
+     "arXiv",
+     "http://arxiv.org/abs/2101.10792v1"
+    ],
+    [
+     "Large Language Models as Annotators: Enhancing Generalization of NLP Models at Minimal Cost",
+     "2023",
+     "arXiv",
+     "http://arxiv.org/abs/2306.15766v1"
+    ],
+    [
+     "SAGE: Sample-Aware Guarding Engine for Robust Intrusion Detection Against Adversarial Attacks",
+     "2025",
+     "arXiv",
+     "http://arxiv.org/abs/2509.08091v1"
+    ],
+    [
+     "Causal Understanding of Fake News Dissemination on Social Media",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2010.10580v2"
+    ],
+    [
+     "Improving Uncertainty Sampling with Bell Curve Weight Function",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2403.01352v1"
+    ],
+    [
+     "The Physical Effects of Learning",
+     "2023",
+     "arXiv",
+     "http://arxiv.org/abs/2306.12928v2"
+    ],
+    [
+     "Towards Automating Structural Discovery in Scanning Transmission Electron Microscopy",
+     "2021",
+     "arXiv",
+     "http://arxiv.org/abs/2107.13618v1"
+    ]
+   ]
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "['active learning', 'tuberculosis']",
+   "n": 1,
+   "top": [
+    [
+     "Reconstructing Biological Pathways by Applying Selective Incremental Learning to (Very) Small Language Models",
+     "2025",
+     "arXiv",
+     "http://arxiv.org/abs/2507.04432v1"
+    ]
+   ]
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "['active learning', 'genotype', 'phenotype']",
+   "n": 1,
+   "top": [
+    [
+     "Data-Scarce, Multi-Granular, Multimodal: Benchmark Design for Biosynthetic Gene Clusters",
+     "2026",
+     "arXiv",
+     "http://arxiv.org/abs/2611.02275v2"
+    ]
+   ]
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "['active learning', 'phylogenetic']",
+   "n": 1,
+   "top": [
+    [
+     "NeuroADDA: Active Discriminative Domain Adaptation in Connectomic",
+     "2025",
+     "arXiv",
+     "http://arxiv.org/abs/2503.06196v1"
+    ]
+   ]
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "['phylogenetic', 'subsampling', 'phenotype']",
+   "n": 0,
+   "top": []
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "['active learning', 'knowledge', 'rule']",
+   "n": 25,
+   "top": [
+    [
+     "Knowledge-driven Active Learning",
+     "2021",
+     "arXiv",
+     "http://arxiv.org/abs/2110.08265v4"
+    ],
+    [
+     "A New Vision of Collaborative Active Learning",
+     "2015",
+     "arXiv",
+     "http://arxiv.org/abs/1504.00284v3"
+    ],
+    [
+     "Benchmarking Active Learning Strategies for Materials Optimization and Discovery",
+     "2022",
+     "arXiv",
+     "http://arxiv.org/abs/2204.05838v1"
+    ],
+    [
+     "Active Learning of Driving Scenario Trajectories",
+     "2021",
+     "arXiv",
+     "http://arxiv.org/abs/2108.03217v2"
+    ],
+    [
+     "One Knob to Rule Them All: A Unified Optimal Transport View of Cold-Start Active Learning",
+     "2026",
+     "arXiv",
+     "http://arxiv.org/abs/2608.03249v1"
+    ],
+    [
+     "Exemplar Guided Active Learning",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2011.01285v1"
+    ],
+    [
+     "Entity Matching by Pool-based Active Learning",
+     "2022",
+     "arXiv",
+     "http://arxiv.org/abs/2211.00311v1"
+    ],
+    [
+     "Harnessing the Power of Beta Scoring in Deep Active Learning for Multi-Label Text Classification",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2401.07395v1"
+    ],
+    [
+     "Geometric Consistency Based Label-Free Validation for Checkpoint Selection in Audio Active Learning",
+     "2026",
+     "arXiv",
+     "http://arxiv.org/abs/2610.35329v1"
+    ],
+    [
+     "KGClean: An Embedding Powered Knowledge Graph Cleaning Framework",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2004.14478v1"
+    ],
+    [
+     "Unsupervised Frequent Pattern Mining for CEP",
+     "2022",
+     "arXiv",
+     "http://arxiv.org/abs/2207.14017v1"
+    ],
+    [
+     "Evolving Large-Scale Data Stream Analytics based on Scalable PANFIS",
+     "2018",
+     "arXiv",
+     "http://arxiv.org/abs/1807.06996v1"
+    ],
+    [
+     "CheXpert++: Approximating the CheXpert labeler for Speed,Differentiability, and Probabilistic Output",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2006.15229v1"
+    ],
+    [
+     "Human-in-the-Loop Large-Scale Predictive Maintenance of Workstations",
+     "2022",
+     "arXiv",
+     "http://arxiv.org/abs/2206.11574v1"
+    ],
+    [
+     "Understanding Uncertainty Sampling via Equivalent Loss",
+     "2023",
+     "arXiv",
+     "http://arxiv.org/abs/2307.02719v5"
+    ]
+   ]
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "['discordance', 'genome', 'susceptibility']",
+   "n": 0,
+   "top": []
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "['active learning', 'distribution shift', 'genomic']",
+   "n": 0,
+   "top": []
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "['antimicrobial resistance', 'population structure']",
+   "n": 1,
+   "top": [
+    [
+     "Identifying lineage effects when controlling for population structure improves power in bacterial association studies",
+     "2015",
+     "arXiv",
+     "http://arxiv.org/abs/1510.06863v3"
+    ]
+   ]
+  },
+  "C1": {
+   "theme": "C",
+   "query": "['selective phenotyping']",
+   "n": 7,
+   "top": [
+    [
+     "Biophysical constraints determine the selection of phenotypic fluctuations during directed evolution",
+     "2017",
+     "arXiv",
+     "http://arxiv.org/abs/1710.02107v2"
+    ],
+    [
+     "Cancer-inspired Genomics Mapper Model for the Generation of Synthetic DNA Sequences with Desired Genomics Signatures",
+     "2023",
+     "arXiv",
+     "http://arxiv.org/abs/2305.01475v1"
+    ],
+    [
+     "Optimization of breeding program design through stochastic simulation with evolutionary algorithms",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2407.17286v1"
+    ],
+    [
+     "Multi-Agent Reasoning for Cardiovascular Imaging Phenotype Analysis",
+     "2025",
+     "arXiv",
+     "http://arxiv.org/abs/2507.03460v2"
+    ],
+    [
+     "A unified formal framework for developmental andevolutionary change in gene regulatory network models",
+     "2018",
+     "arXiv",
+     "http://arxiv.org/abs/1809.02331v2"
+    ],
+    [
+     "The arrival of the frequent: how bias in genotype-phenotype maps can steer populations to local optima",
+     "2014",
+     "arXiv",
+     "http://arxiv.org/abs/1402.1410v1"
+    ],
+    [
+     "Detection of selective sweeps in cattle using genome-wide SNP data",
+     "2012",
+     "arXiv",
+     "http://arxiv.org/abs/1212.2300v1"
+    ]
+   ]
+  },
+  "C2": {
+   "theme": "C",
+   "query": "['training population', 'genomic selection']",
+   "n": 2,
+   "top": [
+    [
+     "Training population selection for (breeding value) prediction",
+     "2014",
+     "arXiv",
+     "http://arxiv.org/abs/1401.7953v2"
+    ],
+    [
+     "Using Genetic Distance to Infer the Accuracy of Genomic Prediction",
+     "2015",
+     "arXiv",
+     "http://arxiv.org/abs/1509.00415v4"
+    ]
+   ]
+  },
+  "C3": {
+   "theme": "C",
+   "query": "['active learning', 'genomic selection']",
+   "n": 0,
+   "top": []
+  },
+  "C4": {
+   "theme": "C",
+   "query": "['bacterial', 'GWAS', 'phylogenetic']",
+   "n": 0,
+   "top": []
+  },
+  "C5": {
+   "theme": "C",
+   "query": "['active learning', 'spurious']",
+   "n": 11,
+   "top": [
+    [
+     "Cumulative Meta-Learning from Active Learning Queries for Robustness to Spurious Correlations",
+     "2026",
+     "arXiv",
+     "http://arxiv.org/abs/2605.20771v1"
+    ],
+    [
+     "ALVIN: Active Learning Via INterpolation",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2410.08972v1"
+    ],
+    [
+     "A Detailed Account of Compositional Automata Learning through Alphabet Refinement",
+     "2025",
+     "arXiv",
+     "http://arxiv.org/abs/2504.16624v3"
+    ],
+    [
+     "Exploring and Addressing Reward Confusion in Offline Preference Learning",
+     "2024",
+     "arXiv",
+     "http://arxiv.org/abs/2407.16025v2"
+    ],
+    [
+     "Detecting Underspecification with Local Ensembles",
+     "2019",
+     "arXiv",
+     "http://arxiv.org/abs/1910.09573v2"
+    ],
+    [
+     "Pushing the Accuracy-Group Robustness Frontier with Introspective Self-play",
+     "2023",
+     "arXiv",
+     "http://arxiv.org/abs/2302.05807v1"
+    ],
+    [
+     "Merging Weak and Active Supervision for Semantic Parsing",
+     "2019",
+     "arXiv",
+     "http://arxiv.org/abs/1911.12986v1"
+    ],
+    [
+     "Overcoming Over-Fitting in Constraint Acquisition via Query-Driven Interactive Refinement",
+     "2025",
+     "arXiv",
+     "http://arxiv.org/abs/2509.24489v1"
+    ],
+    [
+     "Understanding Static Code Warnings: an Incremental AI Approach",
+     "2019",
+     "arXiv",
+     "http://arxiv.org/abs/1911.01387v3"
+    ],
+    [
+     "DQI: Measuring Data Quality in NLP",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2005.00816v1"
+    ],
+    [
+     "Causal Understanding of Fake News Dissemination on Social Media",
+     "2020",
+     "arXiv",
+     "http://arxiv.org/abs/2010.10580v2"
+    ]
+   ]
+  },
+  "C6": {
+   "theme": "C",
+   "query": "['optimal design', 'population structure']",
+   "n": 0,
+   "top": []
+  }
+ }
+}

@@ -1,0 +1,10 @@
+ciprofloxacin: clades=4 zsAUROC=0.875 zsNAUPRC=0.674 gap=0.081 aug_gap=0.172 passAUROC=True passNAUPRC=True passes=False (73s)
+trimethoprim: clades=4 zsAUROC=0.907 zsNAUPRC=0.822 gap=-0.215 aug_gap=0.017 passAUROC=False passNAUPRC=True passes=False (43s)
+tobramycin: clades=4 zsAUROC=0.863 zsNAUPRC=0.723 gap=-0.039 aug_gap=0.039 passAUROC=True passNAUPRC=True passes=False (30s)
+ceftazidime: clades=4 zsAUROC=0.894 zsNAUPRC=0.827 gap=-0.145 aug_gap=0.019 passAUROC=False passNAUPRC=True passes=False (61s)
+ampicillin: clades=4 zsAUROC=0.952 zsNAUPRC=0.936 gap=-0.100 aug_gap=0.006 passAUROC=False passNAUPRC=False passes=False (92s)
+amoxicillin_clavulanic_acid: clades=4 zsAUROC=0.786 zsNAUPRC=0.481 gap=-0.121 aug_gap=0.004 passAUROC=True passNAUPRC=True passes=False (87s)
+cefotaxime: clades=4 zsAUROC=0.921 zsNAUPRC=0.869 gap=-0.041 aug_gap=-0.002 passAUROC=False passNAUPRC=False passes=False (97s)
+
+PILOT PAIR: ciprofloxacin - DEMONSTRATION pair: no pair passed the pre-registered headroom gate (oracle gap>=0.10); chose the pair inside the transfer-difficulty windows (AUROC in [0.58,0.88], nAUPRC in [0.15,0.85]) with the highest augmented (source+target-pool) headroom. AL-signal verdict on this pair is advisory, not a qualified go/no-go.
+SCREEN_DONE

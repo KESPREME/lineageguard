@@ -1,0 +1,50 @@
+{
+ "species": "ecoli",
+ "drug": "ciprofloxacin",
+ "held_clade": "clade_2",
+ "sources": [
+  "clade_3"
+ ],
+ "seed": 3,
+ "split_seed": 507096068,
+ "wall_s": 108.91349577903748,
+ "total_wall_s": 110.29551959037781,
+ "peak_rss_gib": 1.1074447631835938,
+ "n_features": 5000,
+ "aulc": {
+  "B0_source": NaN,
+  "B1_random": 0.4702555485802199,
+  "B1s_stratrandom": 0.3902232337874799,
+  "B3_margin": 0.5794108993656593,
+  "B6_typiclust": 0.6480355766278934,
+  "LICA_v5": 0.6160462643535936,
+  "PPLD": 0.38380951244362604
+ },
+ "meta": {
+  "sigma": 0.2696,
+  "n_pool": 577,
+  "n_test": 253,
+  "n_source": 727,
+  "prev_test": 0.31225296442687744,
+  "prev_pool": 0.3362218370883882,
+  "split": {
+   "draw": 1,
+   "test_frac": 0.30481927710843376,
+   "dprev": 0.01666269822372496,
+   "constrained_ok": true,
+   "n_clusters": 101
+  },
+  "b1s_n_strata": 10,
+  "b1s_expH": 4.373540536328758,
+  "ppld_highconf": {
+   "frac_hi": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "note": "shakedown only; empty AMRFinderPlus block; all K=U?; no Kp/Sa labels read"
+}

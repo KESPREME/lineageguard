@@ -1,0 +1,38 @@
+species	drug	n_in_split	n_with_bvbrc_assembly	n_without	frac	clade_available_over_split
+extend_E_coli	amoxicillin	2441	1347	1094	0.5518	clade_1:257/469; clade_2:395/729; clade_3:263/475; clade_4:112/198; training:246/433; val:74/137
+extend_E_coli	amoxicillin_clavulanate	1680	0	1680	0.0	clade_1:0/743; clade_2:0/333; clade_3:0/160; training:0/308; val:0/136
+extend_E_coli	amoxicillin_clavulanic_acid	2870	2870	0	1.0	clade_1:449/449; clade_2:761/761; clade_3:535/535; clade_4:328/328; training:547/547; val:250/250
+extend_E_coli	ampicillin	3416	2830	586	0.8285	clade_1:248/322; clade_2:477/600; clade_3:522/643; clade_4:610/684; training:489/610; val:484/557
+extend_E_coli	cefepime	1058	1058	0	1.0	clade_1:215/215; clade_2:166/166; clade_3:267/267; training:232/232; val:178/178
+extend_E_coli	cefotaxime	3955	2351	1604	0.5944	clade_1:745/1440; clade_2:476/801; clade_3:348/499; training:402/705; val:380/510
+extend_E_coli	ceftazidime	4348	2668	1680	0.6136	clade_1:808/1551; clade_2:529/862; clade_3:490/650; training:452/760; val:389/525
+extend_E_coli	cefuroxime	3606	1926	1680	0.5341	clade_1:782/1525; clade_2:390/723; clade_3:217/377; training:338/646; val:199/335
+extend_E_coli	ciprofloxacin	4576	2896	1680	0.6329	clade_1:811/1554; clade_2:504/837; clade_3:572/732; training:503/811; val:506/642
+extend_E_coli	tobramycin	1820	1234	586	0.678	clade_1:253/450; clade_2:247/368; clade_3:258/332; training:253/374; val:223/296
+extend_E_coli	trimethoprim	1613	1027	586	0.6367	clade_1:233/430; clade_2:204/325; clade_3:236/310; training:151/272; val:203/276
+Klebsiella_pneumoniae	amikacin	2700	2451	249	0.9078	clade_1:414/454; clade_2:403/439; clade_3:436/477; clade_4:576/641; training:307/343; val:315/346
+Klebsiella_pneumoniae	cefepime	2116	1921	195	0.9078	clade_1:360/393; clade_2:322/350; clade_3:290/313; clade_4:466/521; training:211/241; val:272/298
+Klebsiella_pneumoniae	cefoxitin	1979	1796	183	0.9075	clade_1:306/339; clade_2:287/314; clade_3:258/280; clade_4:510/569; training:185/207; val:250/270
+Klebsiella_pneumoniae	gentamicin	3058	2777	281	0.9081	clade_1:414/454; clade_2:503/552; clade_3:545/593; clade_4:587/652; training:310/346; val:418/461
+Klebsiella_pneumoniae	imipenem	2624	2384	240	0.9085	clade_1:411/451; clade_2:360/393; clade_3:375/408; clade_4:570/633; training:341/377; val:327/362
+Klebsiella_pneumoniae	meropenem	2668	2435	233	0.9127	clade_1:413/453; clade_2:391/426; clade_3:390/422; clade_4:574/638; training:350/383; val:317/346
+Klebsiella_pneumoniae	nitrofurantoin	1134	1041	93	0.918	clade_1:158/171; clade_2:187/199; clade_3:156/170; clade_4:324/363; training:83/87; val:133/144
+Klebsiella_pneumoniae	piperacillin_tazobactam	2523	2285	238	0.9057	clade_1:391/429; clade_2:375/414; clade_3:388/419; clade_4:551/614; training:231/262; val:349/385
+Klebsiella_pneumoniae	tetracycline	1758	1587	171	0.9027	clade_1:280/310; clade_2:248/268; clade_3:233/255; clade_4:488/541; training:123/145; val:215/239
+Klebsiella_pneumoniae	tobramycin	2426	2196	230	0.9052	clade_1:394/433; clade_2:357/390; clade_3:352/383; clade_4:551/615; training:250/283; val:292/322
+Salmonella_enterica	ampicillin	3844	3467	377	0.9019	clade_1:353/395; clade_2:836/923; clade_3:1029/1140; clade_4:573/638; training:451/498; val:225/250
+Salmonella_enterica	chloramphenicol	3824	3449	375	0.9019	clade_1:353/395; clade_2:833/920; clade_3:1026/1136; clade_4:567/632; training:452/499; val:218/242
+Salmonella_enterica	ciprofloxacin	3580	3230	350	0.9022	clade_1:284/316; clade_2:748/827; clade_3:981/1084; clade_4:561/626; training:445/491; val:211/236
+Salmonella_enterica	streptomycin	2877	2596	281	0.9023	clade_1:97/108; clade_2:779/860; clade_3:938/1038; clade_4:564/629; val:218/242
+Salmonella_enterica	sulfisoxazole	2106	1902	204	0.9031	clade_1:15/17; clade_2:643/709; clade_3:462/509; clade_4:564/629; val:218/242
+Salmonella_enterica	tetracycline	2938	2651	287	0.9023	clade_1:97/108; clade_2:832/919; clade_3:939/1039; clade_4:565/630; val:218/242
+Salmonella_enterica	trimethoprim_sulphamethoxazole	3158	2849	309	0.9022	clade_1:271/304; clade_2:646/712; clade_3:697/770; clade_4:571/636; training:452/499; val:212/237
+Staphylococcus_aureus	cefoxitin	1116	1007	109	0.9023	clade_1:123/137; clade_2:118/132; clade_3:165/186; clade_4:234/260; training:289/318; val:78/83
+Staphylococcus_aureus	ciprofloxacin	2143	1937	206	0.9039	clade_1:368/406; clade_2:261/284; clade_3:240/274; clade_4:372/409; training:571/637; val:125/133
+Staphylococcus_aureus	clindamycin	1086	981	105	0.9033	clade_1:302/339; clade_2:160/175; clade_3:79/92; clade_4:123/137; training:316/342; val:1/1
+Staphylococcus_aureus	erythromycin	2500	2255	245	0.902	clade_1:455/507; clade_2:342/373; clade_3:261/298; clade_4:375/416; training:692/767; val:130/139
+Staphylococcus_aureus	methicillin	2032	1892	140	0.9311	clade_1:182/196; clade_2:206/224; clade_3:148/168; clade_4:307/342; training:981/1030; val:68/72
+Streptococcus_pneumoniae	erythromycin	3663	3295	368	0.8995	clade_1:566/637; clade_2:617/699; clade_3:749/833; clade_4:636/696; training:727/798
+Streptococcus_pneumoniae	penicillin	2545	2288	257	0.899	clade_1:536/601; clade_2:476/536; clade_3:421/469; clade_4:405/447; training:450/492
+Streptococcus_pneumoniae	tetracycline	2874	2592	282	0.9019	clade_1:372/409; clade_2:477/540; clade_3:579/646; clade_4:557/612; training:562/619; val:45/48
+Streptococcus_pneumoniae	trimethoprim_sulphamethoxazole	5188	4681	507	0.9023	clade_1:1062/1185; clade_2:1096/1225; clade_3:600/658; clade_4:646/713; training:1114/1227; val:163/180

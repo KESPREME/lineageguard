@@ -1,0 +1,227 @@
+[
+ {
+  "dir": "mendeley_kp",
+  "file": "core_alignment_header.embl",
+  "bytes": 231570,
+  "expected_size": 231570,
+  "sha256": "459534c66a85aa52227cb13e5fa286c09cf7ff3d78168953d638a449c4c49cd8",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/2b74de89-af89-4281-a145-56348059c768/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "gene_presence_absence_name_to_anno.tsv",
+  "bytes": 2789497,
+  "expected_size": 2789497,
+  "sha256": "83352e65a02dcfc6576c3bd37d2dd8072ee9a8d7985afc9ddd0bfc19ffbc150e",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/6c63dfc4-10f6-42f8-9d42-838b352b1796/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "gene_presence_absence.Rtab.gz",
+  "bytes": 4696627,
+  "expected_size": 4696627,
+  "sha256": "d4a603e80e34f53d619ac531070dc8ccd2e54465f43b9c9e48026bc760161c3b",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/77c18fce-9b40-4da2-bed1-69655daed891/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "Klebsiella_pneumoniae.vcf.gz",
+  "bytes": 37412749,
+  "expected_size": 37412749,
+  "sha256": "62d4efa1ecda2f78647c0705b493c5c9a4c9dfa2d1bf59c4485687454cdd29f7",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/b8408482-fd87-4a79-8641-038f3610e899/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "metadata_checkm.csv",
+  "bytes": 9655539,
+  "expected_size": 9655539,
+  "sha256": "a51dda532a2502c8c0922eb9cc888acb3c521044b8b49a2385b580ba0cf4151d",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/8d3d760f-c0a2-41bd-aad0-1edfb95695f3/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_amikacin.tsv",
+  "bytes": 52839,
+  "expected_size": 52839,
+  "sha256": "d32569f29d5e4692fed6092cb11a6422b1c75956a3119f289961e1ca38cba98e",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/c9b3ce03-18d9-4f03-8e37-c99801c55644/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_cefepime.tsv",
+  "bytes": 41281,
+  "expected_size": 41281,
+  "sha256": "162f7c71f1695e8f89ae5d940fad587f424fb1d01cd433991ae2507881d3dbbb",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/bb3ac08f-4d4b-4703-a521-bb381a620c45/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_cefoxitin.tsv",
+  "bytes": 38611,
+  "expected_size": 38611,
+  "sha256": "427949bc436bf97d781a081eda983e05508df6cde6d6c019c533db20f3ad082e",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/bcebe7b9-b2f7-464e-ad5b-1efafa308846/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_gentamicin.tsv",
+  "bytes": 59296,
+  "expected_size": 59296,
+  "sha256": "94202d5425bbf29832ec52918022cbdd6f7f2c2aa6ee7aacc623274e07b8b923",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/fde87d7d-46e8-4b1a-9451-30468cae6155/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_imipenem.tsv",
+  "bytes": 51118,
+  "expected_size": 51118,
+  "sha256": "9f016244bcb57c3cf3584062a4e1c2189b52b51a1a3643ca4cd60f60c98b8060",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/4301c88b-2fdc-4a98-bd4e-c3b8375cf8e4/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_meropenem.tsv",
+  "bytes": 52242,
+  "expected_size": 52242,
+  "sha256": "47a2caa51b97c371d5755aab96775c223f19e5bbaf9fc9f1237c5ce937484205",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/37a20260-40bd-48ea-85f3-f6124d1b6eb3/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_nitrofurantoin.tsv",
+  "bytes": 22211,
+  "expected_size": 22211,
+  "sha256": "32ddffa87e224880a4ecaddf16fc7a10ee0e7e2c4be3f5714e46e79f881d16e8",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/397f63a9-a9b7-4759-95f7-b338621c995e/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_piperacillin_tazobactam.tsv",
+  "bytes": 48927,
+  "expected_size": 48927,
+  "sha256": "fdc6cc75f3b396883c6654a2f4ab7bdd87a2bf8c6d5e56b477867d6cf11a95e7",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/ac02c861-0d0e-457b-9e43-cca76fdda80d/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_tetracycline.tsv",
+  "bytes": 34324,
+  "expected_size": 34324,
+  "sha256": "03b4845ca63ff431d9e5eeb99c2c63e2984fa24994f0911ca7b6860d10d04098",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/df04865b-f5f9-45c5-a8af-9ff14bd691b0/file_downloaded"
+ },
+ {
+  "dir": "mendeley_kp",
+  "file": "train_test_split_tobramycin.tsv",
+  "bytes": 47396,
+  "expected_size": 47396,
+  "sha256": "8e1f34e7f3acd8a2ec4d9eb156542b71753f101a63966c01957ba1d61c66df41",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/0c362395-a5c8-4699-8d7d-d18e10322891/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "core_alignment_header.embl",
+  "bytes": 129423,
+  "expected_size": 129423,
+  "sha256": "1c13a436b484cdbc4de3261cc0f6f15e0622214cb2497231a402deb36ff9497b",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/62afb55d-832d-47bb-b19c-89f79078e13d/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "gene_presence_absence_name_to_anno.tsv",
+  "bytes": 758952,
+  "expected_size": 758952,
+  "sha256": "fed38b9c6007ccab38332295654b69609d456d8927da765fb8711259c1457d7a",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/8b6dd9ff-c4bd-44a1-8dd0-aeb7c8843fab/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "gene_presence_absence.Rtab.gz",
+  "bytes": 2171697,
+  "expected_size": 2171697,
+  "sha256": "8ac98bc55d720ac1597b7e6cbdddcd1d352f4348427e8df2ab32dcc432c6242c",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/8a53ab06-ccd1-462b-9a63-2fecda664693/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "metadata_checkm.csv",
+  "bytes": 4438068,
+  "expected_size": 4438068,
+  "sha256": "b56944bd6adaf8c814af1e0c325abb63be3a4d6ccb0bd3be0e4104c8965f37e1",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/f7f9baa8-2706-4a53-bcbd-dd0039dc64d1/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "Staphylococcus_aureus.vcf.gz",
+  "bytes": 18834051,
+  "expected_size": 18834051,
+  "sha256": "520c44654e5d70f25e637683720fbbe9db4581ed824bc47f4d7c11a314d8afc6",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/4ae6cdc9-efb8-4da2-aefa-eaff9d292b83/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "train_test_split_cefoxitin.tsv",
+  "bytes": 23442,
+  "expected_size": 23442,
+  "sha256": "4665548eb113356e41c8cda7d0a776a547e72ee15c5530ce297702e12d8fc1e2",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/9ddb3170-6a04-4d23-b632-8747a5db0dc0/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "train_test_split_ciprofloxacin.tsv",
+  "bytes": 43948,
+  "expected_size": 43948,
+  "sha256": "7a942bf4dd5ee978f79ee305951c1393d59954575f2948d1ecc0742964dd9587",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/979d3581-1e69-4f48-b047-61e5d9f0e44f/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "train_test_split_clindamycin.tsv",
+  "bytes": 22537,
+  "expected_size": 22537,
+  "sha256": "c8715f4c7a19bbe927e71a1fa9a0806a482d5a887b5cadec52cf7ca50d0b98d6",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/88f6ed9f-8139-49f1-895b-339904345d1a/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "train_test_split_erythromycin.tsv",
+  "bytes": 51479,
+  "expected_size": 51479,
+  "sha256": "f33d3a3be4d60134c7660b7c592eef41963656e1fd99ba460152b29e97b47f40",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/6842ffc4-e435-417d-aa17-aaa48bd63da3/file_downloaded"
+ },
+ {
+  "dir": "mendeley_sa",
+  "file": "train_test_split_methicillin.tsv",
+  "bytes": 41873,
+  "expected_size": 41873,
+  "sha256": "7c9ae76a8f2abd87af5ec4e06bac10c1008850d62fee3a09d213d1c96bd5b1ba",
+  "sha_ok": true,
+  "url": "https://data.mendeley.com/public-files/datasets/zs2mbjv7dn/files/742cd9d3-2247-4d8a-9ce7-cc676ec2e3e9/file_downloaded"
+ }
+]

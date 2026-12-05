@@ -1,0 +1,227 @@
+{
+ "gentamicin|4|6": {
+  "pihat_train": 0.5729166666666666,
+  "n_train_decidable": 1824,
+  "bs_ref": 0.24468315972222224
+ },
+ "gentamicin|4|7": {
+  "pihat_train": 0.5668358714043993,
+  "n_train_decidable": 1773,
+  "bs_ref": 0.2455329662936146
+ },
+ "gentamicin|4|8": {
+  "pihat_train": 0.5158150851581509,
+  "n_train_decidable": 1233,
+  "bs_ref": 0.24974988308144044
+ },
+ "gentamicin|4|10": {
+  "pihat_train": 0.5760135135135135,
+  "n_train_decidable": 1776,
+  "bs_ref": 0.2442219457633309
+ },
+ "gentamicin|4|11": {
+  "pihat_train": 0.5723491505565319,
+  "n_train_decidable": 1707,
+  "bs_ref": 0.24476560041374829
+ },
+ "gentamicin|4|12": {
+  "pihat_train": 0.5764094955489614,
+  "n_train_decidable": 1348,
+  "bs_ref": 0.24416158898995324
+ },
+ "gentamicin|4|13": {
+  "pihat_train": 0.5779554540262707,
+  "n_train_decidable": 1751,
+  "bs_ref": 0.243922947187558
+ },
+ "gentamicin|4|14": {
+  "pihat_train": 0.5792474344355758,
+  "n_train_decidable": 1754,
+  "bs_ref": 0.24371984413537912
+ },
+ "gentamicin|4|15": {
+  "pihat_train": 0.6014304291287387,
+  "n_train_decidable": 1538,
+  "bs_ref": 0.23971186804675992
+ },
+ "gentamicin|8|6": {
+  "pihat_train": 0.476763258611263,
+  "n_train_decidable": 1829,
+  "bs_ref": 0.24946005384963296
+ },
+ "gentamicin|8|7": {
+  "pihat_train": 0.46794150731158607,
+  "n_train_decidable": 1778,
+  "bs_ref": 0.24897225304654694
+ },
+ "gentamicin|8|8": {
+  "pihat_train": 0.3780290791599354,
+  "n_train_decidable": 1238,
+  "bs_ref": 0.23512309446942667
+ },
+ "gentamicin|8|10": {
+  "pihat_train": 0.4786516853932584,
+  "n_train_decidable": 1780,
+  "bs_ref": 0.24954424946345158
+ },
+ "gentamicin|8|11": {
+  "pihat_train": 0.4710695499707773,
+  "n_train_decidable": 1711,
+  "bs_ref": 0.24916302906110666
+ },
+ "gentamicin|8|12": {
+  "pihat_train": 0.5603256846780162,
+  "n_train_decidable": 1351,
+  "bs_ref": 0.24636081176812855
+ },
+ "gentamicin|8|13": {
+  "pihat_train": 0.47892938496583143,
+  "n_train_decidable": 1756,
+  "bs_ref": 0.2495560291820819
+ },
+ "gentamicin|8|14": {
+  "pihat_train": 0.47952218430034127,
+  "n_train_decidable": 1758,
+  "bs_ref": 0.24958065906417085
+ },
+ "gentamicin|8|15": {
+  "pihat_train": 0.4931950745301361,
+  "n_train_decidable": 1543,
+  "bs_ref": 0.2499536929893496
+ },
+ "tobramycin|4|6": {
+  "pihat_train": 0.672682016179216,
+  "n_train_decidable": 1607,
+  "bs_ref": 0.22018092128828098
+ },
+ "tobramycin|4|7": {
+  "pihat_train": 0.6670918367346939,
+  "n_train_decidable": 1568,
+  "bs_ref": 0.2220803180966264
+ },
+ "tobramycin|4|8": {
+  "pihat_train": 0.7794117647058824,
+  "n_train_decidable": 1020,
+  "bs_ref": 0.17192906574394462
+ },
+ "tobramycin|4|10": {
+  "pihat_train": 0.6796675191815856,
+  "n_train_decidable": 1564,
+  "bs_ref": 0.21771958255113455
+ },
+ "tobramycin|4|11": {
+  "pihat_train": 0.670387393302692,
+  "n_train_decidable": 1523,
+  "bs_ref": 0.22096813620351374
+ },
+ "tobramycin|4|12": {
+  "pihat_train": 0.571063829787234,
+  "n_train_decidable": 1175,
+  "bs_ref": 0.24494993209597102
+ },
+ "tobramycin|4|13": {
+  "pihat_train": 0.6733766233766234,
+  "n_train_decidable": 1540,
+  "bs_ref": 0.21994054646652048
+ },
+ "tobramycin|4|14": {
+  "pihat_train": 0.6746134020618557,
+  "n_train_decidable": 1552,
+  "bs_ref": 0.21951015982038471
+ },
+ "tobramycin|4|15": {
+  "pihat_train": 0.6949394155381325,
+  "n_train_decidable": 1403,
+  "bs_ref": 0.2119986242696513
+ },
+ "tobramycin|8|6": {
+  "pihat_train": 0.6556867619639528,
+  "n_train_decidable": 1609,
+  "bs_ref": 0.2257616321491795
+ },
+ "tobramycin|8|7": {
+  "pihat_train": 0.6496815286624203,
+  "n_train_decidable": 1570,
+  "bs_ref": 0.22759543997728104
+ },
+ "tobramycin|8|8": {
+  "pihat_train": 0.7602739726027398,
+  "n_train_decidable": 1022,
+  "bs_ref": 0.18225745918558828
+ },
+ "tobramycin|8|10": {
+  "pihat_train": 0.6634738186462324,
+  "n_train_decidable": 1566,
+  "bs_ref": 0.2232763106172187
+ },
+ "tobramycin|8|11": {
+  "pihat_train": 0.6537704918032787,
+  "n_train_decidable": 1525,
+  "bs_ref": 0.2263546358505778
+ },
+ "tobramycin|8|12": {
+  "pihat_train": 0.5518707482993197,
+  "n_train_decidable": 1176,
+  "bs_ref": 0.24730942547086862
+ },
+ "tobramycin|8|13": {
+  "pihat_train": 0.6562905317769131,
+  "n_train_decidable": 1542,
+  "bs_ref": 0.2255732696768897
+ },
+ "tobramycin|8|14": {
+  "pihat_train": 0.6576576576576577,
+  "n_train_decidable": 1554,
+  "bs_ref": 0.2251440629819008
+ },
+ "tobramycin|8|15": {
+  "pihat_train": 0.6816239316239316,
+  "n_train_decidable": 1404,
+  "bs_ref": 0.2170127474614654
+ },
+ "amikacin|16|6": {
+  "pihat_train": 0.31374924288310113,
+  "n_train_decidable": 1651,
+  "bs_ref": 0.21531065547338193
+ },
+ "amikacin|16|7": {
+  "pihat_train": 0.31614906832298134,
+  "n_train_decidable": 1610,
+  "bs_ref": 0.21619883492149222
+ },
+ "amikacin|16|8": {
+  "pihat_train": 0.4447592067988669,
+  "n_train_decidable": 1059,
+  "bs_ref": 0.24694845476650967
+ },
+ "amikacin|16|10": {
+  "pihat_train": 0.3152647975077882,
+  "n_train_decidable": 1605,
+  "bs_ref": 0.21587290496016148
+ },
+ "amikacin|16|11": {
+  "pihat_train": 0.3190537084398977,
+  "n_train_decidable": 1564,
+  "bs_ref": 0.21725843957064647
+ },
+ "amikacin|16|12": {
+  "pihat_train": 0.09800664451827243,
+  "n_train_decidable": 1204,
+  "bs_ref": 0.08840134214854141
+ },
+ "amikacin|16|13": {
+  "pihat_train": 0.32364096080910243,
+  "n_train_decidable": 1582,
+  "bs_ref": 0.21889748929566347
+ },
+ "amikacin|16|14": {
+  "pihat_train": 0.3197747183979975,
+  "n_train_decidable": 1598,
+  "bs_ref": 0.21751884787147888
+ },
+ "amikacin|16|15": {
+  "pihat_train": 0.3494060097833683,
+  "n_train_decidable": 1431,
+  "bs_ref": 0.22732145011063304
+ }
+}

@@ -1,0 +1,919 @@
+{
+ "M1": {
+  "piperacillin_tazobactam|6": {
+   "loss": 1.2118118630448294,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 499
+  },
+  "piperacillin_tazobactam|7": {
+   "loss": 1.1900620713893317,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 500
+  },
+  "piperacillin_tazobactam|8": {
+   "loss": 1.4244643195169635,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 500
+  },
+  "piperacillin_tazobactam|10": {
+   "loss": 1.2117940124741569,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 473
+  },
+  "piperacillin_tazobactam|11": {
+   "loss": 1.2862858467738914,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 388
+  },
+  "piperacillin_tazobactam|12": {
+   "loss": 1.4999503986187932,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 239
+  },
+  "piperacillin_tazobactam|13": {
+   "loss": 1.191060241688322,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 488
+  },
+  "piperacillin_tazobactam|14": {
+   "loss": 1.2054472686486608,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 438
+  },
+  "piperacillin_tazobactam|15": {
+   "loss": 1.2343552986356139,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 247
+  },
+  "meropenem|6": {
+   "loss": 0.7613586369734585,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 130
+  },
+  "meropenem|7": {
+   "loss": 0.7508026832383047,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 138
+  },
+  "meropenem|8": {
+   "loss": 0.6635799366790524,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 310
+  },
+  "meropenem|10": {
+   "loss": 0.7763146763892674,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 132
+  },
+  "meropenem|11": {
+   "loss": 0.7356632556325973,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 151
+  },
+  "meropenem|12": {
+   "loss": 0.7407057249470618,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 177
+  },
+  "meropenem|13": {
+   "loss": 0.7292944192500148,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 118
+  },
+  "meropenem|14": {
+   "loss": 0.6893983305356874,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 174
+  },
+  "meropenem|15": {
+   "loss": 0.7893311609662783,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 120
+  },
+  "imipenem|6": {
+   "loss": 1.0887012315812046,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 422
+  },
+  "imipenem|7": {
+   "loss": 1.0904367592048758,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 97
+  },
+  "imipenem|8": {
+   "loss": 0.9320745578470443,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 1.0,
+   "rounds": 500
+  },
+  "imipenem|10": {
+   "loss": 1.1136928778781898,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 113
+  },
+  "imipenem|11": {
+   "loss": 1.0415627446317304,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 123
+  },
+  "imipenem|12": {
+   "loss": 1.0236552654770668,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 1.5,
+   "rounds": 63
+  },
+  "imipenem|13": {
+   "loss": 1.0931288194027886,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 153
+  },
+  "imipenem|14": {
+   "loss": 1.0244132275649835,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 114
+  },
+  "imipenem|15": {
+   "loss": 1.1041799460225494,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 92
+  },
+  "cefepime|6": {
+   "loss": 1.29683528899659,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 145
+  },
+  "cefepime|7": {
+   "loss": 1.3207252755802488,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 251
+  },
+  "cefepime|8": {
+   "loss": 1.163384246263729,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 339
+  },
+  "cefepime|10": {
+   "loss": 1.304721171983536,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 139
+  },
+  "cefepime|11": {
+   "loss": 1.359446907104034,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 124
+  },
+  "cefepime|12": {
+   "loss": 1.2820127493033824,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 92
+  },
+  "cefepime|13": {
+   "loss": 1.3088861608964049,
+   "depth": 5,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 142
+  },
+  "cefepime|14": {
+   "loss": 1.2785398975462563,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 400
+  },
+  "cefepime|15": {
+   "loss": 1.271545272948039,
+   "depth": 3,
+   "family": "logistic",
+   "sigma": 2.0,
+   "rounds": 168
+  }
+ },
+ "a1": {
+  "piperacillin_tazobactam|16|6": {
+   "loss": 0.34682840316034014,
+   "depth": 5,
+   "rounds": 291
+  },
+  "piperacillin_tazobactam|16|7": {
+   "loss": 0.3497002250810177,
+   "depth": 5,
+   "rounds": 352
+  },
+  "piperacillin_tazobactam|16|8": {
+   "loss": 0.4022602686092078,
+   "depth": 3,
+   "rounds": 190
+  },
+  "piperacillin_tazobactam|16|10": {
+   "loss": 0.35469396259109753,
+   "depth": 5,
+   "rounds": 243
+  },
+  "piperacillin_tazobactam|16|11": {
+   "loss": 0.3555537983777147,
+   "depth": 5,
+   "rounds": 206
+  },
+  "piperacillin_tazobactam|16|12": {
+   "loss": 0.4076606299574128,
+   "depth": 3,
+   "rounds": 365
+  },
+  "piperacillin_tazobactam|16|13": {
+   "loss": 0.33974389018405643,
+   "depth": 3,
+   "rounds": 495
+  },
+  "piperacillin_tazobactam|16|14": {
+   "loss": 0.34870450910554507,
+   "depth": 5,
+   "rounds": 320
+  },
+  "piperacillin_tazobactam|16|15": {
+   "loss": 0.3290576352564793,
+   "depth": 3,
+   "rounds": 493
+  },
+  "piperacillin_tazobactam|32|6": {
+   "loss": 0.4403351957163747,
+   "depth": 5,
+   "rounds": 217
+  },
+  "piperacillin_tazobactam|32|7": {
+   "loss": 0.4339893144466842,
+   "depth": 5,
+   "rounds": 308
+  },
+  "piperacillin_tazobactam|32|8": {
+   "loss": 0.4933752760516654,
+   "depth": 5,
+   "rounds": 211
+  },
+  "piperacillin_tazobactam|32|10": {
+   "loss": 0.43626165553603585,
+   "depth": 5,
+   "rounds": 221
+  },
+  "piperacillin_tazobactam|32|11": {
+   "loss": 0.46918544060483397,
+   "depth": 5,
+   "rounds": 261
+  },
+  "piperacillin_tazobactam|32|12": {
+   "loss": 0.5208011312948357,
+   "depth": 3,
+   "rounds": 423
+  },
+  "piperacillin_tazobactam|32|13": {
+   "loss": 0.43614966017876805,
+   "depth": 3,
+   "rounds": 293
+  },
+  "piperacillin_tazobactam|32|14": {
+   "loss": 0.44871713857592666,
+   "depth": 5,
+   "rounds": 355
+  },
+  "piperacillin_tazobactam|32|15": {
+   "loss": 0.46704495997493967,
+   "depth": 5,
+   "rounds": 111
+  },
+  "meropenem|4|6": {
+   "loss": 0.3672854433486637,
+   "depth": 3,
+   "rounds": 136
+  },
+  "meropenem|4|7": {
+   "loss": 0.3445494826498223,
+   "depth": 5,
+   "rounds": 130
+  },
+  "meropenem|4|8": {
+   "loss": 0.26434956408314,
+   "depth": 3,
+   "rounds": 399
+  },
+  "meropenem|4|10": {
+   "loss": 0.3545547828255314,
+   "depth": 5,
+   "rounds": 104
+  },
+  "meropenem|4|11": {
+   "loss": 0.3553437016167342,
+   "depth": 5,
+   "rounds": 126
+  },
+  "meropenem|4|12": {
+   "loss": 0.3484043690839168,
+   "depth": 3,
+   "rounds": 83
+  },
+  "meropenem|4|13": {
+   "loss": 0.3555070518867198,
+   "depth": 3,
+   "rounds": 129
+  },
+  "meropenem|4|14": {
+   "loss": 0.2944166102248488,
+   "depth": 3,
+   "rounds": 188
+  },
+  "meropenem|4|15": {
+   "loss": 0.3865389254124573,
+   "depth": 5,
+   "rounds": 81
+  },
+  "imipenem|4|6": {
+   "loss": 0.25727442862889494,
+   "depth": 3,
+   "rounds": 184
+  },
+  "imipenem|4|7": {
+   "loss": 0.2719412860314492,
+   "depth": 3,
+   "rounds": 163
+  },
+  "imipenem|4|8": {
+   "loss": 0.24119627076278,
+   "depth": 3,
+   "rounds": 408
+  },
+  "imipenem|4|10": {
+   "loss": 0.2646583852158341,
+   "depth": 3,
+   "rounds": 183
+  },
+  "imipenem|4|11": {
+   "loss": 0.2689943651193103,
+   "depth": 3,
+   "rounds": 124
+  },
+  "imipenem|4|12": {
+   "loss": 0.2826787428759271,
+   "depth": 5,
+   "rounds": 120
+  },
+  "imipenem|4|13": {
+   "loss": 0.26039054375630755,
+   "depth": 3,
+   "rounds": 129
+  },
+  "imipenem|4|14": {
+   "loss": 0.20902356641060615,
+   "depth": 3,
+   "rounds": 486
+  },
+  "imipenem|4|15": {
+   "loss": 0.3159410139100032,
+   "depth": 3,
+   "rounds": 136
+  },
+  "cefepime|16|6": {
+   "loss": 0.5480710553566462,
+   "depth": 5,
+   "rounds": 110
+  },
+  "cefepime|16|7": {
+   "loss": 0.5808419020274327,
+   "depth": 3,
+   "rounds": 197
+  },
+  "cefepime|16|8": {
+   "loss": 0.4671468483548199,
+   "depth": 3,
+   "rounds": 307
+  },
+  "cefepime|16|10": {
+   "loss": 0.5663863306433031,
+   "depth": 3,
+   "rounds": 271
+  },
+  "cefepime|16|11": {
+   "loss": 0.5680735584790246,
+   "depth": 5,
+   "rounds": 66
+  },
+  "cefepime|16|12": {
+   "loss": 0.5487488205068624,
+   "depth": 3,
+   "rounds": 112
+  },
+  "cefepime|16|13": {
+   "loss": 0.5749735473668622,
+   "depth": 5,
+   "rounds": 91
+  },
+  "cefepime|16|14": {
+   "loss": 0.5437847307636702,
+   "depth": 3,
+   "rounds": 165
+  },
+  "cefepime|16|15": {
+   "loss": 0.5690885742979749,
+   "depth": 3,
+   "rounds": 120
+  },
+  "gentamicin|16|6": {
+   "loss": 0.24531603982710518,
+   "depth": 3,
+   "rounds": 357
+  },
+  "gentamicin|16|7": {
+   "loss": 0.2573192414714692,
+   "depth": 3,
+   "rounds": 430
+  },
+  "gentamicin|16|8": {
+   "loss": 0.25315445499798245,
+   "depth": 5,
+   "rounds": 204
+  },
+  "gentamicin|16|10": {
+   "loss": 0.2524178764519836,
+   "depth": 3,
+   "rounds": 327
+  },
+  "gentamicin|16|11": {
+   "loss": 0.2318265301577281,
+   "depth": 5,
+   "rounds": 211
+  },
+  "gentamicin|16|12": {
+   "loss": 0.20636884946103426,
+   "depth": 5,
+   "rounds": 191
+  },
+  "gentamicin|16|13": {
+   "loss": 0.2615988682470881,
+   "depth": 3,
+   "rounds": 396
+  },
+  "gentamicin|16|14": {
+   "loss": 0.25570837427885906,
+   "depth": 3,
+   "rounds": 403
+  },
+  "gentamicin|16|15": {
+   "loss": 0.22017072934116125,
+   "depth": 3,
+   "rounds": 331
+  },
+  "tobramycin|16|6": {
+   "loss": 0.4537440155089568,
+   "depth": 3,
+   "rounds": 185
+  },
+  "tobramycin|16|7": {
+   "loss": 0.5014273459105523,
+   "depth": 5,
+   "rounds": 157
+  },
+  "tobramycin|16|8": {
+   "loss": 0.458891142857501,
+   "depth": 3,
+   "rounds": 136
+  },
+  "tobramycin|16|10": {
+   "loss": 0.4605418120690811,
+   "depth": 3,
+   "rounds": 499
+  },
+  "tobramycin|16|11": {
+   "loss": 0.44761656220543744,
+   "depth": 5,
+   "rounds": 459
+  },
+  "tobramycin|16|12": {
+   "loss": 0.3862224805392632,
+   "depth": 3,
+   "rounds": 141
+  },
+  "tobramycin|16|13": {
+   "loss": 0.41687465494022913,
+   "depth": 5,
+   "rounds": 302
+  },
+  "tobramycin|16|14": {
+   "loss": 0.4930659234845309,
+   "depth": 5,
+   "rounds": 349
+  },
+  "tobramycin|16|15": {
+   "loss": 0.44673664245592687,
+   "depth": 3,
+   "rounds": 497
+  },
+  "amikacin|64|6": {
+   "loss": 0.28833415448223215,
+   "depth": 5,
+   "rounds": 356
+  },
+  "amikacin|64|7": {
+   "loss": 0.314203471197951,
+   "depth": 5,
+   "rounds": 162
+  },
+  "amikacin|64|8": {
+   "loss": 0.263073470175208,
+   "depth": 3,
+   "rounds": 213
+  },
+  "amikacin|64|10": {
+   "loss": 0.30400688913371693,
+   "depth": 3,
+   "rounds": 260
+  },
+  "amikacin|64|11": {
+   "loss": 0.30495938854433,
+   "depth": 5,
+   "rounds": 98
+  },
+  "amikacin|64|12": {
+   "loss": 0.16721990436475642,
+   "depth": 3,
+   "rounds": 89
+  },
+  "amikacin|64|13": {
+   "loss": 0.2871187556164938,
+   "depth": 5,
+   "rounds": 161
+  },
+  "amikacin|64|14": {
+   "loss": 0.29857512346759757,
+   "depth": 3,
+   "rounds": 195
+  },
+  "amikacin|64|15": {
+   "loss": 0.35377458774547765,
+   "depth": 3,
+   "rounds": 173
+  },
+  "amikacin|8|6": {
+   "loss": 0.3217283782159916,
+   "depth": 5,
+   "rounds": 251
+  },
+  "amikacin|8|7": {
+   "loss": 0.341624623243294,
+   "depth": 5,
+   "rounds": 127
+  },
+  "amikacin|8|8": {
+   "loss": 0.3361690655537221,
+   "depth": 5,
+   "rounds": 360
+  },
+  "amikacin|8|10": {
+   "loss": 0.330845463367059,
+   "depth": 3,
+   "rounds": 152
+  },
+  "amikacin|8|11": {
+   "loss": 0.33147761828899097,
+   "depth": 3,
+   "rounds": 299
+  },
+  "amikacin|8|12": {
+   "loss": 0.38019987974804037,
+   "depth": 3,
+   "rounds": 343
+  },
+  "amikacin|8|13": {
+   "loss": 0.3444125766489999,
+   "depth": 3,
+   "rounds": 206
+  },
+  "amikacin|8|14": {
+   "loss": 0.3922600546070798,
+   "depth": 3,
+   "rounds": 257
+  },
+  "amikacin|8|15": {
+   "loss": 0.3611477378402742,
+   "depth": 3,
+   "rounds": 182
+  }
+ },
+ "b": {
+  "piperacillin_tazobactam|6": {
+   "loss": 2.4057615272148447,
+   "depth": 5,
+   "rounds": 240,
+   "sigma_b": 1.4418976564328496,
+   "n_inner_oof": 1757
+  },
+  "piperacillin_tazobactam|7": {
+   "loss": 2.4159414145275804,
+   "depth": 5,
+   "rounds": 200,
+   "sigma_b": 1.4399767045780683,
+   "n_inner_oof": 1708
+  },
+  "piperacillin_tazobactam|8": {
+   "loss": 2.9145596712321638,
+   "depth": 5,
+   "rounds": 82,
+   "sigma_b": 1.592654450354402,
+   "n_inner_oof": 1172
+  },
+  "piperacillin_tazobactam|10": {
+   "loss": 2.4158018257976286,
+   "depth": 5,
+   "rounds": 164,
+   "sigma_b": 1.4290657949494612,
+   "n_inner_oof": 1715
+  },
+  "piperacillin_tazobactam|11": {
+   "loss": 2.634532637890016,
+   "depth": 5,
+   "rounds": 66,
+   "sigma_b": 1.478443436001752,
+   "n_inner_oof": 1643
+  },
+  "piperacillin_tazobactam|12": {
+   "loss": 2.9737539944785154,
+   "depth": 5,
+   "rounds": 72,
+   "sigma_b": 1.5931745196470206,
+   "n_inner_oof": 1313
+  },
+  "piperacillin_tazobactam|13": {
+   "loss": 2.417864839076614,
+   "depth": 5,
+   "rounds": 114,
+   "sigma_b": 1.4361244654230478,
+   "n_inner_oof": 1688
+  },
+  "piperacillin_tazobactam|14": {
+   "loss": 2.3324721818504432,
+   "depth": 5,
+   "rounds": 118,
+   "sigma_b": 1.4215951683863925,
+   "n_inner_oof": 1684
+  },
+  "piperacillin_tazobactam|15": {
+   "loss": 2.4816251312226627,
+   "depth": 5,
+   "rounds": 102,
+   "sigma_b": 1.3967004486080992,
+   "n_inner_oof": 1488
+  },
+  "meropenem|6": {
+   "loss": 2.490978341757258,
+   "depth": 3,
+   "rounds": 184,
+   "sigma_b": 1.5943741228176942,
+   "n_inner_oof": 1678
+  },
+  "meropenem|7": {
+   "loss": 2.380651459541019,
+   "depth": 3,
+   "rounds": 111,
+   "sigma_b": 1.524241518163629,
+   "n_inner_oof": 1637
+  },
+  "meropenem|8": {
+   "loss": 2.4070329322377733,
+   "depth": 5,
+   "rounds": 134,
+   "sigma_b": 1.5317187417836962,
+   "n_inner_oof": 1090
+  },
+  "meropenem|10": {
+   "loss": 2.3743947079499232,
+   "depth": 3,
+   "rounds": 189,
+   "sigma_b": 1.5400008603916449,
+   "n_inner_oof": 1629
+  },
+  "meropenem|11": {
+   "loss": 2.7679985938308986,
+   "depth": 3,
+   "rounds": 296,
+   "sigma_b": 1.6190347765559543,
+   "n_inner_oof": 1590
+  },
+  "meropenem|12": {
+   "loss": 2.6466339351090515,
+   "depth": 5,
+   "rounds": 59,
+   "sigma_b": 1.5957560988375075,
+   "n_inner_oof": 1215
+  },
+  "meropenem|13": {
+   "loss": 2.475222795630991,
+   "depth": 3,
+   "rounds": 160,
+   "sigma_b": 1.544176816022642,
+   "n_inner_oof": 1609
+  },
+  "meropenem|14": {
+   "loss": 2.2783085213286407,
+   "depth": 5,
+   "rounds": 102,
+   "sigma_b": 1.473785474828794,
+   "n_inner_oof": 1621
+  },
+  "meropenem|15": {
+   "loss": 2.3750215934383823,
+   "depth": 3,
+   "rounds": 85,
+   "sigma_b": 1.5163971279027457,
+   "n_inner_oof": 1451
+  },
+  "imipenem|6": {
+   "loss": 2.5478612851314217,
+   "depth": 3,
+   "rounds": 163,
+   "sigma_b": 1.6222500288382753,
+   "n_inner_oof": 1728
+  },
+  "imipenem|7": {
+   "loss": 2.3949938107650715,
+   "depth": 3,
+   "rounds": 124,
+   "sigma_b": 1.5153900699417542,
+   "n_inner_oof": 1675
+  },
+  "imipenem|8": {
+   "loss": 2.3329665513344104,
+   "depth": 3,
+   "rounds": 332,
+   "sigma_b": 1.5032804991078295,
+   "n_inner_oof": 1146
+  },
+  "imipenem|10": {
+   "loss": 2.5534888296092313,
+   "depth": 5,
+   "rounds": 151,
+   "sigma_b": 1.6310328753866592,
+   "n_inner_oof": 1690
+  },
+  "imipenem|11": {
+   "loss": 2.5185252163913514,
+   "depth": 5,
+   "rounds": 440,
+   "sigma_b": 1.621098571157642,
+   "n_inner_oof": 1614
+  },
+  "imipenem|12": {
+   "loss": 2.773078754599028,
+   "depth": 3,
+   "rounds": 73,
+   "sigma_b": 1.5847943374493838,
+   "n_inner_oof": 1266
+  },
+  "imipenem|13": {
+   "loss": 2.5170385440091336,
+   "depth": 3,
+   "rounds": 125,
+   "sigma_b": 1.5952828384606093,
+   "n_inner_oof": 1655
+  },
+  "imipenem|14": {
+   "loss": 2.102511448121186,
+   "depth": 5,
+   "rounds": 417,
+   "sigma_b": 1.4157479270286482,
+   "n_inner_oof": 1665
+  },
+  "imipenem|15": {
+   "loss": 2.6746368387214416,
+   "depth": 3,
+   "rounds": 179,
+   "sigma_b": 1.6770114241870384,
+   "n_inner_oof": 1481
+  },
+  "cefepime|6": {
+   "loss": 4.111975334959251,
+   "depth": 5,
+   "rounds": 133,
+   "sigma_b": 2.149343659128165,
+   "n_inner_oof": 1522
+  },
+  "cefepime|7": {
+   "loss": 4.2149788019586705,
+   "depth": 3,
+   "rounds": 378,
+   "sigma_b": 2.150110650597029,
+   "n_inner_oof": 1485
+  },
+  "cefepime|8": {
+   "loss": 2.9009964032878166,
+   "depth": 5,
+   "rounds": 84,
+   "sigma_b": 1.6897691582206906,
+   "n_inner_oof": 984
+  },
+  "cefepime|10": {
+   "loss": 4.275242521343216,
+   "depth": 5,
+   "rounds": 82,
+   "sigma_b": 2.1627815959912398,
+   "n_inner_oof": 1479
+  },
+  "cefepime|11": {
+   "loss": 4.411996537049316,
+   "depth": 5,
+   "rounds": 48,
+   "sigma_b": 2.213565167911564,
+   "n_inner_oof": 1440
+  },
+  "cefepime|12": {
+   "loss": 4.168265471583245,
+   "depth": 3,
+   "rounds": 93,
+   "sigma_b": 2.2480776084428813,
+   "n_inner_oof": 1108
+  },
+  "cefepime|13": {
+   "loss": 4.296366176458652,
+   "depth": 5,
+   "rounds": 53,
+   "sigma_b": 2.173750832917452,
+   "n_inner_oof": 1456
+  },
+  "cefepime|14": {
+   "loss": 3.967150059033358,
+   "depth": 5,
+   "rounds": 44,
+   "sigma_b": 2.1068146492179545,
+   "n_inner_oof": 1473
+  },
+  "cefepime|15": {
+   "loss": 4.243389719737378,
+   "depth": 3,
+   "rounds": 77,
+   "sigma_b": 2.2391223661573836,
+   "n_inner_oof": 1325
+  }
+ },
+ "bstated": {},
+ "lin": {}
+}

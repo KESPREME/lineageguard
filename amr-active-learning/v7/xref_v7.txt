@@ -1,0 +1,26 @@
+ERR Biased sampling driven by bacterial population str HTTP Error 429: Too Many Requests
+Q: Developing an in silico minimum inhibitory concentration pan 
+  -> 10.1101/193797 | Developing an
+                  <i>in silico</i>
+                  minimum inhibitory concentration panel test |  | [2017, 9, 25] | Nguyen
+ERR Optimising machine learning prediction of minimum  HTTP Error 429: Too Many Requests
+ERR Piperacillin/tazobactam-resistant, cephalosporin-s HTTP Error 429: Too Many Requests
+ERR Reconciling the potentially irreconcilable? Genoty HTTP Error 429: Too Many Requests
+ERR Assessing computational predictions of antimicrobi HTTP Error 429: Too Many Requests
+ERR Explainable Deep Learning Approach for Multilabel  HTTP Error 429: Too Many Requests
+ERR Resistance to piperacillin/tazobactam in Escherich HTTP Error 429: Too Many Requests
+ERR Extensive Gene Amplification as a Mechanism for Pi HTTP Error 429: Too Many Requests
+ERR Breaking Down the Breakpoints: Rationale for the 2 HTTP Error 429: Too Many Requests
+ERR Overview of changes in the Clinical and Laboratory HTTP Error 429: Too Many Requests
+ERR Confidence-based prediction of antibiotic resistan HTTP Error 429: Too Many Requests
+ERR Bridging generalizability and reproducibility in m HTTP Error 429: Too Many Requests
+ERR Neural networks combining curated resistance genes HTTP Error 429: Too Many Requests
+ERR Predictive power of whole-genome sequencing for an HTTP Error 429: Too Many Requests
+ERR Estimating the effect of antimicrobial resistance  HTTP Error 429: Too Many Requests
+ERR Carbapenem and cefoxitin resistance of Klebsiella  HTTP Error 429: Too Many Requests
+ERR Learning with noisy labels Natarajan Dhillon Ravik HTTP Error 429: Too Many Requests
+ERR Making deep neural networks robust to label noise: HTTP Error 429: Too Many Requests
+ERR Prediction of antimicrobial resistance in Gram-neg HTTP Error 429: Too Many Requests
+ERR Uncovering species- and drug-class-specific antimi HTTP Error 429: Too Many Requests
+Q: Rationale for revised cefepime breakpoints Enterobacteriacea 
+  -> 10.2139/ssrn.4669395 | Using the CLSI rAST Breakpoints of Enterobacteriaceae in Positive Blood Cultures |  | [2024] | Jin

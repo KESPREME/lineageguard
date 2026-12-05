@@ -1,0 +1,322 @@
+[
+  {
+    "doi": "10.1002/sim.1009",
+    "ok": true,
+    "title": "A refined method for the meta\u2010analysis of controlled clinical trials with binary outcome",
+    "author": "Hartung Joachim, Knapp Guido",
+    "container": "Statistics in Medicine",
+    "issued": "[[2001, 12, 20]]",
+    "type": "journal-article",
+    "page": "3875-3889",
+    "volume": "20",
+    "issue": "24"
+  },
+  {
+    "doi": "10.1007/s00122-014-2418-4",
+    "ok": true,
+    "title": "Training set optimization under population structure in genomic selection",
+    "author": "Isidro Julio, Jannink Jean-Luc, Akdemir Deniz, Poland Jesse, Heslot Nicolas, Sorrells Mark E.",
+    "container": "Theoretical and Applied Genetics",
+    "issued": "[[2014, 11, 1]]",
+    "type": "journal-article",
+    "page": "145-158",
+    "volume": "128",
+    "issue": "1"
+  },
+  {
+    "doi": "10.1007/s00122-019-03387-0",
+    "ok": true,
+    "title": "Training set determination for genomic selection",
+    "author": "Ou Jen-Hsiang, Liao Chen-Tuo",
+    "container": "Theoretical and Applied Genetics",
+    "issued": "[[2019, 7, 2]]",
+    "type": "journal-article",
+    "page": "2781-2792",
+    "volume": "132",
+    "issue": "10"
+  },
+  {
+    "doi": "10.1038/s41598-021-91456-0",
+    "ok": true,
+    "title": "AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence",
+    "author": "Feldgarden Michael, Brover Vyacheslav, Gonzalez-Escalona Narjol, Frye Jonathan G., Haendiges Julie, Haft Daniel H.",
+    "container": "Scientific Reports",
+    "issued": "[[2021, 6, 16]]",
+    "type": "journal-article",
+    "page": null,
+    "volume": "11",
+    "issue": "1"
+  },
+  {
+    "doi": "10.1073/pnas.2204569119",
+    "ok": true,
+    "title": "Conformal prediction under feedback covariate shift for biomolecular design",
+    "author": "Fannjiang Clara, Bates Stephen, Angelopoulos Anastasios N., Listgarten Jennifer, Jordan Michael I.",
+    "container": "Proceedings of the National Academy of Sciences",
+    "issued": "[[2022, 10, 18]]",
+    "type": "journal-article",
+    "page": null,
+    "volume": "119",
+    "issue": "43"
+  },
+  {
+    "doi": "10.1093/bioinformatics/bty539",
+    "ok": true,
+    "title": "pyseer: a comprehensive tool for microbial pangenome-wide association studies",
+    "author": "Lees John A, Galardini Marco, Bentley Stephen D, Weiser Jeffrey N, Corander Jukka",
+    "container": "Bioinformatics",
+    "issued": "[[2018, 7, 2]]",
+    "type": "journal-article",
+    "page": "4310-4312",
+    "volume": "34",
+    "issue": "24"
+  },
+  {
+    "doi": "10.1109/CVPR46437.2021.00719",
+    "ok": true,
+    "title": "Transferable Query Selection for Active Domain Adaptation",
+    "author": "Fu Bo, Cao Zhangjie, Wang Jianmin, Long Mingsheng",
+    "container": "2021 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "issued": "[[2021, 6]]",
+    "type": "proceedings-article",
+    "page": "7268-7277",
+    "volume": null,
+    "issue": null
+  },
+  {
+    "doi": "10.1128/mBio.01344-20",
+    "ok": true,
+    "title": "Improved Prediction of Bacterial Genotype-Phenotype Associations Using Interpretable Pangenome-Spanning Regressions",
+    "author": "Lees John A., Mai T. Tien, Galardini Marco, Wheeler Nicole E., Horsfield Samuel T., Parkhill Julian",
+    "container": "mBio",
+    "issued": "[[2020, 8, 25]]",
+    "type": "journal-article",
+    "page": null,
+    "volume": "11",
+    "issue": "4"
+  },
+  {
+    "doi": "10.1128/mbio.03431-25",
+    "ok": true,
+    "title": "Confidence-based prediction of antibiotic resistance at the patient level",
+    "author": "Inda-D\u00edaz Juan S., Johnning Anna, Hessel Magnus, Sj\u00f6berg Anders, Lokrantz Anna, Helldal Lisa",
+    "container": "mBio",
+    "issued": "[[2026, 2, 11]]",
+    "type": "journal-article",
+    "page": null,
+    "volume": "17",
+    "issue": "2"
+  },
+  {
+    "doi": "10.1177/15578666251396558",
+    "ok": true,
+    "title": "Conformal Prediction with Knowledge Graphs for Reliable Antimicrobial Resistance Detection with MALDI-TOF Mass Spectra",
+    "author": "Corvelo Benz Nina, Miranda Lucas, Chen Dexiong, Sattler Janko, Borgwardt Karsten",
+    "container": "Journal of Computational Biology",
+    "issued": "[[2025, 12, 31]]",
+    "type": "journal-article",
+    "page": "19-35",
+    "volume": "33",
+    "issue": "1"
+  },
+  {
+    "doi": "10.1186/s12711-015-0116-6",
+    "ok": true,
+    "title": "Optimization of genomic selection training populations with a genetic algorithm",
+    "author": "Akdemir Deniz, Sanchez Julio I, Jannink Jean-Luc",
+    "container": "Genetics Selection Evolution",
+    "issued": "[[2015, 5, 6]]",
+    "type": "journal-article",
+    "page": null,
+    "volume": "47",
+    "issue": "1"
+  },
+  {
+    "doi": "10.1214/23-AOS2276",
+    "ok": true,
+    "title": "Conformal prediction beyond exchangeability",
+    "author": "Barber Rina Foygel, Cand\u00e8s Emmanuel J., Ramdas Aaditya, Tibshirani Ryan J.",
+    "container": "The Annals of Statistics",
+    "issued": "[[2023, 4, 1]]",
+    "type": "journal-article",
+    "page": "816-845",
+    "volume": "51",
+    "issue": "2"
+  },
+  {
+    "doi": "10.1371/journal.pbio.3003539",
+    "ok": true,
+    "title": "Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance",
+    "author": "Yu Yanying, Wheeler Nicole E., Barquist Lars",
+    "container": "PLOS Biology",
+    "issued": "[[2025, 12, 16]]",
+    "type": "journal-article",
+    "page": "e3003539",
+    "volume": "23",
+    "issue": "12"
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1006258",
+    "ok": true,
+    "title": "Prediction of antibiotic resistance in Escherichia coli from large-scale pan-genome data",
+    "author": "Moradigaravand Danesh, Palm Martin, Farewell Anne, Mustonen Ville, Warringer Jonas, Parts Leopold",
+    "container": "PLOS Computational Biology",
+    "issued": "[[2018, 12, 14]]",
+    "type": "journal-article",
+    "page": "e1006258",
+    "volume": "14",
+    "issue": "12"
+  },
+  {
+    "doi": "10.1371/journal.pcbi.1007349",
+    "ok": true,
+    "title": "Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data",
+    "author": "Hicks Allison L., Wheeler Nicole, S\u00e1nchez-Bus\u00f3 Leonor, Rakeman Jennifer L., Harris Simon R., Grad Yonatan H.",
+    "container": "PLOS Computational Biology",
+    "issued": "[[2019, 9, 3]]",
+    "type": "journal-article",
+    "page": "e1007349",
+    "volume": "15",
+    "issue": "9"
+  },
+  {
+    "doi": "10.1534/genetics.108.094607",
+    "ok": true,
+    "title": "Selective Genotyping and Phenotyping Strategies in a Complex Trait Context",
+    "author": "Sen S\u0301aunak, Johannes Frank, Broman Karl W",
+    "container": "Genetics",
+    "issued": "[[2009, 4, 1]]",
+    "type": "journal-article",
+    "page": "1613-1626",
+    "volume": "181",
+    "issue": "4"
+  },
+  {
+    "doi": "10.1534/genetics.112.141473",
+    "ok": true,
+    "title": "Maximizing the Reliability of Genomic Selection by Optimizing the Calibration Set of Reference Individuals: Comparison of Methods in Two Diverse Groups of Maize Inbreds (<i>Zea mays</i>L.)",
+    "author": "Rincent R, Lalo\u00eb D, Nicolas S, Altmann T, Brunel D, Revilla P",
+    "container": "Genetics",
+    "issued": "[[2012, 10, 1]]",
+    "type": "journal-article",
+    "page": "715-728",
+    "volume": "192",
+    "issue": "2"
+  },
+  {
+    "doi": "10.48550/arXiv.1112.5745",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.1708.00489",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.1904.06019",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.1904.07848",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.1906.03671",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.1906.08158",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.2010.08666",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.2101.11665",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.2103.03757",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.2107.00717",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.2208.02814",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.48550/arXiv.2310.01262",
+    "ok": false,
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "doi": "10.64898/2026.08.26.747358",
+    "ok": true,
+    "title": "Bayesian adaptive experimental design for efficient microbial genome-wide association studies",
+    "author": "Helekal David, Blomqvist Sofia O. P., Mukherjee Aditi, Bowcutt Bailey, Palace Samantha G., Grad Yonatan H.",
+    "container": "",
+    "issued": "[[2026, 8, 31]]",
+    "type": "posted-content",
+    "page": null,
+    "volume": null,
+    "issue": null
+  },
+  {
+    "arxiv": "2106.15324",
+    "ok": true,
+    "titles": "Effective Evaluation of Deep Active Learning on Image Classification Tasks",
+    "authors": [
+      "Nathan Beck",
+      "Durga Sivasubramanian",
+      "Apurva Dani",
+      "Ganesh Ramakrishnan",
+      "Rishabh Iyer"
+    ]
+  },
+  {
+    "arxiv": "2106.09675",
+    "ok": true,
+    "titles": "Gone Fishing: Neural Active Learning with Fisher Embeddings",
+    "authors": [
+      "Jordan T. Ash",
+      "Surbhi Goel",
+      "Akshay Krishnamurthy",
+      "Sham Kakade"
+    ]
+  },
+  {
+    "arxiv": "2202.02794",
+    "ok": true,
+    "titles": "Active Learning on a Budget: Opposite Strategies Suit High and Low Budgets",
+    "authors": [
+      "Guy Hacohen",
+      "Avihu Dekel",
+      "Daphna Weinshall"
+    ]
+  },
+  {
+    "arxiv": "2205.11320",
+    "ok": true,
+    "titles": "Active Learning Through a Covering Lens",
+    "authors": [
+      "Ofer Yehuda",
+      "Avihu Dekel",
+      "Guy Hacohen",
+      "Daphna Weinshall"
+    ]
+  }
+]

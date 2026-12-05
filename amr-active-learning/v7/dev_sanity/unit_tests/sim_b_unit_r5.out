@@ -1,0 +1,22 @@
+
+## (1) uncensored (LO=-20,HI=20), normal truth, sigma .8
+ m=1 cens=0.00 oracle=0.0900 M1=0.0901 | b_stated_N:0.0901 b_stated_L:0.0901 b_2c_N:0.0901 b_2c_L:0.0901 | dBSS(M1-b)/ref: stated_N=0.0004 2c_N=0.0004 M1_gauss-vs-2c_N=0.0004
+ m=2 cens=0.00 oracle=0.1076 M1=0.1077 | b_stated_N:0.1078 b_stated_L:0.1077 b_2c_N:0.1078 b_2c_L:0.1077 | dBSS(M1-b)/ref: stated_N=0.0004 2c_N=0.0004 M1_gauss-vs-2c_N=0.0004
+ m=3 cens=0.00 oracle=0.0892 M1=0.0892 | b_stated_N:0.0893 b_stated_L:0.0892 b_2c_N:0.0893 b_2c_L:0.0892 | dBSS(M1-b)/ref: stated_N=0.0006 2c_N=0.0006 M1_gauss-vs-2c_N=0.0006
+ m=4 cens=0.00 oracle=0.0529 M1=0.0529 | b_stated_N:0.0530 b_stated_L:0.0530 b_2c_N:0.0530 b_2c_L:0.0530 | dBSS(M1-b)/ref: stated_N=0.0002 2c_N=0.0002 M1_gauss-vs-2c_N=0.0002
+
+## (2) heavy censoring LO=1,HI=4, normal truth
+ m=2 cens=0.45 oracle=0.1031 M1=0.1031 | b_stated_N:0.1270 b_stated_L:0.1280 b_2c_N:0.1255 b_2c_L:0.1264 | dBSS(M1-b)/ref: stated_N=0.1006 2c_N=0.0941 M1_gauss-vs-2c_N=0.0941
+ m=3 cens=0.45 oracle=0.1031 M1=0.1031 | b_stated_N:0.1060 b_stated_L:0.1048 b_2c_N:0.1073 b_2c_L:0.1062 | dBSS(M1-b)/ref: stated_N=0.0125 2c_N=0.0180 M1_gauss-vs-2c_N=0.0180
+ m=4 cens=0.45 oracle=0.0717 M1=0.0717 | b_stated_N:0.0851 b_stated_L:0.0862 b_2c_N:0.0755 b_2c_L:0.0755 | dBSS(M1-b)/ref: stated_N=0.0874 2c_N=0.0244 M1_gauss-vs-2c_N=0.0244
+
+## (3a) family confound: logistic truth, light cens, scale .5
+ m=1 cens=0.14 oracle=0.0970 M1=0.0971 | b_stated_N:0.0983 b_stated_L:0.0982 b_2c_N:0.0982 b_2c_L:0.0981 | dBSS(M1-b)/ref: stated_N=0.0063 2c_N=0.0057 M1_gauss-vs-2c_N=0.0054
+ m=2 cens=0.14 oracle=0.1154 M1=0.1154 | b_stated_N:0.1161 b_stated_L:0.1157 b_2c_N:0.1162 b_2c_L:0.1158 | dBSS(M1-b)/ref: stated_N=0.0028 2c_N=0.0030 M1_gauss-vs-2c_N=0.0027
+ m=3 cens=0.14 oracle=0.0969 M1=0.0969 | b_stated_N:0.0976 b_stated_L:0.0972 b_2c_N:0.0974 b_2c_L:0.0971 | dBSS(M1-b)/ref: stated_N=0.0031 2c_N=0.0026 M1_gauss-vs-2c_N=0.0020
+ m=4 cens=0.14 oracle=0.0592 M1=0.0592 | b_stated_N:0.0599 b_stated_L:0.0600 b_2c_N:0.0596 b_2c_L:0.0596 | dBSS(M1-b)/ref: stated_N=0.0069 2c_N=0.0039 M1_gauss-vs-2c_N=0.0033
+
+## (3b) family confound: logistic truth, heavy cens
+ m=2 cens=0.46 oracle=0.1101 M1=0.1101 | b_stated_N:0.1336 b_stated_L:0.1347 b_2c_N:0.1322 b_2c_L:0.1332 | dBSS(M1-b)/ref: stated_N=0.0992 2c_N=0.0935 M1_gauss-vs-2c_N=0.0931
+ m=3 cens=0.46 oracle=0.1093 M1=0.1093 | b_stated_N:0.1127 b_stated_L:0.1113 b_2c_N:0.1142 b_2c_L:0.1129 | dBSS(M1-b)/ref: stated_N=0.0142 2c_N=0.0206 M1_gauss-vs-2c_N=0.0200
+ m=4 cens=0.46 oracle=0.0792 M1=0.0792 | b_stated_N:0.0932 b_stated_L:0.0945 b_2c_N:0.0831 b_2c_L:0.0831 | dBSS(M1-b)/ref: stated_N=0.0887 2c_N=0.0247 M1_gauss-vs-2c_N=0.0242

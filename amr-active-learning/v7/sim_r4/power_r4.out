@@ -1,0 +1,21 @@
+r3 check, margin .02, true diff 0, G=9
+0.025 [np.float64(0.75), np.float64(0.42), np.float64(0.18)]
+0.0125 [np.float64(0.61), np.float64(0.29), np.float64(0.11)]
+margin .02, true diff -.01 (G=9, a=.025): [np.float64(0.26), np.float64(0.14), np.float64(0.08)]
+margin .03, true diff 0 (G=9,a=.025): [np.float64(0.97), np.float64(0.75), np.float64(0.35)]
+G=9 alpha=0.025: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.26), np.float64(0.51), np.float64(0.75), np.float64(0.91), np.float64(0.97), np.float64(1.0)]
+G=9 alpha=0.0125: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.17), np.float64(0.37), np.float64(0.61), np.float64(0.82), np.float64(0.93), np.float64(1.0)]
+G=8 alpha=0.025: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.23), np.float64(0.45), np.float64(0.68), np.float64(0.86), np.float64(0.95), np.float64(1.0)]
+G=8 alpha=0.0125: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.14), np.float64(0.31), np.float64(0.53), np.float64(0.74), np.float64(0.88), np.float64(0.99)]
+G=7 alpha=0.025: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.2), np.float64(0.39), np.float64(0.6), np.float64(0.79), np.float64(0.91), np.float64(0.99)]
+G=7 alpha=0.0125: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.12), np.float64(0.26), np.float64(0.44), np.float64(0.64), np.float64(0.81), np.float64(0.97)]
+G=6 alpha=0.025: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.17), np.float64(0.32), np.float64(0.51), np.float64(0.69), np.float64(0.83), np.float64(0.97)]
+G=6 alpha=0.0125: k=[0.5, 0.75, 1, 1.25, 1.5, 2] power= [np.float64(0.1), np.float64(0.2), np.float64(0.35), np.float64(0.52), np.float64(0.69), np.float64(0.91)]
+NB-style variance inflation (equal-size folds, G=9): 2.125 SE x 1.458
+power with SD inflated by sqrt(f), G=9, a=.025, margin .02 true 0: [np.float64(0.44), np.float64(0.23), np.float64(0.11)]
+same, a=.0125: [np.float64(0.31), np.float64(0.14), np.float64(0.06)]
+margin .03 BSS leg, a=.0125, true 0, G=9, SD(dBSS)=.02,.03,.05: [np.float64(0.93), np.float64(0.61), np.float64(0.24)]
+same with NB inflation: [np.float64(0.64), np.float64(0.31), np.float64(0.12)]
+IUT example SD(dAUC)=.03, SD(dBSS)=.03: min= 0.29 product(indep.)= 0.18
+max |(d1-d0) - 2(p2-p1)|: 2.220446049250313e-16
+direct y=1 check: 2.220446049250313e-16

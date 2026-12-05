@@ -1,0 +1,181 @@
+{
+  "hardware": {
+    "cpu_model": "Intel(R) Xeon(R) Processor",
+    "cpus": 8,
+    "mem_total_kb": 16386416,
+    "swap_kb": 0,
+    "gpu": "none (nvidia-smi not found; no CUDA device on this box)",
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41"
+  },
+  "note": "Synthetic features and labels only. No real AST labels were used.",
+  "lightgbm": "4.7.0",
+  "torch": "2.7.1+cpu",
+  "results": [
+    {
+      "name": "committee_5x_lightgbm_200_njobs1",
+      "wall_seconds": 9.1785,
+      "n_train": 2050,
+      "n_pool": 800,
+      "p": 5000
+    },
+    {
+      "name": "l2_logit_liblinear",
+      "wall_seconds": 0.1133,
+      "n_train": 2050,
+      "p": 5000
+    },
+    {
+      "name": "score_bald_like",
+      "wall_seconds": 0.0,
+      "note": "included in committee; vectorized cost negligible"
+    },
+    {
+      "name": "pool_jaccard_800x5000_numpy",
+      "wall_seconds": 0.0149,
+      "n": 800,
+      "p": 5000
+    },
+    {
+      "name": "greedy_FL_b10_n800",
+      "wall_seconds": 0.0205,
+      "tau": 0.9465426206588745,
+      "chosen": [
+        675,
+        277,
+        320,
+        449,
+        430,
+        230,
+        166,
+        289,
+        680,
+        528
+      ]
+    },
+    {
+      "name": "greedy_Dopt_b10_n800_p200",
+      "wall_seconds": 0.0161,
+      "chosen": [
+        80,
+        247,
+        451,
+        791,
+        4,
+        280,
+        600,
+        699,
+        677,
+        391
+      ],
+      "p_dopt": 200
+    },
+    {
+      "name": "per_round_sum_midsize_serial_njobs1",
+      "wall_seconds": 9.3433,
+      "pieces": [
+        9.1785,
+        0.1133,
+        0.0149,
+        0.0205,
+        0.0161
+      ]
+    },
+    {
+      "name": "committee_5x_lightgbm_200_njobs8",
+      "wall_seconds": 4.6319
+    },
+    {
+      "name": "numpy_sqeuclidean_1000x5000",
+      "wall_seconds": 0.0158,
+      "n": 1000,
+      "d": 5000,
+      "device": "cpu"
+    },
+    {
+      "name": "torch_cdist_L2_1000x5000",
+      "wall_seconds": 0.113,
+      "n": 1000,
+      "d": 5000,
+      "device": "cpu",
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "numpy_matmul_binary_1000x5000",
+      "wall_seconds": 0.0092,
+      "n": 1000,
+      "d": 5000,
+      "device": "cpu"
+    },
+    {
+      "name": "torch_matmul_binary_1000x5000",
+      "wall_seconds": 0.1143,
+      "n": 1000,
+      "d": 5000,
+      "device": "cpu"
+    },
+    {
+      "name": "numpy_sqeuclidean_3000x5000",
+      "wall_seconds": 0.1178,
+      "n": 3000,
+      "d": 5000,
+      "device": "cpu"
+    },
+    {
+      "name": "torch_cdist_L2_3000x5000",
+      "wall_seconds": 0.2626,
+      "n": 3000,
+      "d": 5000,
+      "device": "cpu",
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "numpy_matmul_binary_3000x5000",
+      "wall_seconds": 0.0524,
+      "n": 3000,
+      "d": 5000,
+      "device": "cpu"
+    },
+    {
+      "name": "torch_matmul_binary_3000x5000",
+      "wall_seconds": 0.164,
+      "n": 3000,
+      "d": 5000,
+      "device": "cpu"
+    },
+    {
+      "name": "numpy_sqeuclidean_3000x2000",
+      "wall_seconds": 0.17,
+      "n": 3000,
+      "d": 2000,
+      "device": "cpu"
+    },
+    {
+      "name": "torch_cdist_L2_3000x2000",
+      "wall_seconds": 0.0608,
+      "n": 3000,
+      "d": 2000,
+      "device": "cpu",
+      "torch": "2.7.1+cpu"
+    },
+    {
+      "name": "numpy_matmul_binary_3000x2000",
+      "wall_seconds": 0.0382,
+      "n": 3000,
+      "d": 2000,
+      "device": "cpu"
+    },
+    {
+      "name": "torch_matmul_binary_3000x2000",
+      "wall_seconds": 0.1185,
+      "n": 3000,
+      "d": 2000,
+      "device": "cpu"
+    },
+    {
+      "name": "gpu_distance_or_xgboost_cuda",
+      "wall_seconds": 0.0,
+      "measured": false,
+      "reason": "This box has no GPU; CUDA speedups were not measured."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "G_prime": 5,
+ "primary_set": [8, 10, 11, 12, 15],
+ "rule": "PLAN v7.0 §3 floor and §8 S2: G' < 6 -> no formal test of claim A or claim B; descriptive tables only; the claims are not made.",
+ "claim_A": {"tested": false, "result": "NOT MADE (no formal test; G' = 5 < 6)", "p_A1": null, "p_A2": null, "p_A": null, "lower_limits": null},
+ "claim_B": {"tested": false, "result": "NOT MADE (no formal test; G' = 5 < 6)", "p_B": null, "lower_limit": null},
+ "holm": {"performed": false, "reason": "no primary test exists when G' < 6"},
+ "sensitivities_corrected_t_and_genome_weighted_jackknife_t": {"performed": false, "reason": "they re-run Holm on claim tests that S2 does not allow"},
+ "descriptive_cluster_level_numbers": "loco_results_primary.json -> primary_endpoints_descriptive; per_cluster_scores_primary_set.csv"
+}

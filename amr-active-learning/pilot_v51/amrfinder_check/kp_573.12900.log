@@ -1,0 +1,12 @@
+Running: amrfinder -n pilot_v5/bench_assemblies/kp_573.12900.fna --organism Klebsiella_pneumoniae --plus -d amrfinder_db/latest --threads 2 -o pilot_v51/amrfinder_check/kp_573.12900.tsv
+Software directory: /workspace/lineageguard/al_redesign/amrfinder_env/bin/
+Software version: 4.2.7
+WARNING: This was compiled for running under bioconda, but $CONDA_PREFIX was not found
+Reverting to hard coded directory: /workspace/lineageguard/al_redesign/amrfinder_env/share/amrfinderplus/data/latest
+Database directory: /workspace/lineageguard/al_redesign/amrfinder_db/2026-10-29.1
+Database version: 2026-10-29.1
+AMRFinder translated nucleotide and mutation search
+Running tblastn
+Running blastn
+Making report
+amrfinder took 22 seconds to complete

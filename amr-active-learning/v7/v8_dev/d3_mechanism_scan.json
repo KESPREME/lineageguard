@@ -1,0 +1,2652 @@
+{
+ "counts": {
+  "ameneg": {
+   "A": 70,
+   "B": 372,
+   "c12S": 19,
+   "trR": 10
+  },
+  "single": {
+   "A": 260,
+   "B": 112,
+   "c12S": 20,
+   "trR": 20
+  },
+  "single_b": {
+   "A": 303,
+   "B": 311,
+   "c12S": 27,
+   "trR": 84
+  }
+ },
+ "pan/ameneg": {
+  "nA": 70,
+  "nB": 372,
+  "n_features_tested": 5354,
+  "perm_thr_maxabs_d": 0.234,
+  "n_sep_pos": 1293,
+  "n_candidate": 610,
+  "top10": [
+   {
+    "Gene": "group_28310",
+    "d": 1.0,
+    "fA": 1.0,
+    "fB": 0.0,
+    "f_c12S": 1.0,
+    "f_trR": 0.1,
+    "f_allc12": 0.996,
+    "f_alltr": 0.004,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_20353",
+    "d": 1.0,
+    "fA": 1.0,
+    "fB": 0.0,
+    "f_c12S": 1.0,
+    "f_trR": 0.1,
+    "f_allc12": 0.987,
+    "f_alltr": 0.004,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_11672",
+    "d": 1.0,
+    "fA": 1.0,
+    "fB": 0.0,
+    "f_c12S": 0.895,
+    "f_trR": 0.0,
+    "f_allc12": 0.965,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31915",
+    "d": 1.0,
+    "fA": 1.0,
+    "fB": 0.0,
+    "f_c12S": 1.0,
+    "f_trR": 0.0,
+    "f_allc12": 0.989,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "intS",
+    "d": 0.9919999837875366,
+    "fA": 1.0,
+    "fB": 0.00800000037997961,
+    "f_c12S": 1.0,
+    "f_trR": 0.1,
+    "f_allc12": 0.996,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "Prophage integrase IntS"
+   },
+   {
+    "Gene": "symE_1",
+    "d": 0.9869999885559082,
+    "fA": 1.0,
+    "fB": 0.013000000268220901,
+    "f_c12S": 1.0,
+    "f_trR": 0.1,
+    "f_allc12": 0.987,
+    "f_alltr": 0.014,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "Toxic protein SymE"
+   },
+   {
+    "Gene": "group_38638",
+    "d": 0.9869999885559082,
+    "fA": 1.0,
+    "fB": 0.013000000268220901,
+    "f_c12S": 1.0,
+    "f_trR": 0.1,
+    "f_allc12": 0.998,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31572",
+    "d": 0.9869999885559082,
+    "fA": 1.0,
+    "fB": 0.013000000268220901,
+    "f_c12S": 1.0,
+    "f_trR": 0.2,
+    "f_allc12": 0.989,
+    "f_alltr": 0.03,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_14259",
+    "d": 0.9869999885559082,
+    "fA": 1.0,
+    "fB": 0.013000000268220901,
+    "f_c12S": 1.0,
+    "f_trR": 0.1,
+    "f_allc12": 0.974,
+    "f_alltr": 0.014,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_38643",
+    "d": 0.9869999885559082,
+    "fA": 1.0,
+    "fB": 0.013000000268220901,
+    "f_c12S": 0.947,
+    "f_trR": 0.0,
+    "f_allc12": 0.991,
+    "f_alltr": 0.016,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   }
+  ],
+  "candidates": [
+   {
+    "Gene": "group_23681",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.858,
+    "f_alltr": 0.002,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25773",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.854,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25633",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.474,
+    "f_trR": 0.0,
+    "f_allc12": 0.813,
+    "f_alltr": 0.004,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_28136",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.632,
+    "f_trR": 0.0,
+    "f_allc12": 0.863,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_38499",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.856,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "azoR1",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.85,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "FMN-dependent NADH-azoreductase 1"
+   },
+   {
+    "Gene": "dmlR_16",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.854,
+    "f_alltr": 0.002,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "HTH-type transcriptional regulator DmlR"
+   },
+   {
+    "Gene": "group_14115",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.856,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Aminoalkylphosphonate N-acetyltransferase"
+   },
+   {
+    "Gene": "group_11627",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.858,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "cdhR_2",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.856,
+    "f_alltr": 0.002,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "HTH-type transcriptional regulator CdhR"
+   },
+   {
+    "Gene": "group_18844",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.858,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Phosphoserine phosphatase 1"
+   },
+   {
+    "Gene": "group_5431",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.856,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Oxamate amidohydrolase proenzyme"
+   },
+   {
+    "Gene": "group_21935",
+    "d": 0.9860000014305115,
+    "fA": 0.9860000014305115,
+    "fB": 0.0,
+    "f_c12S": 0.684,
+    "f_trR": 0.0,
+    "f_allc12": 0.858,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_28237",
+    "d": 0.984000027179718,
+    "fA": 1.0,
+    "fB": 0.01600000075995922,
+    "f_c12S": 0.789,
+    "f_trR": 0.0,
+    "f_allc12": 0.939,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_23200",
+    "d": 0.984000027179718,
+    "fA": 1.0,
+    "fB": 0.01600000075995922,
+    "f_c12S": 0.789,
+    "f_trR": 0.0,
+    "f_allc12": 0.93,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Diaminobutyrate--2-oxoglutarate aminotransferase"
+   }
+  ]
+ },
+ "snp/ameneg": {
+  "nA": 70,
+  "nB": 372,
+  "n_features_tested": 51,
+  "perm_thr_maxabs_d": 0.15,
+  "n_sep_pos": 25,
+  "n_candidate": 11,
+  "top10": [
+   {
+    "index": "1:1170260",
+    "d": 0.9290000200271606,
+    "fA": 0.9290000200271606,
+    "fB": 0.0,
+    "f_c12S": 0.737,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:1736033",
+    "d": 0.9290000200271606,
+    "fA": 0.9290000200271606,
+    "fB": 0.0,
+    "f_c12S": 0.789,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:361018",
+    "d": 0.9139999747276306,
+    "fA": 0.9139999747276306,
+    "fB": 0.0,
+    "f_c12S": 0.789,
+    "f_trR": 0.0,
+    "f_allc12": 0.819,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:419548",
+    "d": 0.9139999747276306,
+    "fA": 0.9139999747276306,
+    "fB": 0.0,
+    "f_c12S": 0.789,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:1284754",
+    "d": 0.9139999747276306,
+    "fA": 0.9139999747276306,
+    "fB": 0.0,
+    "f_c12S": 0.789,
+    "f_trR": 0.1,
+    "f_allc12": 0.817,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:1248956",
+    "d": 0.9039999842643738,
+    "fA": 0.9139999747276306,
+    "fB": 0.010999999940395355,
+    "f_c12S": 0.789,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:794284",
+    "d": 0.8999999761581421,
+    "fA": 0.8999999761581421,
+    "fB": 0.0,
+    "f_c12S": 0.789,
+    "f_trR": 0.1,
+    "f_allc12": 0.821,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:1857227",
+    "d": 0.8790000081062317,
+    "fA": 0.9139999747276306,
+    "fB": 0.03500000014901161,
+    "f_c12S": 0.789,
+    "f_trR": 0.1,
+    "f_allc12": 0.815,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:1857224",
+    "d": 0.8790000081062317,
+    "fA": 0.9139999747276306,
+    "fB": 0.03500000014901161,
+    "f_c12S": 0.789,
+    "f_trR": 0.1,
+    "f_allc12": 0.817,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false
+   },
+   {
+    "index": "1:891591",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.586,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   }
+  ],
+  "candidates": [
+   {
+    "index": "1:891591",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.586,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1436263",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.59,
+    "f_alltr": 0.002,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1375630",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.586,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1809383",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.588,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1809389",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.588,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1583192",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.59,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1498447",
+    "d": 0.8429999947547913,
+    "fA": 0.8429999947547913,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.59,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1213106",
+    "d": 0.8289999961853027,
+    "fA": 0.8289999961853027,
+    "fB": 0.0,
+    "f_c12S": 0.368,
+    "f_trR": 0.0,
+    "f_allc12": 0.588,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1290807",
+    "d": 0.42899999022483826,
+    "fA": 0.42899999022483826,
+    "fB": 0.0,
+    "f_c12S": 0.211,
+    "f_trR": 0.0,
+    "f_allc12": 0.298,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1407521",
+    "d": 0.2720000147819519,
+    "fA": 0.28600001335144043,
+    "fB": 0.013000000268220901,
+    "f_c12S": 0.053,
+    "f_trR": 0.0,
+    "f_allc12": 0.063,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1407519",
+    "d": 0.26899999380111694,
+    "fA": 0.2709999978542328,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.053,
+    "f_trR": 0.0,
+    "f_allc12": 0.057,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   }
+  ]
+ },
+ "pan/single": {
+  "nA": 260,
+  "nB": 112,
+  "n_features_tested": 5509,
+  "perm_thr_maxabs_d": 0.204,
+  "n_sep_pos": 1401,
+  "n_candidate": 589,
+  "top10": [
+   {
+    "Gene": "group_27933",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.15,
+    "f_allc12": 0.996,
+    "f_alltr": 0.019,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31579",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.15,
+    "f_allc12": 0.998,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_28429",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.1,
+    "f_allc12": 0.996,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_38416",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.1,
+    "f_allc12": 0.993,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31578",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.15,
+    "f_allc12": 0.996,
+    "f_alltr": 0.019,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_27934",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.15,
+    "f_allc12": 0.996,
+    "f_alltr": 0.019,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_27935",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.15,
+    "f_allc12": 0.996,
+    "f_alltr": 0.019,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_38415",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.1,
+    "f_allc12": 0.996,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25726",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.15,
+    "f_allc12": 0.998,
+    "f_alltr": 0.02,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_27931",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.95,
+    "f_trR": 0.1,
+    "f_allc12": 0.996,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   }
+  ],
+  "candidates": [
+   {
+    "Gene": "group_17352",
+    "d": 0.9909999966621399,
+    "fA": 1.0,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.65,
+    "f_trR": 0.1,
+    "f_allc12": 0.974,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_20600",
+    "d": 0.9869999885559082,
+    "fA": 0.9959999918937683,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.65,
+    "f_trR": 0.05,
+    "f_allc12": 0.967,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Tyrosine recombinase XerC"
+   },
+   {
+    "Gene": "group_31766",
+    "d": 0.9800000190734863,
+    "fA": 0.9879999756813049,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.45,
+    "f_trR": 0.05,
+    "f_allc12": 0.898,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_20129",
+    "d": 0.9800000190734863,
+    "fA": 0.9879999756813049,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.45,
+    "f_trR": 0.1,
+    "f_allc12": 0.9,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31575",
+    "d": 0.9760000109672546,
+    "fA": 0.9850000143051147,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.5,
+    "f_trR": 0.05,
+    "f_allc12": 0.941,
+    "f_alltr": 0.005,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31767",
+    "d": 0.9760000109672546,
+    "fA": 0.9850000143051147,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.891,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_21795",
+    "d": 0.9760000109672546,
+    "fA": 0.9850000143051147,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.45,
+    "f_trR": 0.05,
+    "f_allc12": 0.895,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_13981",
+    "d": 0.9729999899864197,
+    "fA": 0.9729999899864197,
+    "fB": 0.0,
+    "f_c12S": 0.4,
+    "f_trR": 0.05,
+    "f_allc12": 0.885,
+    "f_alltr": 0.006,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31768",
+    "d": 0.9649999737739563,
+    "fA": 0.9649999737739563,
+    "fB": 0.0,
+    "f_c12S": 0.4,
+    "f_trR": 0.0,
+    "f_allc12": 0.885,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25635",
+    "d": 0.9639999866485596,
+    "fA": 0.9729999899864197,
+    "fB": 0.008999999612569809,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.887,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25427",
+    "d": 0.9620000123977661,
+    "fA": 0.9879999756813049,
+    "fB": 0.027000000700354576,
+    "f_c12S": 0.65,
+    "f_trR": 0.05,
+    "f_allc12": 0.954,
+    "f_alltr": 0.047,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_10074",
+    "d": 0.9589999914169312,
+    "fA": 0.9769999980926514,
+    "fB": 0.017999999225139618,
+    "f_c12S": 0.4,
+    "f_trR": 0.1,
+    "f_allc12": 0.882,
+    "f_alltr": 0.016,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Inner membrane transport protein RhmT"
+   },
+   {
+    "Gene": "ybiI_2",
+    "d": 0.9580000042915344,
+    "fA": 0.9850000143051147,
+    "fB": 0.027000000700354576,
+    "f_c12S": 0.6,
+    "f_trR": 0.05,
+    "f_allc12": 0.961,
+    "f_alltr": 0.039,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "putative protein YbiI"
+   },
+   {
+    "Gene": "group_23510",
+    "d": 0.9580000042915344,
+    "fA": 0.9580000042915344,
+    "fB": 0.0,
+    "f_c12S": 0.4,
+    "f_trR": 0.05,
+    "f_allc12": 0.88,
+    "f_alltr": 0.01,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_15962",
+    "d": 0.9539999961853027,
+    "fA": 0.9539999961853027,
+    "fB": 0.0,
+    "f_c12S": 0.4,
+    "f_trR": 0.05,
+    "f_allc12": 0.878,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   }
+  ]
+ },
+ "snp/single": {
+  "nA": 260,
+  "nB": 112,
+  "n_features_tested": 48,
+  "perm_thr_maxabs_d": 0.138,
+  "n_sep_pos": 26,
+  "n_candidate": 22,
+  "top10": [
+   {
+    "index": "1:1248956",
+    "d": 0.9269999861717224,
+    "fA": 0.9269999861717224,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:794284",
+    "d": 0.9269999861717224,
+    "fA": 0.9269999861717224,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.821,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1170260",
+    "d": 0.9229999780654907,
+    "fA": 0.9229999780654907,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1284754",
+    "d": 0.9229999780654907,
+    "fA": 0.9229999780654907,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1736033",
+    "d": 0.9229999780654907,
+    "fA": 0.9229999780654907,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.05,
+    "f_allc12": 0.824,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:361018",
+    "d": 0.9190000295639038,
+    "fA": 0.9190000295639038,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.819,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:419548",
+    "d": 0.9150000214576721,
+    "fA": 0.9150000214576721,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857224",
+    "d": 0.8960000276565552,
+    "fA": 0.9229999780654907,
+    "fB": 0.027000000700354576,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857227",
+    "d": 0.8920000195503235,
+    "fA": 0.9190000295639038,
+    "fB": 0.027000000700354576,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1213106",
+    "d": 0.7419999837875366,
+    "fA": 0.7419999837875366,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.05,
+    "f_allc12": 0.588,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   }
+  ],
+  "candidates": [
+   {
+    "index": "1:794284",
+    "d": 0.9269999861717224,
+    "fA": 0.9269999861717224,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.821,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1248956",
+    "d": 0.9269999861717224,
+    "fA": 0.9269999861717224,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1736033",
+    "d": 0.9229999780654907,
+    "fA": 0.9229999780654907,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.05,
+    "f_allc12": 0.824,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1284754",
+    "d": 0.9229999780654907,
+    "fA": 0.9229999780654907,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1170260",
+    "d": 0.9229999780654907,
+    "fA": 0.9229999780654907,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:361018",
+    "d": 0.9190000295639038,
+    "fA": 0.9190000295639038,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.819,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:419548",
+    "d": 0.9150000214576721,
+    "fA": 0.9150000214576721,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857224",
+    "d": 0.8960000276565552,
+    "fA": 0.9229999780654907,
+    "fB": 0.027000000700354576,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857227",
+    "d": 0.8920000195503235,
+    "fA": 0.9190000295639038,
+    "fB": 0.027000000700354576,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1436263",
+    "d": 0.7419999837875366,
+    "fA": 0.7419999837875366,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.1,
+    "f_allc12": 0.59,
+    "f_alltr": 0.002,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1213106",
+    "d": 0.7419999837875366,
+    "fA": 0.7419999837875366,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.05,
+    "f_allc12": 0.588,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:746558",
+    "d": 0.7419999837875366,
+    "fA": 0.9380000233650208,
+    "fB": 0.19599999487400055,
+    "f_c12S": 0.6,
+    "f_trR": 0.3,
+    "f_allc12": 0.852,
+    "f_alltr": 0.142,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1809389",
+    "d": 0.7379999756813049,
+    "fA": 0.7379999756813049,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.588,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1809383",
+    "d": 0.7379999756813049,
+    "fA": 0.7379999756813049,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.588,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1498447",
+    "d": 0.7379999756813049,
+    "fA": 0.7379999756813049,
+    "fB": 0.0,
+    "f_c12S": 0.45,
+    "f_trR": 0.0,
+    "f_allc12": 0.59,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   }
+  ]
+ },
+ "pan/single_b": {
+  "nA": 303,
+  "nB": 311,
+  "n_features_tested": 5493,
+  "perm_thr_maxabs_d": 0.148,
+  "n_sep_pos": 1513,
+  "n_candidate": 529,
+  "top10": [
+   {
+    "Gene": "group_31579",
+    "d": 0.996999979019165,
+    "fA": 1.0,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.963,
+    "f_trR": 0.06,
+    "f_allc12": 0.998,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31577",
+    "d": 0.996999979019165,
+    "fA": 1.0,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.926,
+    "f_trR": 0.036,
+    "f_allc12": 0.996,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25725",
+    "d": 0.996999979019165,
+    "fA": 1.0,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.963,
+    "f_trR": 0.06,
+    "f_allc12": 0.989,
+    "f_alltr": 0.019,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_27938",
+    "d": 0.996999979019165,
+    "fA": 1.0,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.963,
+    "f_trR": 0.048,
+    "f_allc12": 0.998,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_20548",
+    "d": 0.996999979019165,
+    "fA": 1.0,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.963,
+    "f_trR": 0.048,
+    "f_allc12": 0.998,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31580",
+    "d": 0.996999979019165,
+    "fA": 1.0,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.963,
+    "f_trR": 0.036,
+    "f_allc12": 0.998,
+    "f_alltr": 0.016,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25726",
+    "d": 0.9940000176429749,
+    "fA": 1.0,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.963,
+    "f_trR": 0.06,
+    "f_allc12": 0.998,
+    "f_alltr": 0.02,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_28201",
+    "d": 0.9940000176429749,
+    "fA": 1.0,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.963,
+    "f_trR": 0.048,
+    "f_allc12": 0.998,
+    "f_alltr": 0.019,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_17352",
+    "d": 0.9940000176429749,
+    "fA": 1.0,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.741,
+    "f_trR": 0.048,
+    "f_allc12": 0.974,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_27931",
+    "d": 0.9940000176429749,
+    "fA": 1.0,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.926,
+    "f_trR": 0.048,
+    "f_allc12": 0.996,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": false,
+    "within_tr": false,
+    "candidate": false,
+    "anno": "hypothetical protein"
+   }
+  ],
+  "candidates": [
+   {
+    "Gene": "group_17352",
+    "d": 0.9940000176429749,
+    "fA": 1.0,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.741,
+    "f_trR": 0.048,
+    "f_allc12": 0.974,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_20600",
+    "d": 0.9929999709129333,
+    "fA": 0.996999979019165,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.704,
+    "f_trR": 0.036,
+    "f_allc12": 0.967,
+    "f_alltr": 0.017,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Tyrosine recombinase XerC"
+   },
+   {
+    "Gene": "group_31575",
+    "d": 0.9639999866485596,
+    "fA": 0.9700000286102295,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.556,
+    "f_trR": 0.036,
+    "f_allc12": 0.941,
+    "f_alltr": 0.005,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31766",
+    "d": 0.9539999961853027,
+    "fA": 0.9739999771118164,
+    "fB": 0.01899999938905239,
+    "f_c12S": 0.37,
+    "f_trR": 0.012,
+    "f_allc12": 0.898,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_20129",
+    "d": 0.9539999961853027,
+    "fA": 0.9739999771118164,
+    "fB": 0.01899999938905239,
+    "f_c12S": 0.37,
+    "f_trR": 0.024,
+    "f_allc12": 0.9,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_13981",
+    "d": 0.9539999961853027,
+    "fA": 0.9599999785423279,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.333,
+    "f_trR": 0.012,
+    "f_allc12": 0.885,
+    "f_alltr": 0.006,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_21795",
+    "d": 0.9509999752044678,
+    "fA": 0.9700000286102295,
+    "fB": 0.01899999938905239,
+    "f_c12S": 0.37,
+    "f_trR": 0.012,
+    "f_allc12": 0.895,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31767",
+    "d": 0.9480000138282776,
+    "fA": 0.9670000076293945,
+    "fB": 0.01899999938905239,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.891,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_31768",
+    "d": 0.9440000057220459,
+    "fA": 0.949999988079071,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.885,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25635",
+    "d": 0.9409999847412109,
+    "fA": 0.9599999785423279,
+    "fB": 0.01899999938905239,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.887,
+    "f_alltr": 0.007,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_25634",
+    "d": 0.9409999847412109,
+    "fA": 0.9570000171661377,
+    "fB": 0.01600000075995922,
+    "f_c12S": 0.407,
+    "f_trR": 0.0,
+    "f_allc12": 0.889,
+    "f_alltr": 0.004,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_10074",
+    "d": 0.9380000233650208,
+    "fA": 0.9599999785423279,
+    "fB": 0.023000000044703484,
+    "f_c12S": 0.333,
+    "f_trR": 0.024,
+    "f_allc12": 0.882,
+    "f_alltr": 0.016,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "Inner membrane transport protein RhmT"
+   },
+   {
+    "Gene": "group_15962",
+    "d": 0.9369999766349792,
+    "fA": 0.9440000057220459,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.37,
+    "f_trR": 0.012,
+    "f_allc12": 0.878,
+    "f_alltr": 0.008,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_23510",
+    "d": 0.9369999766349792,
+    "fA": 0.9440000057220459,
+    "fB": 0.006000000052154064,
+    "f_c12S": 0.37,
+    "f_trR": 0.012,
+    "f_allc12": 0.88,
+    "f_alltr": 0.01,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   },
+   {
+    "Gene": "group_9498",
+    "d": 0.9319999814033508,
+    "fA": 0.9700000286102295,
+    "fB": 0.039000000804662704,
+    "f_c12S": 0.444,
+    "f_trR": 0.012,
+    "f_allc12": 0.902,
+    "f_alltr": 0.018,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true,
+    "anno": "hypothetical protein"
+   }
+  ]
+ },
+ "snp/single_b": {
+  "nA": 303,
+  "nB": 311,
+  "n_features_tested": 48,
+  "perm_thr_maxabs_d": 0.095,
+  "n_sep_pos": 25,
+  "n_candidate": 20,
+  "top10": [
+   {
+    "index": "1:1170260",
+    "d": 0.9010000228881836,
+    "fA": 0.9010000228881836,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:794284",
+    "d": 0.9010000228881836,
+    "fA": 0.9010000228881836,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.821,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1248956",
+    "d": 0.8980000019073486,
+    "fA": 0.9010000228881836,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1736033",
+    "d": 0.8980000019073486,
+    "fA": 0.8980000019073486,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.012,
+    "f_allc12": 0.824,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:361018",
+    "d": 0.8939999938011169,
+    "fA": 0.8939999938011169,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.819,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1284754",
+    "d": 0.890999972820282,
+    "fA": 0.890999972820282,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:419548",
+    "d": 0.8849999904632568,
+    "fA": 0.8880000114440918,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857224",
+    "d": 0.859000027179718,
+    "fA": 0.890999972820282,
+    "fB": 0.03200000151991844,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857227",
+    "d": 0.8560000061988831,
+    "fA": 0.8880000114440918,
+    "fB": 0.03200000151991844,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:746558",
+    "d": 0.6859999895095825,
+    "fA": 0.9110000133514404,
+    "fB": 0.22499999403953552,
+    "f_c12S": 0.519,
+    "f_trR": 0.202,
+    "f_allc12": 0.852,
+    "f_alltr": 0.142,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   }
+  ],
+  "candidates": [
+   {
+    "index": "1:794284",
+    "d": 0.9010000228881836,
+    "fA": 0.9010000228881836,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.821,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1170260",
+    "d": 0.9010000228881836,
+    "fA": 0.9010000228881836,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1248956",
+    "d": 0.8980000019073486,
+    "fA": 0.9010000228881836,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.824,
+    "f_alltr": 0.009,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1736033",
+    "d": 0.8980000019073486,
+    "fA": 0.8980000019073486,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.012,
+    "f_allc12": 0.824,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:361018",
+    "d": 0.8939999938011169,
+    "fA": 0.8939999938011169,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.819,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1284754",
+    "d": 0.890999972820282,
+    "fA": 0.890999972820282,
+    "fB": 0.0,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.003,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:419548",
+    "d": 0.8849999904632568,
+    "fA": 0.8880000114440918,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857224",
+    "d": 0.859000027179718,
+    "fA": 0.890999972820282,
+    "fB": 0.03200000151991844,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.817,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1857227",
+    "d": 0.8560000061988831,
+    "fA": 0.8880000114440918,
+    "fB": 0.03200000151991844,
+    "f_c12S": 0.37,
+    "f_trR": 0.0,
+    "f_allc12": 0.815,
+    "f_alltr": 0.028,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:746558",
+    "d": 0.6859999895095825,
+    "fA": 0.9110000133514404,
+    "fB": 0.22499999403953552,
+    "f_c12S": 0.519,
+    "f_trR": 0.202,
+    "f_allc12": 0.852,
+    "f_alltr": 0.142,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1436263",
+    "d": 0.6470000147819519,
+    "fA": 0.6470000147819519,
+    "fB": 0.0,
+    "f_c12S": 0.333,
+    "f_trR": 0.024,
+    "f_allc12": 0.59,
+    "f_alltr": 0.002,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1213106",
+    "d": 0.6470000147819519,
+    "fA": 0.6470000147819519,
+    "fB": 0.0,
+    "f_c12S": 0.333,
+    "f_trR": 0.012,
+    "f_allc12": 0.588,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1583192",
+    "d": 0.6470000147819519,
+    "fA": 0.6470000147819519,
+    "fB": 0.0,
+    "f_c12S": 0.333,
+    "f_trR": 0.012,
+    "f_allc12": 0.59,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1498447",
+    "d": 0.6439999938011169,
+    "fA": 0.6470000147819519,
+    "fB": 0.003000000026077032,
+    "f_c12S": 0.333,
+    "f_trR": 0.0,
+    "f_allc12": 0.59,
+    "f_alltr": 0.001,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   },
+   {
+    "index": "1:1809389",
+    "d": 0.6439999938011169,
+    "fA": 0.6439999938011169,
+    "fB": 0.0,
+    "f_c12S": 0.333,
+    "f_trR": 0.0,
+    "f_allc12": 0.588,
+    "f_alltr": 0.0,
+    "sep": true,
+    "within_c12": true,
+    "within_tr": false,
+    "candidate": true
+   }
+  ]
+ },
+ "batch": {
+  "ameneg/A": {
+   "laboratory_typing_method": {
+    "mic": 68,
+    "etest": 1,
+    "NA": 1
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 59,
+    "NA": 8,
+    "vitek_2": 3
+   },
+   "vendor": {
+    "NA": 66,
+    "biomerieux": 4
+   },
+   "testing_standard": {
+    "clsi": 66,
+    "NA": 2,
+    "eucast": 2
+   },
+   "testing_standard_year": {
+    "2017.0": 59,
+    "2013.0": 6,
+    "NA": 5
+   },
+   "source": {
+    "NA": 70
+   },
+   "ST": {
+    "258.0": 69,
+    "11.0": 1
+   }
+  },
+  "ameneg/B": {
+   "laboratory_typing_method": {
+    "mic": 363,
+    "NA": 8,
+    "vitek_2": 1
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 319,
+    "vitek_2": 25,
+    "NA": 21,
+    "vitek": 7
+   },
+   "vendor": {
+    "NA": 335,
+    "biomerieux": 37
+   },
+   "testing_standard": {
+    "clsi": 341,
+    "NA": 22,
+    "eucast": 9
+   },
+   "testing_standard_year": {
+    "2017.0": 319,
+    "NA": 52,
+    "2012.0": 1
+   },
+   "source": {
+    "NA": 372
+   },
+   "ST": {
+    "307.0": 160,
+    "37.0": 18,
+    "14.0": 13,
+    "45.0": 11,
+    "15.0": 11
+   }
+  },
+  "ameneg/c12S": {
+   "laboratory_typing_method": {
+    "mic": 15,
+    "vitek_2": 2,
+    "NA": 2
+   },
+   "laboratory_typing_platform": {
+    "NA": 9,
+    "bd_phoenix": 8,
+    "vitek_2": 2
+   },
+   "vendor": {
+    "NA": 15,
+    "biomerieux": 4
+   },
+   "testing_standard": {
+    "clsi": 15,
+    "eucast": 4
+   },
+   "testing_standard_year": {
+    "NA": 9,
+    "2017.0": 8,
+    "2012.0": 2
+   },
+   "source": {
+    "NA": 19
+   },
+   "ST": {
+    "258.0": 15,
+    "11.0": 2,
+    "340.0": 1,
+    "895.0": 1
+   }
+  },
+  "ameneg/trR": {
+   "laboratory_typing_method": {
+    "mic": 5,
+    "vitek_2": 5
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 5,
+    "NA": 5
+   },
+   "vendor": {
+    "NA": 5,
+    "biomerieux": 5
+   },
+   "testing_standard": {
+    "clsi": 5,
+    "eucast": 5
+   },
+   "testing_standard_year": {
+    "2017.0": 5,
+    "2012.0": 5
+   },
+   "source": {
+    "NA": 10
+   },
+   "ST": {
+    "307.0": 2,
+    "36.0": 2,
+    "528.0": 1,
+    "37.0": 1,
+    "42.0": 1
+   }
+  },
+  "single/A": {
+   "laboratory_typing_method": {
+    "mic": 250,
+    "mic broth microdilution": 4,
+    "vitek_2": 4,
+    "etest": 2
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 202,
+    "NA": 44,
+    "vitek_2": 8,
+    "vitek": 4,
+    "phoenix": 2
+   },
+   "vendor": {
+    "NA": 239,
+    "biomerieux": 19,
+    "becton_dickinson": 2
+   },
+   "testing_standard": {
+    "clsi": 245,
+    "NA": 9,
+    "eucast": 6
+   },
+   "testing_standard_year": {
+    "2017.0": 202,
+    "NA": 45,
+    "2013.0": 5,
+    "2016.0": 4,
+    "2012.0": 4
+   },
+   "source": {
+    "NA": 260
+   },
+   "ST": {
+    "258.0": 251,
+    "3792.0": 5,
+    "11.0": 3,
+    "0.0": 1
+   }
+  },
+  "single/B": {
+   "laboratory_typing_method": {
+    "mic": 103,
+    "NA": 7,
+    "vitek_2": 2
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 93,
+    "NA": 13,
+    "vitek_2": 5,
+    "vitek": 1
+   },
+   "vendor": {
+    "NA": 103,
+    "biomerieux": 9
+   },
+   "testing_standard": {
+    "clsi": 102,
+    "eucast": 10
+   },
+   "testing_standard_year": {
+    "2017.0": 93,
+    "NA": 17,
+    "2012.0": 2
+   },
+   "source": {
+    "NA": 112
+   },
+   "ST": {
+    "307.0": 27,
+    "15.0": 18,
+    "13.0": 17,
+    "45.0": 13,
+    "405.0": 5
+   }
+  },
+  "single/c12S": {
+   "laboratory_typing_method": {
+    "mic": 13,
+    "NA": 7
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 11,
+    "vitek_2": 6,
+    "NA": 3
+   },
+   "vendor": {
+    "NA": 14,
+    "biomerieux": 6
+   },
+   "testing_standard": {
+    "clsi": 13,
+    "eucast": 7
+   },
+   "testing_standard_year": {
+    "2017.0": 11,
+    "NA": 9
+   },
+   "source": {
+    "NA": 20
+   },
+   "ST": {
+    "258.0": 8,
+    "895.0": 8,
+    "11.0": 2,
+    "3792.0": 1,
+    "0.0": 1
+   }
+  },
+  "single/trR": {
+   "laboratory_typing_method": {
+    "mic": 19,
+    "disk_diffusion": 1
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 12,
+    "vitek": 5,
+    "NA": 3
+   },
+   "vendor": {
+    "NA": 14,
+    "biomerieux": 5,
+    "becton_dickinson": 1
+   },
+   "testing_standard": {
+    "clsi": 20
+   },
+   "testing_standard_year": {
+    "2017.0": 12,
+    "NA": 8
+   },
+   "source": {
+    "NA": 20
+   },
+   "ST": {
+    "307.0": 9,
+    "38.0": 4,
+    "133.0": 1,
+    "327.0": 1,
+    "0.0": 1
+   }
+  },
+  "single_b/A": {
+   "laboratory_typing_method": {
+    "mic": 285,
+    "mic broth microdilution": 11,
+    "vitek_2": 4,
+    "etest": 2,
+    "NA": 1
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 210,
+    "NA": 73,
+    "vitek_2": 12,
+    "vitek": 5,
+    "phoenix": 3
+   },
+   "vendor": {
+    "NA": 276,
+    "biomerieux": 24,
+    "becton_dickinson": 3
+   },
+   "testing_standard": {
+    "clsi": 282,
+    "NA": 14,
+    "eucast": 7
+   },
+   "testing_standard_year": {
+    "2017.0": 210,
+    "NA": 64,
+    "2013.0": 14,
+    "2016.0": 11,
+    "2012.0": 4
+   },
+   "source": {
+    "NA": 303
+   },
+   "ST": {
+    "258.0": 288,
+    "11.0": 7,
+    "3792.0": 5,
+    "0.0": 2,
+    "437.0": 1
+   }
+  },
+  "single_b/B": {
+   "laboratory_typing_method": {
+    "mic": 284,
+    "NA": 24,
+    "vitek_2": 2,
+    "mic broth microdilution": 1
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 255,
+    "NA": 27,
+    "vitek_2": 21,
+    "vitek": 8
+   },
+   "vendor": {
+    "NA": 279,
+    "biomerieux": 32
+   },
+   "testing_standard": {
+    "clsi": 280,
+    "eucast": 27,
+    "NA": 4
+   },
+   "testing_standard_year": {
+    "2017.0": 255,
+    "NA": 53,
+    "2012.0": 2,
+    "2016.0": 1
+   },
+   "source": {
+    "NA": 311
+   },
+   "ST": {
+    "307.0": 61,
+    "15.0": 45,
+    "280.0": 25,
+    "147.0": 19,
+    "13.0": 17
+   }
+  },
+  "single_b/c12S": {
+   "laboratory_typing_method": {
+    "mic": 18,
+    "NA": 9
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 11,
+    "vitek_2": 9,
+    "NA": 7
+   },
+   "vendor": {
+    "NA": 18,
+    "biomerieux": 9
+   },
+   "testing_standard": {
+    "clsi": 17,
+    "eucast": 9,
+    "NA": 1
+   },
+   "testing_standard_year": {
+    "NA": 16,
+    "2017.0": 11
+   },
+   "source": {
+    "NA": 27
+   },
+   "ST": {
+    "258.0": 9,
+    "895.0": 8,
+    "11.0": 5,
+    "340.0": 2,
+    "3792.0": 1
+   }
+  },
+  "single_b/trR": {
+   "laboratory_typing_method": {
+    "mic": 79,
+    "vitek_2": 2,
+    "disk_diffusion": 1,
+    "mic broth microdilution": 1,
+    "NA": 1
+   },
+   "laboratory_typing_platform": {
+    "bd_phoenix": 54,
+    "NA": 18,
+    "vitek": 9,
+    "vitek_2": 2,
+    "phoenix": 1
+   },
+   "vendor": {
+    "NA": 69,
+    "biomerieux": 13,
+    "becton_dickinson": 2
+   },
+   "testing_standard": {
+    "clsi": 80,
+    "eucast": 3,
+    "NA": 1
+   },
+   "testing_standard_year": {
+    "2017.0": 54,
+    "NA": 27,
+    "2012.0": 2,
+    "2016.0": 1
+   },
+   "source": {
+    "NA": 84
+   },
+   "ST": {
+    "307.0": 37,
+    "14.0": 11,
+    "147.0": 6,
+    "15.0": 4,
+    "38.0": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "kp:amikacin": {
+  "n_trainval": 689,
+  "R": 274,
+  "S": 415,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 564,
+  "censored_mic_rows": 395,
+  "platforms": {
+   "bd_phoenix": 328,
+   "NA": 270,
+   "vitek_2": 76,
+   "vitek": 14,
+   "phoenix": 1
+  },
+  "standards": {
+   "clsi:2017.0": 328,
+   "clsi:NA": 131,
+   "NA:NA": 92,
+   "clsi:2013.0": 54,
+   "eucast:NA": 37,
+   "eucast:2012.0": 34,
+   "clsi:2012.0": 7,
+   "eucast:2014.0": 5,
+   "clsi:2016.0": 1
+  },
+  "mic_levels": {
+   "8": 206,
+   "32": 155,
+   "16": 66,
+   "4": 57,
+   "64": 56,
+   "2": 46,
+   "1": 18,
+   "21": 1,
+   "13": 1,
+   "12": 1,
+   "48": 1
+  }
+ },
+ "kp:cefepime": {
+  "n_trainval": 539,
+  "R": 395,
+  "S": 144,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 444,
+  "censored_mic_rows": 363,
+  "platforms": {
+   "bd_phoenix": 286,
+   "NA": 184,
+   "vitek_2": 56,
+   "vitek": 13
+  },
+  "standards": {
+   "clsi:2017.0": 286,
+   "clsi:NA": 131,
+   "clsi:2013.0": 50,
+   "NA:NA": 49,
+   "eucast:NA": 19,
+   "clsi:2015.0": 4
+  },
+  "mic_levels": {
+   "16": 270,
+   "32": 70,
+   "1": 54,
+   "8": 32,
+   "0.5": 25,
+   "2": 22,
+   "64": 12,
+   "15": 2,
+   "31": 1,
+   "12": 1
+  }
+ },
+ "kp:cefoxitin": {
+  "n_trainval": 477,
+  "R": 241,
+  "S": 236,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 420,
+  "censored_mic_rows": 287,
+  "platforms": {
+   "bd_phoenix": 278,
+   "NA": 127,
+   "vitek_2": 57,
+   "vitek": 15
+  },
+  "standards": {
+   "clsi:2017.0": 278,
+   "clsi:NA": 111,
+   "NA:NA": 67,
+   "eucast:NA": 21
+  },
+  "mic_levels": {
+   "16": 118,
+   "4": 112,
+   "8": 88,
+   "32": 41,
+   "64": 15
+  }
+ },
+ "kp:gentamicin": {
+  "n_trainval": 807,
+  "R": 386,
+  "S": 421,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 661,
+  "censored_mic_rows": 432,
+  "platforms": {
+   "NA": 388,
+   "bd_phoenix": 328,
+   "vitek_2": 76,
+   "vitek": 14,
+   "phoenix": 1
+  },
+  "standards": {
+   "clsi:2017.0": 328,
+   "clsi:NA": 131,
+   "NA:NA": 98,
+   "eucast:2016.0": 92,
+   "clsi:2013.0": 54,
+   "eucast:NA": 36,
+   "eucast:2012.0": 33,
+   "bsac:NA": 18,
+   "clsi:2012.0": 7,
+   "eucast:2014.0": 5,
+   "clsi:2015.0": 4,
+   "clsi:2016.0": 1
+  },
+  "mic_levels": {
+   "2": 204,
+   "8": 191,
+   "1": 86,
+   "4": 77,
+   "16": 67,
+   "0.5": 27,
+   "0.25": 22,
+   "128": 15,
+   "64": 8,
+   "32": 6,
+   "256": 3,
+   "21": 1,
+   "19": 1,
+   "1.5": 1,
+   "512": 1
+  }
+ },
+ "kp:imipenem": {
+  "n_trainval": 739,
+  "R": 319,
+  "S": 420,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 677,
+  "censored_mic_rows": 451,
+  "platforms": {
+   "NA": 392,
+   "bd_phoenix": 328,
+   "vitek_2": 18,
+   "vitek": 1
+  },
+  "standards": {
+   "clsi:2017.0": 328,
+   "NA:NA": 126,
+   "eucast:2016.0": 92,
+   "clsi:NA": 80,
+   "clsi:2013.0": 54,
+   "eucast:2012.0": 35,
+   "eucast:NA": 16,
+   "clsi:2012.0": 7,
+   "clsi:2016.0": 1
+  },
+  "mic_levels": {
+   "1": 262,
+   "8": 136,
+   "16": 55,
+   "0.25": 51,
+   "4": 42,
+   "0.5": 40,
+   "0.12": 33,
+   "2": 12,
+   "32": 11,
+   "0.059999999": 10,
+   "64": 6,
+   "13": 2,
+   "25": 1,
+   "0.06": 1
+  }
+ },
+ "kp:meropenem": {
+  "n_trainval": 729,
+  "R": 333,
+  "S": 396,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 608,
+  "censored_mic_rows": 540,
+  "platforms": {
+   "bd_phoenix": 328,
+   "NA": 314,
+   "vitek_2": 73,
+   "vitek": 14
+  },
+  "standards": {
+   "clsi:2017.0": 328,
+   "NA:NA": 142,
+   "clsi:NA": 128,
+   "clsi:2013.0": 48,
+   "eucast:2012.0": 37,
+   "eucast:NA": 34,
+   "clsi:2012.0": 7,
+   "clsi:2015.0": 4,
+   "clsi:2016.0": 1
+  },
+  "mic_levels": {
+   "1": 240,
+   "8": 161,
+   "16": 54,
+   "0.125": 39,
+   "0.25": 39,
+   "4": 30,
+   "32": 18,
+   "2": 17,
+   "0.12": 4,
+   "0.38": 2,
+   "0.5": 2,
+   "6": 2,
+   "0.032": 1,
+   "0.094": 1,
+   "29": 1,
+   "0.015": 1
+  }
+ },
+ "kp:piperacillin_tazobactam": {
+  "n_trainval": 647,
+  "R": 207,
+  "S": 440,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 551,
+  "censored_mic_rows": 384,
+  "platforms": {
+   "bd_phoenix": 327,
+   "NA": 246,
+   "vitek_2": 58,
+   "vitek": 15,
+   "phoenix": 1
+  },
+  "standards": {
+   "clsi:2017.0": 327,
+   "clsi:NA": 127,
+   "eucast:2016.0": 67,
+   "clsi:2013.0": 54,
+   "NA:NA": 48,
+   "eucast:NA": 23,
+   "clsi:2016.0": 1
+  },
+  "mic_levels": {
+   "64/4": 280,
+   "128/4": 80,
+   "16/4": 45,
+   "4/4": 36,
+   "8/4": 28,
+   "32/4": 28,
+   "32": 26,
+   "128": 21,
+   "8": 15,
+   "64": 12,
+   "4": 12,
+   "2/4": 10,
+   "512": 9,
+   "256": 4,
+   "256/4": 1,
+   "2": 1
+  }
+ },
+ "kp:tetracycline": {
+  "n_trainval": 384,
+  "R": 180,
+  "S": 204,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 380,
+  "censored_mic_rows": 257,
+  "platforms": {
+   "bd_phoenix": 292,
+   "NA": 77,
+   "vitek": 14,
+   "phoenix": 1
+  },
+  "standards": {
+   "clsi:2017.0": 293,
+   "clsi:NA": 88,
+   "NA:NA": 3
+  },
+  "mic_levels": {
+   "8": 134,
+   "4": 119,
+   "2": 66,
+   "32": 23,
+   "16": 20,
+   "1": 16,
+   "128": 2,
+   "25": 1,
+   "12": 1
+  }
+ },
+ "kp:tobramycin": {
+  "n_trainval": 605,
+  "R": 443,
+  "S": 162,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 491,
+  "censored_mic_rows": 422,
+  "platforms": {
+   "bd_phoenix": 327,
+   "NA": 207,
+   "vitek_2": 57,
+   "vitek": 13,
+   "phoenix": 1
+  },
+  "standards": {
+   "clsi:2017.0": 327,
+   "clsi:NA": 131,
+   "NA:NA": 54,
+   "clsi:2013.0": 54,
+   "eucast:NA": 35,
+   "eucast:2014.0": 4
+  },
+  "mic_levels": {
+   "8": 357,
+   "16": 75,
+   "2": 69,
+   "1": 39,
+   "0.5": 7,
+   "0.38": 7,
+   "4": 5,
+   "6": 2,
+   "21": 1,
+   "10": 1,
+   "24": 1,
+   "0.25": 1
+  }
+ },
+ "sa:ciprofloxacin": {
+  "n_trainval": 770,
+  "R": 244,
+  "S": 526,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 67,
+  "censored_mic_rows": 47,
+  "platforms": {
+   "NA": 769,
+   "phoenix": 1
+  },
+  "standards": {
+   "NA:NA": 458,
+   "eucast:2019.0": 245,
+   "eucast:2016.0": 40,
+   "eucast:NA": 19,
+   "eucast:2017.0": 8
+  },
+  "mic_levels": {
+   "0.5": 47,
+   "1": 2
+  }
+ },
+ "sa:erythromycin": {
+  "n_trainval": 906,
+  "R": 239,
+  "S": 667,
+  "n_annotated": 0,
+  "R_without_catalogue_determinant": 0,
+  "S_with_catalogue_determinant": 0,
+  "mic_rows": 72,
+  "censored_mic_rows": 8,
+  "platforms": {
+   "NA": 905,
+   "phoenix": 1
+  },
+  "standards": {
+   "NA:NA": 578,
+   "eucast:2019.0": 256,
+   "eucast:2016.0": 40,
+   "eucast:NA": 19,
+   "eucast:2017.0": 8,
+   "clsi:NA": 5
+  },
+  "mic_levels": {
+   "0.5": 29,
+   "1": 15,
+   "8": 4,
+   "0.25": 2,
+   "64": 2
+  }
+ }
+}

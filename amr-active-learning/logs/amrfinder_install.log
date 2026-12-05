@@ -1,0 +1,218 @@
+Fetch Shard Index for conda-forge/linux-64                                                      ⧖ Starting
+Fetch Shard Index for conda-forge/linux-64                                                ✔ Done (0.1 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Fetch Shard Index for conda-forge/noarch                                                  ✔ Done (0.1 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+Using Flat Repodata for conda-forge/linux-64                                                    ✔ Starting
+Using Flat Repodata for conda-forge/linux-64                                              ✔ Done (8.1 sec)
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.0 sec)
+Using Flat Repodata for conda-forge/noarch                                                      ✔ Starting
+Using Flat Repodata for conda-forge/noarch                                                ✔ Done (3.3 sec)
+Fetch Shard Index for bioconda/linux-64                                                         ⧖ Starting
+Fetch Shard Index for bioconda/linux-64                                                   ✔ Done (0.1 sec)
+Fetch Shard Index for bioconda/noarch                                                           ⧖ Starting
+Fetch Shard Index for bioconda/noarch                                                     ✔ Done (0.1 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (1.8 sec)
+Using Cached Shard Index for conda-forge/linux-64                                                   ✔ Done
+Using Cached Shard Index for conda-forge/noarch                                                     ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (1.9 sec)
+Using Cached Shard Index for bioconda/linux-64                                                      ✔ Done
+Using Cached Shard Index for bioconda/noarch                                                        ✔ Done
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                     ✔ Done (0.1 sec)
+Parsing Packages' Records                                                                ✔ Done (16.0 sec)
+
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (1.6 sec)
+
+Transaction
+
+  Prefix: /workspace/lineageguard/al_redesign/amrfinder_env
+
+  Updating specs:
+
+   - ncbi-amrfinderplus
+
+
+  Package                         Version  Build                 Channel           Size
+─────────────────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────────────────
+
+  + _openmp_mutex                     4.5  20_gnu                conda-forge     Cached
+  + blast                          2.17.0  hb02a186_1            bioconda         160MB
+  + bzip2                           1.0.8  hda65f42_10           conda-forge     Cached
+  + c-ares                         1.34.9  hebe6cf0_0            conda-forge     Cached
+  + ca-certificates            2026.10.23  hbd8a1cb_0            conda-forge     Cached
+  + curl                           8.23.0  ha042cf0_0            conda-forge      198kB
+  + entrez-direct                    26.0  h1079eea_0            bioconda          16MB
+  + gsl                               2.7  he838d99_0            conda-forge        3MB
+  + hmmer                             3.4  h7d74f8d_5            bioconda           9MB
+  + icu                              75.1  he02047a_0            conda-forge       12MB
+  + keyutils                        1.6.3  h7cc23a3_1            conda-forge     Cached
+  + krb5                           1.22.2  hbc21106_2            conda-forge     Cached
+  + libblas                        3.11.0  12_h4a7cf45_openblas  conda-forge     Cached
+  + libcblas                       3.11.0  12_h0358290_openblas  conda-forge     Cached
+  + libcurl                        8.23.0  ha042cf0_0            conda-forge     Cached
+  + libedit                  3.1.20260512  pl5321h373387f_0      conda-forge     Cached
+  + libev                            4.33  h280c20c_3            conda-forge     Cached
+  + libgcc                         16.2.0  ha9f2e26_7            conda-forge     Cached
+  + libgcc-ng                      16.2.0  h69a702a_7            conda-forge     Cached
+  + libgfortran                    16.2.0  h69a702a_7            conda-forge     Cached
+  + libgfortran-ng                 16.2.0  h69a702a_7            conda-forge       29kB
+  + libgfortran5                   16.2.0  h6b99dfc_7            conda-forge     Cached
+  + libgomp                        16.2.0  he0feb66_7            conda-forge     Cached
+  + libidn2                         2.3.8  h9866765_3            conda-forge      140kB
+  + libnghttp2                     1.71.0  hc5e5977_0            conda-forge     Cached
+  + libopenblas                    0.3.34  pthreads_hf13c14d_2   conda-forge     Cached
+  + libpsl                         0.23.1  hb13e988_3            conda-forge       73kB
+  + libsqlite                      3.53.4  h0737f62_102          conda-forge      970kB
+  + libssh2                        1.11.1  h6154650_1            conda-forge     Cached
+  + libstdcxx                      16.2.0  h934c35e_7            conda-forge     Cached
+  + libstdcxx-ng                   16.2.0  hdf11a46_7            conda-forge     Cached
+  + libunistring                   0.9.10  h7f98852_0            conda-forge        1MB
+  + libxcrypt                      4.4.38  h280c20c_0            conda-forge     Cached
+  + libzlib                         1.3.2  h25fd6f3_3            conda-forge     Cached
+  + mpi                               1.0  openmpi               conda-forge        4kB
+  + ncbi-amrfinderplus              4.2.7  hf69ffd2_0            bioconda           1MB
+  + ncbi-vdb                        3.4.1  hd63eeec_0            bioconda           9MB
+  + ncurses                           6.6  hdb14827_1            conda-forge     Cached
+  + openmpi                         4.1.6  hc5af2df_101          conda-forge        4MB
+  + openssl                         3.6.5  h781a0a9_0            conda-forge     Cached
+  + pcre2                           10.47  h8b3dc9c_1            conda-forge        1MB
+  + perl                           5.32.1  10_h7cc23a3_perl5     conda-forge       13MB
+  + perl-archive-tar                 3.14  pl5321hcbfc158_0      bioconda          39kB
+  + perl-carp                        1.50  pl5321hd8ed1ab_0      conda-forge       22kB
+  + perl-common-sense                3.75  pl5321hd8ed1ab_0      conda-forge       20kB
+  + perl-compress-raw-bzip2         2.214  pl5321hda65f42_0      conda-forge       56kB
+  + perl-compress-raw-zlib          2.214  pl5321h4dac143_0      conda-forge       81kB
+  + perl-encode                      3.24  pl5321hb03c661_0      conda-forge        2MB
+  + perl-exporter                    5.74  pl5321hd8ed1ab_0      conda-forge       19kB
+  + perl-exporter-tiny           1.002002  pl5321hd8ed1ab_0      conda-forge       29kB
+  + perl-extutils-makemaker          7.70  pl5321hd8ed1ab_0      conda-forge      157kB
+  + perl-io-compress                2.216  pl5321h503566f_0      bioconda          87kB
+  + perl-io-zlib                     1.15  pl5321hdfd78af_1      bioconda          13kB
+  + perl-json                        4.11  pl5321hdfd78af_0      bioconda          53kB
+  + perl-json-xs                     4.04  pl5321h9948957_0      bioconda          71kB
+  + perl-list-moreutils             0.430  pl5321hdfd78af_0      bioconda          32kB
+  + perl-list-moreutils-xs          0.430  pl5321h7b50bb2_5      bioconda          52kB
+  + perl-parent                     0.243  pl5321hd8ed1ab_0      conda-forge       14kB
+  + perl-pathtools                   3.75  pl5321hb9d3cd8_2      conda-forge       51kB
+  + perl-scalar-list-utils           1.70  pl5321hb03c661_0      conda-forge       52kB
+  + perl-storable                    3.15  pl5321hb9d3cd8_2      conda-forge       71kB
+  + perl-types-serialiser            1.01  pl5321hdfd78af_0      bioconda          13kB
+  + wget                           1.25.0  h653f8fd_1            conda-forge      746kB
+  + zlib                            1.3.2  h25fd6f3_3            conda-forge     Cached
+  + zstd                            1.5.7  hb78ec9c_7            conda-forge     Cached
+
+  Summary:
+
+  Install: 65 packages
+
+  Total download: 236MB
+
+─────────────────────────────────────────────────────────────────────────────────────────
+
+
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+
+Transaction starting
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking mpi-1.0-openmpi
+Linking libgomp-16.2.0-he0feb66_7
+Linking zstd-1.5.7-hb78ec9c_7
+Linking zlib-1.3.2-h25fd6f3_3
+Linking _openmp_mutex-4.5-20_gnu
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking libev-4.33-h280c20c_3
+Linking c-ares-1.34.9-hebe6cf0_0
+Linking libsqlite-3.53.4-h0737f62_102
+Linking bzip2-1.0.8-hda65f42_10
+Linking libxcrypt-4.4.38-h280c20c_0
+Linking ncurses-6.6-hdb14827_1
+Linking keyutils-1.6.3-h7cc23a3_1
+Linking libgfortran5-16.2.0-h6b99dfc_7
+Linking libgcc-ng-16.2.0-h69a702a_7
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking pcre2-10.47-h8b3dc9c_1
+Linking perl-5.32.1-10_h7cc23a3_perl5
+Linking libedit-3.1.20260512-pl5321h373387f_0
+Linking libgfortran-16.2.0-h69a702a_7
+Linking libunistring-0.9.10-h7f98852_0
+Linking libstdcxx-ng-16.2.0-hdf11a46_7
+Linking perl-storable-3.15-pl5321hb9d3cd8_2
+Linking perl-scalar-list-utils-1.70-pl5321hb03c661_0
+Linking perl-compress-raw-zlib-2.214-pl5321h4dac143_0
+Linking perl-compress-raw-bzip2-2.214-pl5321hda65f42_0
+Linking libgfortran-ng-16.2.0-h69a702a_7
+Linking libopenblas-0.3.34-pthreads_hf13c14d_2
+Linking libidn2-2.3.8-h9866765_3
+Linking icu-75.1-he02047a_0
+Linking openmpi-4.1.6-hc5af2df_101
+warning  libmamba Executing post-link script for package 'openmpi'.
+ 
+For Linux 64, Open MPI is built with CUDA awareness but this support is disabled by default.
+To enable it, please set the environment variable OMPI_MCA_opal_cuda_support=true before
+launching your MPI processes. Equivalently, you can set the MCA parameter in the command line:
+mpiexec --mca opal_cuda_support 1 ...
+ 
+In addition, the UCX support is also built but disabled by default.
+To enable it, first install UCX (conda install -c conda-forge ucx). Then, set the environment
+variables OMPI_MCA_pml="ucx" OMPI_MCA_osc="ucx" before launching your MPI processes.
+Equivalently, you can set the MCA parameters in the command line:
+mpiexec --mca pml ucx --mca osc ucx ...
+Note that you might also need to set UCX_MEMTYPE_CACHE=n for CUDA awareness via UCX.
+Please consult UCX's documentation for detail.
+ 
+
+Linking libblas-3.11.0-12_h4a7cf45_openblas
+Linking libpsl-0.23.1-hb13e988_3
+Linking libcblas-3.11.0-12_h0358290_openblas
+Linking gsl-2.7-he838d99_0
+Linking ca-certificates-2026.10.23-hbd8a1cb_0
+Linking perl-extutils-makemaker-7.70-pl5321hd8ed1ab_0
+Linking perl-exporter-5.74-pl5321hd8ed1ab_0
+Linking perl-parent-0.243-pl5321hd8ed1ab_0
+Linking perl-common-sense-3.75-pl5321hd8ed1ab_0
+Linking perl-exporter-tiny-1.002002-pl5321hd8ed1ab_0
+Linking perl-carp-1.50-pl5321hd8ed1ab_0
+Linking ncbi-vdb-3.4.1-hd63eeec_0
+Linking perl-list-moreutils-xs-0.430-pl5321h7b50bb2_5
+Linking hmmer-3.4-h7d74f8d_5
+Linking perl-io-zlib-1.15-pl5321hdfd78af_1
+Linking perl-types-serialiser-1.01-pl5321hdfd78af_0
+Linking perl-list-moreutils-0.430-pl5321hdfd78af_0
+Linking openssl-3.6.5-h781a0a9_0
+Linking perl-encode-3.24-pl5321hb03c661_0
+Linking perl-pathtools-3.75-pl5321hb9d3cd8_2
+Linking libnghttp2-1.71.0-hc5e5977_0
+Linking libssh2-1.11.1-h6154650_1
+Linking krb5-1.22.2-hbc21106_2
+Linking wget-1.25.0-h653f8fd_1
+Linking libcurl-8.23.0-ha042cf0_0
+Linking curl-8.23.0-ha042cf0_0
+Linking perl-json-xs-4.04-pl5321h9948957_0
+Linking perl-io-compress-2.216-pl5321h503566f_0
+Linking entrez-direct-26.0-h1079eea_0
+Linking perl-json-4.11-pl5321hdfd78af_0
+Linking perl-archive-tar-3.14-pl5321hcbfc158_0
+Linking blast-2.17.0-hb02a186_1
+Linking ncbi-amrfinderplus-4.2.7-hf69ffd2_0
+
+Transaction finished
+
+
+To activate this environment, use:
+
+    micromamba activate /workspace/lineageguard/al_redesign/amrfinder_env
+
+Or to execute a single command in this environment, use:
+
+    micromamba run -p /workspace/lineageguard/al_redesign/amrfinder_env mycommand
+

@@ -1,0 +1,769 @@
+{
+ "source": "epmc",
+ "utc": "2026-11-15T13:24:32.695507",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:antimicrobial OR ABSTRACT:antibiotic OR ABSTRACT:\"drug resistance\") AND (ABSTRACT:genom* OR ABSTRACT:sequencing)",
+   "n": 3,
+   "top": [
+    [
+     "A practical low-cost course module for teaching bacteriophage isolation to undergraduate students.",
+     "2026",
+     "J Microbiol Biol Educ",
+     "10.1128/jmbe.00065-26"
+    ],
+    [
+     "Harnessing Machine Learning Approaches for the Identification, Characterization, and Optimization of Novel Antimicrobial Peptides.",
+     "2025",
+     "Antibiotics (Basel)",
+     "10.3390/antibiotics14121263"
+    ],
+    [
+     "BioAct: Biomedical Knowledge Base Construction using Active Learning",
+     "2022",
+     "PPR",
+     "10.1101/2022.04.14.488416"
+    ]
+   ]
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:\"susceptibility testing\" OR ABSTRACT:\"phenotypic testing\")",
+   "n": 0,
+   "top": []
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:tuberculosis OR ABSTRACT:mycobacter*)",
+   "n": 8,
+   "top": [
+    [
+     "Improving Generalizability in Whole-Cell Antibiotic Discovery Through Active Learning",
+     "2026",
+     "PPR",
+     "10.64898/2026.07.04.736489"
+    ],
+    [
+     "Deep Batch Active Learning for Protein Structure Modeling.",
+     "2026",
+     "J Comput Biol",
+     "10.1177/15578666251405823"
+    ],
+    [
+     "Active Learning for Protein Structure Prediction",
+     "2025",
+     "PPR",
+     "10.1101/2025.04.01.646404"
+    ],
+    [
+     "Integrating Disease Investigation Escape Room and Preparedness Simulation into Nursing Education.",
+     "2025",
+     "Disaster Med Public Health Prep",
+     "10.1017/dmp.2025.28"
+    ],
+    [
+     "A CNN-based active learning framework to identify mycobacteria in digitized Ziehl-Neelsen stained human tissues.",
+     "2020",
+     "Comput Med Imaging Graph",
+     "10.1016/j.compmedimag.2020.101752"
+    ],
+    [
+     "On Combining Multiple-Instance Learning and Active Learning for Computer-Aided Detection of Tuberculosis.",
+     "2016",
+     "IEEE Trans Med Imaging",
+     "10.1109/tmi.2015.2505672"
+    ],
+    [
+     "Interactive computerized learning program exposes veterinary students to challenging international animal-health problems.",
+     "2007",
+     "J Vet Med Educ",
+     "10.3138/jvme.34.4.497"
+    ],
+    [
+     "Knowledge and practices of medical students to prevent tuberculosis transmission in Rio de Janeiro, Brazil.",
+     "2008",
+     "Rev Panam Salud Publica",
+     "10.1590/s1020-49892008001000006"
+    ]
+   ]
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:genotyp*) AND (ABSTRACT:phenotyp*) AND (ABSTRACT:bacteri* OR ABSTRACT:viral OR ABSTRACT:pathogen*)",
+   "n": 0,
+   "top": []
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:phylogen* OR ABSTRACT:clade* OR ABSTRACT:lineage*)",
+   "n": 16,
+   "top": [
+    [
+     "AN ACTIVE LEARNING PROJECT FOR TEACHING BIOINFORMATICS, PHYLOGENETICS, AND PARASITOLOGY.",
+     "2026",
+     "J Parasitol",
+     "10.1645/25-19"
+    ],
+    [
+     "An AI-Native Biofoundry for Autonomous Enzyme Engineering: Integrating Active Learning with Automated Experimentation",
+     "2026",
+     "PPR",
+     "10.64898/2026.02.01.703093"
+    ],
+    [
+     "Using active learning methodologies to teach sequence analysis and molecular phylogeny.",
+     "2025",
+     "Biochem Mol Biol Educ",
+     "10.1002/bmb.21861"
+    ],
+    [
+     "Equivalent fitness increase achieved by active learning-navigated habitat reconstruction and evolution-induced genome mutation",
+     "2026",
+     "PPR",
+     "10.64898/2026.03.29.715165"
+    ],
+    [
+     "An Active-Learning Framework for Educating Medical Students on SARS-CoV-2 Variants and COVID-19 Epidemiology",
+     "2024",
+     "PPR",
+     "10.12688/mep.20540.1"
+    ],
+    [
+     "An Active-Learning Framework for Educating Medical Students on SARS-CoV-2 Variants and COVID-19 Epidemiology.",
+     "2024",
+     "MedEdPublish (2016)",
+     "10.12688/mep.20540.1"
+    ],
+    [
+     "Volitional learning promotes theta phase coding in the human hippocampus.",
+     "2021",
+     "Proc Natl Acad Sci U S A",
+     "10.1073/pnas.2021238118"
+    ],
+    [
+     "Prioritizing transcription factor perturbations from single-cell transcriptomics",
+     "2022",
+     "PPR",
+     "10.1101/2022.06.27.497786"
+    ],
+    [
+     "The Batrachian Barf Bowl: An authentic research experience using ecological data from frog diets.",
+     "2022",
+     "Ecol Evol",
+     "10.1002/ece3.9095"
+    ],
+    [
+     "Walking and talking the tree of life: Why and how to teach about biodiversity.",
+     "2017",
+     "PLoS Biol",
+     "10.1371/journal.pbio.2001630"
+    ],
+    [
+     "Exploratory Activities for Understanding Evolutionary Relationships Depicted by Phylogenetic Trees: United but Diverse.",
+     "2020",
+     "Am Biol Teach",
+     "10.1525/abt.2020.82.5.333"
+    ],
+    [
+     "The SARS-CoV-2 Spike Protein Mutation Explorer: Using an Interactive Application to Improve the Public Understanding of SARS-CoV-2 Variants of Concern",
+     "2022",
+     "PPR",
+     "10.1101/2022.09.09.507349"
+    ],
+    [
+     "Machine learning applications in cell image analysis.",
+     "2017",
+     "Immunol Cell Biol",
+     "10.1038/icb.2017.16"
+    ],
+    [
+     "TeachEnG: a Teaching Engine for Genomics.",
+     "2017",
+     "Bioinformatics",
+     "10.1093/bioinformatics/btx447"
+    ],
+    [
+     "TeachEnG: a Teaching Engine for Genomics",
+     "2017",
+     "PPR",
+     "10.1101/111054"
+    ]
+   ]
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "(ABSTRACT:phylogen*) AND (ABSTRACT:\"representative isolates\" OR ABSTRACT:subsampling OR ABSTRACT:\"isolate selection\") AND (ABSTRACT:phenotyp*) AND (ABSTRACT:\"machine learning\" OR ABSTRACT:prediction)",
+   "n": 4,
+   "top": [
+    [
+     "Integrated morpho-biochemical, molecular, phylogenetic, and thermodynamic characterization of Bacillus isolates from ecologically distinct Indian soils.",
+     "2026",
+     "Mol Biol Rep",
+     "10.1007/s11033-026-12911-7"
+    ],
+    [
+     "Population structure of Salmonella enterica serotype Mbandaka reveals similar virulence potential irrespective of source and phylogenomic stratification",
+     "2020",
+     "PPR",
+     "10.12688/f1000research.25540.1"
+    ],
+    [
+     "Population structure of <i>Salmonella enterica</i> serotype Mbandaka reveals similar virulence potential irrespective of source and phylogenomic stratification.",
+     "2020",
+     "F1000Res",
+     "10.12688/f1000research.25540.1"
+    ],
+    [
+     "WGS-Based Prediction and Analysis of Antimicrobial Resistance in <i>Campylobacter jejuni</i> Isolates From Israel.",
+     "2020",
+     "Front Cell Infect Microbiol",
+     "10.3389/fcimb.2020.00365"
+    ]
+   ]
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:knowledge OR ABSTRACT:\"rule-based\" OR ABSTRACT:mechanistic) AND (ABSTRACT:disagree* OR ABSTRACT:inconsisten* OR ABSTRACT:violat*)",
+   "n": 44,
+   "top": [
+    [
+     "Enhancing Lactation Counseling Skills in Dietetics Education Through Active Learning Strategies",
+     "2026",
+     "PPR",
+     "10.20944/preprints202607.2108.v1"
+    ],
+    [
+     "Effects of Physically Active Learning (PAL) Interventions on Physical Fitness, Physical Activity, and Sedentary Behavior in Primary School Children: A Systematic Review.",
+     "2026",
+     "Children (Basel)",
+     "10.3390/children13091267"
+    ],
+    [
+     "Bridging the gap: Leveraging simulation expertise to improve active learning environments.",
+     "2025",
+     "AEM Educ Train",
+     "10.1002/aet2.70021"
+    ],
+    [
+     "Unmet needs in basic immunopharmacology education: A call for target-based, cross-specialty training programs.",
+     "2026",
+     "Curr Pharm Teach Learn",
+     "10.1016/j.cptl.2026.102763"
+    ],
+    [
+     "Evaluation of online active learning strategies in first year medical students.",
+     "2024",
+     "Natl Med J India",
+     "10.25259/nmji_618_2022"
+    ],
+    [
+     "Comparison of Outcomes between Teacher-Led Large Group Teaching and Scenario-based Team Learning in Physiology among Phase I MBBS.",
+     "2026",
+     "Ann Afr Med",
+     "10.4103/aam.aam_469_26"
+    ],
+    [
+     "A Systematic Review of Innovative Approaches in Theoretical Education of Occupational Therapy in the 21st Century.",
+     "2026",
+     "Adv Med Educ Pract",
+     "10.2147/amep.s637881"
+    ],
+    [
+     "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+     "2026",
+     "PPR",
+     "10.1099/acmi.0.001304.v2"
+    ],
+    [
+     "Exploring the gaps and opportunities for development of an AMR educational package for higher education",
+     "2026",
+     "PPR",
+     "10.1099/acmi.0.001304.v1"
+    ],
+    [
+     "Teachers\u2019 Understanding and Implementation of Competency Based Teaching and Learning in Ethiopia A Qualitative Document Analysis",
+     "2026",
+     "PPR",
+     "10.21203/rs.3.rs-9888882/v1"
+    ],
+    [
+     "ALEC: Active learning with ensemble of classifiers for clinical diagnosis of coronary artery disease.",
+     "2023",
+     "Comput Biol Med",
+     "10.1016/j.compbiomed.2023.106841"
+    ],
+    [
+     "Quantum chemistry unifies phosphorus removal and recovery through environmental affinity.",
+     "2026",
+     "Water Res",
+     "10.1016/j.watres.2026.126256"
+    ],
+    [
+     "Escaping the OR: A Pilot Study of a Jigsaw-Based Workshop to Teach Preoperative Assessment in Internal Medicine Residency",
+     "2025",
+     "PPR",
+     "10.21203/rs.3.rs-7688150/v1"
+    ],
+    [
+     "A Research Agenda to Apply a User-as-Learner Perspective to Digital Health Interventions.",
+     "2026",
+     "Int J Eat Disord",
+     "10.1002/eat.70025"
+    ],
+    [
+     "Debate as an Active Learning Pedagogy Among Pharmacy Students in a Public Health Course.",
+     "2024",
+     "Am J Pharm Educ",
+     "10.1016/j.ajpe.2024.100724"
+    ]
+   ]
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "(ABSTRACT:discordan*) AND (ABSTRACT:\"whole genome sequencing\" OR ABSTRACT:WGS) AND (ABSTRACT:susceptibility) AND (ABSTRACT:prioriti* OR ABSTRACT:reflex)",
+   "n": 5,
+   "top": [
+    [
+     "&lt;i&gt;bla&lt;/i&gt;&lt;sub&gt;IMP-4&lt;/sub&gt;-associated imipenem susceptibility discordance in the &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt; complex: characterization and a phenotype-guided confirmatory workflow.",
+     "2026",
+     "Microbiol Spectr",
+     "10.1128/spectrum.01493-26"
+    ],
+    [
+     "Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities.",
+     "2026",
+     "Biomedicines",
+     "10.3390/biomedicines14010093"
+    ],
+    [
+     "Emergence of &lt;i&gt;SCCmec&lt;/i&gt; variants causing false-negative MRSA results by Xpert SA Nasal Complete: a need for culture back-up?",
+     "2026",
+     "ASM Case Rep",
+     "10.1128/asmcr.00069-26"
+    ],
+    [
+     "Multicentre field evaluation of Xpert MTB/XDR in sub-Saharan Africa.",
+     "2026",
+     "ERJ Open Res",
+     "10.1183/23120541.00427-2025"
+    ],
+    [
+     "Transition of allele-specific DNA hydroxymethylation at regulatory loci is associated with phenotypic variation in monozygotic twins discordant for psychiatric disorders.",
+     "2023",
+     "BMC Med",
+     "10.1186/s12916-023-03177-y"
+    ]
+   ]
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:\"distribution shift\" OR ABSTRACT:\"domain shift\" OR ABSTRACT:\"covariate shift\" OR ABSTRACT:\"domain adaptation\") AND (ABSTRACT:genom* OR ABSTRACT:bacteri* OR ABSTRACT:microb*)",
+   "n": 1,
+   "top": [
+    [
+     "Engineering phage endolysins and receptor-binding proteins for foodborne pathogen control and detection: A review and AI-driven framework.",
+     "2026",
+     "Int J Food Microbiol",
+     "10.1016/j.ijfoodmicro.2026.111802"
+    ]
+   ]
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "(ABSTRACT:\"antimicrobial resistance\") AND (ABSTRACT:\"machine learning\") AND (ABSTRACT:\"population structure\" OR ABSTRACT:lineage*) AND (ABSTRACT:\"out-of-distribution\" OR ABSTRACT:\"domain adaptation\" OR ABSTRACT:\"distribution shift\")",
+   "n": 0,
+   "top": []
+  },
+  "C1": {
+   "theme": "C",
+   "query": "ABSTRACT:\"selective phenotyping\" OR TITLE:\"selective phenotyping\"",
+   "n": 31,
+   "top": [
+    [
+     "Mitigating the impact of selective phenotyping in training populations on the prediction ability by multi\u2010trait pedigree and genomic selection models",
+     "2020",
+     "Plant Breed",
+     "10.1111/pbr.12862"
+    ],
+    [
+     "Selective Genotyping and Phenotyping for Optimization of Genomic Prediction Models for Populations with Different Diversity.",
+     "2024",
+     "Plants (Basel)",
+     "10.3390/plants13070975"
+    ],
+    [
+     "61 The impact of selective phenotyping and genotyping over generations in beef cattle",
+     "2019",
+     "J Anim Sci",
+     "PMC6666550"
+    ],
+    [
+     "Use of selective phenotyping and genotyping to identify rare blood donors in Canada.",
+     "2023",
+     "Vox Sang",
+     "10.1111/vox.13419"
+    ],
+    [
+     "Sample size determination for training set optimization in genomic prediction.",
+     "2023",
+     "Theor Appl Genet",
+     "10.1007/s00122-023-04254-9"
+    ],
+    [
+     "Selective phenotyping, entropy reduction, and the mastermind game.",
+     "2011",
+     "BMC Bioinformatics",
+     "10.1186/1471-2105-12-406"
+    ],
+    [
+     "Optimization of Selective Phenotyping and Population Design for Genomic Prediction",
+     "2020",
+     "Journal of agricultural, biological, and environmental statistics",
+     "10.1007/s13253-020-00415-1"
+    ],
+    [
+     "Design of training populations for selective phenotyping in genomic prediction.",
+     "2019",
+     "Sci Rep",
+     "10.1038/s41598-018-38081-6"
+    ],
+    [
+     "Tissue culture coupled with a gas exchange system offers new perspectives on phenotyping the developmental biology of <i>Solanum lycopersicum</i> L. cv. 'MicroTom'.",
+     "2022",
+     "Front Plant Sci",
+     "10.3389/fpls.2022.1025477"
+    ],
+    [
+     "Selective phenotyping for increased efficiency in genetic mapping studies.",
+     "2004",
+     "Genetics",
+     "10.1534/genetics.104.027524"
+    ],
+    [
+     "Optimization of selective phenotyping and population design for genomic prediction",
+     "2017",
+     "PPR",
+     "10.1101/172064"
+    ],
+    [
+     "Economical optimization of a breeding scheme by selective phenotyping of the calibration set in a multi-trait context: application to bread making quality.",
+     "2020",
+     "Theor Appl Genet",
+     "10.1007/s00122-020-03590-4"
+    ],
+    [
+     "Candidate resistance genes to foliar phylloxera identified at &lt;i&gt;Rdv3&lt;/i&gt; of hybrid grape.",
+     "2022",
+     "Hortic Res",
+     "10.1093/hr/uhac027"
+    ],
+    [
+     "Selective Phenotyping to Accurately Map Quantitative Trait Loci",
+     "2005",
+     "Crop Sci",
+     "10.2135/cropsci2004.0278"
+    ],
+    [
+     "Selective phenotyping to accurately map quantitative trait loci",
+     "2005",
+     "Crop Sci",
+     "10.2135/cropsci2004.0278"
+    ]
+   ]
+  },
+  "C2": {
+   "theme": "C",
+   "query": "(ABSTRACT:\"training population\" OR ABSTRACT:\"training set\") AND ABSTRACT:optimi* AND (ABSTRACT:\"genomic selection\" OR ABSTRACT:\"genomic prediction\")",
+   "n": 129,
+   "top": [
+    [
+     "Genomic Selection in Rice Using Targeted Sequencing: Model Evaluation and Training Population Optimization for Breeding Applications.",
+     "2026",
+     "Genes (Basel)",
+     "10.3390/genes17101240"
+    ],
+    [
+     "Enhancing alfalfa breeding through genomic prediction with exotic germplasm resources.",
+     "2026",
+     "BMC Plant Biol",
+     "10.1186/s12870-026-09507-5"
+    ],
+    [
+     "Strategies for implementing genomic selection in a public soybean breeding program.",
+     "2026",
+     "PLoS One",
+     "10.1371/journal.pone.0353481"
+    ],
+    [
+     "Phenotyping replication is a major determinant of genomic predictive ability in sweet sorghum (Sorghum bicolor [L.] Moench)",
+     "2026",
+     "PPR",
+     "10.64898/2026.06.15.731123"
+    ],
+    [
+     "Genomic prediction in dolichos bean (Lablab purpureus L. Sweet) breeding: choice of the type of training population and selection generation.",
+     "2026",
+     "BMC Plant Biol",
+     "10.1186/s12870-026-09139-9"
+    ],
+    [
+     "Effectiveness of low-density high-throughput marker platform and easy-to-measure traits for genomic prediction of biomass yield in oat (Avena sativa L.).",
+     "2026",
+     "Plant Genome",
+     "10.1002/tpg2.70179"
+    ],
+    [
+     "Optimizing training sets to identify superior genotypes in hybrid populations.",
+     "2025",
+     "Front Plant Sci",
+     "10.3389/fpls.2025.1699491"
+    ],
+    [
+     "Comparing strategies for genomic predictions in interspecific biparental populations: a case study with the Rubus genus",
+     "2024",
+     "Euphytica",
+     "10.1007/s10681-024-03406-2"
+    ],
+    [
+     "Optimizing genomic predictions in maize using a diversity panel and a multiparental population.",
+     "2026",
+     "Plant Genome",
+     "10.1002/tpg2.70206"
+    ],
+    [
+     "A Modified Bayesian Optimization Approach for Determining a Training Set to Identify the Best Genotypes from a Candidate Population in Genomic Selection [Erratum:  Mar. 2026, v. 31(1), p. 23]",
+     "2026",
+     "Journal of agricultural, biological, and environmental statistics",
+     "IND609480942"
+    ],
+    [
+     "Simulations of genomic selection implementation pathways in common bean (Phaseolus vulgaris L.) using parametric and nonparametric models.",
+     "2025",
+     "Plant Genome",
+     "10.1002/tpg2.70142"
+    ],
+    [
+     "TSOpt: Fast and robust training-set design for genomic selection and sparse testing",
+     "2026",
+     "PPR",
+     "10.21203/rs.3.rs-11450611/v1"
+    ],
+    [
+     "Assessment of the potential for genomic selection to improve resistance to fusarium stalk rot in maize.",
+     "2025",
+     "Front Plant Sci",
+     "10.3389/fpls.2025.1631408"
+    ],
+    [
+     "Genomic selection shows improved expected genetic gain over phenotypic selection of agronomic traits in allotetraploid white clover.",
+     "2025",
+     "Theor Appl Genet",
+     "10.1007/s00122-025-04819-w"
+    ],
+    [
+     "Comparing strategies for genomic predictions in interspecific biparental populations: a case study with the Rubus genus",
+     "2024",
+     "PPR",
+     "10.21203/rs.3.rs-4266086/v1"
+    ]
+   ]
+  },
+  "C3": {
+   "theme": "C",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:\"genomic selection\" OR ABSTRACT:\"genomic prediction\" OR ABSTRACT:GWAS OR ABSTRACT:\"association stud*\")",
+   "n": 3,
+   "top": [
+    [
+     "Learning lifetime disease liability reveals and removes genetic confounding in electronic health records",
+     "2026",
+     "PPR",
+     "10.64898/2026.02.15.26346336"
+    ],
+    [
+     "A neuron-distributed DEK integrates ac4C modification and neuroinflammation in pathogenesis of Parkinson disease: evidence from Mendelian randomization, multi-omics and &lt;i&gt;in vitro&lt;/i&gt; validation.",
+     "2026",
+     "Front Neurosci",
+     "10.3389/fnins.2026.1950353"
+    ],
+    [
+     "TRACE: A FINE-TUNED BIOMEDICAL LANGUAGE MODEL FOR DIRECTIONALLY INFORMED DRUG REPURPOSING FROM TRANSCRIPTOME-WIDE ASSOCIATION STUDIES",
+     "2026",
+     "PPR",
+     "10.64898/2026.08.25.26361263"
+    ]
+   ]
+  },
+  "C4": {
+   "theme": "C",
+   "query": "(ABSTRACT:bacteri*) AND (ABSTRACT:GWAS OR ABSTRACT:\"genome-wide association\") AND (ABSTRACT:paired OR ABSTRACT:sister OR ABSTRACT:convergen*) AND ABSTRACT:phylogen*",
+   "n": 8,
+   "top": [
+    [
+     "Pathological convergence of a bacterial plant pathogen is associated with the horizontal transfer of an effector-containing mobile element.",
+     "2026",
+     "BMC Genomics",
+     "10.1186/s12864-026-12740-9"
+    ],
+    [
+     "Mapping genetic and phenotypic diversity of  <i>Pseudomonas aeruginosa</i>  across clinical and environmental isolation sites",
+     "2025",
+     "PPR",
+     "10.1101/2025.09.22.677895"
+    ],
+    [
+     "Strain Variation in Clostridioides difficile Cytotoxicity Associated with Genomic Variation at Both Pathogenic and Nonpathogenic Loci.",
+     "2022",
+     "mSphere",
+     "10.1128/msphere.00174-22"
+    ],
+    [
+     "Strain variation in  <i>Clostridioides difficile</i>  toxin activity associated with genomic variation at both PaLoc and non-PaLoc loci",
+     "2021",
+     "PPR",
+     "10.1101/2021.12.08.471880"
+    ],
+    [
+     "Hogwash: three methods for genome-wide association studies in bacteria.",
+     "2020",
+     "Microb Genom",
+     "10.1099/mgen.0.000469"
+    ],
+    [
+     "Bacterial Genome Wide Association Studies (bGWAS) and Transcriptomics Identifies Cryptic Antimicrobial Resistance Mechanisms in <i>Acinetobacter baumannii</i>.",
+     "2020",
+     "Front Public Health",
+     "10.3389/fpubh.2020.00451"
+    ],
+    [
+     "Comprehensive Genomic Investigation of Adaptive Mutations Driving the Low-Level Oxacillin Resistance Phenotype in Staphylococcus aureus.",
+     "2020",
+     "mBio",
+     "10.1128/mbio.02882-20"
+    ],
+    [
+     "hogwash: Three Methods for Genome-Wide Association Studies in Bacteria",
+     "2020",
+     "PPR",
+     "10.1101/2020.04.19.048421"
+    ]
+   ]
+  },
+  "C5": {
+   "theme": "C",
+   "query": "(TITLE:\"active learning\" OR ABSTRACT:\"active learning\") AND (ABSTRACT:confound* OR ABSTRACT:spurious OR ABSTRACT:shortcut)",
+   "n": 23,
+   "top": [
+    [
+     "scALGSL: Active Learning and Graph Structure Learning for Cell Type Annotation From Single-Cell RNA-Seq Data.",
+     "2026",
+     "IEEE Trans Comput Biol Bioinform",
+     "10.1109/tcbbio.2026.3693722"
+    ],
+    [
+     "Deep Unsupervised Active Learning on Learnable Graphs.",
+     "2024",
+     "IEEE Trans Neural Netw Learn Syst",
+     "10.1109/tnnls.2022.3190420"
+    ],
+    [
+     "Learning lifetime disease liability reveals and removes genetic confounding in electronic health records",
+     "2026",
+     "PPR",
+     "10.64898/2026.02.15.26346336"
+    ],
+    [
+     "Impact of Attendance at Flipped Classroom Sessions on Renal Pathophysiology Scores.",
+     "2026",
+     "Cureus",
+     "10.7759/cureus.108754"
+    ],
+    [
+     "Detecting Coordinated Inauthentic Behavior Under Symmetry Breaking: An Adaptive Memory-Guided Causal Framework",
+     "2026",
+     "PPR",
+     "10.20944/preprints202601.0547.v1"
+    ],
+    [
+     "The Efficacy of Inquiry-Based Learning on Clinical Performance Skills of Midwifery Students: A Quasi-Experimental Study in a Labor Ward Setting",
+     "2026",
+     "PPR",
+     "10.21203/rs.3.rs-10630726/v1"
+    ],
+    [
+     "Impact of Varying Active Learning Time on Student Performance on a Standardized Exam in the Psychiatry Clerkship.",
+     "2020",
+     "Acad Psychiatry",
+     "10.1007/s40596-019-01147-2"
+    ],
+    [
+     "Academic performance and progression among near-peer tutors: A comparative analysis in undergraduate medical education.",
+     "2026",
+     "Med Teach",
+     "10.1080/0142159x.2025.2553658"
+    ],
+    [
+     "Improving the Applicability of AI for Psychiatric Applications through Human-in-the-loop Methodologies.",
+     "2022",
+     "Schizophr Bull",
+     "10.1093/schbul/sbac038"
+    ],
+    [
+     "An Active Learning Intervention Based on Evaluating Alternative Hypotheses Increases Scientific Literacy of Controlled Experiments in Introductory Biology.",
+     "2021",
+     "J Microbiol Biol Educ",
+     "10.1128/jmbe.00172-21"
+    ],
+    [
+     "The Utility of Multiple-Choice Assessment in Current Medical Education: A Critical Review.",
+     "2024",
+     "Cureus",
+     "10.7759/cureus.59778"
+    ],
+    [
+     "Live and learn: Utilizing MyDispense to increase student knowledge and confidence in caring for patients with diverse religious backgrounds.",
+     "2025",
+     "Curr Pharm Teach Learn",
+     "10.1016/j.cptl.2024.102232"
+    ],
+    [
+     "A cluster randomized control trial to assess the impact of active learning on child activity, attention control, and academic outcomes: The Texas I-CAN trial.",
+     "2017",
+     "Contemp Clin Trials",
+     "10.1016/j.cct.2017.07.023"
+    ],
+    [
+     "Use of Integrated Metabolic Maps as a Framework for Teaching Biochemical Pathways in the Pre-clinical Medical Curriculum.",
+     "2024",
+     "Med Sci Educ",
+     "10.1007/s40670-024-02073-1"
+    ],
+    [
+     "You Wnt some, you lose none: lessons learnt from a non-canonical immunology educator.",
+     "2023",
+     "Immunol Cell Biol",
+     "10.1111/imcb.12663"
+    ]
+   ]
+  },
+  "C6": {
+   "theme": "C",
+   "query": "(ABSTRACT:\"optimal design\" OR ABSTRACT:\"D-optimal\") AND (ABSTRACT:\"population structure\" OR ABSTRACT:kinship OR ABSTRACT:phylogen*) AND ABSTRACT:phenotyp*",
+   "n": 2,
+   "top": [
+    [
+     "On the distribution of interspecies correlation for Markov models of character evolution on Yule trees.",
+     "2015",
+     "J Theor Biol",
+     "10.1016/j.jtbi.2014.09.016"
+    ],
+    [
+     "Design of a Brassica rapa core collection for association mapping studies.",
+     "2010",
+     "Genome",
+     "10.1139/g10-082"
+    ]
+   ]
+  }
+ }
+}

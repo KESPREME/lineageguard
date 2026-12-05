@@ -1,0 +1,16 @@
+batch err HTTP Error 403: Forbidden
+batch err HTTP Error 403: Forbidden
+batch err HTTP Error 403: Forbidden
+batch err HTTP Error 403: Forbidden
+batch err HTTP Error 403: Forbidden
+batch err HTTP Error 403: Forbidden
+{
+ "pair": "E.coli-ciprofloxacin",
+ "n_sampled": 300,
+ "n_returned": 0,
+ "bioproject_populated_frac": 0,
+ "sequencing_center_populated_frac": 0,
+ "max_single_bioproject_frac": 0,
+ "top_bioprojects": []
+}
+AUDIT_DONE

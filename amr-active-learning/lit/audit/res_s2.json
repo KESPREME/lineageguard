@@ -1,0 +1,208 @@
+{
+ "source": "s2",
+ "utc": "2026-11-17T12:32:00.931832",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "active learning antimicrobial resistance genome prediction",
+   "n": 3887,
+   "top": [
+    [
+     "AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens",
+     2020,
+     "BMC Genomics",
+     "10.1186/s12864-022-08310-4"
+    ],
+    [
+     "Genomic insights into nontyphoidal Salmonella: Prediction of antimicrobial resistance with whole genome-based machine learning.",
+     2025,
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2025.107575"
+    ],
+    [
+     "Machine learning and feature extraction for rapid antimicrobial resistance prediction of Acinetobacter baumannii from whole-genome sequencing data",
+     2024,
+     "Frontiers in Microbiology",
+     "10.3389/fmicb.2023.1320312"
+    ],
+    [
+     "Machine learning-based prediction of multi-level antimicrobial resistance in Klebsiella pneumoniae using whole-genome sequencing data.",
+     2026,
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2026.107807"
+    ],
+    [
+     "Machine learning-based prediction of antimicrobial resistance and identification of AMR-related SNPs in Mycobacterium tuberculosis",
+     2025,
+     "BMC Genomic Data",
+     "10.1186/s12863-025-01338-x"
+    ],
+    [
+     "Machine Learning Techniques for Antimicrobial Resistance Prediction of Pseudomonas Aeruginosa from Whole Genome Sequence Data",
+     2023,
+     "Computational Intelligence and Neuroscience",
+     "10.1155/2023/5236168"
+    ],
+    [
+     "Comment on: \"Machine learning-based prediction of multi-level antimicrobial resistance in Klebsiella pneumoniae using whole-genome sequencing data\".",
+     2026,
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2026.107888"
+    ],
+    [
+     "Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance",
+     2025,
+     "PLoS Biology",
+     "10.1371/journal.pbio.3003539"
+    ],
+    [
+     "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+     2021,
+     "Bioinform.",
+     "10.1093/bioinformatics/btab681"
+    ],
+    [
+     "Prediction of antimicrobial resistance in Staphylococcus aureus with a machine learning classifier based on WGS data",
+     2025,
+     "Microbiology spectrum",
+     "10.1128/spectrum.00065-25"
+    ],
+    [
+     "Learning From Limited Data: Towards Best Practice Techniques for Antimicrobial Resistance Prediction From Whole Genome Sequencing Data",
+     2021,
+     "Frontiers in Cellular and Infection Microbiology",
+     "10.3389/fcimb.2021.610348"
+    ],
+    [
+     "Genome-Wide Mutation Scoring for Machine-Learning-Based Antimicrobial Resistance Prediction",
+     2021,
+     "International Journal of Molecular Sciences",
+     "10.3390/ijms222313049"
+    ],
+    [
+     "AMR-GNN: a multi-representation graph neural network framework to enable genomic antimicrobial resistance prediction",
+     2025,
+     "bioRxiv",
+     "10.1038/s41467-026-69934-8"
+    ],
+    [
+     "Biased sampling confounds machine learning prediction of antimicrobial resistance",
+     2025,
+     "bioRxiv",
+     "10.1101/2025.01.07.631773"
+    ],
+    [
+     "Prediction of antimicrobial resistance from MALDI-TOF mass spectra using machine learning: a validation study",
+     2025,
+     "Journal of Clinical Microbiology",
+     "10.1128/jcm.01186-25"
+    ]
+   ]
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "active learning antimicrobial susceptibility testing whole genome sequencing",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "active learning tuberculosis drug resistance mutations",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "active learning genotype phenotype pathogen label acquisition",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "phylogeny-aware active learning batch selection",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "phylogenetic diversity selection isolates for phenotyping",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "knowledge-guided active learning rule disagreement sample selection",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "resistance mechanism catalogue discordance prioritise isolates phenotypic testing",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "active learning distribution shift bacterial genomic prediction",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "antimicrobial resistance prediction lineage shift domain adaptation population structure",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "C1": {
+   "theme": "C",
+   "query": "selective phenotyping genetic mapping design",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "C2": {
+   "theme": "C",
+   "query": "training population optimization genomic selection population structure CDmean",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "C3": {
+   "theme": "C",
+   "query": "active learning genomic selection which individuals to phenotype",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "C4": {
+   "theme": "C",
+   "query": "phylogenetic paired comparison bacterial GWAS sister isolates discordant",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "C5": {
+   "theme": "C",
+   "query": "active learning spurious correlation confounding disambiguating examples",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  },
+  "C6": {
+   "theme": "C",
+   "query": "optimal experimental design sample selection residualized population structure D-optimal genotypes",
+   "n": null,
+   "err": "HTTP Error 429: ",
+   "top": []
+  }
+ }
+}

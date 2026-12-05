@@ -1,0 +1,22 @@
+cs-sel amikacin rounds {'cs-sel|amikacin|6': 319, 'cs-sel|amikacin|7': 208, 'cs-sel|amikacin|8': 199, 'cs-sel|amikacin|10': 186, 'cs-sel|amikacin|11': 298, 'cs-sel|amikacin|12': 137, 'cs-sel|amikacin|13': 500, 'cs-sel|amikacin|14': 186, 'cs-sel|amikacin|15': 354}
+partial-drug 9-cluster set | cs-sel vs a1: mean -0.0001, fav 4/8 {7: -0.005, 8: 0.0089, 10: 0.0143, 11: 0.0033, 12: -0.0083, 13: -0.0057, 14: 0.0012, 15: -0.0093}
+partial-drug 9-cluster set | cs-sel vs b: mean +0.0029, fav 5/8 {7: 0.0042, 8: -0.0119, 10: 0.0099, 11: 0.0138, 12: -0.0115, 13: 0.009, 14: 0.01, 15: -0.0002}
+partial-drug 9-cluster set | cs-sel vs a: mean -0.0011, fav 4/8 {7: -0.0047, 8: 0.0047, 10: 0.0128, 11: 0.0024, 12: -0.0178, 13: -0.0041, 14: 0.0031, 15: -0.0053}
+partial-drug 9-cluster set | cs-sel vs m1: mean +0.0035, fav 5/8 {7: -0.0037, 8: -0.0179, 10: 0.0056, 11: 0.0037, 12: 0.034, 13: 0.0039, 14: 0.0068, 15: -0.0043}
+partial-drug 9-cluster set | cs vs a1: mean -0.0067, fav 4/8 {7: -0.0033, 8: 0.0109, 10: 0.0062, 11: 0.0008, 12: -0.0569, 13: -0.0031, 14: 0.0011, 15: -0.0089}
+partial-drug 9-cluster set | cs vs b: mean -0.0037, fav 6/8 {7: 0.0059, 8: -0.0099, 10: 0.0018, 11: 0.0113, 12: -0.0602, 13: 0.0116, 14: 0.0099, 15: 0.0002}
+partial-drug 9-cluster set | cs vs a: mean -0.0077, fav 3/8 {7: -0.003, 8: 0.0068, 10: 0.0047, 11: -0.0, 12: -0.0665, 13: -0.0014, 14: 0.003, 15: -0.0049}
+partial-drug 9-cluster set | cs vs m1: mean -0.0031, fav 3/8 {7: -0.002, 8: -0.0159, 10: -0.0025, 11: 0.0013, 12: -0.0146, 13: 0.0066, 14: 0.0067, 15: -0.0039}
+partial-drug 9-cluster set | cs-bp-sel vs a1: mean -0.0012, fav 5/8 {7: -0.002, 8: 0.0131, 10: 0.0086, 11: 0.0042, 12: -0.0371, 13: -0.0017, 14: 0.0028, 15: 0.0023}
+partial-drug 9-cluster set | cs-bp-sel vs b: mean +0.0017, fav 6/8 {7: 0.0072, 8: -0.0077, 10: 0.0042, 11: 0.0147, 12: -0.0404, 13: 0.013, 14: 0.0115, 15: 0.0115}
+partial-drug 9-cluster set | cs-bp-sel vs a: mean -0.0023, fav 5/8 {7: -0.0017, 8: 0.0089, 10: 0.0071, 11: 0.0033, 12: -0.0467, 13: -0.0001, 14: 0.0046, 15: 0.0064}
+partial-drug 9-cluster set | cs-bp-sel vs m1: mean +0.0024, fav 5/8 {7: -0.0007, 8: -0.0138, 10: -0.0, 11: 0.0046, 12: 0.0052, 13: 0.0079, 14: 0.0083, 15: 0.0073}
+noncoherent cs-sel gentamicin 0.0
+noncoherent cs-sel tobramycin 0.0
+noncoherent a1 gentamicin 0.182
+noncoherent a1 tobramycin 0.284
+noncoherent a gentamicin 0.169
+noncoherent a tobramycin 0.279
+BAR tob raw (a1 - cs-sel) >= -0.003: 0.0034
+BAR 3-drug raw (a - cs-sel) >= -0.002: -0.0006  dAUROC >= -0.005: -0.0046
+BAR beats (b) raw: 6.1497565200946845e-06

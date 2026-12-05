@@ -1,0 +1,18 @@
+biorxiv_epmc T1a 1 
+biorxiv_epmc T1b 0 
+biorxiv_epmc T1c 2 
+biorxiv_epmc T1d 0 
+biorxiv_epmc T2a 6 
+biorxiv_epmc T2b 1 
+biorxiv_epmc T3a 7 
+biorxiv_epmc T3b 0 
+biorxiv_epmc T4a 0 
+biorxiv_epmc T4b 0 
+biorxiv_epmc C1 1 
+biorxiv_epmc C2 20 
+biorxiv_epmc C3 2 
+biorxiv_epmc C4 3 
+biorxiv_epmc C5 3 
+biorxiv_epmc C6 0 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

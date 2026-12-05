@@ -1,0 +1,2 @@
+normal: RMSE(pred vs true mu) 0.2623; null RMSE 1.4976; corr 0.9915; mean bias +0.1761
+logistic: RMSE(pred vs true mu) 0.3589; null RMSE 1.5097; corr 0.9785; mean bias +0.1750

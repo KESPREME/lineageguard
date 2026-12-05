@@ -1,0 +1,3 @@
+light cens, linear censored share 0.13 | dBSS (M1 vs b, +=favours M1) mean,sd over reps: {1: (np.float64(0.006), np.float64(0.0017)), 2: (np.float64(0.0018), np.float64(0.0006)), 3: (np.float64(0.0018), np.float64(0.0009)), 4: (np.float64(0.0059), np.float64(0.0027))}
+heavy cens (dev-like), linear censored share 0.46 | dBSS (M1 vs b, +=favours M1) mean,sd over reps: {2: (np.float64(0.1009), np.float64(0.0061)), 3: (np.float64(0.0129), np.float64(0.0019))}
+heavy cens, nonlinear truth censored share 0.52 | dBSS (M1 vs b, +=favours M1) mean,sd over reps: {2: (np.float64(0.209), np.float64(0.0053)), 3: (np.float64(0.0293), np.float64(0.002))}

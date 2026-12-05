@@ -1,0 +1,10 @@
+"active learning" AND ("antimicrobial resistance" OR "antibiotic resistance") AND (genom* OR sequenc*)
+"active learning" AND (tuberculosis) AND (resistance OR genom*)
+"active learning" AND ("genotype-phenotype" OR "genotype to phenotype") AND (bacteri* OR microb*)
+("optimal experimental design" OR "Bayesian experimental design" OR "Bayesian optimal design") AND (antimicrobial OR bacterial) AND (genom* OR susceptibility testing)
+"active learning" AND (phylogen* OR "population structure")
+("which isolates" OR "isolate selection" OR "sample selection") AND (phenotyp* OR "susceptibility testing") AND "whole genome sequencing" AND (machine learning OR prioriti*)
+"active learning" AND (microbiome OR metagenom* OR "microbial genomics")
+("label-efficient" OR "label efficient" OR "few labels") AND (antimicrobial resistance)
+("surveillance" AND "sample size") AND ("genomic surveillance") AND (antimicrobial resistance) AND (design OR allocation)
+("knowledge-guided" OR "physics-guided" OR "theory-guided" OR "mechanistic model") AND "active learning"

@@ -1,0 +1,16 @@
+species	genome	organism	threads	wall_s	peak_rss_kb	hits
+ec	ec_1328443.3	Escherichia	1	71.30	184732	20
+ec	ec_562.48345	Escherichia	1	23.77	184732	11
+ec	ec_562.48346	Escherichia	1	25.83	184732	7
+ec	ec_562.48348	Escherichia	1	24.80	184732	7
+ec	ec_562.48349	Escherichia	1	25.56	184732	5
+kp	kp_573.12890	Klebsiella_pneumoniae	1	30.01	184732	4
+kp	kp_573.12900	Klebsiella_pneumoniae	1	31.16	184732	4
+kp	kp_573.12961	Klebsiella_pneumoniae	1	28.41	184732	11
+kp	kp_573.12980	Klebsiella_pneumoniae	1	39.62	185580	4
+kp	kp_573.13002	Klebsiella_pneumoniae	1	30.15	185580	4
+sa	sa_1280.9188	Staphylococcus_aureus	1	11.38	185580	8
+sa	sa_1280.9189	Staphylococcus_aureus	1	12.27	185580	22
+sa	sa_1280.9190	Staphylococcus_aureus	1	11.45	185580	7
+sa	sa_1280.9191	Staphylococcus_aureus	1	11.47	185580	8
+sa	sa_1280.9192	Staphylococcus_aureus	1	12.34	185580	22

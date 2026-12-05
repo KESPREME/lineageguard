@@ -1,0 +1,12 @@
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:"antimicrobial resistance" OR ABSTRACT:"antibiotic resistance" OR ABSTRACT:"drug resistance" OR ABSTRACT:"susceptibility")
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:tuberculosis OR ABSTRACT:mycobacter*)
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:genom*) AND (ABSTRACT:bacteri* OR ABSTRACT:pathogen*)
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:phylogen* OR ABSTRACT:"population structure" OR ABSTRACT:lineage)
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:"distribution shift" OR ABSTRACT:"domain shift" OR ABSTRACT:"covariate shift" OR ABSTRACT:"out-of-distribution")
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:"rule-based" OR ABSTRACT:"knowledge-based" OR ABSTRACT:"expert rules" OR ABSTRACT:"mechanistic")
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:"variant effect" OR ABSTRACT:"variants of uncertain significance" OR ABSTRACT:"VUS")
+(ABSTRACT:"uncertain significance" OR ABSTRACT:"uncertain grading") AND (ABSTRACT:tuberculosis) AND (ABSTRACT:catalogue OR ABSTRACT:catalog) AND (ABSTRACT:"machine learning" OR ABSTRACT:prioriti*)
+(ABSTRACT:"genomic surveillance") AND (ABSTRACT:"sampling strategy" OR ABSTRACT:"sampling design" OR ABSTRACT:"sample size") AND (ABSTRACT:bacteri* OR ABSTRACT:antimicrobial)
+(TITLE:"active learning" OR ABSTRACT:"active learning") AND (ABSTRACT:"protein engineering" OR ABSTRACT:"directed evolution") AND (ABSTRACT:batch)
+(TITLE:"active learning") AND (ABSTRACT:"drug discovery") AND (ABSTRACT:batch) AND (ABSTRACT:diversity)
+(ABSTRACT:"phenotypic testing" OR ABSTRACT:"susceptibility testing") AND (ABSTRACT:"whole genome sequencing") AND (ABSTRACT:"reflex" OR ABSTRACT:"targeted phenotypic" OR ABSTRACT:"discordan*") AND ABSTRACT:tuberculosis AND ABSTRACT:"machine learning"

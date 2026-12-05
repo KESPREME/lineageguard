@@ -1,0 +1,8 @@
+Running: amrfinder_update -d /workspace/lineageguard/al_redesign/amrfinder_db
+Looking up the published databases at https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/
+Looking for the target directory: /workspace/lineageguard/al_redesign/amrfinder_db/2026-10-29.1/
+Downloading AMRFinder database version 2026-10-29.1 into: /workspace/lineageguard/al_redesign/amrfinder_db/2026-10-29.1/
+Running: /workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder_index /workspace/lineageguard/al_redesign/amrfinder_db/2026-10-29.1/
+Indexing
+amrfinder_index took 2 seconds to complete
+amrfinder_update took 24 seconds to complete

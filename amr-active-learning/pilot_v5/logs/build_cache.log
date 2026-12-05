@@ -1,0 +1,11 @@
+[23:03:01] Parsing pangenome Rtab...
+[23:03:01]   pangenome line 0 kept=0
+[23:03:04]   pangenome line 20000 kept=18404
+[23:03:06]   pangenome line 40000 kept=19055
+[23:03:08]   pangenome line 60000 kept=19055
+[23:03:10]   pangenome line 80000 kept=19055
+[23:03:12]   pangenome line 100000 kept=19055
+[23:03:12] Pangenome kept (5836, 19055) in 11.1s
+[23:03:13] Parsing SNP VCF (streaming, keep top-variance sites)...
+[23:03:44] SNP kept (5836, 20000) (from 77467 variable sites) in 31.0s
+[23:03:44] CACHE_DONE

@@ -1,0 +1,18 @@
+arxiv T1a 0 
+arxiv T1b 13 
+arxiv T1c 1 
+arxiv T1d 1 
+arxiv T2a 1 
+arxiv T2b 0 
+arxiv T3a 25 
+arxiv T3b 0 
+arxiv T4a 0 
+arxiv T4b 1 
+arxiv C1 7 
+arxiv C2 2 
+arxiv C3 0 
+arxiv C4 0 
+arxiv C5 11 
+arxiv C6 0 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

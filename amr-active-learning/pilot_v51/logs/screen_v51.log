@@ -1,0 +1,17 @@
+kp:amikacin: elig=['clade_1', 'clade_2', 'clade_3'] zsAUROC=0.726 zsNAUPRC=0.365 gap_within=-0.016 aug_gap=0.062 pass=False (52s)
+kp:cefepime: elig=['clade_2', 'clade_3', 'clade_4'] zsAUROC=0.849 zsNAUPRC=0.746 gap_within=0.005 aug_gap=0.069 pass=False (38s)
+kp:cefoxitin: elig=['clade_2', 'clade_3', 'clade_4'] zsAUROC=0.630 zsNAUPRC=0.401 gap_within=-0.007 aug_gap=0.087 pass=False (34s)
+kp:gentamicin: elig=['clade_1', 'clade_2', 'clade_3', 'clade_4'] zsAUROC=0.912 zsNAUPRC=0.798 gap_within=0.040 aug_gap=0.078 pass=False (61s)
+kp:imipenem: elig=['clade_1', 'clade_2', 'clade_3', 'clade_4'] zsAUROC=0.907 zsNAUPRC=0.790 gap_within=-0.030 aug_gap=-0.003 pass=False (55s)
+kp:meropenem: elig=['clade_1', 'clade_2', 'clade_3', 'clade_4'] zsAUROC=0.892 zsNAUPRC=0.640 gap_within=0.181 aug_gap=0.191 pass=False (94s)
+kp:nitrofurantoin: elig=['clade_4'] 1 eligible verified clades (<2) (5s)
+kp:piperacillin_tazobactam: elig=['clade_1', 'clade_2', 'clade_3', 'clade_4'] zsAUROC=0.559 zsNAUPRC=0.119 gap_within=0.113 aug_gap=0.080 pass=False (57s)
+kp:tetracycline: elig=['clade_1', 'clade_2', 'clade_3', 'clade_4'] zsAUROC=0.836 zsNAUPRC=0.785 gap_within=-0.068 aug_gap=0.009 pass=False (38s)
+kp:tobramycin: elig=['clade_2', 'clade_3', 'clade_4'] zsAUROC=0.863 zsNAUPRC=0.762 gap_within=0.053 aug_gap=0.072 pass=False (45s)
+sa:cefoxitin: elig=[] 0 eligible verified clades (<2) (3s)
+sa:ciprofloxacin: elig=['clade_1', 'clade_3'] zsAUROC=0.973 zsNAUPRC=0.933 gap_within=0.007 aug_gap=0.012 pass=False (22s)
+sa:clindamycin: elig=['clade_1'] 1 eligible verified clades (<2) (3s)
+sa:erythromycin: elig=['clade_1', 'clade_2', 'clade_3', 'clade_4'] zsAUROC=0.980 zsNAUPRC=0.905 gap_within=-0.049 aug_gap=0.024 pass=False (41s)
+sa:methicillin: elig=[] 0 eligible verified clades (<2) (4s)
+PILOT_PAIRS []
+SCREEN_DONE

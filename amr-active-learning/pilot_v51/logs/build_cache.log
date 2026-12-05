@@ -1,0 +1,8 @@
+[02:33:20] kp pangenome (3205, 14349) kept of 73561 genes
+[02:33:39] kp vcf pass1: 364832 sites, 96256 variable, keep 20000
+[02:33:43] kp SNP (3205, 20000)
+[02:33:43] kp CACHE_DONE
+[02:33:45] sa pangenome (3796, 6061) kept of 19946 genes
+[02:33:53] sa vcf pass1: 130831 sites, 36888 variable, keep 20000
+[02:33:56] sa SNP (3796, 20000)
+[02:33:56] sa CACHE_DONE

@@ -1,0 +1,321 @@
+{
+ "primary_set_mean_brier": {
+  "m1": 0.11071407945866543,
+  "a1": 0.10826896666872035,
+  "b": 0.10650069235526746,
+  "a": 0.10585926156551846,
+  "cs": 0.11785472861497695,
+  "po": 0.12872504879336036,
+  "cs+EM": 0.2015639047255516,
+  "po+EM": 0.1280075832599074,
+  "a1+EM": 0.12691165229896512,
+  "a+EM": 0.1343123116870243,
+  "cs-bp": 0.11206383923693682,
+  "cs-sel": 0.10649454259874735,
+  "cs-bp-sel": 0.11004117210149936
+ },
+ "primary_set_mean_auc": {
+  "m1": 0.8909409290308329,
+  "a1": 0.8782400726962555,
+  "b": 0.8962568982723059,
+  "a": 0.892834971821939,
+  "cs": 0.8900862194953738,
+  "po": 0.8820910550625374,
+  "cs+EM": 0.805285031476345,
+  "po+EM": 0.8550695525664344,
+  "a1+EM": 0.8782400726962555,
+  "a+EM": 0.892834971821939,
+  "cs-bp": 0.8875698220137567,
+  "cs-sel": 0.8882530082846772,
+  "cs-bp-sel": 0.8856173309448037
+ },
+ "tob_mass_at_4": {
+  "observed": 0.016709511568123392,
+  "m1": 0.13659048789968328,
+  "a1": 0.032940953654476114,
+  "b": 0.2417936756966466,
+  "a": 0.030247368247410263,
+  "cs": 0.018925426237369054,
+  "po": 0.013626331988055186,
+  "cs+EM": 0.03589440403613241,
+  "po+EM": 6.351190075814327e-14,
+  "a1+EM": 0.0410208797996707,
+  "a+EM": -0.02313573977775456,
+  "cs-bp": 0.021989381948046675,
+  "cs-sel": 0.01920189910502006,
+  "cs-bp-sel": 0.020043298378130386
+ },
+ "tob_noncoherent_frac_p8_gt_p4": {
+  "m1": 0.0,
+  "a1": 0.2888318356867779,
+  "b": 0.0,
+  "a": 0.2894736842105263,
+  "cs": 0.0,
+  "po": 0.0,
+  "cs+EM": 0.0,
+  "po+EM": 0.0,
+  "a1+EM": 0.22913992297817715,
+  "a+EM": 0.36777920410783055,
+  "cs-bp": 0.0,
+  "cs-sel": 0.0,
+  "cs-bp-sel": 0.0
+ },
+ "c12_amk16": {
+  "m1": {
+   "mean_p": 0.4584866714267473,
+   "BS": 0.27239006176792646
+  },
+  "a1": {
+   "mean_p": 0.6098027282761247,
+   "BS": 0.16762410080678117
+  },
+  "b": {
+   "mean_p": 0.5767991201880078,
+   "BS": 0.18706096183245569
+  },
+  "a": {
+   "mean_p": 0.5866229490863633,
+   "BS": 0.17480661513139292
+  },
+  "cs": {
+   "mean_p": 0.3546551219289782,
+   "BS": 0.3571298690296353
+  },
+  "po": {
+   "mean_p": 0.40221913719631835,
+   "BS": 0.3107165823853761
+  },
+  "cs+EM": {
+   "mean_p": 1.0,
+   "BS": 0.12854030501089325
+  },
+  "po+EM": {
+   "mean_p": 1.0,
+   "BS": 0.12854030501089325
+  },
+  "a1+EM": {
+   "mean_p": 0.9999999999153945,
+   "BS": 0.12854030494284854
+  },
+  "a+EM": {
+   "mean_p": 0.9999999996479406,
+   "BS": 0.1285403046985993
+  },
+  "cs-bp": {
+   "mean_p": 0.4201639733476878,
+   "BS": 0.2946392105222788
+  },
+  "cs-sel": {
+   "mean_p": 0.4748416804689135,
+   "BS": 0.2476595461928823
+  },
+  "cs-bp-sel": {
+   "mean_p": 0.44652800756305167,
+   "BS": 0.27179445796073165
+  },
+  "observed": 0.8714596949891068
+ },
+ "heldout_nll_representable_rows": {
+  "gentamicin": {
+   "n": 1844,
+   "nll_m1": 0.8848183703917507,
+   "cs": 0.8965788394694646,
+   "po": 1.107403382956165,
+   "cs+EM": 40.46885865947972,
+   "po+EM": 75.90609711544687,
+   "cs-bp": 0.7726046791415738,
+   "cs-sel": 0.8622024061793777,
+   "cs-bp-sel": 0.756066779029228
+  },
+  "tobramycin": {
+   "n": 1619,
+   "nll_m1": 1.2050211295949818,
+   "cs": 0.9773493676694043,
+   "po": 1.1267665785178287,
+   "cs+EM": 17.02015368496735,
+   "po+EM": 13.1736673532091,
+   "cs-bp": 0.9061338780203757,
+   "cs-sel": 0.9746030337641236,
+   "cs-bp-sel": 0.9511890191310571
+  },
+  "amikacin": {
+   "n": 1682,
+   "nll_m1": 0.9045724417183237,
+   "cs": 1.021016631776676,
+   "po": 0.9825042420995745,
+   "cs+EM": 23.126970438203006,
+   "po+EM": 8.741951082310834,
+   "cs-bp": 1.0152054908342052,
+   "cs-sel": 1.0362213017750461,
+   "cs-bp-sel": 1.0207027753035127
+  }
+ }
+}
+PRIM cs vs a1 -0.0096 sd 0.0275 fav 3 dAUC 0.0118 {8: 0.0109, 10: 0.0062, 11: 0.0008, 12: -0.0569, 15: -0.0089}
+PRIM cs vs b -0.0114 sd 0.0283 fav 3 dAUC -0.0062 {8: -0.0099, 10: 0.0018, 11: 0.0113, 12: -0.0602, 15: 0.0002}
+PRIM cs vs a -0.012 sd 0.0308 fav 2 dAUC -0.0027 {8: 0.0068, 10: 0.0047, 11: -0.0, 12: -0.0665, 15: -0.0049}
+PRIM cs vs m1 -0.0071 sd 0.0077 fav 1 dAUC -0.0009 {8: -0.0159, 10: -0.0025, 11: 0.0013, 12: -0.0146, 15: -0.0039}
+PRIM cs vs a1+EM 0.0091 sd 0.0401 fav 4 dAUC 0.0118 {8: 0.0425, 10: 0.0405, 11: 0.0002, 12: -0.0556, 15: 0.0177}
+PRIM cs vs a+EM 0.0165 sd 0.044 fav 4 dAUC -0.0027 {8: 0.047, 10: 0.0559, 11: 0.0023, 12: -0.0532, 15: 0.0303}
+PRIM po vs a1 -0.0205 sd 0.0213 fav 0 dAUC 0.0039 {8: -0.0131, 10: -0.0063, 11: -0.0096, 12: -0.0581, 15: -0.0152}
+PRIM po vs b -0.0222 sd 0.0255 fav 1 dAUC -0.0142 {8: -0.0339, 10: -0.0107, 11: 0.0009, 12: -0.0614, 15: -0.006}
+PRIM po vs a -0.0229 sd 0.0253 fav 0 dAUC -0.0107 {8: -0.0172, 10: -0.0078, 11: -0.0104, 12: -0.0677, 15: -0.0111}
+PRIM po vs m1 -0.018 sd 0.0126 fav 0 dAUC -0.0088 {8: -0.0399, 10: -0.015, 11: -0.0091, 12: -0.0159, 15: -0.0102}
+PRIM po vs a1+EM -0.0018 sd 0.0338 fav 3 dAUC 0.0039 {8: 0.0185, 10: 0.028, 11: -0.0102, 12: -0.0569, 15: 0.0114}
+PRIM po vs a+EM 0.0056 sd 0.0383 fav 3 dAUC -0.0107 {8: 0.023, 10: 0.0435, 11: -0.0081, 12: -0.0544, 15: 0.024}
+PRIM cs+EM vs a1 -0.0933 sd 0.1101 fav 1 dAUC -0.073 {8: -0.2685, 10: -0.132, 11: -0.0305, 12: 0.0043, 15: -0.0397}
+PRIM cs+EM vs b -0.0951 sd 0.1209 fav 1 dAUC -0.091 {8: -0.2893, 10: -0.1364, 11: -0.02, 12: 0.001, 15: -0.0306}
+PRIM cs+EM vs a -0.0957 sd 0.1103 fav 0 dAUC -0.0875 {8: -0.2726, 10: -0.1335, 11: -0.0314, 12: -0.0053, 15: -0.0357}
+PRIM cs+EM vs m1 -0.0908 sd 0.1323 fav 1 dAUC -0.0857 {8: -0.2953, 10: -0.1406, 11: -0.0301, 12: 0.0465, 15: -0.0347}
+PRIM cs+EM vs a1+EM -0.0747 sd 0.0987 fav 1 dAUC -0.073 {8: -0.2369, 10: -0.0976, 11: -0.0312, 12: 0.0055, 15: -0.0131}
+PRIM cs+EM vs a+EM -0.0673 sd 0.0988 fav 1 dAUC -0.0875 {8: -0.2324, 10: -0.0822, 11: -0.0291, 12: 0.008, 15: -0.0005}
+PRIM po+EM vs a1 -0.0197 sd 0.0425 fav 1 dAUC -0.0232 {8: 0.0446, 10: -0.0615, 11: -0.0084, 12: -0.0189, 15: -0.0544}
+PRIM po+EM vs b -0.0215 sd 0.0359 fav 2 dAUC -0.0412 {8: 0.0238, 10: -0.0659, 11: 0.0021, 12: -0.0222, 15: -0.0453}
+PRIM po+EM vs a -0.0221 sd 0.0406 fav 1 dAUC -0.0378 {8: 0.0404, 10: -0.063, 11: -0.0093, 12: -0.0285, 15: -0.0504}
+PRIM po+EM vs m1 -0.0173 sd 0.0412 fav 2 dAUC -0.0359 {8: 0.0178, 10: -0.0702, 11: -0.008, 12: 0.0233, 15: -0.0494}
+PRIM po+EM vs a1+EM -0.0011 sd 0.0439 fav 1 dAUC -0.0232 {8: 0.0762, 10: -0.0272, 11: -0.0091, 12: -0.0176, 15: -0.0278}
+PRIM po+EM vs a+EM 0.0063 sd 0.0417 fav 1 dAUC -0.0378 {8: 0.0807, 10: -0.0118, 11: -0.007, 12: -0.0152, 15: -0.0152}
+PRIM cs-bp vs a1 -0.0038 sd 0.0187 fav 4 dAUC 0.0093 {8: 0.0117, 10: 0.0036, 11: 0.0016, 12: -0.0362, 15: 0.0003}
+PRIM cs-bp vs b -0.0056 sd 0.0208 fav 2 dAUC -0.0087 {8: -0.0091, 10: -0.0008, 11: 0.0121, 12: -0.0395, 15: 0.0094}
+PRIM cs-bp vs a -0.0062 sd 0.0223 fav 4 dAUC -0.0053 {8: 0.0076, 10: 0.0021, 11: 0.0007, 12: -0.0458, 15: 0.0043}
+PRIM cs-bp vs m1 -0.0013 sd 0.0088 fav 3 dAUC -0.0034 {8: -0.0151, 10: -0.005, 11: 0.0021, 12: 0.006, 15: 0.0053}
+PRIM cs-bp vs a1+EM 0.0148 sd 0.0323 fav 4 dAUC 0.0093 {8: 0.0433, 10: 0.0379, 11: 0.001, 12: -0.035, 15: 0.0269}
+PRIM cs-bp vs a+EM 0.0222 sd 0.0364 fav 4 dAUC -0.0053 {8: 0.0478, 10: 0.0534, 11: 0.0031, 12: -0.0325, 15: 0.0395}
+PRIM cs-sel vs a1 0.0018 sd 0.0104 fav 3 dAUC 0.01 {8: 0.0089, 10: 0.0143, 11: 0.0033, 12: -0.0083, 15: -0.0093}
+PRIM cs-sel vs b 0.0 sd 0.0119 fav 2 dAUC -0.008 {8: -0.0119, 10: 0.0099, 11: 0.0138, 12: -0.0115, 15: -0.0002}
+PRIM cs-sel vs a -0.0006 sd 0.0116 fav 3 dAUC -0.0046 {8: 0.0047, 10: 0.0128, 11: 0.0024, 12: -0.0178, 15: -0.0053}
+PRIM cs-sel vs m1 0.0042 sd 0.0191 fav 3 dAUC -0.0027 {8: -0.0179, 10: 0.0056, 11: 0.0037, 12: 0.034, 15: -0.0043}
+PRIM cs-sel vs a1+EM 0.0204 sd 0.0238 fav 4 dAUC 0.01 {8: 0.0405, 10: 0.0486, 11: 0.0027, 12: -0.007, 15: 0.0173}
+PRIM cs-sel vs a+EM 0.0278 sd 0.0282 fav 4 dAUC -0.0046 {8: 0.0449, 10: 0.064, 11: 0.0048, 12: -0.0046, 15: 0.0299}
+PRIM cs-bp-sel vs a1 -0.0018 sd 0.0202 fav 4 dAUC 0.0074 {8: 0.0131, 10: 0.0086, 11: 0.0042, 12: -0.0371, 15: 0.0023}
+PRIM cs-bp-sel vs b -0.0035 sd 0.0223 fav 3 dAUC -0.0106 {8: -0.0077, 10: 0.0042, 11: 0.0147, 12: -0.0404, 15: 0.0115}
+PRIM cs-bp-sel vs a -0.0042 sd 0.0238 fav 4 dAUC -0.0072 {8: 0.0089, 10: 0.0071, 11: 0.0033, 12: -0.0467, 15: 0.0064}
+PRIM cs-bp-sel vs m1 0.0007 sd 0.0085 fav 3 dAUC -0.0053 {8: -0.0138, 10: -0.0, 11: 0.0046, 12: 0.0052, 15: 0.0073}
+PRIM cs-bp-sel vs a1+EM 0.0169 sd 0.0337 fav 4 dAUC 0.0074 {8: 0.0447, 10: 0.0429, 11: 0.0036, 12: -0.0358, 15: 0.029}
+PRIM cs-bp-sel vs a+EM 0.0243 sd 0.0379 fav 4 dAUC -0.0072 {8: 0.0491, 10: 0.0584, 11: 0.0057, 12: -0.0334, 15: 0.0416}
+DRUG gentamicin | cs vs a1 -0.0026 fav 3 / 8 dAUC 0.0092
+DRUG tobramycin | cs vs a1 0.0008 fav 5 / 7 dAUC 0.0129
+DRUG amikacin | cs vs a1 -0.0272 fav 4 / 5 dAUC 0.0024
+DRUG gentamicin | cs vs b -0.0017 fav 5 / 8 dAUC 0.0126
+DRUG tobramycin | cs vs b 0.0119 fav 6 / 7 dAUC -0.0189
+DRUG amikacin | cs vs b -0.0383 fav 2 / 5 dAUC -0.0136
+DRUG gentamicin | cs vs a -0.0027 fav 3 / 8 dAUC 0.0078
+DRUG tobramycin | cs vs a -0.0003 fav 5 / 7 dAUC -0.0155
+DRUG amikacin | cs vs a -0.0311 fav 1 / 5 dAUC -0.0006
+DRUG gentamicin | cs vs m1 -0.0087 fav 0 / 8 dAUC 0.0177
+DRUG tobramycin | cs vs m1 0.0224 fav 7 / 7 dAUC -0.0153
+DRUG amikacin | cs vs m1 -0.034 fav 1 / 5 dAUC -0.0113
+DRUG gentamicin | cs vs a1+EM 0.0462 fav 6 / 8 dAUC 0.0092
+DRUG tobramycin | cs vs a1+EM -0.0075 fav 5 / 7 dAUC 0.0129
+DRUG amikacin | cs vs a1+EM -0.0314 fav 2 / 5 dAUC 0.0024
+DRUG gentamicin | cs vs a+EM 0.0552 fav 7 / 8 dAUC 0.0078
+DRUG tobramycin | cs vs a+EM -0.0018 fav 5 / 7 dAUC -0.0155
+DRUG amikacin | cs vs a+EM -0.0306 fav 2 / 5 dAUC -0.0006
+DRUG gentamicin | po vs a1 -0.0096 fav 1 / 8 dAUC -0.0141
+DRUG tobramycin | po vs a1 -0.0336 fav 0 / 7 dAUC 0.0195
+DRUG amikacin | po vs a1 -0.0165 fav 3 / 5 dAUC 0.0084
+DRUG gentamicin | po vs b -0.0087 fav 2 / 8 dAUC -0.0107
+DRUG tobramycin | po vs b -0.0225 fav 0 / 7 dAUC -0.0124
+DRUG amikacin | po vs b -0.0277 fav 3 / 5 dAUC -0.0075
+DRUG gentamicin | po vs a -0.0098 fav 1 / 8 dAUC -0.0155
+DRUG tobramycin | po vs a -0.0348 fav 0 / 7 dAUC -0.0089
+DRUG amikacin | po vs a -0.0205 fav 3 / 5 dAUC 0.0054
+DRUG gentamicin | po vs m1 -0.0157 fav 1 / 8 dAUC -0.0056
+DRUG tobramycin | po vs m1 -0.0121 fav 1 / 7 dAUC -0.0087
+DRUG amikacin | po vs m1 -0.0233 fav 1 / 5 dAUC -0.0053
+DRUG gentamicin | po vs a1+EM 0.0391 fav 6 / 8 dAUC -0.0141
+DRUG tobramycin | po vs a1+EM -0.0419 fav 1 / 7 dAUC 0.0195
+DRUG amikacin | po vs a1+EM -0.0207 fav 2 / 5 dAUC 0.0084
+DRUG gentamicin | po vs a+EM 0.0481 fav 5 / 8 dAUC -0.0155
+DRUG tobramycin | po vs a+EM -0.0362 fav 1 / 7 dAUC -0.0089
+DRUG amikacin | po vs a+EM -0.0199 fav 3 / 5 dAUC 0.0054
+DRUG gentamicin | cs+EM vs a1 -0.0531 fav 1 / 8 dAUC -0.0468
+DRUG tobramycin | cs+EM vs a1 -0.048 fav 1 / 7 dAUC -0.0148
+DRUG amikacin | cs+EM vs a1 -0.1518 fav 1 / 5 dAUC -0.1331
+DRUG gentamicin | cs+EM vs b -0.0523 fav 1 / 8 dAUC -0.0433
+DRUG tobramycin | cs+EM vs b -0.0368 fav 4 / 7 dAUC -0.0466
+DRUG amikacin | cs+EM vs b -0.1629 fav 1 / 5 dAUC -0.1491
+DRUG gentamicin | cs+EM vs a -0.0533 fav 1 / 8 dAUC -0.0482
+DRUG tobramycin | cs+EM vs a -0.0491 fav 1 / 7 dAUC -0.0432
+DRUG amikacin | cs+EM vs a -0.1557 fav 1 / 5 dAUC -0.1361
+DRUG gentamicin | cs+EM vs m1 -0.0593 fav 0 / 8 dAUC -0.0383
+DRUG tobramycin | cs+EM vs m1 -0.0264 fav 4 / 7 dAUC -0.043
+DRUG amikacin | cs+EM vs m1 -0.1585 fav 1 / 5 dAUC -0.1468
+DRUG gentamicin | cs+EM vs a1+EM -0.0044 fav 3 / 8 dAUC -0.0468
+DRUG tobramycin | cs+EM vs a1+EM -0.0563 fav 0 / 7 dAUC -0.0148
+DRUG amikacin | cs+EM vs a1+EM -0.1559 fav 2 / 5 dAUC -0.1331
+DRUG gentamicin | cs+EM vs a+EM 0.0046 fav 3 / 8 dAUC -0.0482
+DRUG tobramycin | cs+EM vs a+EM -0.0506 fav 3 / 7 dAUC -0.0432
+DRUG amikacin | cs+EM vs a+EM -0.1552 fav 2 / 5 dAUC -0.1361
+DRUG gentamicin | po+EM vs a1 -0.0227 fav 5 / 8 dAUC -0.0142
+DRUG tobramycin | po+EM vs a1 -0.0496 fav 2 / 7 dAUC 0.0195
+DRUG amikacin | po+EM vs a1 0.0314 fav 4 / 5 dAUC -0.0725
+DRUG gentamicin | po+EM vs b -0.0218 fav 5 / 8 dAUC -0.0107
+DRUG tobramycin | po+EM vs b -0.0385 fav 3 / 7 dAUC -0.0124
+DRUG amikacin | po+EM vs b 0.0203 fav 3 / 5 dAUC -0.0885
+DRUG gentamicin | po+EM vs a -0.0229 fav 4 / 8 dAUC -0.0156
+DRUG tobramycin | po+EM vs a -0.0508 fav 2 / 7 dAUC -0.0089
+DRUG amikacin | po+EM vs a 0.0275 fav 4 / 5 dAUC -0.0755
+DRUG gentamicin | po+EM vs m1 -0.0288 fav 2 / 8 dAUC -0.0057
+DRUG tobramycin | po+EM vs m1 -0.028 fav 3 / 7 dAUC -0.0087
+DRUG amikacin | po+EM vs m1 0.0247 fav 2 / 5 dAUC -0.0862
+DRUG gentamicin | po+EM vs a1+EM 0.026 fav 5 / 8 dAUC -0.0142
+DRUG tobramycin | po+EM vs a1+EM -0.0579 fav 0 / 7 dAUC 0.0195
+DRUG amikacin | po+EM vs a1+EM 0.0273 fav 3 / 5 dAUC -0.0725
+DRUG gentamicin | po+EM vs a+EM 0.035 fav 6 / 8 dAUC -0.0156
+DRUG tobramycin | po+EM vs a+EM -0.0522 fav 0 / 7 dAUC -0.0089
+DRUG amikacin | po+EM vs a+EM 0.0281 fav 4 / 5 dAUC -0.0755
+DRUG gentamicin | cs-bp vs a1 -0.0013 fav 4 / 8 dAUC 0.0067
+DRUG tobramycin | cs-bp vs a1 0.0073 fav 6 / 7 dAUC 0.0082
+DRUG amikacin | cs-bp vs a1 -0.0204 fav 4 / 5 dAUC 0.006
+DRUG gentamicin | cs-bp vs b -0.0004 fav 5 / 8 dAUC 0.0101
+DRUG tobramycin | cs-bp vs b 0.0184 fav 7 / 7 dAUC -0.0236
+DRUG amikacin | cs-bp vs b -0.0315 fav 2 / 5 dAUC -0.01
+DRUG gentamicin | cs-bp vs a -0.0014 fav 3 / 8 dAUC 0.0052
+DRUG tobramycin | cs-bp vs a 0.0062 fav 6 / 7 dAUC -0.0202
+DRUG amikacin | cs-bp vs a -0.0243 fav 1 / 5 dAUC 0.003
+DRUG gentamicin | cs-bp vs m1 -0.0074 fav 0 / 8 dAUC 0.0151
+DRUG tobramycin | cs-bp vs m1 0.0289 fav 7 / 7 dAUC -0.02
+DRUG amikacin | cs-bp vs m1 -0.0271 fav 1 / 5 dAUC -0.0077
+DRUG gentamicin | cs-bp vs a1+EM 0.0475 fav 7 / 8 dAUC 0.0067
+DRUG tobramycin | cs-bp vs a1+EM -0.001 fav 5 / 7 dAUC 0.0082
+DRUG amikacin | cs-bp vs a1+EM -0.0245 fav 2 / 5 dAUC 0.006
+DRUG gentamicin | cs-bp vs a+EM 0.0564 fav 7 / 8 dAUC 0.0052
+DRUG tobramycin | cs-bp vs a+EM 0.0047 fav 5 / 7 dAUC -0.0202
+DRUG amikacin | cs-bp vs a+EM -0.0238 fav 2 / 5 dAUC 0.003
+DRUG gentamicin | cs-sel vs a1 0.0003 fav 4 / 8 dAUC 0.006
+DRUG tobramycin | cs-sel vs a1 0.0034 fav 4 / 7 dAUC 0.0101
+DRUG amikacin | cs-sel vs a1 -0.0029 fav 4 / 5 dAUC 0.0061
+DRUG gentamicin | cs-sel vs b 0.0012 fav 6 / 8 dAUC 0.0094
+DRUG tobramycin | cs-sel vs b 0.0146 fav 6 / 7 dAUC -0.0218
+DRUG amikacin | cs-sel vs b -0.014 fav 2 / 5 dAUC -0.0099
+DRUG gentamicin | cs-sel vs a 0.0002 fav 5 / 8 dAUC 0.0045
+DRUG tobramycin | cs-sel vs a 0.0023 fav 6 / 7 dAUC -0.0183
+DRUG amikacin | cs-sel vs a -0.0068 fav 3 / 5 dAUC 0.0031
+DRUG gentamicin | cs-sel vs m1 -0.0058 fav 1 / 8 dAUC 0.0144
+DRUG tobramycin | cs-sel vs m1 0.025 fav 7 / 7 dAUC -0.0181
+DRUG amikacin | cs-sel vs m1 -0.0096 fav 2 / 5 dAUC -0.0076
+DRUG gentamicin | cs-sel vs a1+EM 0.0491 fav 6 / 8 dAUC 0.006
+DRUG tobramycin | cs-sel vs a1+EM -0.0048 fav 5 / 7 dAUC 0.0101
+DRUG amikacin | cs-sel vs a1+EM -0.007 fav 2 / 5 dAUC 0.0061
+DRUG gentamicin | cs-sel vs a+EM 0.0581 fav 7 / 8 dAUC 0.0045
+DRUG tobramycin | cs-sel vs a+EM 0.0008 fav 5 / 7 dAUC -0.0183
+DRUG amikacin | cs-sel vs a+EM -0.0062 fav 3 / 5 dAUC 0.0031
+DRUG gentamicin | cs-bp-sel vs a1 0.002 fav 4 / 8 dAUC 0.0063
+DRUG tobramycin | cs-bp-sel vs a1 0.0031 fav 4 / 7 dAUC 0.005
+DRUG amikacin | cs-bp-sel vs a1 -0.0128 fav 4 / 5 dAUC 0.0051
+DRUG gentamicin | cs-bp-sel vs b 0.0029 fav 6 / 8 dAUC 0.0097
+DRUG tobramycin | cs-bp-sel vs b 0.0142 fav 6 / 7 dAUC -0.0269
+DRUG amikacin | cs-bp-sel vs b -0.0239 fav 2 / 5 dAUC -0.0108
+DRUG gentamicin | cs-bp-sel vs a 0.0018 fav 4 / 8 dAUC 0.0048
+DRUG tobramycin | cs-bp-sel vs a 0.0019 fav 5 / 7 dAUC -0.0235
+DRUG amikacin | cs-bp-sel vs a -0.0167 fav 3 / 5 dAUC 0.0021
+DRUG gentamicin | cs-bp-sel vs m1 -0.0041 fav 1 / 8 dAUC 0.0147
+DRUG tobramycin | cs-bp-sel vs m1 0.0246 fav 7 / 7 dAUC -0.0232
+DRUG amikacin | cs-bp-sel vs m1 -0.0195 fav 2 / 5 dAUC -0.0085
+DRUG gentamicin | cs-bp-sel vs a1+EM 0.0507 fav 7 / 8 dAUC 0.0063
+DRUG tobramycin | cs-bp-sel vs a1+EM -0.0052 fav 4 / 7 dAUC 0.005
+DRUG amikacin | cs-bp-sel vs a1+EM -0.0169 fav 2 / 5 dAUC 0.0051
+DRUG gentamicin | cs-bp-sel vs a+EM 0.0597 fav 7 / 8 dAUC 0.0048
+DRUG tobramycin | cs-bp-sel vs a+EM 0.0005 fav 4 / 7 dAUC -0.0235
+DRUG amikacin | cs-bp-sel vs a+EM -0.0162 fav 3 / 5 dAUC 0.0021

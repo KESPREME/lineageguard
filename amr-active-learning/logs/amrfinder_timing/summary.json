@@ -1,0 +1,68 @@
+[
+  {
+    "tag": "ecoli_562.48346_t1",
+    "assembly": "/workspace/lineageguard/al_redesign/assemblies/ecoli_562.48346.fasta",
+    "genome_id": "562.48346",
+    "threads": 1,
+    "wall_seconds": 22.834,
+    "returncode": 0,
+    "max_parent_rss_kb": 5152,
+    "n_report_rows": 7,
+    "started_ist": null
+  },
+  {
+    "tag": "ecoli_562.48349_t1",
+    "assembly": "/workspace/lineageguard/al_redesign/assemblies/ecoli_562.48349.fasta",
+    "genome_id": "562.48349",
+    "threads": 1,
+    "wall_seconds": 22.234,
+    "returncode": 0,
+    "max_parent_rss_kb": 5100,
+    "n_report_rows": 5,
+    "started_ist": null
+  },
+  {
+    "tag": "ecoli_562.48348_t1",
+    "assembly": "/workspace/lineageguard/al_redesign/assemblies/ecoli_562.48348.fasta",
+    "genome_id": "562.48348",
+    "threads": 1,
+    "wall_seconds": 22.235,
+    "returncode": 0,
+    "max_parent_rss_kb": 5216,
+    "n_report_rows": 7,
+    "started_ist": null
+  },
+  {
+    "tag": "ecoli_562.48346_t8",
+    "assembly": "/workspace/lineageguard/al_redesign/assemblies/ecoli_562.48346.fasta",
+    "genome_id": "562.48346",
+    "threads": 8,
+    "wall_seconds": 7.416,
+    "returncode": 0,
+    "max_parent_rss_kb": 5296,
+    "n_report_rows": 7,
+    "started_ist": null
+  },
+  {
+    "tag": "ecoli_562.48349_t8",
+    "assembly": "/workspace/lineageguard/al_redesign/assemblies/ecoli_562.48349.fasta",
+    "genome_id": "562.48349",
+    "threads": 8,
+    "wall_seconds": 7.418,
+    "returncode": 0,
+    "max_parent_rss_kb": 5428,
+    "n_report_rows": 5,
+    "started_ist": null
+  },
+  {
+    "tag": "ecoli_562.48348_t8",
+    "assembly": "/workspace/lineageguard/al_redesign/assemblies/ecoli_562.48348.fasta",
+    "genome_id": "562.48348",
+    "threads": 8,
+    "wall_seconds": 7.015,
+    "returncode": 0,
+    "max_parent_rss_kb": 5276,
+    "n_report_rows": 7,
+    "started_ist": null
+  }
+]

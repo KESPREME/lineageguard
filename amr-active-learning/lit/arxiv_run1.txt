@@ -1,0 +1,32 @@
+######## abs:"active learning" AND abs:antimicrobial
+## Consistent Training via Energy-Based GFlowNets for Modeling Discrete Joint Distributions | Chanakya Ekbote, Moksh Jain, Payel Das, Yoshua Bengio | 2022-11-01 | http://arxiv.org/abs/2211.00568v2
+######## abs:"active learning" AND abs:resistance AND abs:genomic
+######## abs:"active learning" AND abs:phylogenetic
+## NeuroADDA: Active Discriminative Domain Adaptation in Connectomic | Shashata Sawmya, Thomas L. Athey, Gwyneth Liu, Nir Shavit | 2025-03-08 | http://arxiv.org/abs/2503.06196v1
+######## abs:"active learning" AND abs:lineage AND abs:shift
+######## abs:"active domain adaptation" AND abs:uncertainty
+## Improving Category-Aware Active Domain Adaptation via Uncertainty-Guided Region Coverage | My Tra Nguyen Huynh, Viet Cuong Ta | 2026-10-14 | http://arxiv.org/abs/2610.19803v1
+## Revisiting the Domain Shift and Sample Uncertainty in Multi-source Active Domain Transfer | Wenqiao Zhang, Zheqi Lv, Hao Zhou, Jia-Wei Liu | 2023-11-21 | http://arxiv.org/abs/2311.12905v1
+## Active Domain Adaptation via Clustering Uncertainty-weighted Embeddings | Viraj Prabhu, Arjun Chandrasekaran, Kate Saenko, Judy Hoffman | 2020-10-16 | http://arxiv.org/abs/2010.08666v3
+## Active Learning for Domain Adaptation: An Energy-Based Approach | Binhui Xie, Longhui Yuan, Shuang Li, Chi Harold Liu | 2021-12-02 | http://arxiv.org/abs/2112.01406v3
+## Evidential Uncertainty Quantification: A Variance-Based Perspective | Ruxiao Duan, Brian Caffo, Harrison X. Bai, Haris I. Sair | 2023-11-19 | http://arxiv.org/abs/2311.11367v1
+## Dirichlet-based Uncertainty Calibration for Active Domain Adaptation | Mixue Xie, Shuang Li, Rui Zhang, Chi Harold Liu | 2023-02-27 | http://arxiv.org/abs/2302.13824v1
+## Active Domain Adaptation for mmWave-based HAR via Renyi Entropy-based Uncertainty Estimation | Mingzhi Lin, Teng Huang, Han Ding, Cui Zhao | 2025-11-06 | http://arxiv.org/abs/2511.04219v1
+## D2ADA: Dynamic Density-aware Active Domain Adaptation for Semantic Segmentation | Tsung-Han Wu, Yi-Syuan Liou, Shao-Ji Yuan, Hsin-Ying Lee | 2022-02-14 | http://arxiv.org/abs/2202.06484v4
+## Active Source-free Domain Adaptation in Open-set Medical Image Segmentation via Decomposed Uncertainty and Prototype Discrepancy | Jin Yang, Yichi Zhang, Peijie Qiu, Xiaobing Yu | 2026-06-07 | http://arxiv.org/abs/2606.08749v1
+## Stochastic Adversarial Gradient Embedding for Active Domain Adaptation | Victor Bouvier, Philippe Very, Clément Chastagnol, Myriam Tami | 2020-12-03 | http://arxiv.org/abs/2012.01843v1
+## Advancing UWF-SLO Vessel Segmentation with Source-Free Active Domain Adaptation and a Novel Multi-Center Dataset | Hongqiu Wang, Xiangde Luo, Wu Chen, Qingqing Tang | 2024-06-19 | http://arxiv.org/abs/2406.13645v1
+## LogAction: Consistent Cross-system Anomaly Detection through Logs via Active Domain Adaptation | Chiming Duan, Minghua He, Pei Xiao, Tong Jia | 2025-09-29 | http://arxiv.org/abs/2510.03288v2
+######## abs:"active learning" AND abs:"domain knowledge" AND abs:rules
+## Knowledge-driven Active Learning | Gabriele Ciravegna, Frédéric Precioso, Alessandro Betti, Kevin Mottin | 2021-10-15 | http://arxiv.org/abs/2110.08265v4
+## Editable XAI: Toward Bidirectional Human-AI Alignment with Co-Editable Explanations of Interpretable Attributes | Haoyang Chen, Jingwen Bai, Fang Tian, Brian Y Lim | 2026-02-13 | http://arxiv.org/abs/2602.12569v1
+## Entity Matching by Pool-based Active Learning | Youfang Han, Chunping Li | 2022-11-01 | http://arxiv.org/abs/2211.00311v1
+## A closed-loop AI framework for hypothesis-driven and interpretable materials design | Kangyu Ji, Tianran Liu, Fang Sheng, Shaun Tan | 2025-09-23 | http://arxiv.org/abs/2509.18604v1
+######## abs:"active learning" AND abs:"label shift"
+## Active Learning under Label Shift | Eric Zhao, Anqi Liu, Animashree Anandkumar, Yisong Yue | 2020-07-16 | http://arxiv.org/abs/2007.08479v3
+## Active Learning under Simulated Class Imbalance and Label Shift in Binary Semantic Segmentation | Julien Combes, Jean-François Coeurjolly, Alexandre Derville | 2026-01-08 | http://arxiv.org/abs/2601.06209v2
+######## abs:"active learning" AND abs:tabular AND abs:margin
+## Is margin all you need? An extensive empirical study of active learning on tabular data | Dara Bahri, Heinrich Jiang, Tal Schuster, Afshin Rostamizadeh | 2022-10-07 | http://arxiv.org/abs/2210.03822v1
+## Active In-Context Learning for Tabular Foundation Models | Wilailuck Treerath, Fabrizio Pittorino | 2026-03-28 | http://arxiv.org/abs/2603.27385v1
+## Generative Subspace Adversarial Active Learning for Outlier Detection in Multiple Views of High-dimensional Data | Jose Cribeiro-Ramallo, Vadim Arzamasov, Federico Matteucci, Denis Wambold | 2024-04-20 | http://arxiv.org/abs/2404.14451v1
+## Hard Cases, Bad Labels: Testing Error Exposure and Error Location in Uncertainty Sampling Under Bounded Label Noise | John Myron Uy | 2026-08-05 | http://arxiv.org/abs/2608.13601v1

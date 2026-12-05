@@ -1,0 +1,848 @@
+2026-12-02 00:36:43 IST after_annotation start SKIP_LOCK=0
+2026-12-02 00:36:43 IST after_annotation start SKIP_LOCK=0
+2026-12-02 00:36:43 IST fetch still running pid=4704; waiting
+2026-12-02 00:36:43 IST fetch still running pid=4704; waiting
+2026-12-02 00:36:43 IST waiting kp=1487/2259 sa=1617/1617 pid=4704
+2026-12-02 00:36:43 IST waiting kp=1487/2259 sa=1617/1617 pid=4704
+2026-12-02 00:37:43 IST waiting kp=1497/2259 sa=1617/1617 pid=4704
+2026-12-02 00:37:43 IST waiting kp=1497/2259 sa=1617/1617 pid=4704
+2026-12-02 01:12:15 IST waiting kp=1504/2259 sa=1617/1617 pid=4704
+2026-12-02 01:12:15 IST waiting kp=1504/2259 sa=1617/1617 pid=4704
+2026-12-02 01:13:15 IST waiting kp=1511/2259 sa=1617/1617 pid=4704
+2026-12-02 01:13:15 IST waiting kp=1511/2259 sa=1617/1617 pid=4704
+2026-12-02 01:14:15 IST waiting kp=1518/2259 sa=1617/1617 pid=4704
+2026-12-02 01:14:15 IST waiting kp=1518/2259 sa=1617/1617 pid=4704
+2026-12-02 01:15:15 IST waiting kp=1526/2259 sa=1617/1617 pid=4704
+2026-12-02 01:15:15 IST waiting kp=1526/2259 sa=1617/1617 pid=4704
+2026-12-02 01:16:15 IST waiting kp=1533/2259 sa=1617/1617 pid=4704
+2026-12-02 01:16:15 IST waiting kp=1533/2259 sa=1617/1617 pid=4704
+2026-12-02 01:17:15 IST waiting kp=1543/2259 sa=1617/1617 pid=4704
+2026-12-02 01:17:15 IST waiting kp=1543/2259 sa=1617/1617 pid=4704
+2026-12-02 01:18:15 IST waiting kp=1549/2259 sa=1617/1617 pid=4704
+2026-12-02 01:18:15 IST waiting kp=1549/2259 sa=1617/1617 pid=4704
+2026-12-02 01:19:15 IST waiting kp=1556/2259 sa=1617/1617 pid=4704
+2026-12-02 01:19:15 IST waiting kp=1556/2259 sa=1617/1617 pid=4704
+2026-12-02 01:20:15 IST waiting kp=1564/2259 sa=1617/1617 pid=4704
+2026-12-02 01:20:15 IST waiting kp=1564/2259 sa=1617/1617 pid=4704
+2026-12-02 02:11:22 IST waiting kp=1569/2259 sa=1617/1617 pid=4704
+2026-12-02 02:11:22 IST waiting kp=1569/2259 sa=1617/1617 pid=4704
+2026-12-02 02:12:22 IST waiting kp=1576/2259 sa=1617/1617 pid=4704
+2026-12-02 02:12:22 IST waiting kp=1576/2259 sa=1617/1617 pid=4704
+2026-12-02 02:14:01 IST waiting kp=1580/2259 sa=1617/1617 pid=4704
+2026-12-02 02:14:01 IST waiting kp=1580/2259 sa=1617/1617 pid=4704
+2026-12-02 03:11:59 IST waiting kp=1587/2259 sa=1617/1617 pid=4704
+2026-12-02 03:11:59 IST waiting kp=1587/2259 sa=1617/1617 pid=4704
+2026-12-02 03:12:59 IST waiting kp=1596/2259 sa=1617/1617 pid=4704
+2026-12-02 03:12:59 IST waiting kp=1596/2259 sa=1617/1617 pid=4704
+2026-12-02 04:08:43 IST waiting kp=1604/2259 sa=1617/1617 pid=4704
+2026-12-02 04:08:43 IST waiting kp=1604/2259 sa=1617/1617 pid=4704
+2026-12-02 04:09:43 IST waiting kp=1613/2259 sa=1617/1617 pid=4704
+2026-12-02 04:09:43 IST waiting kp=1613/2259 sa=1617/1617 pid=4704
+2026-12-02 04:10:43 IST waiting kp=1622/2259 sa=1617/1617 pid=4704
+2026-12-02 04:10:43 IST waiting kp=1622/2259 sa=1617/1617 pid=4704
+2026-12-02 05:12:22 IST waiting kp=1628/2259 sa=1617/1617 pid=4704
+2026-12-02 05:12:22 IST waiting kp=1628/2259 sa=1617/1617 pid=4704
+2026-12-02 05:13:22 IST waiting kp=1634/2259 sa=1617/1617 pid=4704
+2026-12-02 05:13:22 IST waiting kp=1634/2259 sa=1617/1617 pid=4704
+2026-12-02 05:14:22 IST waiting kp=1640/2259 sa=1617/1617 pid=4704
+2026-12-02 05:14:22 IST waiting kp=1640/2259 sa=1617/1617 pid=4704
+2026-12-02 05:15:22 IST waiting kp=1642/2259 sa=1617/1617 pid=4704
+2026-12-02 05:15:22 IST waiting kp=1642/2259 sa=1617/1617 pid=4704
+2026-12-02 06:11:38 IST waiting kp=1646/2259 sa=1617/1617 pid=4704
+2026-12-02 06:11:38 IST waiting kp=1646/2259 sa=1617/1617 pid=4704
+2026-12-02 06:12:38 IST waiting kp=1653/2259 sa=1617/1617 pid=4704
+2026-12-02 06:12:38 IST waiting kp=1653/2259 sa=1617/1617 pid=4704
+2026-12-02 07:13:14 IST waiting kp=1659/2259 sa=1617/1617 pid=4704
+2026-12-02 07:13:14 IST waiting kp=1659/2259 sa=1617/1617 pid=4704
+2026-12-02 07:14:14 IST waiting kp=1666/2259 sa=1617/1617 pid=4704
+2026-12-02 07:14:14 IST waiting kp=1666/2259 sa=1617/1617 pid=4704
+2026-12-02 07:15:14 IST waiting kp=1675/2259 sa=1617/1617 pid=4704
+2026-12-02 07:15:14 IST waiting kp=1675/2259 sa=1617/1617 pid=4704
+2026-12-02 07:16:32 IST waiting kp=1676/2259 sa=1617/1617 pid=4704
+2026-12-02 07:16:32 IST waiting kp=1676/2259 sa=1617/1617 pid=4704
+2026-12-02 07:17:32 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 07:17:32 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 07:18:32 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 07:18:32 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 07:19:36 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 07:19:36 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 08:09:43 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 08:09:43 IST waiting kp=1680/2259 sa=1617/1617 pid=4704
+2026-12-02 08:10:43 IST waiting kp=1682/2259 sa=1617/1617 pid=4704
+2026-12-02 08:10:43 IST waiting kp=1682/2259 sa=1617/1617 pid=4704
+2026-12-02 08:35:18 IST waiting kp=1683/2259 sa=1617/1617 pid=4704
+2026-12-02 08:35:18 IST waiting kp=1683/2259 sa=1617/1617 pid=4704
+2026-12-02 08:36:18 IST waiting kp=1684/2259 sa=1617/1617 pid=4704
+2026-12-02 08:36:18 IST waiting kp=1684/2259 sa=1617/1617 pid=4704
+2026-12-02 08:37:18 IST waiting kp=1685/2259 sa=1617/1617 pid=4704
+2026-12-02 08:37:18 IST waiting kp=1685/2259 sa=1617/1617 pid=4704
+2026-12-02 08:38:18 IST waiting kp=1686/2259 sa=1617/1617 pid=4704
+2026-12-02 08:38:18 IST waiting kp=1686/2259 sa=1617/1617 pid=4704
+2026-12-02 08:39:18 IST waiting kp=1687/2259 sa=1617/1617 pid=4704
+2026-12-02 08:39:18 IST waiting kp=1687/2259 sa=1617/1617 pid=4704
+2026-12-02 08:40:18 IST waiting kp=1689/2259 sa=1617/1617 pid=4704
+2026-12-02 08:40:18 IST waiting kp=1689/2259 sa=1617/1617 pid=4704
+2026-12-02 08:41:18 IST waiting kp=1689/2259 sa=1617/1617 pid=4704
+2026-12-02 08:41:18 IST waiting kp=1689/2259 sa=1617/1617 pid=4704
+2026-12-02 08:42:18 IST waiting kp=1689/2259 sa=1617/1617 pid=4704
+2026-12-02 08:42:18 IST waiting kp=1689/2259 sa=1617/1617 pid=4704
+2026-12-02 08:43:18 IST waiting kp=1691/2259 sa=1617/1617 pid=4704
+2026-12-02 08:43:18 IST waiting kp=1691/2259 sa=1617/1617 pid=4704
+2026-12-02 08:44:18 IST waiting kp=1692/2259 sa=1617/1617 pid=4704
+2026-12-02 08:44:18 IST waiting kp=1692/2259 sa=1617/1617 pid=4704
+2026-12-02 08:45:18 IST waiting kp=1695/2259 sa=1617/1617 pid=4704
+2026-12-02 08:45:18 IST waiting kp=1695/2259 sa=1617/1617 pid=4704
+2026-12-02 08:46:18 IST waiting kp=1700/2259 sa=1617/1617 pid=4704
+2026-12-02 08:46:18 IST waiting kp=1700/2259 sa=1617/1617 pid=4704
+2026-12-02 08:47:18 IST waiting kp=1706/2259 sa=1617/1617 pid=4704
+2026-12-02 08:47:18 IST waiting kp=1706/2259 sa=1617/1617 pid=4704
+2026-12-02 08:48:18 IST waiting kp=1714/2259 sa=1617/1617 pid=4704
+2026-12-02 08:48:18 IST waiting kp=1714/2259 sa=1617/1617 pid=4704
+2026-12-02 08:49:18 IST waiting kp=1721/2259 sa=1617/1617 pid=4704
+2026-12-02 08:49:18 IST waiting kp=1721/2259 sa=1617/1617 pid=4704
+2026-12-02 08:50:18 IST waiting kp=1730/2259 sa=1617/1617 pid=4704
+2026-12-02 08:50:18 IST waiting kp=1730/2259 sa=1617/1617 pid=4704
+2026-12-02 08:51:19 IST waiting kp=1737/2259 sa=1617/1617 pid=4704
+2026-12-02 08:51:19 IST waiting kp=1737/2259 sa=1617/1617 pid=4704
+2026-12-02 08:52:19 IST waiting kp=1745/2259 sa=1617/1617 pid=4704
+2026-12-02 08:52:19 IST waiting kp=1745/2259 sa=1617/1617 pid=4704
+2026-12-02 08:53:19 IST waiting kp=1752/2259 sa=1617/1617 pid=4704
+2026-12-02 08:53:19 IST waiting kp=1752/2259 sa=1617/1617 pid=4704
+2026-12-02 08:54:19 IST waiting kp=1758/2259 sa=1617/1617 pid=4704
+2026-12-02 08:54:19 IST waiting kp=1758/2259 sa=1617/1617 pid=4704
+2026-12-02 08:55:19 IST waiting kp=1766/2259 sa=1617/1617 pid=4704
+2026-12-02 08:55:19 IST waiting kp=1766/2259 sa=1617/1617 pid=4704
+2026-12-02 08:56:19 IST waiting kp=1772/2259 sa=1617/1617 pid=4704
+2026-12-02 08:56:19 IST waiting kp=1772/2259 sa=1617/1617 pid=4704
+2026-12-02 08:57:19 IST waiting kp=1780/2259 sa=1617/1617 pid=4704
+2026-12-02 08:57:19 IST waiting kp=1780/2259 sa=1617/1617 pid=4704
+2026-12-02 08:58:19 IST waiting kp=1788/2259 sa=1617/1617 pid=4704
+2026-12-02 08:58:19 IST waiting kp=1788/2259 sa=1617/1617 pid=4704
+2026-12-02 08:59:19 IST waiting kp=1794/2259 sa=1617/1617 pid=4704
+2026-12-02 08:59:19 IST waiting kp=1794/2259 sa=1617/1617 pid=4704
+2026-12-02 09:00:19 IST waiting kp=1803/2259 sa=1617/1617 pid=4704
+2026-12-02 09:00:19 IST waiting kp=1803/2259 sa=1617/1617 pid=4704
+2026-12-02 09:01:19 IST waiting kp=1811/2259 sa=1617/1617 pid=4704
+2026-12-02 09:01:19 IST waiting kp=1811/2259 sa=1617/1617 pid=4704
+2026-12-02 09:02:19 IST waiting kp=1819/2259 sa=1617/1617 pid=4704
+2026-12-02 09:02:19 IST waiting kp=1819/2259 sa=1617/1617 pid=4704
+2026-12-02 09:03:19 IST waiting kp=1827/2259 sa=1617/1617 pid=4704
+2026-12-02 09:03:19 IST waiting kp=1827/2259 sa=1617/1617 pid=4704
+2026-12-02 09:04:19 IST waiting kp=1836/2259 sa=1617/1617 pid=4704
+2026-12-02 09:04:19 IST waiting kp=1836/2259 sa=1617/1617 pid=4704
+2026-12-02 09:05:19 IST waiting kp=1842/2259 sa=1617/1617 pid=4704
+2026-12-02 09:05:19 IST waiting kp=1842/2259 sa=1617/1617 pid=4704
+2026-12-02 09:06:19 IST waiting kp=1850/2259 sa=1617/1617 pid=4704
+2026-12-02 09:06:19 IST waiting kp=1850/2259 sa=1617/1617 pid=4704
+2026-12-02 09:07:19 IST waiting kp=1857/2259 sa=1617/1617 pid=4704
+2026-12-02 09:07:19 IST waiting kp=1857/2259 sa=1617/1617 pid=4704
+2026-12-02 09:08:19 IST waiting kp=1865/2259 sa=1617/1617 pid=4704
+2026-12-02 09:08:19 IST waiting kp=1865/2259 sa=1617/1617 pid=4704
+2026-12-02 09:09:19 IST waiting kp=1872/2259 sa=1617/1617 pid=4704
+2026-12-02 09:09:19 IST waiting kp=1872/2259 sa=1617/1617 pid=4704
+2026-12-02 09:10:19 IST waiting kp=1880/2259 sa=1617/1617 pid=4704
+2026-12-02 09:10:19 IST waiting kp=1880/2259 sa=1617/1617 pid=4704
+2026-12-02 09:11:19 IST waiting kp=1887/2259 sa=1617/1617 pid=4704
+2026-12-02 09:11:19 IST waiting kp=1887/2259 sa=1617/1617 pid=4704
+2026-12-02 09:12:19 IST waiting kp=1892/2259 sa=1617/1617 pid=4704
+2026-12-02 09:12:19 IST waiting kp=1892/2259 sa=1617/1617 pid=4704
+2026-12-02 09:13:19 IST waiting kp=1901/2259 sa=1617/1617 pid=4704
+2026-12-02 09:13:19 IST waiting kp=1901/2259 sa=1617/1617 pid=4704
+2026-12-02 09:14:19 IST waiting kp=1909/2259 sa=1617/1617 pid=4704
+2026-12-02 09:14:19 IST waiting kp=1909/2259 sa=1617/1617 pid=4704
+2026-12-02 09:15:19 IST waiting kp=1919/2259 sa=1617/1617 pid=4704
+2026-12-02 09:15:19 IST waiting kp=1919/2259 sa=1617/1617 pid=4704
+2026-12-02 09:16:19 IST waiting kp=1928/2259 sa=1617/1617 pid=4704
+2026-12-02 09:16:19 IST waiting kp=1928/2259 sa=1617/1617 pid=4704
+2026-12-02 09:17:19 IST waiting kp=1936/2259 sa=1617/1617 pid=4704
+2026-12-02 09:17:19 IST waiting kp=1936/2259 sa=1617/1617 pid=4704
+2026-12-02 09:18:19 IST waiting kp=1945/2259 sa=1617/1617 pid=4704
+2026-12-02 09:18:19 IST waiting kp=1945/2259 sa=1617/1617 pid=4704
+2026-12-02 09:19:19 IST waiting kp=1953/2259 sa=1617/1617 pid=4704
+2026-12-02 09:19:19 IST waiting kp=1953/2259 sa=1617/1617 pid=4704
+2026-12-02 09:20:19 IST waiting kp=1962/2259 sa=1617/1617 pid=4704
+2026-12-02 09:20:19 IST waiting kp=1962/2259 sa=1617/1617 pid=4704
+2026-12-02 09:21:19 IST waiting kp=1970/2259 sa=1617/1617 pid=4704
+2026-12-02 09:21:19 IST waiting kp=1970/2259 sa=1617/1617 pid=4704
+2026-12-02 09:22:19 IST waiting kp=1980/2259 sa=1617/1617 pid=4704
+2026-12-02 09:22:19 IST waiting kp=1980/2259 sa=1617/1617 pid=4704
+2026-12-02 09:23:19 IST waiting kp=1988/2259 sa=1617/1617 pid=4704
+2026-12-02 09:23:19 IST waiting kp=1988/2259 sa=1617/1617 pid=4704
+2026-12-02 09:24:19 IST waiting kp=1995/2259 sa=1617/1617 pid=4704
+2026-12-02 09:24:19 IST waiting kp=1995/2259 sa=1617/1617 pid=4704
+2026-12-02 09:25:19 IST waiting kp=2000/2259 sa=1617/1617 pid=4704
+2026-12-02 09:25:19 IST waiting kp=2000/2259 sa=1617/1617 pid=4704
+2026-12-02 09:26:19 IST waiting kp=2005/2259 sa=1617/1617 pid=4704
+2026-12-02 09:26:19 IST waiting kp=2005/2259 sa=1617/1617 pid=4704
+2026-12-02 09:27:19 IST waiting kp=2013/2259 sa=1617/1617 pid=4704
+2026-12-02 09:27:19 IST waiting kp=2013/2259 sa=1617/1617 pid=4704
+2026-12-02 09:28:19 IST waiting kp=2021/2259 sa=1617/1617 pid=4704
+2026-12-02 09:28:19 IST waiting kp=2021/2259 sa=1617/1617 pid=4704
+2026-12-02 09:29:19 IST waiting kp=2026/2259 sa=1617/1617 pid=4704
+2026-12-02 09:29:19 IST waiting kp=2026/2259 sa=1617/1617 pid=4704
+2026-12-02 09:30:19 IST waiting kp=2033/2259 sa=1617/1617 pid=4704
+2026-12-02 09:30:19 IST waiting kp=2033/2259 sa=1617/1617 pid=4704
+2026-12-02 09:31:20 IST waiting kp=2038/2259 sa=1617/1617 pid=4704
+2026-12-02 09:31:20 IST waiting kp=2038/2259 sa=1617/1617 pid=4704
+2026-12-02 09:32:20 IST waiting kp=2046/2259 sa=1617/1617 pid=4704
+2026-12-02 09:32:20 IST waiting kp=2046/2259 sa=1617/1617 pid=4704
+2026-12-02 09:33:20 IST waiting kp=2053/2259 sa=1617/1617 pid=4704
+2026-12-02 09:33:20 IST waiting kp=2053/2259 sa=1617/1617 pid=4704
+2026-12-02 09:34:20 IST waiting kp=2059/2259 sa=1617/1617 pid=4704
+2026-12-02 09:34:20 IST waiting kp=2059/2259 sa=1617/1617 pid=4704
+2026-12-02 09:35:20 IST waiting kp=2066/2259 sa=1617/1617 pid=4704
+2026-12-02 09:35:20 IST waiting kp=2066/2259 sa=1617/1617 pid=4704
+2026-12-02 10:11:25 IST waiting kp=2068/2259 sa=1617/1617 pid=4704
+2026-12-02 10:11:25 IST waiting kp=2068/2259 sa=1617/1617 pid=4704
+2026-12-02 10:12:25 IST waiting kp=2077/2259 sa=1617/1617 pid=4704
+2026-12-02 10:12:25 IST waiting kp=2077/2259 sa=1617/1617 pid=4704
+2026-12-02 10:13:25 IST waiting kp=2083/2259 sa=1617/1617 pid=4704
+2026-12-02 10:13:25 IST waiting kp=2083/2259 sa=1617/1617 pid=4704
+2026-12-02 11:12:58 IST waiting kp=2086/2259 sa=1617/1617 pid=4704
+2026-12-02 11:12:58 IST waiting kp=2086/2259 sa=1617/1617 pid=4704
+2026-12-02 11:13:58 IST waiting kp=2092/2259 sa=1617/1617 pid=4704
+2026-12-02 11:13:58 IST waiting kp=2092/2259 sa=1617/1617 pid=4704
+2026-12-02 11:14:58 IST waiting kp=2099/2259 sa=1617/1617 pid=4704
+2026-12-02 11:14:58 IST waiting kp=2099/2259 sa=1617/1617 pid=4704
+2026-12-02 11:59:25 IST waiting kp=2102/2259 sa=1617/1617 pid=4704
+2026-12-02 11:59:25 IST waiting kp=2102/2259 sa=1617/1617 pid=4704
+2026-12-02 12:00:25 IST waiting kp=2108/2259 sa=1617/1617 pid=4704
+2026-12-02 12:00:25 IST waiting kp=2108/2259 sa=1617/1617 pid=4704
+2026-12-02 12:01:25 IST waiting kp=2116/2259 sa=1617/1617 pid=4704
+2026-12-02 12:01:25 IST waiting kp=2116/2259 sa=1617/1617 pid=4704
+2026-12-02 12:11:05 IST waiting kp=2119/2259 sa=1617/1617 pid=4704
+2026-12-02 12:11:05 IST waiting kp=2119/2259 sa=1617/1617 pid=4704
+2026-12-02 12:12:05 IST waiting kp=2124/2259 sa=1617/1617 pid=4704
+2026-12-02 12:12:05 IST waiting kp=2124/2259 sa=1617/1617 pid=4704
+2026-12-02 12:13:05 IST waiting kp=2129/2259 sa=1617/1617 pid=4704
+2026-12-02 12:13:05 IST waiting kp=2129/2259 sa=1617/1617 pid=4704
+2026-12-02 13:06:52 IST waiting kp=2131/2259 sa=1617/1617 pid=4704
+2026-12-02 13:06:52 IST waiting kp=2131/2259 sa=1617/1617 pid=4704
+2026-12-02 13:07:52 IST waiting kp=2135/2259 sa=1617/1617 pid=4704
+2026-12-02 13:07:52 IST waiting kp=2135/2259 sa=1617/1617 pid=4704
+2026-12-02 13:08:52 IST waiting kp=2137/2259 sa=1617/1617 pid=4704
+2026-12-02 13:08:52 IST waiting kp=2137/2259 sa=1617/1617 pid=4704
+2026-12-02 14:08:43 IST waiting kp=2140/2259 sa=1617/1617 pid=4704
+2026-12-02 14:08:43 IST waiting kp=2140/2259 sa=1617/1617 pid=4704
+2026-12-02 14:09:43 IST waiting kp=2146/2259 sa=1617/1617 pid=4704
+2026-12-02 14:09:43 IST waiting kp=2146/2259 sa=1617/1617 pid=4704
+2026-12-02 15:12:38 IST waiting kp=2153/2259 sa=1617/1617 pid=4704
+2026-12-02 15:12:38 IST waiting kp=2153/2259 sa=1617/1617 pid=4704
+2026-12-02 15:13:38 IST waiting kp=2158/2259 sa=1617/1617 pid=4704
+2026-12-02 15:13:38 IST waiting kp=2158/2259 sa=1617/1617 pid=4704
+2026-12-02 15:14:38 IST waiting kp=2163/2259 sa=1617/1617 pid=4704
+2026-12-02 15:14:38 IST waiting kp=2163/2259 sa=1617/1617 pid=4704
+2026-12-02 15:53:23 IST waiting kp=2166/2259 sa=1617/1617 pid=4704
+2026-12-02 15:53:23 IST waiting kp=2166/2259 sa=1617/1617 pid=4704
+2026-12-02 15:54:23 IST waiting kp=2171/2259 sa=1617/1617 pid=4704
+2026-12-02 15:54:23 IST waiting kp=2171/2259 sa=1617/1617 pid=4704
+2026-12-02 15:55:23 IST waiting kp=2177/2259 sa=1617/1617 pid=4704
+2026-12-02 15:55:23 IST waiting kp=2177/2259 sa=1617/1617 pid=4704
+2026-12-02 15:59:26 IST waiting kp=2180/2259 sa=1617/1617 pid=4704
+2026-12-02 15:59:26 IST waiting kp=2180/2259 sa=1617/1617 pid=4704
+2026-12-02 16:00:27 IST waiting kp=2183/2259 sa=1617/1617 pid=4704
+2026-12-02 16:00:27 IST waiting kp=2183/2259 sa=1617/1617 pid=4704
+2026-12-02 16:01:27 IST waiting kp=2183/2259 sa=1617/1617 pid=4704
+2026-12-02 16:01:27 IST waiting kp=2183/2259 sa=1617/1617 pid=4704
+2026-12-02 16:08:56 IST waiting kp=2185/2259 sa=1617/1617 pid=4704
+2026-12-02 16:08:56 IST waiting kp=2185/2259 sa=1617/1617 pid=4704
+2026-12-02 16:09:56 IST waiting kp=2187/2259 sa=1617/1617 pid=4704
+2026-12-02 16:09:56 IST waiting kp=2187/2259 sa=1617/1617 pid=4704
+2026-12-02 17:14:28 IST waiting kp=2188/2259 sa=1617/1617 pid=4704
+2026-12-02 17:14:28 IST waiting kp=2188/2259 sa=1617/1617 pid=4704
+2026-12-02 17:15:28 IST waiting kp=2195/2259 sa=1617/1617 pid=4704
+2026-12-02 17:15:28 IST waiting kp=2195/2259 sa=1617/1617 pid=4704
+2026-12-02 17:16:28 IST waiting kp=2202/2259 sa=1617/1617 pid=4704
+2026-12-02 17:16:28 IST waiting kp=2202/2259 sa=1617/1617 pid=4704
+2026-12-02 18:10:00 IST waiting kp=2204/2259 sa=1617/1617 pid=4704
+2026-12-02 18:10:00 IST waiting kp=2204/2259 sa=1617/1617 pid=4704
+2026-12-02 18:11:00 IST waiting kp=2210/2259 sa=1617/1617 pid=4704
+2026-12-02 18:11:00 IST waiting kp=2210/2259 sa=1617/1617 pid=4704
+2026-12-02 18:12:00 IST waiting kp=2217/2259 sa=1617/1617 pid=4704
+2026-12-02 18:12:00 IST waiting kp=2217/2259 sa=1617/1617 pid=4704
+2026-12-02 19:00:47 IST waiting kp=2220/2259 sa=1617/1617 pid=4704
+2026-12-02 19:00:47 IST waiting kp=2220/2259 sa=1617/1617 pid=4704
+2026-12-02 19:01:47 IST waiting kp=2225/2259 sa=1617/1617 pid=4704
+2026-12-02 19:01:47 IST waiting kp=2225/2259 sa=1617/1617 pid=4704
+2026-12-02 19:02:47 IST waiting kp=2225/2259 sa=1617/1617 pid=4704
+2026-12-02 19:02:47 IST waiting kp=2225/2259 sa=1617/1617 pid=4704
+2026-12-02 19:03:47 IST waiting kp=2225/2259 sa=1617/1617 pid=4704
+2026-12-02 19:03:47 IST waiting kp=2225/2259 sa=1617/1617 pid=4704
+2026-12-02 19:04:47 IST waiting kp=2228/2259 sa=1617/1617 pid=4704
+2026-12-02 19:04:47 IST waiting kp=2228/2259 sa=1617/1617 pid=4704
+2026-12-02 19:05:47 IST waiting kp=2231/2259 sa=1617/1617 pid=4704
+2026-12-02 19:05:47 IST waiting kp=2231/2259 sa=1617/1617 pid=4704
+2026-12-02 19:06:47 IST waiting kp=2238/2259 sa=1617/1617 pid=4704
+2026-12-02 19:06:47 IST waiting kp=2238/2259 sa=1617/1617 pid=4704
+2026-12-02 19:07:47 IST waiting kp=2248/2259 sa=1617/1617 pid=4704
+2026-12-02 19:07:47 IST waiting kp=2248/2259 sa=1617/1617 pid=4704
+2026-12-02 19:08:47 IST waiting kp=2257/2259 sa=1617/1617 pid=4704
+2026-12-02 19:08:47 IST waiting kp=2257/2259 sa=1617/1617 pid=4704
+2026-12-02 19:09:47 IST annotation finished kp=2259/2259 sa=1617/1617
+2026-12-02 19:09:47 IST annotation finished kp=2259/2259 sa=1617/1617
+2026-12-02 19:09:47 IST retrying invalid annotations once
+2026-12-02 19:09:47 IST retrying invalid annotations once
+RETRY_CANDIDATES 0
+RETRY_CANDIDATES 0
+RETRY_DONE still_invalid=0
+RETRY_DONE still_invalid=0
+2026-12-02 19:09:54 IST running unit tests
+2026-12-02 19:09:54 IST running unit tests
+PASS test_feature_selector_excludes_test (4.2s)
+PASS test_injected_leak_is_caught (2.9s)
+PASS test_pool_distance_excludes_test (2.6s)
+PASS test_split_disjoint (2.5s)
+PASS test_lazy_greedy_near_optimal (0.0s)
+PASS test_monotone_and_submodular_toy (0.0s)
+PASS test_b1s_sort_and_ppld_update (0.0s)
+PASS test_empty_amr_transform (0.7s)
+PASS test_family_lists_and_matching (0.1s)
+PASS test_header_constant_matches_fixture (0.0s)
+PASS test_row_filter_and_disrupt_collapse (0.0s)
+PASS test_split_seeds_and_rng_distinct (0.0s)
+PASS test_stats_iut_and_censor (0.0s)
+PASS test_v6_feature_path_no_keyword_protection_and_no_test_leak (2.8s)
+
+14/14 passed
+2026-12-02 19:10:13 IST schema-only dry-run (PLAN_v6.0 §10 item 6)
+2026-12-02 19:10:13 IST schema-only dry-run (PLAN_v6.0 §10 item 6)
+SCHEMA-ONLY DRY-RUN (PLAN_v6.0 §10 item 6). No phenotype join, no sealed labels.
+Time: 2026-12-02 19:10:13 IST (Asia/Calcutta)
+Header constant fields: 23
+== kp: ids 2259 tsv 2259 missing 0 extra 0
+== sa: ids 1617 tsv 1617 missing 0 extra 0
+Valid annotations: kp 2259 of 2259 sa 1617 of 1617
+Bad headers: 0 rows with !=23 fields: 0
+Header-only valid TSVs: kp 2 sa 0
+Kept core-AMR rows parsed: 45752 methods: {'EXACTX': 19428, 'BLASTX': 6300, 'POINTX': 10010, 'ALLELEX': 9506, 'PARTIAL_CONTIG_ENDX': 389, 'POINTN': 119}
+POINT_DISRUPT prefix failures: 0
+Unmapped core-AMR symbols: 317 rows 11331
+Unmapped symbols in locked lists: 0
+PCE coverage n 389 min 50.0 max 89.98 n_lt_50 0
+PARSE_OK True COMPLETE True wall_s 0.8
+Unmapped symbols (symbol\tcount):
+  parC_S80I	1529
+  blaI	1472
+  gyrA_S83I	1256
+  parC_S80F	711
+  gyrA_S84L	701
+  gyrA_D87N	616
+  ompK35_G208VfsTer5	560
+  nfsB_K130QfsTer5	537
+  ompK35_E42RfsTer47	464
+  ompK36_D135DGD	425
+  aac(6')-Ie/aph(2'')-Ia	277
+  gyrA_S83F	260
+  murA_G257D	259
+  gyrA_D87A	201
+  ramR_A19V	185
+  folP_F17L	166
+  folP_E258EKE	154
+  aadD1	122
+  gyrA_S83Y	73
+  ompK35_E132K	48
+  ompK36_T136TDT	45
+  folP_E208K	41
+  gyrA_D87G	38
+  23S_C2220T	36
+  parE_P451S	32
+  parC_S80Y	31
+  ompK35_G188AfsTer65	29
+  glpT_A100V	28
+  folP_T51M	28
+  sat2	26
+  rpsJ_V57L	25
+  ileS_V588F	25
+  pbp4_R200L	25
+  gyrA_D87Y	24
+  parC_E84K	23
+  ramR_G38PfsTer24	22
+  rpoB_H481N	22
+  mgrB_K43Ter	20
+  gyrB_R143I	20
+  fusA_L461K	19
+  nfsB_E102Ter	17
+  ompK35_A13CfsTer14	16
+  fusA_H457Y	15
+  ramR_E140Ter	14
+  nfsB_Y36Ter	13
+  gyrA_S84A	13
+  mepR_A103V	13
+  pbp4_E218K	12
+  rpsJ_Y58D	12
+  ramR_Q122Ter	11
+  nfsB_Q101Ter	11
+  rpsJ_K57M	11
+  crrB_L94M	10
+  mgrB_Q30Ter	10
+  parE_D432N	10
+  parC_E84G	10
+  fusA_V90I	10
+  parE_D432V	10
+  oqxR_R69DfsTer4	9
+  mgrB_F35SfsTer37	9
+  oqxR_M22WfsTer27	9
+  oqxR_Y109Ter	9
+  fusA_L461F	9
+  nfsB_Q35Ter	8
+  oqxR_L45TerfsTer0	8
+  ompK35_Y108TerfsTer0	8
+  gyrA_S85P	8
+  fusA_H457Q	8
+  ramR_L60CfsTer13	7
+  crrB_G183V	7
+  ompK35_E312Ter	7
+  ompK35_A59GfsTer21	7
+  ramR_K139SfsTer85	7
+  ompK35_N29TfsTer34	7
+  ompK35_G62AfsTer1	7
+  pmrB_T157P	6
+  ompK35_Y329Ter	6
+  mgrB_W20R	6
+  fusA_L461S	6
+  ompK35_A170GfsTer83	5
+  ramR_E113PfsTer7	5
+  ftsI_A413V	5
+  mgrB_C28F	5
+  nfsB_E175Ter	5
+  oqxR_P94RfsTer25	5
+  phoQ_R16C	5
+  ramR_D75RfsTer47	5
+  rpoB_H481Y	5
+  ompK36_Q313Ter	4
+  ompK35_F300LfsTer25	4
+  ramR_I115PfsTer40	4
+  ramR_W89Ter	4
+  crrB_P151L	4
+  oqxR_P94GfsTer18	4
+  ompK35_D159AfsTer8	4
+  ompK36_D135DD	4
+  oqxR_Q21Ter	4
+  ramR_H103RfsTer15	4
+  ramR_S31Ter	4
+  rpoB_D471G	4
+  ompK35_A229PfsTer24	3
+  oqxR_D95AfsTer23	3
+  ramR_H103PfsTer16	3
+  ramR_I115SfsTer8	3
+  ramR_W95AfsTer25	3
+  ompK35_K185Ter	3
+  ramR_I106SfsTer10	3
+  ompK35_W230Ter	3
+  ompK35_Y173Ter	3
+  ompK35_P12SfsTer10	3
+  ompK36_Q70Ter	3
+  gyrA_E88K	3
+  parE_P585S	3
+  rpoB_I527M	3
+  mprF_L826F	3
+  ompK36_A275insTer9	2
+  ompK36_G198RfsTer9	2
+  mgrB_K3Ter	2
+  ompK36_E181Ter	2
+  ompK35_M39WfsTer24	2
+  ompK35_R60LfsTer31	2
+  ompK35_K309NfsTer14	2
+  ramR_A72RfsTer47	2
+  mgrB_G37S	2
+  ramR_T50IfsTer23	2
+  ompK36_Y43Ter	2
+  oqxR_I74SfsTer48	2
+  ramR_I115KfsTer5	2
+  ompK35_G77VfsTer26	2
+  ompK36_W125Ter	2
+  mgrB_W20Ter	2
+  mgrB_W47R	2
+  ramR_Y47CfsTer26	2
+  ramR_Y47HfsTer3	2
+  phoQ_S56R	2
+  nfsB_E103Ter	2
+  cirA_F362LfsTer13	2
+  ompK36_S230RfsTer14	2
+  ompK35_Y76TerfsTer0	2
+  mgrB_V26insTer6	2
+  ramR_H103PfsTer74	2
+  ompK35_N116PfsTer1	2
+  oqxR_P70SfsTer48	2
+  ompK35_W316Ter	2
+  ramR_I115RfsTer42	2
+  cirA_Q77RfsTer16	2
+  ramR_L66PfsTer116	2
+  ramR_Q23PfsTer43	2
+  cirA_N299KfsTer26	2
+  nfsB_Y144Ter	2
+  rpoB_S529L	2
+  mprF_S295L	2
+  rpoB_S486L	2
+  ileS_V631F	2
+  mprF_P314L	2
+  crrB_Q10L	1
+  mgrB_C28Y	1
+  cirA_W367Ter	1
+  ramR_G96AfsTer27	1
+  ompK36_N115YfsTer3	1
+  oqxR_C107Ter	1
+  ramR_L66CfsTer3	1
+  ompK35_E124Ter	1
+  ramR_S29RfsTer41	1
+  cirA_Q562Ter	1
+  mgrB_L24insTer36	1
+  ramR_A105RfsTer18	1
+  cirA_L58Ter	1
+  ompK36_K231SfsTer16	1
+  ompK35_Q275HfsTer11	1
+  ompK35_S110YfsTer35	1
+  ompK36_Q54RfsTer34	1
+  gyrA_S83L	1
+  ramR_A27PfsTer43	1
+  nfsB_W46Ter	1
+  ompK36_A12LfsTer3	1
+  ramR_K5E	1
+  oqxR_K88NfsTer34	1
+  ramR_Y59_M133del	1
+  ompK36_Q170Ter	1
+  ramR_F48QfsTer2	1
+  ramR_E78PfsTer75	1
+  ramR_A40PfsTer30	1
+  ramR_Y92Ter	1
+  phoP_D191Y	1
+  ompK36_Q196Ter	1
+  ramR_K10SfsTer16	1
+  ompK35_W138Ter	1
+  ramR_L66AfsTer5	1
+  cirA_A251EfsTer26	1
+  ompK36_R154NfsTer3	1
+  ramR_S144RfsTer83	1
+  ramR_W185Ter	1
+  ramR_G38PfsTer54	1
+  nfsB_K62Ter	1
+  ramR_K9Ter	1
+  ramR_D117SfsTer8	1
+  ramR_E53Ter	1
+  nfsB_K21SfsTer1	1
+  mgrB_W6Ter	1
+  ramR_A34WfsTer31	1
+  oqxR_D95AfsTer27	1
+  oqxR_E135Ter	1
+  ompK35_G49AfsTer14	1
+  ompK35_Y155Ter	1
+  ramR_L156CfsTer71	1
+  ramR_E118Ter	1
+  ompK35_N139EfsTer18	1
+  ompK35_T232RfsTer22	1
+  nfsB_R121PfsTer7	1
+  oqxR_Y33RfsTer8	1
+  ramR_L111PfsTer11	1
+  ramR_S29RfsTer39	1
+  oqxR_M151Ter	1
+  phoQ_D438N	1
+  mgrB_F44Ter	1
+  phoQ_G385S	1
+  oqxR_L14RfsTer27	1
+  oqxR_E20Ter	1
+  oqxR_S64Ter	1
+  ramR_H103PfsTer52	1
+  ramR_E83Ter	1
+  ramR_T43M	1
+  ramR_I71RfsTer87	1
+  mgrB_A14S	1
+  oqxR_R25NfsTer21	1
+  ramR_R172AfsTer55	1
+  oqxR_V137RfsTer15	1
+  ramR_S126Ter	1
+  ramR_L111PfsTer7	1
+  oqxR_E118AfsTer37	1
+  ramR_E125RfsTer57	1
+  ompK35_S233LfsTer20	1
+  ompK36_N84TfsTer18	1
+  mgrB_N25KfsTer9	1
+  ompK35_Q78Ter	1
+  ompK36_Q66Ter	1
+  ompK35_Q68Ter	1
+  mrdA_T529N	1
+  ompK35_L73Ter	1
+  ompK36_G108LfsTer9	1
+  ramR_S137Ter	1
+  ompK36_Q76Ter	1
+  ompK35_K235Ter	1
+  ramR_H103RfsTer22	1
+  oqxR_P70RfsTer49	1
+  ramR_L66AfsTer95	1
+  ramR_A105SfsTer17	1
+  ompK35_Y113TerfsTer0	1
+  cirA_D443TerfsTer0	1
+  oqxR_N62KfsTer15	1
+  ramR_L66NfsTer112	1
+  acrR_M109I	1
+  ompK36_Q262PfsTer55	1
+  ramR_N87LfsTer90	1
+  ramR_R108SfsTer12	1
+  mgrB_L8FfsTer11	1
+  ramR_P76RfsTer85	1
+  nfsB_M157WfsTer21	1
+  ompK35_W45Ter	1
+  nfsB_Q181Ter	1
+  oqxR_S132RfsTer18	1
+  oqxR_F110CfsTer2	1
+  ramR_R148AfsTer49	1
+  oqxR_Q11Ter	1
+  ramR_R114HfsTer63	1
+  ramR_G151AfsTer76	1
+  ompK35_K321LfsTer10	1
+  ompK35_N322TfsTer1	1
+  ramR_L143SfsTer84	1
+  ramR_T50VfsTer9	1
+  ramR_I176RfsTer7	1
+  lpxM_V30G	1
+  oqxR_D115AfsTer37	1
+  ramR_E113TerfsTer0	1
+  pmrB_L17Q	1
+  ompK35_G18VfsTer45	1
+  ompK36_Y79Ter	1
+  ompK35_R115VfsTer30	1
+  mgrB_C28Ter	1
+  ramR_H103PfsTer53	1
+  pmrB_T140P	1
+  ompK36_K2Ter	1
+  ompK35_Q92TfsTer22	1
+  ompK35_Y36Ter	1
+  ompK36_G29GALLNKTer	1
+  ompK35_S86CfsTer4	1
+  ramR_S29RfsTer40	1
+  ompK35_Q92Ter	1
+  ramR_Y59CfsTer13	1
+  ompK35_G134AfsTer11	1
+  cirA_N467MfsTer15	1
+  uhpT_Q240Ter	1
+  glpT_W355Ter	1
+  walK_S221P	1
+  rpoB_L466S	1
+  gyrA_G106D	1
+  rpoB_D471Y	1
+  rplC_G152D	1
+  parE_D432H	1
+  fusA_A376V	1
+  fusA_P404Q	1
+  gyrA_S84V	1
+  fusA_R659L	1
+  fusA_L456F	1
+  fusA_T656K	1
+  cls_A23V	1
+  mprF_L341S	1
+  gyrB_G84S	1
+  folP_A184V	1
+  acrB_I960V	1
+  mprF_T345I	1
+  mprF_I420N	1
+  mprF_S829L	1
+  uhpT_W221Ter	1
+  fusA_P406L	1
+  rpoB_S464P	1
+
+REPORT /workspace/lineageguard/al_redesign/v6/dryrun_schema_report.txt sha256 a69553fa209484ad5d68f676c97265a74340611faf56b1ca66bf87ada955ca3e
+2026-12-02 19:10:14 IST dry-run PARSE_OK sha256=a69553fa209484ad5d68f676c97265a74340611faf56b1ca66bf87ada955ca3e
+2026-12-02 19:10:14 IST dry-run PARSE_OK sha256=a69553fa209484ad5d68f676c97265a74340611faf56b1ca66bf87ada955ca3e
+2026-12-02 19:10:14 IST missingness caps (PLAN_v6.0 §3.1)
+2026-12-02 19:10:14 IST missingness caps (PLAN_v6.0 §3.1)
+kp:amikacin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3'] screenable=True (17s)
+kp:amikacin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3'] screenable=True (17s)
+kp:cefepime: pair_frac=0.0000 pair_ok=True heldout=['clade_2', 'clade_3', 'clade_4'] screenable=True (14s)
+kp:cefepime: pair_frac=0.0000 pair_ok=True heldout=['clade_2', 'clade_3', 'clade_4'] screenable=True (14s)
+kp:cefoxitin: pair_frac=0.0000 pair_ok=True heldout=['clade_2', 'clade_3', 'clade_4'] screenable=True (11s)
+kp:cefoxitin: pair_frac=0.0000 pair_ok=True heldout=['clade_2', 'clade_3', 'clade_4'] screenable=True (11s)
+kp:gentamicin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (19s)
+kp:gentamicin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (19s)
+kp:imipenem: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (21s)
+kp:imipenem: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (21s)
+kp:meropenem: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (19s)
+kp:meropenem: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (19s)
+kp:piperacillin_tazobactam: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (17s)
+kp:piperacillin_tazobactam: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (17s)
+kp:tetracycline: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (9s)
+kp:tetracycline: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (9s)
+kp:tobramycin: pair_frac=0.0000 pair_ok=True heldout=['clade_2', 'clade_3', 'clade_4'] screenable=True (19s)
+kp:tobramycin: pair_frac=0.0000 pair_ok=True heldout=['clade_2', 'clade_3', 'clade_4'] screenable=True (19s)
+sa:ciprofloxacin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_3'] screenable=True (11s)
+sa:ciprofloxacin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_3'] screenable=True (11s)
+sa:erythromycin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (14s)
+sa:erythromycin: pair_frac=0.0000 pair_ok=True heldout=['clade_1', 'clade_2', 'clade_3', 'clade_4'] screenable=True (14s)
+MISSINGNESS_DONE screenable=11/11 over_pair_cap=0 wall_s=169
+MISSINGNESS_DONE screenable=11/11 over_pair_cap=0 wall_s=169
+2026-12-02 19:13:03 IST all pre-lock checks passed; committing code then writing the lock
+2026-12-02 19:13:03 IST all pre-lock checks passed; committing code then writing the lock
+## master
+M  .gitignore
+A  docs/PLAN_v6.0.md
+A  docs/catalogue_lists.sha256
+A  docs/catalogue_lists.tsv
+A  docs/v6/DEVIATIONS.md
+A  docs/v6/catalogue_lists.sha256
+A  docs/v6/catalogue_lists.tsv
+A  docs/v6/dryrun_schema_report.json
+A  docs/v6/dryrun_schema_report.sha256
+A  docs/v6/dryrun_schema_report.txt
+A  docs/v6/missingness_v60.json
+A  docs/v6/timing_ecoli.json
+A  docs/v6/timing_ecoli.log
+A  docs/v6/timing_projection.txt
+M  lgal/acquire.py
+M  lgal/alloop.py
+A  lgal/amrfinder_parse.py
+A  lgal/catalogue_lists.py
+M  lgal/config.py
+M  lgal/data.py
+M  lgal/features.py
+A  lgal/missingness.py
+A  lgal/screen_v6.py
+A  lgal/seeds.py
+A  lgal/species_amr.py
+A  lgal/stats_v6.py
+A  run_dryrun_v60.py
+A  run_missingness_v60.py
+A  run_retry_annotate.py
+A  run_screen_v60.py
+A  run_timing_ecoli_v60.py
+A  tests/fixtures/bad_header.tsv
+A  tests/fixtures/catalogue_lists.sha256
+A  tests/fixtures/catalogue_lists.tsv
+A  tests/fixtures/empty.tsv
+A  tests/fixtures/sample.tsv
+M  tests/run_tests.py
+A  tests/test_v6.py
+## master
+M  .gitignore
+A  docs/PLAN_v6.0.md
+A  docs/catalogue_lists.sha256
+A  docs/catalogue_lists.tsv
+A  docs/v6/DEVIATIONS.md
+A  docs/v6/catalogue_lists.sha256
+A  docs/v6/catalogue_lists.tsv
+A  docs/v6/dryrun_schema_report.json
+A  docs/v6/dryrun_schema_report.sha256
+A  docs/v6/dryrun_schema_report.txt
+A  docs/v6/missingness_v60.json
+A  docs/v6/timing_ecoli.json
+A  docs/v6/timing_ecoli.log
+A  docs/v6/timing_projection.txt
+M  lgal/acquire.py
+M  lgal/alloop.py
+A  lgal/amrfinder_parse.py
+A  lgal/catalogue_lists.py
+M  lgal/config.py
+M  lgal/data.py
+M  lgal/features.py
+A  lgal/missingness.py
+A  lgal/screen_v6.py
+A  lgal/seeds.py
+A  lgal/species_amr.py
+A  lgal/stats_v6.py
+A  run_dryrun_v60.py
+A  run_missingness_v60.py
+A  run_retry_annotate.py
+A  run_screen_v60.py
+A  run_timing_ecoli_v60.py
+A  tests/fixtures/bad_header.tsv
+A  tests/fixtures/catalogue_lists.sha256
+A  tests/fixtures/catalogue_lists.tsv
+A  tests/fixtures/empty.tsv
+A  tests/fixtures/sample.tsv
+M  tests/run_tests.py
+A  tests/test_v6.py
+[master aba06b3] PLAN_v6.0 implementation (pre-lock): AMRFinderPlus catalogue, B1s, PPLD, screen, tests
+ 38 files changed, 3748 insertions(+), 16 deletions(-)
+ create mode 100644 docs/PLAN_v6.0.md
+ create mode 100644 docs/catalogue_lists.sha256
+ create mode 100644 docs/catalogue_lists.tsv
+ create mode 100644 docs/v6/DEVIATIONS.md
+ create mode 100644 docs/v6/catalogue_lists.sha256
+ create mode 100644 docs/v6/catalogue_lists.tsv
+ create mode 100644 docs/v6/dryrun_schema_report.json
+ create mode 100644 docs/v6/dryrun_schema_report.sha256
+ create mode 100644 docs/v6/dryrun_schema_report.txt
+ create mode 100644 docs/v6/missingness_v60.json
+ create mode 100644 docs/v6/timing_ecoli.json
+ create mode 100644 docs/v6/timing_ecoli.log
+ create mode 100644 docs/v6/timing_projection.txt
+ create mode 100644 lgal/amrfinder_parse.py
+ create mode 100644 lgal/catalogue_lists.py
+ create mode 100644 lgal/missingness.py
+ create mode 100644 lgal/screen_v6.py
+ create mode 100644 lgal/seeds.py
+ create mode 100644 lgal/species_amr.py
+ create mode 100644 lgal/stats_v6.py
+ create mode 100644 run_dryrun_v60.py
+ create mode 100644 run_missingness_v60.py
+ create mode 100644 run_retry_annotate.py
+ create mode 100644 run_screen_v60.py
+ create mode 100644 run_timing_ecoli_v60.py
+ create mode 100644 tests/fixtures/bad_header.tsv
+ create mode 100644 tests/fixtures/catalogue_lists.sha256
+ create mode 100644 tests/fixtures/catalogue_lists.tsv
+ create mode 100644 tests/fixtures/empty.tsv
+ create mode 100644 tests/fixtures/sample.tsv
+ create mode 100644 tests/test_v6.py
+2026-12-02 19:13:03 IST code commit C1=aba06b34bfde39b00abdb5b4d6f968583a73f158
+2026-12-02 19:13:03 IST code commit C1=aba06b34bfde39b00abdb5b4d6f968583a73f158
+[master 4e007a6] PLAN_v6.0.lock (plan sha256 d29adddce69acf11159903b3731abbcdfe1fd0434ade797deee95331d235aee8, lgal aba06b34bfde39b00abdb5b4d6f968583a73f158)
+ 1 file changed, 10 insertions(+)
+ create mode 100644 docs/PLAN_v6.0.lock
+2026-12-02 19:13:03 IST lock commit C2=4e007a6a5a280aca0911556fab780cda2319bc87
+2026-12-02 19:13:03 IST lock commit C2=4e007a6a5a280aca0911556fab780cda2319bc87
+file: PLAN_v6.0.md
+sha256: d29adddce69acf11159903b3731abbcdfe1fd0434ade797deee95331d235aee8
+catalogue_lists: v6/catalogue_lists.tsv
+catalogue_lists_sha256: a123e9335be4937b0249c8a446aa10a057b59785ce5fc3bbf3d22e1e0556fb2a
+dryrun_report: v6/dryrun_schema_report.txt
+dryrun_sha256: a69553fa209484ad5d68f676c97265a74340611faf56b1ca66bf87ada955ca3e
+lgal_commit: aba06b34bfde39b00abdb5b4d6f968583a73f158
+locked_at: 2026-12-02 19:13:03 IST (UTC+05:30)
+status: pre-registered internal development study (PLAN_v6.0 §0). Not confirmatory. No retroactive upgrade.
+note: locked after the §10 checklist. Sealed outer labels were not opened. No 60-seed evaluation was started at lock.
+file: PLAN_v6.0.md
+sha256: d29adddce69acf11159903b3731abbcdfe1fd0434ade797deee95331d235aee8
+catalogue_lists: v6/catalogue_lists.tsv
+catalogue_lists_sha256: a123e9335be4937b0249c8a446aa10a057b59785ce5fc3bbf3d22e1e0556fb2a
+dryrun_report: v6/dryrun_schema_report.txt
+dryrun_sha256: a69553fa209484ad5d68f676c97265a74340611faf56b1ca66bf87ada955ca3e
+lgal_commit: aba06b34bfde39b00abdb5b4d6f968583a73f158
+locked_at: 2026-12-02 19:13:03 IST (UTC+05:30)
+status: pre-registered internal development study (PLAN_v6.0 §0). Not confirmatory. No retroactive upgrade.
+note: locked after the §10 checklist. Sealed outer labels were not opened. No 60-seed evaluation was started at lock.
+2026-12-02 19:13:03 IST starting 5-seed headroom screen only (seeds 101,103,107,109,113). No 60-seed evaluation.
+2026-12-02 19:13:03 IST starting 5-seed headroom screen only (seeds 101,103,107,109,113). No 60-seed evaluation.
+building kp AMR pack n=2259 ...
+building kp AMR pack n=2259 ...
+  valid=2259 features=310
+  valid=2259 features=310
+building sa AMR pack n=1617 ...
+building sa AMR pack n=1617 ...
+  valid=1617 features=119
+  valid=1617 features=119
+kp:amikacin: clades=['clade_3', 'clade_1', 'clade_2'] zsAUROC=0.847 zsNAUPRC=0.649 aug_gap=0.017 pass=False (201s)
+kp:amikacin: clades=['clade_3', 'clade_1', 'clade_2'] zsAUROC=0.847 zsNAUPRC=0.649 aug_gap=0.017 pass=False (201s)
+kp:cefepime: clades=['clade_4', 'clade_2', 'clade_3'] zsAUROC=0.863 zsNAUPRC=0.737 aug_gap=0.089 pass=False (149s)
+kp:cefepime: clades=['clade_4', 'clade_2', 'clade_3'] zsAUROC=0.863 zsNAUPRC=0.737 aug_gap=0.089 pass=False (149s)
+kp:cefoxitin: clades=['clade_4', 'clade_2', 'clade_3'] zsAUROC=0.761 zsNAUPRC=0.551 aug_gap=0.157 pass=True (135s)
+kp:cefoxitin: clades=['clade_4', 'clade_2', 'clade_3'] zsAUROC=0.761 zsNAUPRC=0.551 aug_gap=0.157 pass=True (135s)
+kp:gentamicin: clades=['clade_4', 'clade_3', 'clade_2'] zsAUROC=0.972 zsNAUPRC=0.954 aug_gap=0.001 pass=False (195s)
+kp:gentamicin: clades=['clade_4', 'clade_3', 'clade_2'] zsAUROC=0.972 zsNAUPRC=0.954 aug_gap=0.001 pass=False (195s)
+kp:imipenem: clades=['clade_4', 'clade_1', 'clade_3'] zsAUROC=0.934 zsNAUPRC=0.832 aug_gap=0.035 pass=False (180s)kp:imipenem: clades=['clade_4', 'clade_1', 'clade_3'] zsAUROC=0.934 zsNAUPRC=0.832 aug_gap=0.035 pass=False (180s)
+
+kp:meropenem: clades=['clade_4', 'clade_1', 'clade_2'] zsAUROC=0.899 zsNAUPRC=0.782 aug_gap=0.049 pass=False (190s)kp:meropenem: clades=['clade_4', 'clade_1', 'clade_2'] zsAUROC=0.899 zsNAUPRC=0.782 aug_gap=0.049 pass=False (190s)
+
+kp:piperacillin_tazobactam: clades=['clade_4', 'clade_1', 'clade_3'] zsAUROC=0.548 zsNAUPRC=0.068 aug_gap=0.138 pass=False (172s)
+kp:piperacillin_tazobactam: clades=['clade_4', 'clade_1', 'clade_3'] zsAUROC=0.548 zsNAUPRC=0.068 aug_gap=0.138 pass=False (172s)
+kp:tetracycline: clades=['clade_4', 'clade_1', 'clade_2'] zsAUROC=0.780 zsNAUPRC=0.715 aug_gap=0.061 pass=False (129s)
+kp:tetracycline: clades=['clade_4', 'clade_1', 'clade_2'] zsAUROC=0.780 zsNAUPRC=0.715 aug_gap=0.061 pass=False (129s)
+kp:tobramycin: clades=['clade_4', 'clade_2', 'clade_3'] zsAUROC=0.917 zsNAUPRC=0.863 aug_gap=0.027 pass=False (180s)
+kp:tobramycin: clades=['clade_4', 'clade_2', 'clade_3'] zsAUROC=0.917 zsNAUPRC=0.863 aug_gap=0.027 pass=False (180s)
+sa:ciprofloxacin: clades=['clade_1', 'clade_3'] zsAUROC=0.966 zsNAUPRC=0.951 aug_gap=-0.001 pass=False (84s)
+sa:ciprofloxacin: clades=['clade_1', 'clade_3'] zsAUROC=0.966 zsNAUPRC=0.951 aug_gap=-0.001 pass=False (84s)
+sa:erythromycin: clades=['clade_1', 'clade_4', 'clade_2'] zsAUROC=0.995 zsNAUPRC=0.969 aug_gap=0.019 pass=False (129s)
+sa:erythromycin: clades=['clade_1', 'clade_4', 'clade_2'] zsAUROC=0.995 zsNAUPRC=0.969 aug_gap=0.019 pass=False (129s)
+OUTCOME closed_null 1 pairs passed (< 3); no AL evaluation is run
+SCREEN_DONE
+OUTCOME closed_null 1 pairs passed (< 3); no AL evaluation is run
+SCREEN_DONE
+2026-12-02 19:42:10 IST after_annotation done
+2026-12-02 19:42:10 IST after_annotation done

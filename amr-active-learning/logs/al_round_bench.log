@@ -1,0 +1,23 @@
+HW {'cpu_model': 'Intel(R) Xeon(R) Processor', 'cpus': 8, 'mem_total_kb': 16386416, 'swap_kb': 0, 'gpu': 'none (nvidia-smi not found; no CUDA device on this box)', 'platform': 'Linux-6.12.113+-x86_64-with-glibc2.41'}
+committee_5x_lightgbm_200_njobs1: 9.1785s {'n_train': 2050, 'n_pool': 800, 'p': 5000}
+l2_logit_liblinear: 0.1133s {'n_train': 2050, 'p': 5000}
+score_bald_like: 0.0000s {'note': 'included in committee; vectorized cost negligible'}
+pool_jaccard_800x5000_numpy: 0.0149s {'n': 800, 'p': 5000}
+greedy_FL_b10_n800: 0.0205s {'tau': 0.9465426206588745, 'chosen': [675, 277, 320, 449, 430, 230, 166, 289, 680, 528]}
+greedy_Dopt_b10_n800_p200: 0.0161s {'chosen': [80, 247, 451, 791, 4, 280, 600, 699, 677, 391], 'p_dopt': 200}
+per_round_sum_midsize_serial_njobs1: 9.3433s {'pieces': [9.1785, 0.1133, 0.0149, 0.0205, 0.0161]}
+committee_5x_lightgbm_200_njobs8: 4.6319s {}
+numpy_sqeuclidean_1000x5000: 0.0158s {'n': 1000, 'd': 5000, 'device': 'cpu'}
+torch_cdist_L2_1000x5000: 0.1130s {'n': 1000, 'd': 5000, 'device': 'cpu', 'torch': '2.7.1+cpu'}
+numpy_matmul_binary_1000x5000: 0.0092s {'n': 1000, 'd': 5000, 'device': 'cpu'}
+torch_matmul_binary_1000x5000: 0.1143s {'n': 1000, 'd': 5000, 'device': 'cpu'}
+numpy_sqeuclidean_3000x5000: 0.1178s {'n': 3000, 'd': 5000, 'device': 'cpu'}
+torch_cdist_L2_3000x5000: 0.2626s {'n': 3000, 'd': 5000, 'device': 'cpu', 'torch': '2.7.1+cpu'}
+numpy_matmul_binary_3000x5000: 0.0524s {'n': 3000, 'd': 5000, 'device': 'cpu'}
+torch_matmul_binary_3000x5000: 0.1640s {'n': 3000, 'd': 5000, 'device': 'cpu'}
+numpy_sqeuclidean_3000x2000: 0.1700s {'n': 3000, 'd': 2000, 'device': 'cpu'}
+torch_cdist_L2_3000x2000: 0.0608s {'n': 3000, 'd': 2000, 'device': 'cpu', 'torch': '2.7.1+cpu'}
+numpy_matmul_binary_3000x2000: 0.0382s {'n': 3000, 'd': 2000, 'device': 'cpu'}
+torch_matmul_binary_3000x2000: 0.1185s {'n': 3000, 'd': 2000, 'device': 'cpu'}
+gpu_distance_or_xgboost_cuda: 0.0000s {'measured': False, 'reason': 'This box has no GPU; CUDA speedups were not measured.'}
+wrote /workspace/lineageguard/al_redesign/logs/al_round_bench.json

@@ -1,0 +1,2 @@
+max |grad - fd| 3.118817426539522e-10 | exact diag hess vs used (p(1-p)) max diff 0.24999956872546536 | exact diag hess min -0.19639035253593562
+turnbull [0.393 0.051 0.052 0.204 0.3  ] [0.4  0.05 0.05 0.2  0.3 ]

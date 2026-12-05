@@ -1,0 +1,38 @@
+species	drug	eligible_target_clades	n_table	n_unique_genomes_in_meta_for_drug	n_with_bvbrc_assembly	n_without_bvbrc_assembly	frac_with_assembly
+Klebsiella pneumoniae	gentamicin	5	3058.0	3106	2952	154	0.9504
+Klebsiella pneumoniae	meropenem	5	2668.0	2701	2581	120	0.9556
+Klebsiella pneumoniae	piperacillin_tazobactam	5	2523.0	2620	2484	136	0.9481
+Klebsiella pneumoniae	tetracycline	5	1758.0	2222	2103	119	0.9464
+Klebsiella pneumoniae	imipenem	4	2624.0	2629	2497	132	0.9498
+Klebsiella pneumoniae	tobramycin	4	2426.0	2433	2319	114	0.9531
+Klebsiella pneumoniae	cefepime	4	2116.0	2273	2164	109	0.952
+Klebsiella pneumoniae	cefoxitin	4	1979.0	2466	2341	125	0.9493
+Klebsiella pneumoniae	nitrofurantoin	4	1134.0	1185	1144	41	0.9654
+Klebsiella pneumoniae	amikacin	3	2700.0	2749	2627	122	0.9556
+Salmonella enterica	ampicillin	5	3844.0	3759	3602	157	0.9582
+Salmonella enterica	chloramphenicol	5	3824.0	3739	3583	156	0.9583
+Salmonella enterica	tetracycline	4	2938.0	2956	2808	148	0.9499
+Salmonella enterica	streptomycin	4	2877.0	2892	2745	147	0.9492
+Salmonella enterica	sulfisoxazole	4	2106.0	2147	2037	110	0.9488
+Salmonella enterica	ciprofloxacin	3	3580.0	3749	3593	156	0.9584
+Salmonella enterica	trimethoprim_sulphamethoxazole	2	3158.0	3101	2970	131	0.9578
+Staphylococcus aureus	erythromycin	5	2500.0	2502	2257	245	0.9021
+Staphylococcus aureus	ciprofloxacin	2	2143.0	2145	1939	206	0.904
+Staphylococcus aureus	methicillin	2	2032.0	2032	1892	140	0.9311
+Staphylococcus aureus	cefoxitin	1	1116.0	1116	1007	109	0.9023
+Staphylococcus aureus	clindamycin	1	1086.0	1087	982	105	0.9034
+Streptococcus pneumoniae	trimethoprim_sulphamethoxazole	4	5188.0	5849	5271	578	0.9012
+Streptococcus pneumoniae	erythromycin	4	3663.0	3680	3311	369	0.8997
+Streptococcus pneumoniae	tetracycline	4	2874.0	3393	3057	336	0.901
+Streptococcus pneumoniae	penicillin	4	2545.0	5969	5381	588	0.9015
+extend_E_coli	amoxicillin	5		3028	1347	1681	0.4448
+extend_E_coli	amoxicillin_clavulanic_acid	5		4857	3176	1681	0.6539
+extend_E_coli	ampicillin	5		4516	2835	1681	0.6278
+extend_E_coli	cefotaxime	4		4038	2357	1681	0.5837
+extend_E_coli	cefuroxime	4		3607	1926	1681	0.534
+extend_E_coli	trimethoprim	4		2712	1031	1681	0.3802
+extend_E_coli	amoxicillin_clavulanate	3		4857	3176	1681	0.6539
+extend_E_coli	cefepime	3		1097	1097	0	1.0
+extend_E_coli	ceftazidime	3		4439	2758	1681	0.6213
+extend_E_coli	ciprofloxacin	3		4613	2932	1681	0.6356
+extend_E_coli	tobramycin	3		2930	1249	1681	0.4263

@@ -1,0 +1,8 @@
+SIR          R     S   All
+split                     
+clade_1     28   783   811
+clade_2    179   325   504
+clade_3    220   352   572
+training   349   154   503
+val        227   279   506
+All       1003  1893  2896

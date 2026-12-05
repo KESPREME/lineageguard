@@ -1,0 +1,13 @@
+file: v7/PLAN_v7.0_DRAFT_r6_decisions.md
+sha256: dadd26ef7739ed0c1d9d0f25ecace786908881b3f6810699c153bce6d18213be
+basis: PLAN_v7.0_DRAFT_r6.md (sha256 691094b5f3e71083d716266159a3227ae2d688b57a4f6acf2b18293311dcad5a) + Neon round 7 editorial edits (r6_editorial) + decisions section 10d
+neon_round7: VERDICT: OK (/workspace/gemini_ask/gemini_response27_neon.md)
+cluster_list: v7/cluster_list_fastbaps_2259.tsv
+cluster_list_sha256: 893a239b9b8cb659f811899f87298aee10ca9f218644df6694cb76f760b2ccf1
+aft_objective: v7/aft_lgb/aft_obj.py
+aft_objective_sha256: 1e84eacba5543f41587d2ceb5992f7d881933fbeb43c52011c2fe670e3f8ee9b
+software: LightGBM 4.7.0 custom interval-censored objective (no XGBoost)
+locked_at: 2026-12-03 10:40:11 IST (UTC+05:30)
+authority: user message t97u, 3 Dec 2026: "For the decisions needed do the best or whatever is needed for best results"; plan choice fixed by t96u (Neon plan, r6)
+status: pre-registered internal development study (section 0). Not confirmatory. No retroactive upgrade.
+note: No model fitted on real data at lock. No cluster scored. No clade_k, T' or sealed outer label read.

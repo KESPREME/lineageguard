@@ -1,0 +1,30 @@
+10.1007/BF01588971 | An analysis of approximations for maximizing submodular set functions—I | Mathematical Programming | [[1978, 12]] | Nemhauser, Wolsey, Fisher | vol 14 pp 265-294 | type journal-article
+10.1080/10635150591003468 | NOT RESOLVED HTTP Error 404: Not Found HTTP Error 404: Not Found
+10.1371/journal.pgen.0010071 | Species Choice for Comparative Genomics: Being Greedy Works | PLoS Genetics | [[2005, 12, 2]] | Pardi, Goldman | vol 1 pp e71 | type journal-article
+10.1016/0006-3207(92)91201-3 | Conservation evaluation and phylogenetic diversity | Biological Conservation | [[1992]] | Faith | vol 61 pp 1-10 | type journal-article
+10.1186/s12859-018-2164-8 | Treemmer: a tool to reduce large phylogenetic datasets with minimal loss of diversity | BMC Bioinformatics | [[2018, 5, 2]] | Menardo, Loiseau, Brites, Coscolla, Gygli, Rutaihwa et al. | vol 19 pp 164 | type journal-article
+10.1093/sysbio/syad028 | PARNAS: Objectively Selecting the Most Representative Taxa on a Phylogeny | Systematic Biology | [[2023, 5, 19]] | Markin, Wagle, Grover, Vincent Baker, Eulenstein, Anderson | vol 72 pp 1052-1063 | type journal-article
+10.1145/130385.130417 | Query by committee | Proceedings of the fifth annual workshop on Computational learning the | [[1992, 7]] | Seung, Opper, Sompolinsky | vol None pp 287-294 | type proceedings-article
+10.1007/978-1-4471-2099-5_1 | A Sequential Algorithm for Training Text Classifiers | SIGIR ’94 | [[1994]] | Lewis, Gale | vol None pp 3-12 | type book-chapter
+10.1145/1553374.1553381 | Importance weighted active learning | Proceedings of the 26th Annual International Conference on Machine Lea | [[2009, 6, 14]] | Beygelzimer, Dasgupta, Langford | vol None pp 49-56 | type proceedings-article
+10.1371/journal.pcbi.1006258 | Prediction of antibiotic resistance in Escherichia coli from large-scale pan-genome data | PLOS Computational Biology | [[2018, 12, 14]] | Moradigaravand, Palm, Farewell, Mustonen, Warringer, Parts | vol 14 pp e1006258 | type journal-article
+10.1038/s41598-021-91456-0 | AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, | Scientific Reports | [[2021, 6, 16]] | Feldgarden, Brover, Gonzalez-Escalona, Frye, Haendiges, Haft et al. | vol 11 pp 12728 | type journal-article
+10.1111/nyas.12830 | Mechanisms of drug resistance: quinolone resistance | Annals of the New York Academy of Sciences | [[2015, 7, 17]] | Hooper, Jacoby | vol 1354 pp 12-31 | type journal-article
+10.1371/journal.pcbi.1007349 | Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testi | PLOS Computational Biology | [[2019, 9, 3]] | Hicks, Wheeler, Sánchez-Busó, Rakeman, Harris, Grad | vol 15 pp e1007349 | type journal-article
+10.1038/s41467-025-57174-1 | Multivariable regression models improve accuracy and sensitive grading of antibiotic resistance mutations in Mycobacteri | Nature Communications | [[2025, 3, 4]] | Kulkarni, Laurent, Miotto, Walker, Chindelevitch, Nathanson et al. | vol 16 pp 2149 | type journal-article
+10.64898/2026.07.23.740359 | FARM: Forecasting Antibiotic Resistance in
+                  <i>Mycobacterium tuberculosis</i>
+                  using b | openRxiv | [[2026, 7, 25]] | Tasmin, Barethiya, Wang, Kang, Chen, Green | vol None pp None | type posted-content
+10.64898/2026.07.04.736489 | Improving Generalizability in Whole-Cell Antibiotic Discovery Through Active Learning | openRxiv | [[2026, 7, 5]] | Serrano, Zhou, Wei, Stocks, Ektefaie, Gwynne et al. | vol None pp None | type posted-content
+10.64898/2026.09.28.26364154 | How much is enough? Optimising sampling frames for genomic surveillance of
+                  <i>Escherichia coli</i>
+    | openRxiv | [[2026, 9, 29]] | Nagy, The NEKSUS Consortium, Hopkins, Crook, Walker, Robotham et al. | vol None pp None | type posted-content
+10.1101/2021.11.08.467747 | An active learning framework improves tumor variant interpretation | openRxiv | [[2021, 11, 9]] | Blee, Li, Pecen, Meiler, Nagel, Capra et al. | vol None pp None | type posted-content
+10.64898/2026.05.21.727038 | Evaluation of Active Learning Selection Strategies and Characterization of Informative Sequences for Sequence-to-Express | openRxiv | [[2026, 5, 26]] | Qian, Rafi, Cazottes, de Boer | vol None pp None | type posted-content
+10.1093/bib/bbag451 | Uncovering species- and drug-class-specific antimicrobial resistance mechanisms from large-scale whole-genome sequencing | Briefings in Bioinformatics | [[2026, 7]] | Cheon, Cuong Nguyen, Unno | vol 27 pp bbag451 | type journal-article
+10.1128/spectrum.01906-25 | Construction and validation of a phenotypic prediction model for bacterial gentamicin resistance using deep learning wit | Microbiology Spectrum | [[2026, 8, 4]] | Li, Xue, Hou, Zhang, Yuan, Chen et al. | vol 14 pp e01906-25 | type journal-article
+10.1109/icmlt69916.2026.11689419 | Few-Shot Meta Learning for Antimicrobial Resistance Prediction from Genomic Sequences | 2026 11th International Conference on Machine Learning Technologies (I | [[2026, 5]] | Nair, Saha, Satish, Sai, Srikanth, Das | vol None pp 689-696 | type proceedings-article
+10.3389/fcimb.2021.610348 | Learning From Limited Data: Towards Best Practice Techniques for Antimicrobial Resistance Prediction From Whole Genome S | Frontiers in Cellular and Infection Microbiology | [[2021, 2, 15]] | Lüftinger, Májek, Beisken, Rattei, Posch | vol 11 pp 610348 | type journal-article
+10.5281/zenodo.17398581 | [DataCite/CSL] BarquistLab/AMR_prediction: 10-22-2025 | Zenodo | {'date-parts': [[2025, 10, 23]]} | ['yanyyyy3'] | version 10-22-2025
+10.17632/zs2mbjv7dn.3 | [DataCite/CSL] Biased sampling confounds machine learning prediction of antimicrobial resistance | Mendeley Data | {'date-parts': [[2025, 10, 27]]} | ['Yu', 'Wheeler', 'Barquist'] | version None
+10.1007/978-3-031-43418-1_3 | ChiENN: Embracing Molecular Chirality with Graph Neural Networks | Lecture Notes in Computer Science | [[2023]] | Gaiński, Koziarski, Tabor, Śmieja | vol None pp 36-52 | type book-chapter

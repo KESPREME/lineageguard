@@ -1,0 +1,24 @@
+k=5 rule=R PRIMARY {'BS0_cs-sel': 0.1064, 'BS0_a': 0.1057, 'BS0_a1': 0.1081, 'BSk_cs-sel': 0.0905, 'BSk_a': 0.0918, 'BSk_a1': 0.0923, 'BS_prev': 0.2127}
+        ALL-ELIG {'BS0_cs-sel': 0.0822, 'BS0_a': 0.0812, 'BS0_a1': 0.0822, 'BSk_cs-sel': 0.0727, 'BSk_a': 0.0729, 'BSk_a1': 0.0727, 'BS_prev': 0.2285}
+        C12-AMK16 {'BS0_cs-sel': 0.2476, 'BS0_a': 0.1748, 'BS0_a1': 0.1676, 'BSk_cs-sel': 0.1343, 'BSk_a': 0.1165, 'BSk_a1': 0.1176, 'BS_prev': 0.1328}
+        per-cluster (a unadapted - cs-sel adapted): {8: 0.0298, 10: 0.0117, 11: -0.0002, 12: 0.0255, 15: -0.006} | prev-control minus cs-sel adapted: {8: 0.1215, 10: 0.1937, 11: 0.1849, 12: 0.0191, 15: 0.1606}
+k=5 rule=U PRIMARY {'BS0_cs-sel': 0.1012, 'BS0_a': 0.0996, 'BS0_a1': 0.1019, 'BSk_cs-sel': 0.0861, 'BSk_a': 0.0874, 'BSk_a1': 0.0839, 'BS_prev': 0.2796}
+        ALL-ELIG {'BS0_cs-sel': 0.074, 'BS0_a': 0.0727, 'BS0_a1': 0.0738, 'BSk_cs-sel': 0.0656, 'BSk_a': 0.0665, 'BSk_a1': 0.0638, 'BS_prev': 0.3191}
+        C12-AMK16 {'BS0_cs-sel': 0.2476, 'BS0_a': 0.1745, 'BS0_a1': 0.1671, 'BSk_cs-sel': 0.2054, 'BSk_a': 0.1797, 'BSk_a1': 0.171, 'BS_prev': 0.1724}
+        per-cluster (a unadapted - cs-sel adapted): {8: 0.0427, 10: 0.007, 11: -0.0039, 12: 0.0195, 15: -0.005} | prev-control minus cs-sel adapted: {8: 0.2006, 10: 0.2748, 11: 0.2883, 12: 0.029, 15: 0.2765}
+k=10 rule=R PRIMARY {'BS0_cs-sel': 0.1064, 'BS0_a': 0.1058, 'BS0_a1': 0.1082, 'BSk_cs-sel': 0.0866, 'BSk_a': 0.0883, 'BSk_a1': 0.0882, 'BS_prev': 0.2001}
+        ALL-ELIG {'BS0_cs-sel': 0.0822, 'BS0_a': 0.0811, 'BS0_a1': 0.0822, 'BSk_cs-sel': 0.0705, 'BSk_a': 0.071, 'BSk_a1': 0.0704, 'BS_prev': 0.2168}
+        C12-AMK16 {'BS0_cs-sel': 0.2477, 'BS0_a': 0.1748, 'BS0_a1': 0.1676, 'BSk_cs-sel': 0.1101, 'BSk_a': 0.1021, 'BSk_a1': 0.1047, 'BS_prev': 0.1232}
+        per-cluster (a unadapted - cs-sel adapted): {8: 0.0359, 10: 0.0122, 11: -0.0006, 12: 0.035, 15: -0.0057} | prev-control minus cs-sel adapted: {8: 0.1133, 10: 0.1785, 11: 0.1678, 12: 0.0204, 15: 0.15}
+k=10 rule=U PRIMARY {'BS0_cs-sel': 0.097, 'BS0_a': 0.0948, 'BS0_a1': 0.0971, 'BSk_cs-sel': 0.0793, 'BSk_a': 0.0828, 'BSk_a1': 0.0789, 'BS_prev': 0.2671}
+        ALL-ELIG {'BS0_cs-sel': 0.0678, 'BS0_a': 0.0669, 'BS0_a1': 0.0681, 'BSk_cs-sel': 0.0572, 'BSk_a': 0.0605, 'BSk_a1': 0.0575, 'BS_prev': 0.3115}
+        C12-AMK16 {'BS0_cs-sel': 0.2476, 'BS0_a': 0.1752, 'BS0_a1': 0.1678, 'BSk_cs-sel': 0.1332, 'BSk_a': 0.1311, 'BSk_a1': 0.1274, 'BS_prev': 0.1154}
+        per-cluster (a unadapted - cs-sel adapted): {8: 0.0394, 10: 0.0021, 11: -0.0009, 12: 0.0307, 15: -0.0138} | prev-control minus cs-sel adapted: {8: 0.1648, 10: 0.2945, 11: 0.2287, 12: 0.0308, 15: 0.2916}
+k=20 rule=R PRIMARY {'BS0_cs-sel': 0.1066, 'BS0_a': 0.1061, 'BS0_a1': 0.1086, 'BSk_cs-sel': 0.0838, 'BSk_a': 0.0854, 'BSk_a1': 0.0847, 'BS_prev': 0.1922}
+        ALL-ELIG {'BS0_cs-sel': 0.0822, 'BS0_a': 0.0812, 'BS0_a1': 0.0822, 'BSk_cs-sel': 0.0686, 'BSk_a': 0.0689, 'BSk_a1': 0.0681, 'BS_prev': 0.2086}
+        C12-AMK16 {'BS0_cs-sel': 0.2477, 'BS0_a': 0.1749, 'BS0_a1': 0.1677, 'BSk_cs-sel': 0.0921, 'BSk_a': 0.0883, 'BSk_a1': 0.0917, 'BS_prev': 0.1168}
+        per-cluster (a unadapted - cs-sel adapted): {8: 0.0397, 10: 0.0129, 11: -0.0003, 12: 0.0421, 15: -0.0048} | prev-control minus cs-sel adapted: {8: 0.1094, 10: 0.1703, 11: 0.1593, 12: 0.0218, 15: 0.14}
+k=20 rule=U PRIMARY {'BS0_cs-sel': 0.0854, 'BS0_a': 0.0834, 'BS0_a1': 0.0843, 'BSk_cs-sel': 0.065, 'BSk_a': 0.0668, 'BSk_a1': 0.063, 'BS_prev': 0.247}
+        ALL-ELIG {'BS0_cs-sel': 0.0553, 'BS0_a': 0.0545, 'BS0_a1': 0.055, 'BSk_cs-sel': 0.0429, 'BSk_a': 0.0447, 'BSk_a1': 0.042, 'BS_prev': 0.2914}
+        C12-AMK16 {'BS0_cs-sel': 0.2474, 'BS0_a': 0.1759, 'BS0_a1': 0.1681, 'BSk_cs-sel': 0.0941, 'BSk_a': 0.0937, 'BSk_a1': 0.0935, 'BS_prev': 0.1156}
+        per-cluster (a unadapted - cs-sel adapted): {8: 0.0394, 10: 0.0025, 11: 0.0043, 12: 0.0332, 15: -0.0116} | prev-control minus cs-sel adapted: {8: 0.2215, 10: 0.2559, 11: 0.212, 12: 0.0568, 15: 0.249}

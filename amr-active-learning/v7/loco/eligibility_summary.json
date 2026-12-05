@@ -1,0 +1,84 @@
+{
+ "written": "2026-12-03 14:06:58 IST",
+ "primary_set": [
+  8,
+  10,
+  11,
+  12,
+  15
+ ],
+ "G_prime": 5,
+ "excluded": {
+  "6": [
+   {
+    "drug": "gentamicin",
+    "t": 4,
+    "reason": "positives 7 < 10; negatives 7 < 10"
+   },
+   {
+    "drug": "gentamicin",
+    "t": 8,
+    "reason": "positives 7 < 10; negatives 7 < 10"
+   },
+   {
+    "drug": "tobramycin",
+    "t": 4,
+    "reason": "negatives 1 < 10"
+   },
+   {
+    "drug": "tobramycin",
+    "t": 8,
+    "reason": "negatives 1 < 10"
+   },
+   {
+    "drug": "amikacin",
+    "t": 16,
+    "reason": "positives 0 < 10"
+   }
+  ],
+  "7": [
+   {
+    "drug": "tobramycin",
+    "t": 4,
+    "reason": "negatives 5 < 10"
+   },
+   {
+    "drug": "tobramycin",
+    "t": 8,
+    "reason": "negatives 5 < 10"
+   },
+   {
+    "drug": "amikacin",
+    "t": 16,
+    "reason": "positives 9 < 10"
+   }
+  ],
+  "13": [
+   {
+    "drug": "amikacin",
+    "t": 16,
+    "reason": "positives 6 < 10"
+   }
+  ],
+  "14": [
+   {
+    "drug": "amikacin",
+    "t": 16,
+    "reason": "positives 7 < 10"
+   }
+  ]
+ },
+ "eligible_per_vector": {
+  "gentamicin_4": 8,
+  "gentamicin_8": 8,
+  "tobramycin_4": 7,
+  "tobramycin_8": 7,
+  "amikacin_16": 5
+ },
+ "eligible_per_drug_allvectors": {
+  "gentamicin": 8,
+  "tobramycin": 7,
+  "amikacin": 5
+ },
+ "formal_test_allowed": false
+}

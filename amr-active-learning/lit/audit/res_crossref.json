@@ -1,0 +1,1558 @@
+{
+ "source": "crossref",
+ "utc": "2026-11-15T13:24:11.549493",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "active learning antimicrobial resistance genome prediction",
+   "n": 5202134,
+   "top": [
+    [
+     "Antimicrobial resistance prediction from whole-genome sequence data using transfer learning",
+     "2019",
+     "",
+     "10.7490/f1000research.1117257.1"
+    ],
+    [
+     "Comment on: \u201cMachine learning-based prediction of multi-level antimicrobial resistance in Klebsiella pneumoniae using whole-genome sequencing data\u201d",
+     "2026",
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2026.107888"
+    ],
+    [
+     "Machine Learning Assisted MALDI Mass Spectrometry for Rapid Antimicrobial Resistance Prediction in Clinicals",
+     "None",
+     "",
+     "10.1021/acs.analchem.4c00741.s001"
+    ],
+    [
+     "Genome-Wide Mutation Scoring for Machine-Learning-Based Antimicrobial Resistance Prediction",
+     "2021",
+     "International Journal of Molecular Sciences",
+     "10.3390/ijms222313049"
+    ],
+    [
+     "Biased sampling confounds machine learning prediction of antimicrobial resistance",
+     "2025",
+     "",
+     "10.1101/2025.01.07.631773"
+    ],
+    [
+     "Genomic insights into nontyphoidal Salmonella: Prediction of antimicrobial resistance with whole genome-based machine learning",
+     "2025",
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2025.107575"
+    ],
+    [
+     "Machine learning and feature extraction for rapid antimicrobial resistance prediction of Acinetobacter baumannii from whole-genome sequencing data",
+     "2024",
+     "Frontiers in Microbiology",
+     "10.3389/fmicb.2023.1320312"
+    ],
+    [
+     "Machine learning-based prediction of multi-level antimicrobial resistance in Klebsiella pneumoniae using whole-genome sequencing data",
+     "2026",
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2026.107807"
+    ],
+    [
+     "Genome-Level Hierarchical Attention Transformer with Multi-Head Attention Weighted Sum for Broad-Spectrum Antimicrobial Resistance Prediction and Discovery of Resistance-Related Genomic Contexts",
+     "2025",
+     "",
+     "10.64898/2025.12.22.695895"
+    ],
+    [
+     "Learning From Limited Data: Towards Best Practice Techniques for Antimicrobial Resistance Prediction From Whole Genome Sequencing Data",
+     "2021",
+     "Frontiers in Cellular and Infection Microbiology",
+     "10.3389/fcimb.2021.610348"
+    ],
+    [
+     "An Automated Machine Learning Framework for Antimicrobial Resistance Prediction Through Transcriptomics",
+     "2024",
+     "",
+     "10.1101/2024.06.22.600223"
+    ],
+    [
+     "Deep Learning-Based Prediction of Antimicrobial Resistance",
+     "2026",
+     "ITM Web of Conferences",
+     "10.1051/itmconf/20268801020"
+    ],
+    [
+     "Resistance Without Clones: Accessory Genome Dynamics Shape Antimicrobial Resistance in Corynebacterium striatum",
+     "2026",
+     "",
+     "10.21203/rs.3.rs-9032639/v1"
+    ],
+    [
+     "Active Efflux as a Mechanism of Resistance to Antimicrobial Drugs",
+     "2017",
+     "Antimicrobial Drug Resistance",
+     "10.1007/978-3-319-46718-4_10"
+    ],
+    [
+     "Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting",
+     "2026",
+     "Frontiers in Microbiology",
+     "10.3389/fmicb.2026.1849165"
+    ]
+   ]
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "active learning antimicrobial susceptibility testing whole genome sequencing",
+   "n": 4885066,
+   "top": [
+    [
+     "Practical applications of whole genome sequencing for reservoir epidemiology, molecular surveillance, and antimicrobial susceptibility testing of extended-spectrum \u00df-lactamase producing Escherichia coli",
+     "None",
+     "",
+     "10.33540/779"
+    ],
+    [
+     "Integrating whole genome sequencing and machine learning for predicting antimicrobial resistance in critical pathogens: a systematic review of antimicrobial susceptibility tests",
+     "2024",
+     "PeerJ",
+     "10.7717/peerj.18213"
+    ],
+    [
+     "Hybrid Deep Learning\u2013Based Rapid Broad-Spectrum Antimicrobial Susceptibility Testing from Whole-Genome Assemblies",
+     "2026",
+     "",
+     "10.21203/rs.3.rs-8779521/v1"
+    ],
+    [
+     "Hybrid Deep Learning\u2013Based Rapid Broad-Spectrum Antimicrobial Susceptibility Testing from Whole-Genome Assemblies",
+     "2026",
+     "",
+     "10.21203/rs.3.rs-8779521/v2"
+    ],
+    [
+     "Prediction of antimicrobial susceptibility of pneumococci based on whole-genome sequencing data: a direct comparison of two genomic tools to conventional antimicrobial susceptibility testing",
+     "2025",
+     "Journal of Clinical Microbiology",
+     "10.1128/jcm.01079-24"
+    ],
+    [
+     "Determining antimicrobial susceptibility in Salmonella enterica serovar Typhimurium through whole genome sequencing: a comparison against multiple phenotypic susceptibility testing methods",
+     "2019",
+     "BMC Microbiology",
+     "10.1186/s12866-019-1520-9"
+    ],
+    [
+     "Genotyping using whole-genome sequencing is a realistic alternative to surveillance based on phenotypic antimicrobial susceptibility testing",
+     "2012",
+     "Journal of Antimicrobial Chemotherapy",
+     "10.1093/jac/dks496"
+    ],
+    [
+     "Whole-genome sequencing in drug susceptibility testing of Mycobacterium tuberculosis in routine practice in Lyon, France",
+     "2020",
+     "International Journal of Antimicrobial Agents",
+     "10.1016/j.ijantimicag.2020.105912"
+    ],
+    [
+     "Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data",
+     "2019",
+     "",
+     "10.1101/607127"
+    ],
+    [
+     "Whole genome sequencing analysis of antimicrobial resistant Escherichia coli : from food to human",
+     "None",
+     "",
+     "10.32657/10356/145480"
+    ],
+    [
+     "Validation and Application of Long-Read Whole-Genome Sequencing for Antimicrobial Resistance Gene Detection and Antimicrobial Susceptibility Testing",
+     "2023",
+     "Antimicrobial Agents and Chemotherapy",
+     "10.1128/aac.01072-22"
+    ],
+    [
+     "Emerging anaerobic and partially acid-fast Lawsonella clevelandensis: extended characterization by antimicrobial susceptibility testing and whole genome sequencing",
+     "2019",
+     "Clinical Microbiology and Infection",
+     "10.1016/j.cmi.2019.07.008"
+    ],
+    [
+     "Mortality from drug-resistant tuberculosis in high-burden countries comparing routine drug susceptibility testing with whole-genome sequencing: a multicentre cohort study (lay summary)",
+     "2023",
+     "AfricArXiv",
+     "10.21428/3b2160cd.5b98c113"
+    ],
+    [
+     "CRISPR/Cas9-Mediated Genome Editing of T4 Bacteriophage for High-Throughput Antimicrobial Susceptibility Testing",
+     "None",
+     "",
+     "10.1021/acs.analchem.4c05177.s001"
+    ],
+    [
+     "Use of Whole Genome Sequencing for Mycobacterium tuberculosis Complex Antimicrobial Susceptibility Testing",
+     "2024",
+     "Methods in Molecular Biology",
+     "10.1007/978-1-0716-3981-8_17"
+    ]
+   ]
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "active learning tuberculosis drug resistance mutations",
+   "n": 5310463,
+   "top": [
+    [
+     "Table 6: Distribution of drug resistance conferring mutations among different\n                      <i>M. tuberculosis</i>\n                      lineages.",
+     "None",
+     "",
+     "10.7717/peerj.13645/table-6"
+    ],
+    [
+     "Figure 3: Distribution of drug resistance-conferring mutations among\n                      <i>M. tuberculosis</i>\n                      obtained from Omanis and expatriates.",
+     "None",
+     "",
+     "10.7717/peerj.13645/fig-3"
+    ],
+    [
+     "Drug resistance, fitness and compensatory mutations in Mycobacterium tuberculosis",
+     "2021",
+     "Tuberculosis",
+     "10.1016/j.tube.2021.102091"
+    ],
+    [
+     "Supplemental Information 5: Raw data of drug resistance mutations in\n                      <i>M. tuberculosis</i>\n                      in Oman 2009 to 2019",
+     "None",
+     "",
+     "10.7717/peerj.13645/supp-5"
+    ],
+    [
+     "Machine learning-based analysis of drug resistance mutations in Mycobacterium tuberculosis",
+     "2026",
+     "PLOS One",
+     "10.1371/journal.pone.0352863"
+    ],
+    [
+     "Detection of First-Line Drug Resistance Mutations and Drug\u2013Protein Interaction Dynamics from Tuberculosis Patients in South India",
+     "2018",
+     "Microbial Drug Resistance",
+     "10.1089/mdr.2017.0048"
+    ],
+    [
+     "Characterization of Genetic Mutations in Multi-Drug-Resistant Isolates of Mycobacterium tuberculosis Bacilli Conferring Resistance to a Second-Line Anti-tuberculosis Drug",
+     "2023",
+     "Cureus",
+     "10.7759/cureus.40442"
+    ],
+    [
+     "Characterisation of Bedaquiline Resistance-Associated Mutations in Drug-Resistant Tuberculosis Phenotypes",
+     "2026",
+     "",
+     "10.21203/rs.3.rs-10629545/v1"
+    ],
+    [
+     "Second Line Injectable Drug Resistance and Associated Genetic Mutations in Newly Diagnosed Cases of Multidrug-Resistant Tuberculosis",
+     "2020",
+     "Microbial Drug Resistance",
+     "10.1089/mdr.2019.0215"
+    ],
+    [
+     "Drug Resistance Conferred by Mutations Outside the Active Site through Alterations in the Dynamic and Structural Ensemble of HIV1 Protease",
+     "None",
+     "",
+     "10.1021/ja504096m.s001"
+    ],
+    [
+     "Thin-Film-Based Three-Chamber Microfluidic Chip Powered by Pyrococcus furiosus Argonaute for Sample-to-Answer Multiplex Genotyping of Tuberculosis Drug-Resistance Mutations",
+     "None",
+     "",
+     "10.1021/acssensors.6c01347.s001"
+    ],
+    [
+     "Thin-Film-Based Three-Chamber Microfluidic Chip Powered by Pyrococcus furiosus Argonaute for Sample-to-Answer Multiplex Genotyping of Tuberculosis Drug-Resistance Mutations",
+     "None",
+     "",
+     "10.1021/acssensors.6c01347.s002"
+    ],
+    [
+     "Thin-Film-Based Three-Chamber Microfluidic Chip Powered by Pyrococcus furiosus Argonaute for Sample-to-Answer Multiplex Genotyping of Tuberculosis Drug-Resistance Mutations",
+     "None",
+     "",
+     "10.1021/acssensors.6c01347.s003"
+    ],
+    [
+     "Predicting the Impact of Drug Resistance Mutations on Inhibitor Potency with Molecular Dynamics and Machine Learning",
+     "None",
+     "",
+     "10.1021/acs.jpcb.5c03685.s003"
+    ],
+    [
+     "Predicting the Impact of Drug Resistance Mutations on Inhibitor Potency with Molecular Dynamics and Machine Learning",
+     "None",
+     "",
+     "10.1021/acs.jpcb.5c03685.s001"
+    ]
+   ]
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "active learning genotype phenotype pathogen label acquisition",
+   "n": 3748485,
+   "top": [
+    [
+     "Discovering relationships between genotype and phenotype: Machine learning approaches",
+     "None",
+     "",
+     "10.31274/etd-20210609-38"
+    ],
+    [
+     "Active learning of hyperspectral data with spatially dependent label acquisition costs",
+     "2009",
+     "2009 IEEE International Geoscience and Remote Sensing Symposium",
+     "10.1109/igarss.2009.5417684"
+    ],
+    [
+     "Algorithm 1: Active learning with label quality control.",
+     "None",
+     "",
+     "10.7717/peerj-cs.1480/table-7"
+    ],
+    [
+     "A fine scale phenotype\u2013genotype virulence map of a bacterial pathogen",
+     "2012",
+     "Genome Research",
+     "10.1101/gr.137430.112"
+    ],
+    [
+     "The Genotype/Phenotype Distinction",
+     "2017",
+     "Oxford Scholarship Online",
+     "10.1093/acprof:oso/9780190490447.003.0017"
+    ],
+    [
+     "Multimodal Learning for Mapping the Genotype-Phenotype Dynamics",
+     "2024",
+     "",
+     "10.21203/rs.3.rs-4355413/v1"
+    ],
+    [
+     "Genotype to phenotype: interpretation of the Human Genome Project",
+     "2003",
+     "Genotype to Phenotype",
+     "10.4324/9780203450420-1"
+    ],
+    [
+     "Active Uncertainty Representation Learning: Toward More Label Efficiency in Deep Learning",
+     "None",
+     "",
+     "10.33915/etd.12295"
+    ],
+    [
+     "Genotype to phenotype in the spinocerebellar ataxias",
+     "2003",
+     "Genotype to Phenotype",
+     "10.4324/9780203450420-10"
+    ],
+    [
+     "Genotype\u2013phenotype landscapes for immune\u2013pathogen coevolution",
+     "2023",
+     "Trends in Immunology",
+     "10.1016/j.it.2023.03.006"
+    ],
+    [
+     "Genotype to Phenotype",
+     "2003",
+     "",
+     "10.1201/9780203450420"
+    ],
+    [
+     "Using active learning techniques to facilitate employability and enterprise skills acquisition",
+     "2022",
+     "Ideas for Active Learning",
+     "10.20919/opxr1032/42"
+    ],
+    [
+     "Pathogen Detection on Inanimate Surfaces in Healthcare Institutions: Phenotype and Genotype Detection Methods",
+     "2024",
+     "Medicine and Medical Research: New Perspectives Vol. 12",
+     "10.9734/bpi/mmrnp/v12/2626"
+    ],
+    [
+     "The Price of Fairness in Active Learning: Fundamental Limits and Optimal Label Acquisition",
+     "2026",
+     "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+     "10.1145/3770855.3818205"
+    ],
+    [
+     "Data S1: Phenotype and genotype datasets",
+     "None",
+     "",
+     "10.7717/peerj.16984/supp-10"
+    ]
+   ]
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "phylogeny-aware active learning batch selection",
+   "n": 3974735,
+   "top": [
+    [
+     "Adaptive Batch Size Selection in Active Learning for Regression",
+     "2022",
+     "",
+     "10.20944/preprints202201.0441.v1"
+    ],
+    [
+     "Dynamic Batch Size Selection for Batch Mode Active Learning in Biometrics",
+     "2010",
+     "2010 Ninth International Conference on Machine Learning and Applications",
+     "10.1109/icmla.2010.10"
+    ],
+    [
+     "Cluster Optimized Batch Mode Active Learning Sample Selection Method",
+     "2024",
+     "",
+     "10.2139/ssrn.4734506"
+    ],
+    [
+     "Batch-Aware Active Learning for Object Detection",
+     "2025",
+     "2025 IEEE International Conference on Image Processing (ICIP)",
+     "10.1109/icip55913.2025.11084302"
+    ],
+    [
+     "Context Aware Image Annotation in Active Learning with Batch Mode",
+     "2019",
+     "2019 IEEE 43rd Annual Computer Software and Applications Conference (COMPSAC)",
+     "10.1109/compsac.2019.00157"
+    ],
+    [
+     "A batch ensemble approach to active learning with model selection",
+     "2008",
+     "Neural Networks",
+     "10.1016/j.neunet.2008.06.004"
+    ],
+    [
+     "Optimal batch selection for active learning in multi-label classification",
+     "2011",
+     "Proceedings of the 19th ACM international conference on Multimedia",
+     "10.1145/2072298.2072028"
+    ],
+    [
+     "A diversity-aware batch active learning strategy for Kriging-based structural reliability analysis",
+     "2026",
+     "Probabilistic Engineering Mechanics",
+     "10.1016/j.probengmech.2026.104019"
+    ],
+    [
+     "Diversity-aware batch-mode active learning for efficient sampling in data-driven constitutive modeling",
+     "2026",
+     "Computational Materials Science",
+     "10.1016/j.commatsci.2026.114979"
+    ],
+    [
+     "Batch Selection and Communication for Active Learning with Edge Labeling",
+     "2024",
+     "2024 IEEE International Conference on Communications Workshops (ICC Workshops)",
+     "10.1109/iccworkshops59551.2024.10615928"
+    ],
+    [
+     "eLife Assessment: Deep Batch Active Learning for Drug Discovery",
+     "2023",
+     "",
+     "10.7554/elife.89679.1.sa2"
+    ],
+    [
+     "Cluster optimized batch mode active learning sample selection method",
+     "2025",
+     "Infrared Physics &amp; Technology",
+     "10.1016/j.infrared.2025.105746"
+    ],
+    [
+     "Reviewer #1 (Public Review): Deep Batch Active Learning for Drug Discovery",
+     "2023",
+     "",
+     "10.7554/elife.89679.1.sa1"
+    ],
+    [
+     "eLife Assessment: Deep Batch Active Learning for Drug Discovery",
+     "2024",
+     "",
+     "10.7554/elife.89679.2.sa2"
+    ],
+    [
+     "Reviewer #1 (Public Review): Deep Batch Active Learning for Drug Discovery",
+     "2024",
+     "",
+     "10.7554/elife.89679.2.sa1"
+    ]
+   ]
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "phylogenetic diversity selection isolates for phenotyping",
+   "n": 1063275,
+   "top": [
+    [
+     "Phylogenetic Tree Selection by Testing Substitution Number in Clade",
+     "2022",
+     "Diversity",
+     "10.3390/d14070543"
+    ],
+    [
+     "Figure 2: Phylogenetic trees of DWV isolates.",
+     "None",
+     "",
+     "10.7717/peerj.7214/fig-2"
+    ],
+    [
+     "Molecular diversity and phylogenetic reconstruction of Pepper mild mottle virus isolates from Pakistan",
+     "2021",
+     "Asian Journal of Agriculture and Biology",
+     "10.35495/ajab.2020.09.464"
+    ],
+    [
+     "Figure 1: Phylogenetic tree of\n                      <i>Trichoderma</i>\n                      isolates.",
+     "None",
+     "",
+     "10.7717/peerj.17835/fig-1"
+    ],
+    [
+     "Figure S1: Phylogenetic analysis of serotype 24B and 24F isolates",
+     "None",
+     "",
+     "10.7717/peerj.2477/supp-1"
+    ],
+    [
+     "Genetic fingerprinting and phylogenetic diversity of Staphylococcus aureus isolates from Nigeria",
+     "2003",
+     "African Journal of Biotechnology",
+     "10.5897/ajb2003.000-1051"
+    ],
+    [
+     "Resource-Aware Taxon Selection for Maximizing Phylogenetic Diversity",
+     "2007",
+     "Systematic Biology",
+     "10.1080/10635150701411279"
+    ],
+    [
+     "Founder Effect, Gene Drift, and Natural Selection Among Four Nomadic Mendelian Isolates",
+     "1978",
+     "Evolutionary Models and Studies in Human Diversity",
+     "10.1515/9783110800043.315"
+    ],
+    [
+     "Table 2: Details of isolates subjected to ITS-based phylogenetic analysis.",
+     "None",
+     "",
+     "10.7717/peerj.2637/table-2"
+    ],
+    [
+     "Human genetic diversity: Lewontin\u2019s fallacy",
+     "None",
+     "Phylogenetic Inference, Selection Theory, and History of Science",
+     "10.1017/9781316276259.023"
+    ],
+    [
+     "Genotype Imputation Reference Panel Selection Using Maximal Phylogenetic Diversity",
+     "2013",
+     "Genetics",
+     "10.1534/genetics.113.154591"
+    ],
+    [
+     "New insights into the prevalence and phylogenetic diversity of\n                    <i>Cysticercus ovis</i>\n                    isolates in sheep from Sulaymaniyah, Iraq",
+     "2021",
+     "Journal of Veterinary Research",
+     "10.2478/jvetres-2021-0039"
+    ],
+    [
+     "Genetic Diversity and Phylogenetic Analysis of<i> Citrus tristeza virus</i> Isolates from Turkey",
+     "2019",
+     "Advances in Virology",
+     "10.1155/2019/7163747"
+    ],
+    [
+     "Figure S2: Phylogenetic tree of the four\n                      <i>Microbacterium sp</i>\n                      . isolates",
+     "None",
+     "",
+     "10.7717/peerj.1395/supp-2"
+    ],
+    [
+     "95 Phenotyping cystic fibrosis clinical isolates of Pseudomonas aeruginosa reveals greater between-patient than within-patient diversity",
+     "2017",
+     "Journal of Cystic Fibrosis",
+     "10.1016/s1569-1993(17)30459-9"
+    ]
+   ]
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "knowledge-guided active learning rule disagreement sample selection",
+   "n": 5169253,
+   "top": [
+    [
+     "CLIP-guided sample selection for active domain adaptation",
+     "2026",
+     "Knowledge-Based Systems",
+     "10.1016/j.knosys.2025.115165"
+    ],
+    [
+     "Review for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v1/review1"
+    ],
+    [
+     "Review for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v2/review1"
+    ],
+    [
+     "Review for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v1/review2"
+    ],
+    [
+     "Active Learning with Uncertainty-Guided Sample Selection for PET/CT Tumor Segmentation",
+     "2025",
+     "2025 IEEE International Conference on Imaging Systems and Techniques (IST)",
+     "10.1109/ist66504.2025.11268389"
+    ],
+    [
+     "Open set label noise learning with robust sample selection and margin-guided module",
+     "2025",
+     "Knowledge-Based Systems",
+     "10.1016/j.knosys.2025.113670"
+    ],
+    [
+     "Decision letter for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v2/decision1"
+    ],
+    [
+     "Decision letter for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v1/decision1"
+    ],
+    [
+     "Graph Node Based Interpretability Guided Sample Selection for Active Learning",
+     "2023",
+     "IEEE Transactions on Medical Imaging",
+     "10.1109/tmi.2022.3215017"
+    ],
+    [
+     "Active Manifold Learning via Gershgorin Circle Guided Sample Selection",
+     "2015",
+     "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "10.1609/aaai.v29i1.9573"
+    ],
+    [
+     "Data-free model stealing via active latent perturbation and sample selection",
+     "2026",
+     "Knowledge-Based Systems",
+     "10.1016/j.knosys.2026.115454"
+    ],
+    [
+     "Theory of Disagreement-Based Active Learning",
+     "2014",
+     "",
+     "10.1561/9781601988096"
+    ],
+    [
+     "Cluster Optimized Batch Mode Active Learning Sample Selection Method",
+     "2024",
+     "",
+     "10.2139/ssrn.4734506"
+    ],
+    [
+     "Intrinsic-Dimension-Guided Bottleneck Selection for Variational Autoencoders with Active-Unit Diagnostics",
+     "2026",
+     "Machine Learning and Knowledge Extraction",
+     "10.3390/make8100307"
+    ],
+    [
+     "KG-BAL: Knowledge Graph-Guided Bayesian Active Learning for Conversational Document Retrieval",
+     "2026",
+     "Proceedings of the 18th International Conference on Computer Supported Education",
+     "10.5220/0015091500004021"
+    ]
+   ]
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "resistance mechanism catalogue discordance prioritise isolates phenotypic testing",
+   "n": 2291299,
+   "top": [
+    [
+     "Discordance between genotypic and phenotypic fluoroquinolone resistance testing in Mycobacterium tuberculosis: an overlooked problem",
+     "2025",
+     "Tuberculosis and non-tuberculous mycobacterial diseases",
+     "10.1183/13993003.congress-2025.pa775"
+    ],
+    [
+     "Genotypic-phenotypic discordance of antimicrobial resistance in U.S. ornithobacterium rhinotracheale field isolates",
+     "2026",
+     "Journal of Applied Poultry Research",
+     "10.1016/j.japr.2026.100731"
+    ],
+    [
+     "Discordance Between Fluoroquinolone Resistance Results on Xpert MTB/XDR Panel, Second-line Line Probe Assay and Phenotypic Drug Sensitivity Testing- How to Interpret?",
+     "2025",
+     "Pediatric Oncall",
+     "10.7199/ped.oncall.2025.78"
+    ],
+    [
+     "Discordance Between Phenotypic and WGS-Based Drug Susceptibility Testing Results for Some Anti-Tuberculosis Drugs: A Snapshot Study of Paired Mycobacterium tuberculosis Isolates with Small Genetic Distance",
+     "2024",
+     "Infection and Drug Resistance",
+     "10.2147/idr.s468997"
+    ],
+    [
+     "Phenotypic and genotypic investigation of antibiotic resistance of clinical Bacteroides isolates",
+     "None",
+     "",
+     "10.14232/phd.4011"
+    ],
+    [
+     "Table 3: The phenotypic and genotypic antimicrobial resistance profiles of the five LAB isolates.",
+     "None",
+     "",
+     "10.7717/peerj.16637/table-3"
+    ],
+    [
+     "Table 3: Distribution of antibiotic resistance phenotypic patterns of\n                      <i>E. coli</i>\n                      isolates.",
+     "None",
+     "",
+     "10.7717/peerj.3431/table-3"
+    ],
+    [
+     "Discordance across Phenotypic and Molecular Methods for Drug Susceptibility Testing of Drug-Resistant Mycobacterium tuberculosis Isolates in a Low TB Incidence Country",
+     "2016",
+     "PLOS ONE",
+     "10.1371/journal.pone.0153563"
+    ],
+    [
+     "Phenotypic Detection of Different Resistance Mechanism of Imipenem Resistance among Clinical Isolates of Enterobacteriaceae",
+     "2016",
+     "International Journal of Current Microbiology and Applied Sciences",
+     "10.20546/ijcmas.2016.507.024"
+    ],
+    [
+     "Table 5: Comparison of genotypic and phenotypic characteristics for antimicrobial resistance in\n                      <i>Staphylococcus aureus</i>\n                      isolates.",
+     "None",
+     "",
+     "10.7717/peerj.15847/table-5"
+    ],
+    [
+     "Molecular Screening Versus Phenotypic Susceptibility Testing of Multidrug-Resistant\n                    <i>Mycobacterium tuberculosis</i>\n                    Isolates for Streptomycin and Ethambutol",
+     "2018",
+     "Microbial Drug Resistance",
+     "10.1089/mdr.2017.0294"
+    ],
+    [
+     "Phenotypic discordance in rifampicin resistance detection among\n                    <i>Mycobacterium tuberculosis</i>\n                    isolates from China: insights from whole-genome sequencing and a structured literature review",
+     "2026",
+     "Microbiology Spectrum",
+     "10.1128/spectrum.03261-25"
+    ],
+    [
+     "Phenotypic and genotypic antimicrobial resistance in clinical anaerobic isolates from India",
+     "2021",
+     "JAC-Antimicrobial Resistance",
+     "10.1093/jacamr/dlab044"
+    ],
+    [
+     "Fig. 1. Phenotypic profile of antibiotic resistance of food isolates of S. aureus isolated in the Kyrgyz Republic in 2020\u20132023.",
+     "None",
+     "",
+     "10.17816/eid655873-4363941"
+    ],
+    [
+     "Figure 2: Maximum-likelihood phylogeny of 46\n                      <i>Enterococcus faecium</i>\n                      isolates with corresponding sequence types, antimicrobial resistance genes, resistance-associated mutations, and phenotypic antimicrobial susceptibility profiles.",
+     "None",
+     "",
+     "10.7717/peerj.21354/fig-2"
+    ]
+   ]
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "active learning distribution shift bacterial genomic prediction",
+   "n": 5357565,
+   "top": [
+    [
+     "SHIFT-DRP: Dynamic Multi-Scale Active Learning for Drug Response Prediction",
+     "None",
+     "",
+     "10.1021/acs.jcim.5c02453.s001"
+    ],
+    [
+     "Distribution Shift Detection and Robust Prediction in Real-World Tabular Machine Learning Systems",
+     "2026",
+     "",
+     "10.2139/ssrn.7493098"
+    ],
+    [
+     "Peer Review #2 of The Hok bacterial toxin: diversity, toxicity, distribution and genomic localization",
+     "2026",
+     "",
+     "10.15252/rc.2026333752"
+    ],
+    [
+     "Peer Review #1 of The Hok bacterial toxin: diversity, toxicity, distribution and genomic localization",
+     "2026",
+     "",
+     "10.15252/rc.2026824493"
+    ],
+    [
+     "Peer Review #3 of The Hok bacterial toxin: diversity, toxicity, distribution and genomic localization",
+     "2026",
+     "",
+     "10.15252/rc.2026076275"
+    ],
+    [
+     "Geometry of Covariate Shift with Applications to Active Learning",
+     "2008",
+     "Dataset Shift in Machine Learning",
+     "10.7551/mitpress/9780262170055.003.0006"
+    ],
+    [
+     "Geometry of Covariate Shift with Applications to Active Learning",
+     "2008",
+     "Dataset Shift in Machine Learning",
+     "10.7551/mitpress/7921.003.0011"
+    ],
+    [
+     "Improving genomic language model reliability under distribution shift",
+     "2026",
+     "",
+     "10.64898/2026.03.19.712858"
+    ],
+    [
+     "Selective Prediction Under Distribution Shift: The Failure of Threshold Transfer",
+     "2026",
+     "",
+     "10.21203/rs.3.rs-11212470/v1"
+    ],
+    [
+     "Shift-Pessimistic Active Learning Using Robust Bias-Aware Prediction",
+     "2015",
+     "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "10.1609/aaai.v29i1.9609"
+    ],
+    [
+     "Predicting Bacterial Pathogenicity Using Machine Learning on Genomic Features",
+     "2026",
+     "",
+     "10.2139/ssrn.6439118"
+    ],
+    [
+     "Genomic shift (genomic shift)",
+     "2015",
+     "The Dictionary of Genomics, Transcriptomics and Proteomics",
+     "10.1002/9783527678679.dg05137"
+    ],
+    [
+     "Distribution Shift Is Key to Learning Invariant Prediction",
+     "2026",
+     "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "10.1609/aaai.v40i34.40115"
+    ],
+    [
+     "Reliability-Aware Temporal Multiview Learning Under Distribution Shift: Direct-Identifier-Free Prediction of Unsuccessful Public Tenders",
+     "2026",
+     "Computers",
+     "10.3390/computers15110777"
+    ],
+    [
+     "DualShiftNet: Joint Class-Imbalance and Distribution-Shift Aware Learning for Business Risk Prediction",
+     "2026",
+     "",
+     "10.20944/preprints202603.1067.v1"
+    ]
+   ]
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "antimicrobial resistance prediction lineage shift domain adaptation population structure",
+   "n": 5267963,
+   "top": [
+    [
+     "Challenging Domain Shift in Excavation-Induced Wall Deformation Prediction: Feasibility of Adversarial-Discrepancy Domain Adaptation",
+     "2025",
+     "",
+     "10.2139/ssrn.5366352"
+    ],
+    [
+     "Challenging domain shift in excavation-induced wall deformation prediction: Feasibility of adversarial-discrepancy domain adaptation",
+     "2026",
+     "Measurement",
+     "10.1016/j.measurement.2026.120294"
+    ],
+    [
+     "Addressing cross-population domain shift in chest X-ray classification through supervised adversarial domain adaptation",
+     "2025",
+     "Scientific Reports",
+     "10.1038/s41598-025-95390-3"
+    ],
+    [
+     "Language-guided domain adaptation improves protein sequence representations for antimicrobial resistance analysis",
+     "2026",
+     "",
+     "10.64898/2026.11.04.764426"
+    ],
+    [
+     "Benchmarking domain adaptation methods for cross-site antimicrobial resistance prediction from MALDI-TOF mass spectrometry data",
+     "2026",
+     "Computational Biology and Chemistry",
+     "10.1016/j.compbiolchem.2026.109097"
+    ],
+    [
+     "Review of \"Population Structure and Antimicrobial Resistance of Corynebacterium diphtheriae in Victoria, Australia\"",
+     "2025",
+     "",
+     "10.1162/2e3983f5.1a3dbf6d"
+    ],
+    [
+     "Review 1: \"Population Structure and Antimicrobial Resistance of Corynebacterium diphtheriae in Victoria, Australia\"",
+     "2025",
+     "",
+     "10.1162/2e3983f5.aa6cd88f"
+    ],
+    [
+     "Robust Ot-Guided Generative Residual Domain Adaptation for Bike-Sharing Demand Prediction Under Temporal Domain Shift",
+     "2026",
+     "2026 IEEE 9th International Conference on Big Data and Artificial Intelligence (BDAI)",
+     "10.1109/bdai70753.2026.11655133"
+    ],
+    [
+     "Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance",
+     "2025",
+     "PLOS Biology",
+     "10.1371/journal.pbio.3003539"
+    ],
+    [
+     "Reliable Structure-Processing-Performance Learning in Organic Photovoltaics: Chemical Generalization, Processing-Aware Prediction and Uncertainty under Domain Shift",
+     "2026",
+     "",
+     "10.26434/chemrxiv.15008466/v2"
+    ],
+    [
+     "Reliable Structure-Processing-Performance Learning in Organic Photovoltaics: Chemical Generalization, Processing-Aware Prediction and Uncertainty under Domain Shift",
+     "2026",
+     "",
+     "10.26434/chemrxiv.15008466/v1"
+    ],
+    [
+     "Mitigating domain shift in cross-domain student performance prediction using a CORAL-based adaptation framework",
+     "2026",
+     "Discover Artificial Intelligence",
+     "10.1007/s44163-026-02002-8"
+    ],
+    [
+     "Weedy adaptation in Setaria spp: genetic diversity, population genetic structure and variation in herbicide resistance",
+     "None",
+     "",
+     "10.31274/rtd-180813-9943"
+    ],
+    [
+     "Towards practical adaptation to domain shift in deep vision learning",
+     "None",
+     "",
+     "10.14264/2dc4c87"
+    ],
+    [
+     "N- and OAcetylation in Mycobacterium tuberculosis Lineage 7 and Lineage 4 Strains: Proteins Involved in Bioenergetics, Virulence, and Antimicrobial Resistance Are Acetylated",
+     "None",
+     "",
+     "10.1021/acs.jproteome.7b00429.s001"
+    ]
+   ]
+  },
+  "C1": {
+   "theme": "C",
+   "query": "selective phenotyping genetic mapping design",
+   "n": 4069274,
+   "top": [
+    [
+     "Selective Phenotyping for Increased Efficiency in Genetic Mapping Studies",
+     "2004",
+     "Genetics",
+     "10.1534/genetics.104.027524"
+    ],
+    [
+     "Comprehensive Clinical Phenotyping &amp; Genetic Mapping for the Discovery of Autism Susceptibility Genes",
+     "2012",
+     "",
+     "10.21236/ada607156"
+    ],
+    [
+     "Phenotyping",
+     "2020",
+     "Genetic Mapping and Marker Assisted Selection",
+     "10.1007/978-981-15-2949-8_6"
+    ],
+    [
+     "Phenotyping",
+     "2012",
+     "Genetic Mapping and Marker Assisted Selection",
+     "10.1007/978-81-322-0958-4_5"
+    ],
+    [
+     "Optimization of selective phenotyping and population design for genomic prediction",
+     "2017",
+     "",
+     "10.1101/172064"
+    ],
+    [
+     "Comprehensive Clinical Phenotyping and Genetic Mapping for the Discovery of Autism Susceptibility Genes",
+     "2013",
+     "PsycEXTRA Dataset",
+     "10.1037/e639482013-001"
+    ],
+    [
+     "Uncovering the genetic architecture of stink bug resistance and seed potential in soybean through image-based phenotyping and QTL mapping",
+     "None",
+     "",
+     "10.11606/t.11.2025.tde-05022026-155222"
+    ],
+    [
+     "Context-Aware Technology Mapping in Genetic Design Automation",
+     "None",
+     "",
+     "10.1021/acssynbio.2c00361.s001"
+    ],
+    [
+     "Comprehensive Clinical Phenotyping and Genetic Mapping for the Discovery of Autism Susceptibility Genes",
+     "2013",
+     "",
+     "10.21236/ada585946"
+    ],
+    [
+     "Design of training populations for selective phenotyping in genomic prediction",
+     "2019",
+     "Scientific Reports",
+     "10.1038/s41598-018-38081-6"
+    ],
+    [
+     "Trait-based mapping to identify the genetic factors underlying anaerobic germination of rice: Phenotyping, GXE, and QTL mapping",
+     "2020",
+     "BMC Genetics",
+     "10.1186/s12863-020-0808-y"
+    ],
+    [
+     "DNA phenotyping and mapping intragenic deletion mutations in Fanconi anemia: Patterns and diagnostic inferences",
+     "2024",
+     "Journal of Genetic Engineering and Biotechnology",
+     "10.1016/j.jgeb.2024.100435"
+    ],
+    [
+     "Software design for image mapping and analytics for high throughput phenotyping",
+     "2021",
+     "Computers and Electronics in Agriculture",
+     "10.1016/j.compag.2021.106550"
+    ],
+    [
+     "Magnetic resonance imaging as a tool for in vivo and ex vivo anatomical phenotyping in experimental genetic models",
+     "2007",
+     "Human Brain Mapping",
+     "10.1002/hbm.20399"
+    ],
+    [
+     "An Immortalized Genetic Mapping Population for Perennial Ryegrass: A Resource for Phenotyping and Complex Trait Mapping",
+     "2018",
+     "Frontiers in Plant Science",
+     "10.3389/fpls.2018.00717"
+    ]
+   ]
+  },
+  "C2": {
+   "theme": "C",
+   "query": "training population optimization genomic selection population structure CDmean",
+   "n": 5092402,
+   "top": [
+    [
+     "Optimal population value selection: A population-based selection strategy for genomic selection",
+     "None",
+     "",
+     "10.31274/etd-180810-5332"
+    ],
+    [
+     "Training Population Design and Resource Allocation for Genomic Selection in Plant Breeding",
+     "2017",
+     "Genomic Selection for Crop Improvement",
+     "10.1007/978-3-319-63170-7_2"
+    ],
+    [
+     "Prediction of fruit texture with training population optimization for efficient genomic selection in apple",
+     "2019",
+     "",
+     "10.1101/862193"
+    ],
+    [
+     "Training set optimization under population structure in genomic selection",
+     "2014",
+     "Theoretical and Applied Genetics",
+     "10.1007/s00122-014-2418-4"
+    ],
+    [
+     "Training Population Optimization for Genomic Selection",
+     "2019",
+     "The Plant Genome",
+     "10.3835/plantgenome2019.04.0028"
+    ],
+    [
+     "Genomic prediction of fruit texture and training population optimization towards the application of genomic selection in apple",
+     "2020",
+     "Horticulture Research",
+     "10.1038/s41438-020-00370-5"
+    ],
+    [
+     "A comparison of methods for training population optimization in genomic selection",
+     "2023",
+     "Theoretical and Applied Genetics",
+     "10.1007/s00122-023-04265-6"
+    ],
+    [
+     "Genomic Analysis of Human Population Structure",
+     "None",
+     "",
+     "10.26686/wgtn.16993075"
+    ],
+    [
+     "Optimising Genomic Selection in Wheat: Effect of Marker Density, Population Size and Population Structure on Prediction Accuracy",
+     "2018",
+     "G3 Genes|Genomes|Genetics",
+     "10.1534/g3.118.200311"
+    ],
+    [
+     "Genomic selection optimization in blueberry: Data\u2010driven methods for marker and training population design",
+     "2024",
+     "The Plant Genome",
+     "10.1002/tpg2.20488"
+    ],
+    [
+     "Genomic Selection at Preliminary Yield Trial Stage: Training Population Design to Predict Untested Lines",
+     "2020",
+     "Agronomy",
+     "10.3390/agronomy10010060"
+    ],
+    [
+     "Improving Response in Genomic Selection with a Population-Based Selection Strategy: Optimal Population Value Selection",
+     "2017",
+     "Genetics",
+     "10.1534/genetics.116.197103"
+    ],
+    [
+     "Hands on Training Optimization in Genomic Selection",
+     "2022",
+     "Genomic Selection in Plants A Guide for Breeders",
+     "10.1201/9781003214991-2"
+    ],
+    [
+     "Genomic Selection in Rice Using Targeted Sequencing: Model Evaluation and Training Population Optimization for Breeding Applications",
+     "2026",
+     "Genes",
+     "10.3390/genes17101240"
+    ],
+    [
+     "A population-genomic approach for estimating selection on polygenic traits in heterogeneous environments",
+     "2020",
+     "",
+     "10.22541/au.159247985.50840049"
+    ]
+   ]
+  },
+  "C3": {
+   "theme": "C",
+   "query": "active learning genomic selection which individuals to phenotype",
+   "n": 4343505,
+   "top": [
+    [
+     "High-dimensional Bayesian phenotype classification and model selection using genomic predictors",
+     "2019",
+     "",
+     "10.1101/778472"
+    ],
+    [
+     "Genomic Selection of Phenotype",
+     "2011",
+     "Encyclopedia of Animal Science, Second Edition",
+     "10.1081/e-eas2-120045987"
+    ],
+    [
+     "Diabetes Workshop: Which Meds Work Where?",
+     "2013",
+     "Active Learning Exercises",
+     "10.21019/ale.2000.199"
+    ],
+    [
+     "Diabetes Workshop: Which Med Is Best?",
+     "2013",
+     "Active Learning Exercises",
+     "10.21019/ale.2000.198"
+    ],
+    [
+     "Which Individuals To Choose To Update the Reference Population? Minimizing the Loss of Genetic Diversity in Animal Genomic Selection Programs",
+     "2018",
+     "G3 Genes|Genomes|Genetics",
+     "10.1534/g3.117.1117"
+    ],
+    [
+     "Derivation of prediction error variance for non-genotyped individuals in genomic selection",
+     "2025",
+     "",
+     "10.21203/rs.3.rs-8368980/v1"
+    ],
+    [
+     "Diabetes Workshop: Which Meds Work Where? \u2013 Instructor View",
+     "2013",
+     "Active Learning Exercises",
+     "10.21019/ale.1000.199"
+    ],
+    [
+     "Diabetes Workshop: Which Med Is Best? \u2013 Instructor View",
+     "2013",
+     "Active Learning Exercises",
+     "10.21019/ale.1000.198"
+    ],
+    [
+     "GSbench: Benchmarking Genomic Selection and Machine-Learning Prediction Models",
+     "2026",
+     "CRAN: Contributed Packages",
+     "10.32614/cran.package.gsbench"
+    ],
+    [
+     "Review for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v2/review1"
+    ],
+    [
+     "Review for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v1/review1"
+    ],
+    [
+     "Query Matters: How Selection Strategies Influence Active Learning in Drug Discovery",
+     "None",
+     "",
+     "10.1021/acs.jcim.5c02504.s001"
+    ],
+    [
+     "Review for \"Performance enhancement\u2010based active learning sample selection method\"",
+     "2021",
+     "",
+     "10.1002/cem.3386/v1/review2"
+    ],
+    [
+     "General Elements of Genomic Selection and Statistical Learning",
+     "2022",
+     "Multivariate Statistical Machine Learning Methods for Genomic Prediction",
+     "10.1007/978-3-030-89010-0_1"
+    ],
+    [
+     "Exercise can help rewire the brain: neuroplasticity and motor cortex function in physically active individuals",
+     "2011",
+     "Physiology News",
+     "10.36866/pn.81.26"
+    ]
+   ]
+  },
+  "C4": {
+   "theme": "C",
+   "query": "phylogenetic paired comparison bacterial GWAS sister isolates discordant",
+   "n": 1571799,
+   "top": [
+    [
+     "Phylogenetic parallelograms: visual comparison of discordant phylogenetic trees",
+     "2026",
+     "",
+     "10.64898/2026.09.18.752558"
+    ],
+    [
+     "Figure 1: The 16S rRNA gene phylogenetic tree analysis of the bacterial isolates.",
+     "None",
+     "",
+     "10.7717/peerj.7478/fig-1"
+    ],
+    [
+     "Figure 4: Phylogenetic comparison of microbiome bacterial abundance.",
+     "None",
+     "",
+     "10.7717/peerj.4174/fig-4"
+    ],
+    [
+     "Table S9: Persistantly discordant isolates",
+     "None",
+     "",
+     "10.7717/peerj.2477/supp-10"
+    ],
+    [
+     "MOLECULAR COMPARISON OF BLOOD TO CSF PNEUMOCOCCAL ISOLATES FROM THREE CHILDREN WITH PAIRED SAMPLES.",
+     "2017",
+     "",
+     "10.26226/morressier.58fa1765d462b80290b50a9d"
+    ],
+    [
+     "Table 6: Investigation of discordant isolates in the validation set.",
+     "None",
+     "",
+     "10.7717/peerj.2477/table-6"
+    ],
+    [
+     "Figure 4: Phylogenetic analysis of\n                      <i>Erwinia amylova</i>\n                      isolates Ea08KZ and Ea09KZ in comparison to the available genomes.",
+     "None",
+     "",
+     "10.7717/peerj.21078/fig-4"
+    ],
+    [
+     "Figure 8: Phylogenetic tree of 16S rRNA gene sequences showing relationships of bacterial isolates from PVC-fed\n                      <i>Tenebrio molitor</i>\n                      larvae guts.",
+     "None",
+     "",
+     "10.7717/peerj.20429/fig-8"
+    ],
+    [
+     "COMPARISON OF LACTIC ACID BACTERIAL ISOLATES FROM\u00a0VARIATIONS IN TIME FERMENTATION PROCESS OF\u00a0CEMPEDAK SKIN",
+     "2024",
+     "Jurnal Insan Farmasi Indonesia",
+     "10.36387/jifi.v7i2.2077"
+    ],
+    [
+     "Resolving a Discordant Relationship",
+     "2009",
+     "When a Brother or Sister Dies",
+     "10.5040/9798216034834.ch-009"
+    ],
+    [
+     "Figure 5: Phylogenetic analysis of\n                      <i>Pseudomonas syringae s.l.</i>\n                      isolates Ps01KZ, Pa02KZ, and Ps03KZ in comparison to the available\n                      <i>Pseudomonas</i>\n                      genome.",
+     "None",
+     "",
+     "10.7717/peerj.21078/fig-5"
+    ],
+    [
+     "Table S3: Summary table for de novo assembly investigations (discordant isolates;\n                      <i>n</i>\n                      \u00a0=\u00a098)",
+     "None",
+     "",
+     "10.7717/peerj.3226/supp-3"
+    ],
+    [
+     "Figure 2: Phylogenetic trees of DWV isolates.",
+     "None",
+     "",
+     "10.7717/peerj.7214/fig-2"
+    ],
+    [
+     "Viral Subtypes, Coreceptor Usage and Phylogenetic Relationships of Hiv-1 Isolates in Discordant Positive and Concordant Couples",
+     "2017",
+     "Journal of Clinical &amp; Cellular Immunology",
+     "10.4172/2155-9899.1000500"
+    ],
+    [
+     "Figure 1: Phylogenetic tree of\n                      <i>Trichoderma</i>\n                      isolates.",
+     "None",
+     "",
+     "10.7717/peerj.17835/fig-1"
+    ]
+   ]
+  },
+  "C5": {
+   "theme": "C",
+   "query": "active learning spurious correlation confounding disambiguating examples",
+   "n": 3765616,
+   "top": [
+    [
+     "Martin Hilbert Discusses Confounding Variables and Spurious Correlations",
+     "2018",
+     "Correlation Does Not Equal Causation",
+     "10.4135/9781529795974.n2"
+    ],
+    [
+     "Partial correlation: spurious correlation, third or confounding variables (control variables), suppressor variables",
+     "2014",
+     "Introduction to Statistics with SPSS for Social Science",
+     "10.4324/9781315833422-33"
+    ],
+    [
+     "Some examples of spurious correlation in the literature",
+     "2021",
+     "",
+     "10.22541/au.162590401.18984167/v1"
+    ],
+    [
+     "Learning with Noise: Spurious Correlation and Giffen Assets",
+     "2025",
+     "",
+     "10.2139/ssrn.5562538"
+    ],
+    [
+     "Some examples of spurious correlation in the literature",
+     "2021",
+     "Hydrological Processes",
+     "10.1002/hyp.14348"
+    ],
+    [
+     "Spurious Correlation",
+     "None",
+     "SpringerReference",
+     "10.1007/springerreference_205616"
+    ],
+    [
+     "Masked Autoencoding for Complete Feature Learning in Spurious Correlation Mitigation",
+     "2026",
+     "",
+     "10.2139/ssrn.6902297"
+    ],
+    [
+     "Dimensional analysis of price-value correspondence: a spurious case of spurious correlation",
+     "2011",
+     "Investigaci\u00f3n Econ\u00f3mica",
+     "10.22201/fe.01851667p.2010.274.24260"
+    ],
+    [
+     "Correlation and Causation: Tyler Vigen's Spurious Correlations",
+     "2017",
+     "",
+     "10.4135/9781473997714"
+    ],
+    [
+     "Towards confounding-free and causal predictions: Mitigation of Multiple Spurious Correlations in Deep Learning-Based MRI analysis",
+     "None",
+     "ISMRM Annual Meeting",
+     "10.58530/2025/1295"
+    ],
+    [
+     "Spurious Correlation",
+     "2007",
+     "Encyclopedia of Measurement and Statistics",
+     "10.4135/9781412952644.n427"
+    ],
+    [
+     "Supplemental Material for Children Learn Spurious Associations in Their Math Textbooks: Examples From Fraction Arithmetic",
+     "2018",
+     "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+     "10.1037/xlm0000546.supp"
+    ],
+    [
+     "Preeclampsia and Fetal Congenital Heart Defects",
+     "2017",
+     "Circulation",
+     "10.1161/circulationaha.117.028816"
+    ],
+    [
+     "Spurious Correlation",
+     "2004",
+     "Encyclopedia of Statistical Sciences",
+     "10.1002/0471667196.ess2510"
+    ],
+    [
+     "Incorporating Active Learning in All Training",
+     "2015",
+     "Active Training",
+     "10.1002/9781119154778.ch10"
+    ]
+   ]
+  },
+  "C6": {
+   "theme": "C",
+   "query": "optimal experimental design sample selection residualized population structure D-optimal genotypes",
+   "n": 635841,
+   "top": [
+    [
+     "Exact Optimal Designs and Sample Sizes in Model I of Regression Analysis",
+     "2011",
+     "Optimal Experimental Design with R",
+     "10.1201/b10934-15"
+    ],
+    [
+     "Sample Size Determination in Completely Randomised Designs",
+     "2011",
+     "Optimal Experimental Design with R",
+     "10.1201/b10934-8"
+    ],
+    [
+     "Optimal population value selection: A population-based selection strategy for genomic selection",
+     "None",
+     "",
+     "10.31274/etd-180810-5332"
+    ],
+    [
+     "Figure 1: Selection of optimal combinations of anesthetic agents using the orthogonal design experimental method.",
+     "None",
+     "",
+     "10.7717/peerj.15672/fig-1"
+    ],
+    [
+     "Sample Size Determination in Completely Randomised Designs",
+     "2011",
+     "Optimal Experimental Design with R",
+     "10.1201/b10934-4"
+    ],
+    [
+     "Sample Size Determination in Model II of Regression Analysis",
+     "2011",
+     "Optimal Experimental Design with R",
+     "10.1201/b10934-10"
+    ],
+    [
+     "Fundamentals of the Optimal Experimental Design",
+     "None",
+     "Lecture Notes in Statistics",
+     "10.1007/0-387-31610-8_2"
+    ],
+    [
+     "Note on optimal composite sample size selection",
+     "1984",
+     "",
+     "10.4095/119591"
+    ],
+    [
+     "Application of Satellite Imagery for Optimal Sample Selection and Vineyard Yield Estimation",
+     "None",
+     "",
+     "10.26716/redlands/master/2020.5"
+    ],
+    [
+     "P-45 Optimal Design of Selection Valve by Design of Experiment",
+     "2007",
+     "The Abstracts of ATEM : International Conference on Advanced Technology in Experimental Mechanics : Asian Conference on Experimental Mechanics",
+     "10.1299/jsmeatem.2007.6._p-45-1_"
+    ],
+    [
+     "Optimal Experimental Design",
+     "None",
+     "Optimal Signal Processing Under Uncertainty",
+     "10.1117/3.2317891.ch5"
+    ],
+    [
+     "Optimal Materials Selection in Mechanical Design",
+     "2011",
+     "Mechanical Design",
+     "10.1201/9781439895313-10"
+    ],
+    [
+     "PopED: Population (and Individual) Optimal Experimental Design",
+     "2014",
+     "CRAN: Contributed Packages",
+     "10.32614/cran.package.poped"
+    ],
+    [
+     "NucBalancer: Streamlining Barcode Sequence Selection for Optimal Sample Pooling for Sequencing",
+     "2024",
+     "",
+     "10.1101/2024.09.06.611747"
+    ],
+    [
+     "Bayesian optimal experimental design tools",
+     "None",
+     "",
+     "10.12681/eadd/51842"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+crossref T1a 5202134 
+crossref T1b 4885066 
+crossref T1c 5310463 
+crossref T1d 3748485 
+crossref T2a 3974735 
+crossref T2b 1063275 
+crossref T3a 5169253 
+crossref T3b 2291299 
+crossref T4a 5357565 
+crossref T4b 5267963 
+crossref C1 4069274 
+crossref C2 5092402 
+crossref C3 4343505 
+crossref C4 1571799 
+crossref C5 3765616 
+crossref C6 635841 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

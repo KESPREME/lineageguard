@@ -1,0 +1,362 @@
+{
+ "n_dev_genomes": 856,
+ "n_dev_with_metadata": 856,
+ "dev_in_pan_matrix": 777,
+ "dev_with_amrfinder": 0,
+ "breakpoint_reclass": {
+  "gentamicin": {
+   "n_mic": 662,
+   "recorded_phenotype": {
+    "susceptible": 270,
+    "resistant": 136,
+    "intermediate": 35
+   },
+   "old_vs_new": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 58
+    },
+    "R": {
+     "I": 65,
+     "R": 208,
+     "S": 0
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 328
+    },
+    "amb": {
+     "I": 0,
+     "R": 0,
+     "S": 3
+    }
+   }
+  },
+  "tobramycin": {
+   "n_mic": 514,
+   "recorded_phenotype": {
+    "resistant": 251,
+    "susceptible": 110,
+    "intermediate": 81
+   },
+   "old_vs_new": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 2
+    },
+    "R": {
+     "I": 95,
+     "R": 301,
+     "S": 0
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 116
+    }
+   }
+  },
+  "amikacin": {
+   "n_mic": 560,
+   "recorded_phenotype": {
+    "susceptible": 333,
+    "intermediate": 78,
+    "resistant": 31
+   },
+   "old_vs_new": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 5
+    },
+    "R": {
+     "I": 102,
+     "R": 92,
+     "S": 50
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 120
+    },
+    "amb": {
+     "I": 0,
+     "R": 0,
+     "S": 191
+    }
+   }
+  },
+  "piperacillin_tazobactam": {
+   "n_mic": 598,
+   "recorded_phenotype": {
+    "resistant": 264,
+    "susceptible": 122,
+    "intermediate": 41
+   },
+   "old_vs_new": {
+    "I": {
+     "I": 0,
+     "R": 0,
+     "S": 70
+    },
+    "R": {
+     "I": 72,
+     "R": 354,
+     "S": 0
+    },
+    "S": {
+     "I": 0,
+     "R": 0,
+     "S": 102
+    }
+   }
+  }
+ },
+ "single_drug_balanced_accuracy_top4": {
+  "cefoxitin": [
+   [
+    0.904,
+    "ertapenem",
+    156,
+    130
+   ],
+   [
+    0.86,
+    "meropenem",
+    464,
+    229
+   ],
+   [
+    0.849,
+    "imipenem",
+    402,
+    225
+   ],
+   [
+    0.841,
+    "amoxicillin_clavulanic_acid",
+    125,
+    66
+   ]
+  ],
+  "piperacillin_tazobactam": [
+   [
+    0.962,
+    "amoxicillin_clavulanic_acid",
+    132,
+    86
+   ],
+   [
+    0.796,
+    "tobramycin",
+    375,
+    258
+   ],
+   [
+    0.766,
+    "cefoxitin",
+    370,
+    223
+   ],
+   [
+    0.749,
+    "cefepime",
+    371,
+    230
+   ]
+  ],
+  "cefepime": [
+   [
+    0.886,
+    "amoxicillin_clavulanic_acid",
+    137,
+    83
+   ],
+   [
+    0.8,
+    "tobramycin",
+    352,
+    238
+   ],
+   [
+    0.76,
+    "ciprofloxacin",
+    406,
+    275
+   ],
+   [
+    0.758,
+    "piperacillin_tazobactam",
+    371,
+    241
+   ]
+  ],
+  "tetracycline": [
+   [
+    0.632,
+    "trimethoprim_sulphamethoxazole",
+    382,
+    180
+   ],
+   [
+    0.59,
+    "tobramycin",
+    305,
+    118
+   ],
+   [
+    0.58,
+    "ampicillin_sulbactam",
+    280,
+    143
+   ],
+   [
+    0.561,
+    "cefuroxime",
+    265,
+    120
+   ]
+  ],
+  "amikacin": [
+   [
+    0.8,
+    "meropenem",
+    459,
+    52
+   ],
+   [
+    0.782,
+    "imipenem",
+    391,
+    51
+   ],
+   [
+    0.772,
+    "cefoxitin",
+    371,
+    36
+   ],
+   [
+    0.744,
+    "tobramycin",
+    355,
+    38
+   ]
+  ],
+  "meropenem": [
+   [
+    0.987,
+    "imipenem",
+    498,
+    205
+   ],
+   [
+    0.957,
+    "ertapenem",
+    202,
+    167
+   ],
+   [
+    0.887,
+    "cefoxitin",
+    464,
+    171
+   ],
+   [
+    0.838,
+    "amoxicillin_clavulanic_acid",
+    153,
+    85
+   ]
+  ]
+ },
+ "recorded_vs_reinterpreted": {
+  "gentamicin": {
+   "n_with_recorded": 454,
+   "recorded_eq_oldCLSI": 450,
+   "recorded_eq_newCLSI": 393,
+   "old_totals": {
+    "S": 418,
+    "R": 208,
+    "I": 65
+   },
+   "new_totals": {
+    "S": 341,
+    "R": 273,
+    "I": 74,
+    "amb": 3
+   },
+   "standards": {
+    "clsi:2017.0": 328,
+    "clsi:NA": 91,
+    "eucast:NA": 35
+   }
+  },
+  "tobramycin": {
+   "n_with_recorded": 455,
+   "recorded_eq_oldCLSI": 440,
+   "recorded_eq_newCLSI": 372,
+   "old_totals": {
+    "R": 320,
+    "S": 125,
+    "I": 95,
+    "amb": 3
+   },
+   "new_totals": {
+    "R": 418,
+    "S": 123,
+    "I": 2
+   },
+   "standards": {
+    "clsi:2017.0": 327,
+    "clsi:NA": 93,
+    "eucast:NA": 35
+   }
+  },
+  "amikacin": {
+   "n_with_recorded": 455,
+   "recorded_eq_oldCLSI": 448,
+   "recorded_eq_newCLSI": 140,
+   "old_totals": {
+    "S": 373,
+    "I": 119,
+    "R": 94,
+    "amb": 3
+   },
+   "new_totals": {
+    "R": 266,
+    "amb": 191,
+    "S": 127,
+    "I": 5
+   },
+   "standards": {
+    "clsi:2017.0": 328,
+    "clsi:NA": 92,
+    "eucast:NA": 35
+   }
+  },
+  "piperacillin_tazobactam": {
+   "n_with_recorded": 427,
+   "recorded_eq_oldCLSI": 424,
+   "recorded_eq_newCLSI": 341,
+   "old_totals": {
+    "R": 370,
+    "S": 172,
+    "I": 72
+   },
+   "new_totals": {
+    "R": 442,
+    "S": 102,
+    "I": 70
+   },
+   "standards": {
+    "clsi:2017.0": 327,
+    "clsi:NA": 78,
+    "eucast:NA": 22
+   }
+  }
+ }
+}

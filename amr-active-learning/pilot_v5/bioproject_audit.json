@@ -1,0 +1,7 @@
+{
+ "pair": "E.coli-ciprofloxacin",
+ "n_returned": 194,
+ "bioproject_populated_frac": 0.7835,
+ "sequencing_center_populated_frac": 0.0,
+ "note": "Yu checkm metadata has no BioProject column; queried BV-BRC public genome API (no login)."
+}

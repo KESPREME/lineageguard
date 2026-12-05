@@ -1,0 +1,79 @@
+{
+ "kp:amikacin": {
+  "med_zs_auroc": 0.7641873278236915,
+  "med_zs_nauprc": 0.3272343731553484,
+  "med_oracle_gap": 0.07081927077642225,
+  "med_aug_gap": 0.19751858987249182,
+  "passes_screen_v51": true
+ },
+ "kp:cefepime": {
+  "med_zs_auroc": 0.8996527777777779,
+  "med_zs_nauprc": 0.8391208348608679,
+  "med_oracle_gap": -0.10010203339273593,
+  "med_aug_gap": -0.04514901774321156,
+  "passes_screen_v51": false
+ },
+ "kp:cefoxitin": {
+  "med_zs_auroc": 0.620583717357911,
+  "med_zs_nauprc": 0.42058025761548523,
+  "med_oracle_gap": 0.22192919689623763,
+  "med_aug_gap": 0.29392107398246814,
+  "passes_screen_v51": true
+ },
+ "kp:gentamicin": {
+  "med_zs_auroc": 0.9248751866368048,
+  "med_zs_nauprc": 0.8289578949527652,
+  "med_oracle_gap": 0.014226559781148201,
+  "med_aug_gap": 0.03728910784421419,
+  "passes_screen_v51": false
+ },
+ "kp:imipenem": {
+  "med_zs_auroc": 0.9136461367734776,
+  "med_zs_nauprc": 0.810638939465487,
+  "med_oracle_gap": -0.039209510288999216,
+  "med_aug_gap": 0.047737882938920395,
+  "passes_screen_v51": false
+ },
+ "kp:meropenem": {
+  "med_zs_auroc": 0.8754501302297715,
+  "med_zs_nauprc": 0.7024047569543148,
+  "med_oracle_gap": 0.09516061141117133,
+  "med_aug_gap": 0.05423327437099046,
+  "passes_screen_v51": false
+ },
+ "kp:piperacillin_tazobactam": {
+  "med_zs_auroc": 0.5456322086833818,
+  "med_zs_nauprc": 0.10069555564901622,
+  "med_oracle_gap": 0.06398269222739579,
+  "med_aug_gap": 0.09868458347802421,
+  "passes_screen_v51": false
+ },
+ "kp:tetracycline": {
+  "med_zs_auroc": 0.8249108144941479,
+  "med_zs_nauprc": 0.6852838866438383,
+  "med_oracle_gap": 0.056090336626695325,
+  "med_aug_gap": 0.09250199095433526,
+  "passes_screen_v51": false
+ },
+ "kp:tobramycin": {
+  "med_zs_auroc": 0.8732394366197183,
+  "med_zs_nauprc": 0.7893660156922565,
+  "med_oracle_gap": 0.08206010719764112,
+  "med_aug_gap": 0.10155328509710793,
+  "passes_screen_v51": true
+ },
+ "sa:ciprofloxacin": {
+  "med_zs_auroc": 0.9854838709677419,
+  "med_zs_nauprc": 0.9787442396313364,
+  "med_oracle_gap": -0.0012635307224957981,
+  "med_aug_gap": -0.0002071711536906773,
+  "passes_screen_v51": false
+ },
+ "sa:erythromycin": {
+  "med_zs_auroc": 0.9814139954985026,
+  "med_zs_nauprc": 0.9485988277431456,
+  "med_oracle_gap": -0.04521977342665212,
+  "med_aug_gap": 0.006567480511283641,
+  "passes_screen_v51": false
+ }
+}

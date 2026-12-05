@@ -1,0 +1,18 @@
+epmc T1a 3 
+epmc T1b 0 
+epmc T1c 8 
+epmc T1d 0 
+epmc T2a 16 
+epmc T2b 4 
+epmc T3a 44 
+epmc T3b 5 
+epmc T4a 1 
+epmc T4b 0 
+epmc C1 31 
+epmc C2 129 
+epmc C3 3 
+epmc C4 8 
+epmc C5 23 
+epmc C6 2 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

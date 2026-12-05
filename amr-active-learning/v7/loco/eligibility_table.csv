@@ -1,0 +1,127 @@
+role,drug,t,cluster,n_genomes,n_mic,no_mic,decidable,undecidable,pos,neg,eligible,reason
+primary,gentamicin,4,6,69,14,55,14,0,7,7,False,positives 7 < 10; negatives 7 < 10
+primary,gentamicin,4,7,77,65,12,65,0,47,18,True,
+primary,gentamicin,4,8,610,605,5,605,0,416,189,True,
+primary,gentamicin,4,10,77,63,14,62,1,29,33,True,
+primary,gentamicin,4,11,217,132,85,131,1,75,56,True,
+primary,gentamicin,4,12,576,492,84,490,2,275,215,True,
+primary,gentamicin,4,13,96,87,9,87,0,40,47,True,
+primary,gentamicin,4,14,112,85,27,84,1,36,48,True,
+primary,gentamicin,4,15,425,301,124,300,1,127,173,True,
+primary,gentamicin,8,6,69,14,55,14,0,7,7,False,positives 7 < 10; negatives 7 < 10
+primary,gentamicin,8,7,77,65,12,65,0,47,18,True,
+primary,gentamicin,8,8,610,605,5,605,0,411,194,True,
+primary,gentamicin,8,10,77,63,14,63,0,27,36,True,
+primary,gentamicin,8,11,217,132,85,132,0,73,59,True,
+primary,gentamicin,8,12,576,492,84,492,0,122,370,True,
+primary,gentamicin,8,13,96,87,9,87,0,38,49,True,
+primary,gentamicin,8,14,112,85,27,85,0,36,49,True,
+primary,gentamicin,8,15,425,301,124,300,1,118,182,True,
+primary,tobramycin,4,6,69,12,57,12,0,11,1,False,negatives 1 < 10
+primary,tobramycin,4,7,77,51,26,51,0,46,5,False,negatives 5 < 10
+primary,tobramycin,4,8,610,599,11,599,0,297,302,True,
+primary,tobramycin,4,10,77,55,22,55,0,29,26,True,
+primary,tobramycin,4,11,217,96,121,96,0,71,25,True,
+primary,tobramycin,4,12,576,445,131,444,1,421,23,True,
+primary,tobramycin,4,13,96,79,17,79,0,55,24,True,
+primary,tobramycin,4,14,112,67,45,67,0,45,22,True,
+primary,tobramycin,4,15,425,217,208,216,1,117,99,True,
+primary,tobramycin,8,6,69,12,57,12,0,11,1,False,negatives 1 < 10
+primary,tobramycin,8,7,77,51,26,51,0,46,5,False,negatives 5 < 10
+primary,tobramycin,8,8,610,599,11,599,0,289,310,True,
+primary,tobramycin,8,10,77,55,22,55,0,27,28,True,
+primary,tobramycin,8,11,217,96,121,96,0,69,27,True,
+primary,tobramycin,8,12,576,445,131,445,0,417,28,True,
+primary,tobramycin,8,13,96,79,17,79,0,54,25,True,
+primary,tobramycin,8,14,112,67,45,67,0,44,23,True,
+primary,tobramycin,8,15,425,217,208,217,0,109,108,True,
+primary,amikacin,16,6,69,12,57,12,0,0,12,False,positives 0 < 10
+primary,amikacin,16,7,77,53,24,53,0,9,44,False,positives 9 < 10
+primary,amikacin,16,8,610,604,6,604,0,47,557,True,
+primary,amikacin,16,10,77,58,19,58,0,12,46,True,
+primary,amikacin,16,11,217,99,118,99,0,19,80,True,
+primary,amikacin,16,12,576,476,100,459,17,400,59,True,
+primary,amikacin,16,13,96,81,15,81,0,6,75,False,positives 6 < 10
+primary,amikacin,16,14,112,66,46,65,1,7,58,False,positives 7 < 10
+primary,amikacin,16,15,425,233,192,232,1,18,214,True,
+descriptive,piperacillin_tazobactam,16,6,69,14,55,14,0,12,2,False,negatives 2 < 10
+descriptive,piperacillin_tazobactam,16,7,77,63,14,63,0,50,13,True,
+descriptive,piperacillin_tazobactam,16,8,610,599,11,599,0,564,35,True,
+descriptive,piperacillin_tazobactam,16,10,77,56,21,56,0,34,22,True,
+descriptive,piperacillin_tazobactam,16,11,217,128,89,128,0,104,24,True,
+descriptive,piperacillin_tazobactam,16,12,576,458,118,458,0,440,18,True,
+descriptive,piperacillin_tazobactam,16,13,96,83,13,83,0,57,26,True,
+descriptive,piperacillin_tazobactam,16,14,112,87,25,87,0,66,21,True,
+descriptive,piperacillin_tazobactam,16,15,425,283,142,283,0,180,103,True,
+descriptive,piperacillin_tazobactam,32,6,69,14,55,14,0,8,6,False,positives 8 < 10; negatives 6 < 10
+descriptive,piperacillin_tazobactam,32,7,77,63,14,63,0,33,30,True,
+descriptive,piperacillin_tazobactam,32,8,610,599,11,599,0,517,82,True,
+descriptive,piperacillin_tazobactam,32,10,77,56,21,56,0,32,24,True,
+descriptive,piperacillin_tazobactam,32,11,217,128,89,128,0,90,38,True,
+descriptive,piperacillin_tazobactam,32,12,576,458,118,458,0,424,34,True,
+descriptive,piperacillin_tazobactam,32,13,96,83,13,83,0,40,43,True,
+descriptive,piperacillin_tazobactam,32,14,112,87,25,87,0,49,38,True,
+descriptive,piperacillin_tazobactam,32,15,425,283,142,282,1,131,151,True,
+descriptive,meropenem,4,6,69,12,57,12,0,2,10,False,positives 2 < 10
+descriptive,meropenem,4,7,77,53,24,53,0,12,41,True,
+descriptive,meropenem,4,8,610,600,10,600,0,213,387,True,
+descriptive,meropenem,4,10,77,61,16,61,0,11,50,True,
+descriptive,meropenem,4,11,217,100,117,100,0,31,69,True,
+descriptive,meropenem,4,12,576,475,101,475,0,362,113,True,
+descriptive,meropenem,4,13,96,81,15,81,0,8,73,False,positives 8 < 10
+descriptive,meropenem,4,14,112,69,43,69,0,11,58,True,
+descriptive,meropenem,4,15,425,239,186,239,0,23,216,True,
+descriptive,imipenem,4,6,69,12,57,12,0,1,11,False,positives 1 < 10
+descriptive,imipenem,4,7,77,65,12,65,0,11,54,True,
+descriptive,imipenem,4,8,610,594,16,594,0,201,393,True,
+descriptive,imipenem,4,10,77,50,27,50,0,10,40,True,
+descriptive,imipenem,4,11,217,126,91,126,0,25,101,True,
+descriptive,imipenem,4,12,576,474,102,474,0,352,122,True,
+descriptive,imipenem,4,13,96,85,11,85,0,7,78,False,positives 7 < 10
+descriptive,imipenem,4,14,112,75,37,75,0,8,67,False,positives 8 < 10
+descriptive,imipenem,4,15,425,259,166,259,0,23,236,True,
+descriptive,cefepime,16,6,69,12,57,12,0,9,3,False,positives 9 < 10; negatives 3 < 10
+descriptive,cefepime,16,7,77,49,28,49,0,34,15,True,
+descriptive,cefepime,16,8,610,550,60,550,0,310,240,True,
+descriptive,cefepime,16,10,77,55,22,55,0,27,28,True,
+descriptive,cefepime,16,11,217,94,123,94,0,75,19,True,
+descriptive,cefepime,16,12,576,426,150,426,0,342,84,True,
+descriptive,cefepime,16,13,96,78,18,78,0,50,28,True,
+descriptive,cefepime,16,14,112,61,51,61,0,35,26,True,
+descriptive,cefepime,16,15,425,209,216,209,0,92,117,True,
+descriptive,gentamicin,16,6,69,14,55,14,0,7,7,False,positives 7 < 10; negatives 7 < 10
+descriptive,gentamicin,16,7,77,65,12,65,0,47,18,True,
+descriptive,gentamicin,16,8,610,605,5,605,0,399,206,True,
+descriptive,gentamicin,16,10,77,63,14,63,0,25,38,True,
+descriptive,gentamicin,16,11,217,132,85,132,0,73,59,True,
+descriptive,gentamicin,16,12,576,492,84,492,0,97,395,True,
+descriptive,gentamicin,16,13,96,87,9,87,0,38,49,True,
+descriptive,gentamicin,16,14,112,85,27,85,0,35,50,True,
+descriptive,gentamicin,16,15,425,301,124,300,1,113,187,True,
+descriptive,tobramycin,16,6,69,12,57,12,0,6,6,False,positives 6 < 10; negatives 6 < 10
+descriptive,tobramycin,16,7,77,51,26,51,0,40,11,True,
+descriptive,tobramycin,16,8,610,599,11,599,0,116,483,True,
+descriptive,tobramycin,16,10,77,55,22,55,0,17,38,True,
+descriptive,tobramycin,16,11,217,96,121,96,0,56,40,True,
+descriptive,tobramycin,16,12,576,445,131,443,2,403,40,True,
+descriptive,tobramycin,16,13,96,79,17,79,0,38,41,True,
+descriptive,tobramycin,16,14,112,67,45,66,1,21,45,True,
+descriptive,tobramycin,16,15,425,217,208,217,0,58,159,True,
+descriptive,amikacin,64,6,69,12,57,12,0,0,12,False,positives 0 < 10
+descriptive,amikacin,64,7,77,53,24,53,0,4,49,False,positives 4 < 10
+descriptive,amikacin,64,8,610,604,6,604,0,6,598,False,positives 6 < 10
+descriptive,amikacin,64,10,77,58,19,58,0,9,49,False,positives 9 < 10
+descriptive,amikacin,64,11,217,99,118,99,0,16,83,True,
+descriptive,amikacin,64,12,576,476,100,474,2,140,334,True,
+descriptive,amikacin,64,13,96,81,15,81,0,3,78,False,positives 3 < 10
+descriptive,amikacin,64,14,112,66,46,66,0,1,65,False,positives 1 < 10
+descriptive,amikacin,64,15,425,233,192,232,1,7,225,False,positives 7 < 10
+descriptive,amikacin,8,6,69,12,57,3,9,1,2,False,positives 1 < 10; negatives 2 < 10
+descriptive,amikacin,8,7,77,53,24,19,34,10,9,False,negatives 9 < 10
+descriptive,amikacin,8,8,610,604,6,81,523,48,33,True,
+descriptive,amikacin,8,10,77,58,19,41,17,13,28,True,
+descriptive,amikacin,8,11,217,99,118,43,56,20,23,True,
+descriptive,amikacin,8,12,576,476,100,440,36,402,38,True,
+descriptive,amikacin,8,13,96,81,15,29,52,6,23,False,positives 6 < 10
+descriptive,amikacin,8,14,112,66,46,31,35,8,23,False,positives 8 < 10
+descriptive,amikacin,8,15,425,233,192,121,112,22,99,True,

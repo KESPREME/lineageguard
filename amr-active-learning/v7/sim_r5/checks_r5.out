@@ -1,0 +1,18 @@
+G 9 jackknife SE 0.4188422452553734 naive SE 0.41884224525537345 diff 5.551115123125783e-17
+G 6 jackknife SE 0.3585348937960901 naive SE 0.3585348937960902 diff 1.1102230246251565e-16
+weighted-mean jackknife SE 0.42627333535160006 naive-weighted-ish 0.3487076693637396 unweighted naive 0.243131144399109
+bootstrap var / (s^2/G) = 0.8888888888888888
+bootstrap var / (s^2/G) = 0.8333333333333334
+N 2259.0
+c equal-size G=9: 2.125
+c from sizes, all 9, train=N-n_g: 2.248802348555965
+scenario 6 eligible, train uses ALL other clusters (correct): 2.1467180473618868
+scenario 6 eligible, Neon N_elig formula: 2.313094742202847  equal-size 1+6/5 = 2.2
+G 9 min sign-flip p 0.001953125 ok at .0125
+G 8 min sign-flip p 0.00390625 ok at .0125
+G 7 min sign-flip p 0.0078125 ok at .0125
+G 6 min sign-flip p 0.015625 >0.0125
+G 5 min sign-flip p 0.03125 >0.0125
+t power G 9 k=1 a=.0125 0.61
+t power G 7 k=1 a=.0125 0.44
+t power G 6 k=1 a=.0125 0.35

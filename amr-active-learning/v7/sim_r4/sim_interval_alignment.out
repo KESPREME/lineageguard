@@ -1,0 +1,6 @@
+20 reps x 2 folds, n=20000 per rep, synthetic. true sigma=0.8; mean of (b) in-sample resid SD, mean AFT sigma: 0.829 0.801
+m(r=2^m) | Brier: oracle, aligned(r3), naive cutoff Y>m, wrong-enc, (b) no-offset, (b) offset0.5 | mean(p)-prev: aligned, naive, b-no, b-off | calib slope: aligned, naive
+1 | 0.0904 0.0904 0.1680 0.1436 0.1032 0.0915 | +0.0002 -0.2214 -0.0889 +0.0198 | 1.001 0.919
+2 | 0.1077 0.1077 0.1861 0.1850 0.1270 0.1082 | -0.0008 -0.2222 -0.1104 +0.0112 | 1.003 0.859
+3 | 0.0900 0.0900 0.1433 0.1676 0.1079 0.0903 | -0.0001 -0.1584 -0.0931 +0.0002 | 1.004 0.810
+4 | 0.0528 0.0528 0.0775 0.1059 0.0636 0.0531 | +0.0001 -0.0809 -0.0546 -0.0055 | 0.996 0.766

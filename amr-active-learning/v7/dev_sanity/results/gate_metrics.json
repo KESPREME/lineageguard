@@ -1,0 +1,568 @@
+{
+ "ii": {
+  "gentamicin": {
+   "n": 616,
+   "ll_m1_mean": -1.246513721750088,
+   "ll_null_mean": -1.6476318674700074,
+   "diff_nats_per_genome": 0.4011181457199199,
+   "diff_se": 0.03480761715547818,
+   "diff_vs_null_fixed_sigma": 0.5981291843699303,
+   "per_fold_diff": {
+    "0": 0.12116515828830784,
+    "1": 0.5772490365950017,
+    "2": 0.3787855028542958,
+    "3": 0.5204088479565321,
+    "4": 0.7322014215735636
+   },
+   "beats_null": true,
+   "mean_T_seed_sd": 0.12118203090968561
+  },
+  "tobramycin": {
+   "n": 485,
+   "ll_m1_mean": -1.2650130945480722,
+   "ll_null_mean": -1.4509924022012766,
+   "diff_nats_per_genome": 0.18597930765320472,
+   "diff_se": 0.0484255196635346,
+   "diff_vs_null_fixed_sigma": 0.32493073093826025,
+   "per_fold_diff": {
+    "0": -0.04451095291091596,
+    "1": 0.44225029590737275,
+    "2": -0.1490492882557441,
+    "3": 0.6970242523490425,
+    "4": 0.38581678890152415
+   },
+   "beats_null": true,
+   "mean_T_seed_sd": 0.1619431103265863
+  },
+  "amikacin": {
+   "n": 524,
+   "ll_m1_mean": -1.390817311696352,
+   "ll_null_mean": -1.6447389398086012,
+   "diff_nats_per_genome": 0.2539216281122492,
+   "diff_se": 0.036429151577683117,
+   "diff_vs_null_fixed_sigma": 0.21891588335284426,
+   "per_fold_diff": {
+    "0": 0.04108049439870826,
+    "1": 0.46017938909425693,
+    "2": 0.4236025020023616,
+    "3": 0.5895892919928778,
+    "4": 0.046974179425528374
+   },
+   "beats_null": true,
+   "mean_T_seed_sd": 0.14731671067782895
+  }
+ },
+ "iii": {
+  "pooled": {
+   "intercept": 0.5986983267842703,
+   "slope": 0.8677427575838699,
+   "slope_ci95": [
+    0.8055128407987803,
+    0.9299726743689595
+   ],
+   "n": 2717,
+   "n_pos": 1525
+  },
+  "per_vector": {
+   "gentamicin_4": {
+    "intercept": 0.2830362653334157,
+    "slope": 1.0321954979079064,
+    "slope_ci95": [
+     0.8782744069376516,
+     1.1861165888781613
+    ],
+    "n": 613,
+    "n_pos": 308
+   },
+   "gentamicin_8": {
+    "intercept": 0.23974769374059196,
+    "slope": 0.9125076298958532,
+    "slope_ci95": [
+     0.771273329299401,
+     1.0537419304923055
+    ],
+    "n": 616,
+    "n_pos": 239
+   },
+   "tobramycin_4": {
+    "intercept": 0.7255713519791113,
+    "slope": 0.8779305758629005,
+    "slope_ci95": [
+     0.711513920957934,
+     1.044347230767867
+    ],
+    "n": 485,
+    "n_pos": 373
+   },
+   "tobramycin_8": {
+    "intercept": 1.3515831854528528,
+    "slope": 0.8416669655554729,
+    "slope_ci95": [
+     0.6805676356010152,
+     1.0027662955099308
+    ],
+    "n": 485,
+    "n_pos": 371
+   },
+   "amikacin_16": {
+    "intercept": 0.5313871407235041,
+    "slope": 0.6773755189231788,
+    "slope_ci95": [
+     0.5470485791941646,
+     0.807702458652193
+    ],
+    "n": 518,
+    "n_pos": 234
+   }
+  }
+ },
+ "iv": {
+  "gentamicin_4": {
+   "n_mic": 616,
+   "n_decidable": 613,
+   "n_undecidable": 3,
+   "n_pos": 308,
+   "prevalence": 0.5024469820554649,
+   "auroc_M1_on_T": 0.9033106238024271,
+   "auroc_a1": 0.8982116244411327,
+   "brier_M1": 0.1311173266518979,
+   "brier_a1": 0.12439698019782129,
+   "brier_const_prev": 0.24999401227882023
+  },
+  "gentamicin_8": {
+   "n_mic": 616,
+   "n_decidable": 616,
+   "n_undecidable": 0,
+   "n_pos": 239,
+   "prevalence": 0.387987012987013,
+   "auroc_M1_on_T": 0.8876896440740043,
+   "auroc_a1": 0.8877950789651845,
+   "brier_M1": 0.1299370901135573,
+   "brier_a1": 0.12215719545634765,
+   "brier_const_prev": 0.2374530907404284
+  },
+  "tobramycin_4": {
+   "n_mic": 485,
+   "n_decidable": 485,
+   "n_undecidable": 0,
+   "n_pos": 373,
+   "prevalence": 0.7690721649484537,
+   "auroc_M1_on_T": 0.8849937763309077,
+   "auroc_a1": 0.8704878399080813,
+   "brier_M1": 0.11566612331683486,
+   "brier_a1": 0.12937922465806972,
+   "brier_const_prev": 0.17760017004995216
+  },
+  "tobramycin_8": {
+   "n_mic": 485,
+   "n_decidable": 485,
+   "n_undecidable": 0,
+   "n_pos": 371,
+   "prevalence": 0.7649484536082474,
+   "auroc_M1_on_T": 0.8826665720906038,
+   "auroc_a1": 0.8608195015841491,
+   "brier_M1": 0.16046236820729215,
+   "brier_a1": 0.1323577100342649,
+   "brier_const_prev": 0.1798023169305984
+  },
+  "amikacin_16": {
+   "n_mic": 524,
+   "n_decidable": 518,
+   "n_undecidable": 6,
+   "n_pos": 234,
+   "prevalence": 0.4517374517374517,
+   "auroc_M1_on_T": 0.7739105573612616,
+   "auroc_a1": 0.7981371132779584,
+   "brier_M1": 0.19590469521895057,
+   "brier_a1": 0.17995211682259526,
+   "brier_const_prev": 0.24767072643520519
+  },
+  "mean_over_5_auroc_M1": 0.866514234731841,
+  "mean_over_5_brier_M1": 0.14661752070170658,
+  "mean_over_5_auroc_a1": 0.8630902316353012,
+  "mean_over_5_brier_a1": 0.13764864543381977
+ },
+ "b_descriptive": {
+  "gentamicin_4": {
+   "auroc_b": 0.8717479242069406,
+   "brier_b": 0.14468743604997772,
+   "cal_slope_b": 1.2282118325321967
+  },
+  "gentamicin_8": {
+   "auroc_b": 0.8757533045514577,
+   "brier_b": 0.13336768136345126,
+   "cal_slope_b": 1.1801386233042648
+  },
+  "tobramycin_4": {
+   "auroc_b": 0.8684292416698584,
+   "brier_b": 0.10528223682063206,
+   "cal_slope_b": 1.0340091932811668
+  },
+  "tobramycin_8": {
+   "auroc_b": 0.8660921170851658,
+   "brier_b": 0.19015957835551386,
+   "cal_slope_b": 1.0287964232146956
+  },
+  "amikacin_16": {
+   "auroc_b": 0.8780621764776693,
+   "brier_b": 0.15648005105492285,
+   "cal_slope_b": 1.3157842040390566
+  }
+ },
+ "selection": {
+  "M1": {
+   "('gentamicin', 0)": {
+    "loss": 1.1601072194722768,
+    "depth": 3,
+    "family": "logistic",
+    "sigma": 1.0,
+    "rounds": 448
+   },
+   "('gentamicin', 1)": {
+    "loss": 1.319465634576629,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 1.0,
+    "rounds": 254
+   },
+   "('gentamicin', 2)": {
+    "loss": 1.2278995299534472,
+    "depth": 5,
+    "family": "normal",
+    "sigma": 2.0,
+    "rounds": 493
+   },
+   "('gentamicin', 3)": {
+    "loss": 1.2367713194785377,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 1.0,
+    "rounds": 500
+   },
+   "('gentamicin', 4)": {
+    "loss": 1.2487546455160223,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 1.5,
+    "rounds": 495
+   },
+   "('tobramycin', 0)": {
+    "loss": 1.115782784051897,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 1.0,
+    "rounds": 139
+   },
+   "('tobramycin', 1)": {
+    "loss": 1.0987673658818093,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 1.5,
+    "rounds": 496
+   },
+   "('tobramycin', 2)": {
+    "loss": 1.1575503530954148,
+    "depth": 5,
+    "family": "normal",
+    "sigma": 2.0,
+    "rounds": 469
+   },
+   "('tobramycin', 3)": {
+    "loss": 1.1570244370617022,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 2.0,
+    "rounds": 416
+   },
+   "('tobramycin', 4)": {
+    "loss": 1.2258243025782927,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 1.5,
+    "rounds": 457
+   },
+   "('amikacin', 0)": {
+    "loss": 0.7403162266483092,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 2.0,
+    "rounds": 492
+   },
+   "('amikacin', 1)": {
+    "loss": 1.1754175752480143,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 2.0,
+    "rounds": 82
+   },
+   "('amikacin', 2)": {
+    "loss": 0.9756826522393407,
+    "depth": 5,
+    "family": "logistic",
+    "sigma": 2.0,
+    "rounds": 194
+   },
+   "('amikacin', 3)": {
+    "loss": 1.1261506174101261,
+    "depth": 3,
+    "family": "logistic",
+    "sigma": 2.0,
+    "rounds": 74
+   },
+   "('amikacin', 4)": {
+    "loss": 0.9137458092155227,
+    "depth": 3,
+    "family": "logistic",
+    "sigma": 2.0,
+    "rounds": 95
+   }
+  },
+  "a1": {
+   "('gentamicin', 4, 0)": {
+    "loss": 0.28886520468594623,
+    "depth": 3,
+    "rounds": 474
+   },
+   "('gentamicin', 4, 1)": {
+    "loss": 0.3865119068696828,
+    "depth": 5,
+    "rounds": 362
+   },
+   "('gentamicin', 4, 2)": {
+    "loss": 0.3761517972513034,
+    "depth": 5,
+    "rounds": 468
+   },
+   "('gentamicin', 4, 3)": {
+    "loss": 0.4209851165751297,
+    "depth": 5,
+    "rounds": 446
+   },
+   "('gentamicin', 4, 4)": {
+    "loss": 0.40304194947297795,
+    "depth": 5,
+    "rounds": 389
+   },
+   "('gentamicin', 8, 0)": {
+    "loss": 0.3332685720655588,
+    "depth": 5,
+    "rounds": 476
+   },
+   "('gentamicin', 8, 1)": {
+    "loss": 0.3764201586126449,
+    "depth": 3,
+    "rounds": 430
+   },
+   "('gentamicin', 8, 2)": {
+    "loss": 0.4200128087568029,
+    "depth": 5,
+    "rounds": 457
+   },
+   "('gentamicin', 8, 3)": {
+    "loss": 0.4104743823926823,
+    "depth": 3,
+    "rounds": 311
+   },
+   "('gentamicin', 8, 4)": {
+    "loss": 0.38058664321115243,
+    "depth": 3,
+    "rounds": 379
+   },
+   "('tobramycin', 4, 0)": {
+    "loss": 0.30104332155839014,
+    "depth": 5,
+    "rounds": 117
+   },
+   "('tobramycin', 4, 1)": {
+    "loss": 0.46251500994474887,
+    "depth": 5,
+    "rounds": 335
+   },
+   "('tobramycin', 4, 2)": {
+    "loss": 0.3593471647741029,
+    "depth": 5,
+    "rounds": 401
+   },
+   "('tobramycin', 4, 3)": {
+    "loss": 0.46062754842967785,
+    "depth": 5,
+    "rounds": 67
+   },
+   "('tobramycin', 4, 4)": {
+    "loss": 0.45141586255452054,
+    "depth": 5,
+    "rounds": 231
+   },
+   "('tobramycin', 8, 0)": {
+    "loss": 0.30104332155839014,
+    "depth": 5,
+    "rounds": 117
+   },
+   "('tobramycin', 8, 1)": {
+    "loss": 0.47145341543218605,
+    "depth": 5,
+    "rounds": 345
+   },
+   "('tobramycin', 8, 2)": {
+    "loss": 0.39393529626899787,
+    "depth": 5,
+    "rounds": 286
+   },
+   "('tobramycin', 8, 3)": {
+    "loss": 0.467189713923429,
+    "depth": 5,
+    "rounds": 59
+   },
+   "('tobramycin', 8, 4)": {
+    "loss": 0.47635776712078226,
+    "depth": 5,
+    "rounds": 149
+   },
+   "('amikacin', 16, 0)": {
+    "loss": 0.3712544166558118,
+    "depth": 5,
+    "rounds": 85
+   },
+   "('amikacin', 16, 1)": {
+    "loss": 0.5127174746350573,
+    "depth": 3,
+    "rounds": 57
+   },
+   "('amikacin', 16, 2)": {
+    "loss": 0.46055724386855945,
+    "depth": 3,
+    "rounds": 175
+   },
+   "('amikacin', 16, 3)": {
+    "loss": 0.5104685602427211,
+    "depth": 3,
+    "rounds": 51
+   },
+   "('amikacin', 16, 4)": {
+    "loss": 0.45234216261825444,
+    "depth": 5,
+    "rounds": 97
+   }
+  },
+  "b": {
+   "('gentamicin', 0)": {
+    "loss": 2.2765696858175284,
+    "depth": 5,
+    "rounds": 90,
+    "sigma_b": 1.5007859987429544,
+    "n_inner_oof": 402
+   },
+   "('gentamicin', 1)": {
+    "loss": 2.4197515677510997,
+    "depth": 5,
+    "rounds": 148,
+    "sigma_b": 1.5267262419089895,
+    "n_inner_oof": 508
+   },
+   "('gentamicin', 2)": {
+    "loss": 2.4321260438347276,
+    "depth": 3,
+    "rounds": 178,
+    "sigma_b": 1.5133728410930618,
+    "n_inner_oof": 515
+   },
+   "('gentamicin', 3)": {
+    "loss": 2.304508358550194,
+    "depth": 5,
+    "rounds": 280,
+    "sigma_b": 1.4979295707797138,
+    "n_inner_oof": 518
+   },
+   "('gentamicin', 4)": {
+    "loss": 2.4998064075968722,
+    "depth": 5,
+    "rounds": 86,
+    "sigma_b": 1.560319222360964,
+    "n_inner_oof": 521
+   },
+   "('tobramycin', 0)": {
+    "loss": 1.5575966412354452,
+    "depth": 5,
+    "rounds": 61,
+    "sigma_b": 1.2027892498797303,
+    "n_inner_oof": 280
+   },
+   "('tobramycin', 1)": {
+    "loss": 2.297455428452125,
+    "depth": 5,
+    "rounds": 208,
+    "sigma_b": 1.3971353746346986,
+    "n_inner_oof": 388
+   },
+   "('tobramycin', 2)": {
+    "loss": 1.6384862502197448,
+    "depth": 5,
+    "rounds": 228,
+    "sigma_b": 1.1352178348765882,
+    "n_inner_oof": 423
+   },
+   "('tobramycin', 3)": {
+    "loss": 2.214589595757735,
+    "depth": 5,
+    "rounds": 232,
+    "sigma_b": 1.3565690661188723,
+    "n_inner_oof": 424
+   },
+   "('tobramycin', 4)": {
+    "loss": 2.019530967295949,
+    "depth": 5,
+    "rounds": 300,
+    "sigma_b": 1.3284107247064054,
+    "n_inner_oof": 425
+   },
+   "('amikacin', 0)": {
+    "loss": 2.271168829121688,
+    "depth": 3,
+    "rounds": 52,
+    "sigma_b": 1.4457489716149616,
+    "n_inner_oof": 315
+   },
+   "('amikacin', 1)": {
+    "loss": 2.3179415290491088,
+    "depth": 3,
+    "rounds": 416,
+    "sigma_b": 1.583421573065094,
+    "n_inner_oof": 429
+   },
+   "('amikacin', 2)": {
+    "loss": 2.0614925372704382,
+    "depth": 3,
+    "rounds": 81,
+    "sigma_b": 1.4144935126514557,
+    "n_inner_oof": 435
+   },
+   "('amikacin', 3)": {
+    "loss": 2.1215040380962202,
+    "depth": 5,
+    "rounds": 99,
+    "sigma_b": 1.458876089810442,
+    "n_inner_oof": 456
+   },
+   "('amikacin', 4)": {
+    "loss": 2.2641917869497914,
+    "depth": 5,
+    "rounds": 50,
+    "sigma_b": 1.5606450646053058,
+    "n_inner_oof": 461
+   }
+  }
+ },
+ "ii_pass": true,
+ "ii_n_drugs_beating_null": 3,
+ "iii_pass": true,
+ "iii_pooled_a1": {
+  "intercept": 0.45470027613968456,
+  "slope": 0.8840567554967367,
+  "slope_ci95": [
+   0.8216529541070408,
+   0.9464605568864326
+  ],
+  "n": 2717,
+  "n_pos": 1525
+ }
+}

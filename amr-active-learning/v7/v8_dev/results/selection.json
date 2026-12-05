@@ -1,0 +1,272 @@
+{
+ "cs|gentamicin|6": {
+  "loss": 0.8977136105661618,
+  "depth": 3,
+  "rounds": 320
+ },
+ "cs|gentamicin|7": {
+  "loss": 0.9253382503450522,
+  "depth": 5,
+  "rounds": 323
+ },
+ "cs|gentamicin|8": {
+  "loss": 0.9699702817122138,
+  "depth": 5,
+  "rounds": 202
+ },
+ "cs|gentamicin|10": {
+  "loss": 0.9219086700153525,
+  "depth": 5,
+  "rounds": 319
+ },
+ "cs|gentamicin|11": {
+  "loss": 0.870339660600791,
+  "depth": 5,
+  "rounds": 328
+ },
+ "cs|gentamicin|12": {
+  "loss": 0.7012880794594362,
+  "depth": 3,
+  "rounds": 206
+ },
+ "cs|gentamicin|13": {
+  "loss": 0.9157873669547438,
+  "depth": 5,
+  "rounds": 372
+ },
+ "cs|gentamicin|14": {
+  "loss": 0.8921764149519823,
+  "depth": 5,
+  "rounds": 408
+ },
+ "cs|gentamicin|15": {
+  "loss": 0.9005998434801861,
+  "depth": 5,
+  "rounds": 194
+ },
+ "cs|tobramycin|6": {
+  "loss": 0.8012641114424446,
+  "depth": 5,
+  "rounds": 217
+ },
+ "cs|tobramycin|7": {
+  "loss": 0.8530078698760128,
+  "depth": 5,
+  "rounds": 191
+ },
+ "cs|tobramycin|8": {
+  "loss": 0.7768202383786519,
+  "depth": 3,
+  "rounds": 193
+ },
+ "cs|tobramycin|10": {
+  "loss": 0.8393785735919514,
+  "depth": 5,
+  "rounds": 191
+ },
+ "cs|tobramycin|11": {
+  "loss": 0.759175954578144,
+  "depth": 5,
+  "rounds": 431
+ },
+ "cs|tobramycin|12": {
+  "loss": 0.811194575093321,
+  "depth": 5,
+  "rounds": 160
+ },
+ "cs|tobramycin|13": {
+  "loss": 0.7991213028745597,
+  "depth": 5,
+  "rounds": 313
+ },
+ "cs|tobramycin|14": {
+  "loss": 0.8783131470428283,
+  "depth": 5,
+  "rounds": 211
+ },
+ "cs|tobramycin|15": {
+  "loss": 0.8083175235757531,
+  "depth": 5,
+  "rounds": 308
+ },
+ "cs|amikacin|6": {
+  "loss": 0.8803713347205733,
+  "depth": 5,
+  "rounds": 129
+ },
+ "cs|amikacin|7": {
+  "loss": 0.8926292534975623,
+  "depth": 5,
+  "rounds": 95
+ },
+ "cs|amikacin|8": {
+  "loss": 1.012763678792186,
+  "depth": 5,
+  "rounds": 156
+ },
+ "cs|amikacin|10": {
+  "loss": 0.8828517360215068,
+  "depth": 5,
+  "rounds": 95
+ },
+ "cs|amikacin|11": {
+  "loss": 0.907595996585607,
+  "depth": 5,
+  "rounds": 82
+ },
+ "cs|amikacin|12": {
+  "loss": 0.47389363199683254,
+  "depth": 3,
+  "rounds": 77
+ },
+ "cs|amikacin|13": {
+  "loss": 0.8794261156913866,
+  "depth": 5,
+  "rounds": 112
+ },
+ "cs|amikacin|14": {
+  "loss": 0.9162579145716561,
+  "depth": 3,
+  "rounds": 117
+ },
+ "cs|amikacin|15": {
+  "loss": 0.9408381508855628,
+  "depth": 5,
+  "rounds": 116
+ },
+ "po|gentamicin|6": {
+  "loss": 1.12288679258337,
+  "depth": 5,
+  "rounds": 197
+ },
+ "po|gentamicin|7": {
+  "loss": 1.1237535317080607,
+  "depth": 3,
+  "rounds": 433
+ },
+ "po|gentamicin|8": {
+  "loss": 1.231061966440654,
+  "depth": 5,
+  "rounds": 137
+ },
+ "po|gentamicin|10": {
+  "loss": 1.1273124642174455,
+  "depth": 5,
+  "rounds": 156
+ },
+ "po|gentamicin|11": {
+  "loss": 1.120168611776448,
+  "depth": 3,
+  "rounds": 313
+ },
+ "po|gentamicin|12": {
+  "loss": 0.7752681309409158,
+  "depth": 5,
+  "rounds": 176
+ },
+ "po|gentamicin|13": {
+  "loss": 1.1294211563796246,
+  "depth": 5,
+  "rounds": 188
+ },
+ "po|gentamicin|14": {
+  "loss": 1.0970600751017487,
+  "depth": 5,
+  "rounds": 492
+ },
+ "po|gentamicin|15": {
+  "loss": 1.1357859944165438,
+  "depth": 5,
+  "rounds": 164
+ },
+ "po|tobramycin|6": {
+  "loss": 1.056171434925331,
+  "depth": 5,
+  "rounds": 225
+ },
+ "po|tobramycin|7": {
+  "loss": 1.1100737355772132,
+  "depth": 5,
+  "rounds": 465
+ },
+ "po|tobramycin|8": {
+  "loss": 1.0751887391816468,
+  "depth": 5,
+  "rounds": 69
+ },
+ "po|tobramycin|10": {
+  "loss": 1.0884038657945614,
+  "depth": 5,
+  "rounds": 478
+ },
+ "po|tobramycin|11": {
+  "loss": 1.0668573103887375,
+  "depth": 5,
+  "rounds": 496
+ },
+ "po|tobramycin|12": {
+  "loss": 0.8786978973712551,
+  "depth": 5,
+  "rounds": 224
+ },
+ "po|tobramycin|13": {
+  "loss": 1.0322459337726884,
+  "depth": 5,
+  "rounds": 476
+ },
+ "po|tobramycin|14": {
+  "loss": 1.0284017027029848,
+  "depth": 5,
+  "rounds": 495
+ },
+ "po|tobramycin|15": {
+  "loss": 0.9476962431877862,
+  "depth": 5,
+  "rounds": 500
+ },
+ "po|amikacin|6": {
+  "loss": 0.8203027419654354,
+  "depth": 5,
+  "rounds": 493
+ },
+ "po|amikacin|7": {
+  "loss": 0.8625185562295479,
+  "depth": 5,
+  "rounds": 263
+ },
+ "po|amikacin|8": {
+  "loss": 0.9174982146977366,
+  "depth": 5,
+  "rounds": 462
+ },
+ "po|amikacin|10": {
+  "loss": 0.8210580411034792,
+  "depth": 5,
+  "rounds": 361
+ },
+ "po|amikacin|11": {
+  "loss": 0.7703272528784593,
+  "depth": 5,
+  "rounds": 363
+ },
+ "po|amikacin|12": {
+  "loss": 0.4483431137132821,
+  "depth": 5,
+  "rounds": 136
+ },
+ "po|amikacin|13": {
+  "loss": 0.8534343483909487,
+  "depth": 5,
+  "rounds": 419
+ },
+ "po|amikacin|14": {
+  "loss": 0.8854065558285789,
+  "depth": 5,
+  "rounds": 252
+ },
+ "po|amikacin|15": {
+  "loss": 0.9198449268655164,
+  "depth": 5,
+  "rounds": 163
+ }
+}

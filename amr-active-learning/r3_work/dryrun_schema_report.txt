@@ -1,0 +1,246 @@
+SCHEMA-ONLY DRY-RUN (no phenotype join, no sealed labels)
+Time: box-local 1 Dec 2026 ~23:40 IST (Asia/Calcutta)
+Input: /workspace/lineageguard/al_redesign/pilot_v51/amrfinder/tsv
+DB: /workspace/lineageguard/al_redesign/amrfinder_db/2026-10-29.1
+Gene prefixes (Kp/Sa AMRProt-mutation.tsv): 49
+Family list sizes: F_AmpC 61 F_OXA1 1 F_OXA2 1 F_OXA10 1 G_rmt 22 IR_TEM/SHV alleles 60
+
+== Completeness (id lists vs fna vs log vs tsv; annotation still running) ==
+Kp ids 2259 fna 1015 log 1014 tsv 1012 tsv missing vs ids 1247 tsv not in ids 0
+Sa ids 1617 fna 1617 log 1617 tsv 1617 tsv missing vs ids 0 tsv not in ids 0
+TSVs parsed: 2629 (kp 1012 sa 1617 )
+
+== (i) 23-column header ==
+Expected: Name | Protein id | Contig id | Start | Stop | Strand | Element symbol | Element name | Scope | Type | Subtype | Class | Subclass | Method | Target length | Reference sequence length | % Coverage of reference | % Identity to reference | Alignment length | Closest reference accession | Closest reference name | HMM accession | HMM description
+Bad headers: 0
+Rows with !=23 fields: 0
+Parse exceptions: 0
+Header-only valid TSVs: kp 2 sa 0
+Total data rows: 81405 core-AMR rows: 28243
+
+== Methods (all rows) ==
+  BLASTX	36140
+  EXACTX	29992
+  POINTX	6454
+  ALLELEX	4579
+  PARTIALX	2330
+  INTERNAL_STOP	1458
+  PARTIAL_CONTIG_ENDX	382
+  POINTN	70
+== Type, Scope, Subtype ==
+  ('VIRULENCE', 'plus', 'VIRULENCE')	26408
+  ('AMR', 'core', 'AMR')	21719
+  ('STRESS', 'plus', 'METAL')	18430
+  ('AMR', 'core', 'POINT')	5411
+  ('AMR', 'plus', 'AMR')	4241
+  ('STRESS', 'plus', 'BIOCIDE')	1841
+  ('STRESS', 'plus', 'HEAT')	1552
+  ('AMR', 'core', 'POINT_DISRUPT')	1113
+  ('STRESS', 'core', 'BIOCIDE')	690
+PARTIAL_CONTIG_END* core-AMR coverage: n 165 min 50.0 max 89.98 n_lt_50 0 n_lt_40 0
+
+== (ii) POINT_DISRUPT prefix assertion failures ==
+Failures: 0
+
+== (iii) Unmapped core-AMR Element symbols (§4.3.1) ==
+Distinct unmapped symbols: 196 row count: 7760
+Unmapped symbols that look like F_AmpC/F_OXA/IR_TEM-SHV/G_rmt: 0
+All unmapped symbols (symbol, count):
+  blaI	1474
+  parC_S80I	730
+  parC_S80F	711
+  gyrA_S84L	701
+  gyrA_S83I	657
+  gyrA_D87N	366
+  ompK35_G208VfsTer5	340
+  nfsB_K130QfsTer5	331
+  aac(6')-Ie/aph(2'')-Ia	278
+  murA_G257D	259
+  ompK35_E42RfsTer47	243
+  ompK36_D135DGD	232
+  folP_F17L	166
+  folP_E258EKE	154
+  aadD1	124
+  gyrA_S83F	73
+  ramR_A19V	52
+  gyrA_D87A	44
+  folP_E208K	41
+  23S_C2220T	36
+  parE_P451S	32
+  parC_S80Y	31
+  glpT_A100V	28
+  folP_T51M	28
+  ileS_V588F	25
+  pbp4_R200L	25
+  rpoB_H481N	22
+  gyrB_R143I	20
+  fusA_L461K	19
+  rpsJ_V57L	16
+  ompK35_E132K	16
+  parC_E84K	16
+  fusA_H457Y	15
+  gyrA_S83Y	14
+  mgrB_K43Ter	14
+  gyrA_S84A	13
+  mepR_A103V	13
+  pbp4_E218K	12
+  rpsJ_Y58D	12
+  nfsB_Y36Ter	11
+  rpsJ_K57M	11
+  parE_D432N	10
+  parC_E84G	10
+  fusA_V90I	10
+  parE_D432V	10
+  nfsB_Q101Ter	9
+  fusA_L461F	9
+  ramR_E140Ter	8
+  gyrA_S85P	8
+  fusA_H457Q	8
+  gyrA_D87G	7
+  crrB_G183V	7
+  ramR_K139SfsTer85	7
+  ramR_L60CfsTer13	6
+  oqxR_R69DfsTer4	6
+  mgrB_W20R	6
+  fusA_L461S	6
+  ompK35_E312Ter	5
+  ramR_Q122Ter	5
+  sat2	5
+  pmrB_T157P	5
+  oqxR_Y109Ter	5
+  rpoB_H481Y	5
+  gyrA_D87Y	4
+  ompK35_A59GfsTer21	4
+  ramR_I115PfsTer40	4
+  mgrB_F35SfsTer37	4
+  rpoB_D471G	4
+  ompK35_A229PfsTer24	3
+  oqxR_D95AfsTer23	3
+  ftsI_A413V	3
+  mgrB_C28F	3
+  oqxR_L45TerfsTer0	3
+  ramR_W95AfsTer25	3
+  ompK35_D159AfsTer8	3
+  nfsB_E175Ter	3
+  oqxR_Q21Ter	3
+  gyrA_E88K	3
+  parE_P585S	3
+  rpoB_I527M	3
+  mprF_L826F	3
+  ompK36_Q313Ter	2
+  nfsB_Q35Ter	2
+  ompK36_G198RfsTer9	2
+  ompK35_R60LfsTer31	2
+  ramR_E113PfsTer7	2
+  mgrB_Q30Ter	2
+  ompK35_Y329Ter	2
+  ramR_W89Ter	2
+  crrB_P151L	2
+  ompK35_K309NfsTer14	2
+  ramR_A72RfsTer47	2
+  oqxR_P94GfsTer18	2
+  ompK35_K185Ter	2
+  oqxR_M22WfsTer27	2
+  mgrB_G37S	2
+  oqxR_P94RfsTer25	2
+  ramR_T50IfsTer23	2
+  ompK36_Y43Ter	2
+  oqxR_I74SfsTer48	2
+  rpoB_S529L	2
+  mprF_S295L	2
+  rpoB_S486L	2
+  ileS_V631F	2
+  mprF_P314L	2
+  crrB_Q10L	1
+  crrB_L94M	1
+  mgrB_C28Y	1
+  cirA_W367Ter	1
+  ramR_G96AfsTer27	1
+  ompK36_N115YfsTer3	1
+  oqxR_C107Ter	1
+  ompK36_A275insTer9	1
+  ramR_L66CfsTer3	1
+  ompK35_E124Ter	1
+  ramR_S29RfsTer41	1
+  mgrB_K3Ter	1
+  ompK36_E181Ter	1
+  cirA_Q562Ter	1
+  ompK35_M39WfsTer24	1
+  ompK35_A170GfsTer83	1
+  mgrB_L24insTer36	1
+  ramR_A105RfsTer18	1
+  cirA_L58Ter	1
+  ompK35_F300LfsTer25	1
+  ompK36_K231SfsTer16	1
+  ompK36_T136TDT	1
+  nfsB_E102Ter	1
+  ompK35_Q275HfsTer11	1
+  ompK35_S110YfsTer35	1
+  ompK36_Q54RfsTer34	1
+  gyrA_S83L	1
+  ramR_A27PfsTer43	1
+  nfsB_W46Ter	1
+  ompK36_A12LfsTer3	1
+  ramR_K5E	1
+  oqxR_K88NfsTer34	1
+  ramR_Y59_M133del	1
+  ompK36_Q170Ter	1
+  ramR_F48QfsTer2	1
+  ramR_H103PfsTer16	1
+  ramR_E78PfsTer75	1
+  ramR_I115SfsTer8	1
+  ramR_A40PfsTer30	1
+  ramR_Y92Ter	1
+  phoP_D191Y	1
+  ompK36_D135DD	1
+  ompK36_Q196Ter	1
+  ramR_K10SfsTer16	1
+  ompK35_W138Ter	1
+  ramR_L66AfsTer5	1
+  cirA_A251EfsTer26	1
+  ompK36_R154NfsTer3	1
+  ramR_S144RfsTer83	1
+  ramR_W185Ter	1
+  ramR_G38PfsTer54	1
+  nfsB_K62Ter	1
+  ramR_K9Ter	1
+  ramR_D117SfsTer8	1
+  ramR_E53Ter	1
+  nfsB_K21SfsTer1	1
+  mgrB_W6Ter	1
+  ramR_A34WfsTer31	1
+  oqxR_D95AfsTer27	1
+  ramR_I115KfsTer5	1
+  oqxR_E135Ter	1
+  ompK35_G49AfsTer14	1
+  ompK35_Y155Ter	1
+  ramR_L156CfsTer71	1
+  ramR_E118Ter	1
+  ompK35_N139EfsTer18	1
+  uhpT_Q240Ter	1
+  glpT_W355Ter	1
+  walK_S221P	1
+  rpoB_L466S	1
+  gyrA_G106D	1
+  rpoB_D471Y	1
+  rplC_G152D	1
+  parE_D432H	1
+  fusA_A376V	1
+  fusA_P404Q	1
+  gyrA_S84V	1
+  fusA_R659L	1
+  fusA_L456F	1
+  fusA_T656K	1
+  cls_A23V	1
+  mprF_L341S	1
+  gyrB_G84S	1
+  folP_A184V	1
+  acrB_I960V	1
+  mprF_T345I	1
+  mprF_I420N	1
+  mprF_S829L	1
+  uhpT_W221Ter	1
+  fusA_P406L	1
+  rpoB_S464P	1
+
+RESULT: header_ok True pd_fail 0 unmapped_in_locked_lists 0 partial_snapshot YES (fetch_annotate.sh still running; Kp incomplete)

@@ -1,0 +1,18 @@
+s2 T1a 3887 
+s2 T1b None HTTP Error 429: 
+s2 T1c None HTTP Error 429: 
+s2 T1d None HTTP Error 429: 
+s2 T2a None HTTP Error 429: 
+s2 T2b None HTTP Error 429: 
+s2 T3a None HTTP Error 429: 
+s2 T3b None HTTP Error 429: 
+s2 T4a None HTTP Error 429: 
+s2 T4b None HTTP Error 429: 
+s2 C1 None HTTP Error 429: 
+s2 C2 None HTTP Error 429: 
+s2 C3 None HTTP Error 429: 
+s2 C4 None HTTP Error 429: 
+s2 C5 None HTTP Error 429: 
+s2 C6 None HTTP Error 429: 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

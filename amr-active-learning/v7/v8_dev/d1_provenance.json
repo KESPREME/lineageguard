@@ -1,0 +1,200 @@
+{
+ "gentamicin": {
+  "n": 1851,
+  "rp": {
+   "n_nonmissing": 1574,
+   "eq_old": 0.9981,
+   "eq_new": 0.8717,
+   "counts": {
+    "S": 820,
+    "R": 715,
+    "NA": 277,
+    "I": 39
+   }
+  },
+  "SIR": {
+   "n_nonmissing": 1851,
+   "eq_old": 0.9211,
+   "eq_new": 0.9022,
+   "counts": {
+    "R": 985,
+    "S": 866
+   }
+  },
+  "SIR_mendeley": {
+   "n_nonmissing": 1851,
+   "eq_old": 0.9211,
+   "eq_new": 0.9022,
+   "counts": {
+    "R": 985,
+    "S": 866
+   }
+  },
+  "SIR_meta_eq_mendeley": 1.0,
+  "n_both_SIR": 1851,
+  "rp_eq_SIR": 0.9231,
+  "n_rp_and_SIR": 1574,
+  "SIR_criterion": {
+   "eucast": 1131,
+   "clsi": 720
+  },
+  "MIC_criterion": {
+   "MIC": 1851
+  },
+  "testing_standard": {
+   "clsi:2017.0": 1315,
+   "clsi:NA": 178,
+   "eucast:2016.0": 154,
+   "NA:NA": 70,
+   "eucast:NA": 58,
+   "clsi:2013.0": 29,
+   "eucast:2012.0": 24,
+   "clsi:2016.0": 23
+  },
+  "rp_vs_SIR_crosstab": {
+   "R": {
+    "I": 38,
+    "NA": 150,
+    "R": 715,
+    "S": 82
+   },
+   "S": {
+    "I": 1,
+    "NA": 127,
+    "R": 0,
+    "S": 738
+   }
+  }
+ },
+ "tobramycin": {
+  "n": 1621,
+  "rp": {
+   "n_nonmissing": 1573,
+   "eq_old": 0.9822,
+   "eq_new": 0.8017,
+   "counts": {
+    "R": 740,
+    "S": 539,
+    "I": 294,
+    "NA": 48
+   }
+  },
+  "SIR": {
+   "n_nonmissing": 1621,
+   "eq_old": 0.7946,
+   "eq_new": 0.9827,
+   "counts": {
+    "R": 1086,
+    "S": 535
+   }
+  },
+  "SIR_mendeley": {
+   "n_nonmissing": 1621,
+   "eq_old": 0.7946,
+   "eq_new": 0.9827,
+   "counts": {
+    "R": 1086,
+    "S": 535
+   }
+  },
+  "SIR_meta_eq_mendeley": 1.0,
+  "n_both_SIR": 1621,
+  "rp_eq_SIR": 0.8036,
+  "n_rp_and_SIR": 1573,
+  "SIR_criterion": {
+   "eucast": 1044,
+   "clsi": 577
+  },
+  "MIC_criterion": {
+   "MIC": 1621
+  },
+  "testing_standard": {
+   "clsi:2017.0": 1315,
+   "clsi:NA": 177,
+   "eucast:NA": 58,
+   "clsi:2013.0": 29,
+   "clsi:2016.0": 23,
+   "NA:NA": 19
+  },
+  "rp_vs_SIR_crosstab": {
+   "R": {
+    "I": 294,
+    "NA": 37,
+    "R": 740,
+    "S": 15
+   },
+   "S": {
+    "I": 0,
+    "NA": 11,
+    "R": 0,
+    "S": 524
+   }
+  }
+ },
+ "amikacin": {
+  "n": 1689,
+  "rp": {
+   "n_nonmissing": 1573,
+   "eq_old": 0.9917,
+   "eq_new": 0.2409,
+   "counts": {
+    "S": 1198,
+    "I": 230,
+    "R": 145,
+    "NA": 116
+   }
+  },
+  "SIR": {
+   "n_nonmissing": 1689,
+   "eq_old": 0.8224,
+   "eq_new": 0.4446,
+   "counts": {
+    "S": 1203,
+    "R": 486
+   }
+  },
+  "SIR_mendeley": {
+   "n_nonmissing": 1689,
+   "eq_old": 0.8224,
+   "eq_new": 0.4446,
+   "counts": {
+    "S": 1203,
+    "R": 486
+   }
+  },
+  "SIR_meta_eq_mendeley": 1.0,
+  "n_both_SIR": 1689,
+  "rp_eq_SIR": 0.8264,
+  "n_rp_and_SIR": 1573,
+  "SIR_criterion": {
+   "eucast": 1037,
+   "clsi": 652
+  },
+  "MIC_criterion": {
+   "MIC": 1689
+  },
+  "testing_standard": {
+   "clsi:2017.0": 1315,
+   "clsi:NA": 177,
+   "NA:NA": 62,
+   "eucast:NA": 58,
+   "clsi:2013.0": 29,
+   "eucast:2012.0": 25,
+   "clsi:2016.0": 23
+  },
+  "rp_vs_SIR_crosstab": {
+   "R": {
+    "I": 230,
+    "NA": 68,
+    "R": 145,
+    "S": 43
+   },
+   "S": {
+    "I": 0,
+    "NA": 48,
+    "R": 0,
+    "S": 1155
+   }
+  }
+ }
+}

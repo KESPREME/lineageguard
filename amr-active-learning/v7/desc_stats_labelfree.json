@@ -1,0 +1,139 @@
+{
+ "n_files": {
+  "kp": 2259,
+  "sa": 1617
+ },
+ "method_counts": {
+  "kp": {
+   "EXACTX": 33481,
+   "BLASTX": 27798,
+   "ALLELEX": 9864,
+   "POINTX": 6920,
+   "PARTIALX": 1167,
+   "INTERNAL_STOP": 686,
+   "PARTIAL_CONTIG_ENDX": 586,
+   "POINTN": 83
+  },
+  "sa": {
+   "BLASTX": 24774,
+   "EXACTX": 15510,
+   "POINTX": 3090,
+   "PARTIALX": 1905,
+   "INTERNAL_STOP": 1123,
+   "ALLELEX": 541,
+   "PARTIAL_CONTIG_ENDX": 141,
+   "POINTN": 36
+  }
+ },
+ "type_counts": {
+  "kp": {
+   "STRESS": 41164,
+   "AMR": 37665,
+   "VIRULENCE": 1756
+  },
+  "sa": {
+   "VIRULENCE": 25944,
+   "AMR": 16411,
+   "STRESS": 4765
+  }
+ },
+ "top_point": {
+  "kp": {
+   "parC_S80I": 1529,
+   "gyrA_S83I": 1256,
+   "gyrA_D87N": 616,
+   "ompK35_G208VfsTer5": 560,
+   "nfsB_K130QfsTer5": 537,
+   "ompK35_E42RfsTer47": 464,
+   "ompK36_D135DGD": 425,
+   "gyrA_S83F": 260,
+   "gyrA_D87A": 201,
+   "ramR_A19V": 185,
+   "blaSHV_C-112A": 83,
+   "gyrA_S83Y": 73,
+   "ompK35_E132K": 48,
+   "ompK36_T136TDT": 45,
+   "gyrA_D87G": 38,
+   "ompK35_G188AfsTer65": 29,
+   "rpsJ_V57L": 25,
+   "gyrA_D87Y": 24,
+   "ramR_G38PfsTer24": 22,
+   "mgrB_K43Ter": 20,
+   "nfsB_E102Ter": 17,
+   "ompK35_A13CfsTer14": 16,
+   "ramR_E140Ter": 14,
+   "nfsB_Y36Ter": 13,
+   "nfsB_Q101Ter": 11
+  },
+  "sa": {
+   "parC_S80F": 711,
+   "gyrA_S84L": 701,
+   "dfrB_A135T": 540,
+   "murA_G257D": 259,
+   "folP_F17L": 166,
+   "folP_E258EKE": 154,
+   "dfrB_F99Y": 45,
+   "folP_E208K": 41,
+   "23S_C2220T": 36,
+   "parE_P451S": 32,
+   "parC_S80Y": 31,
+   "glpT_A100V": 28,
+   "folP_T51M": 28,
+   "ileS_V588F": 25,
+   "pbp4_R200L": 25,
+   "rpoB_H481N": 22,
+   "gyrB_R143I": 20,
+   "fusA_L461K": 19,
+   "fusA_H457Y": 15,
+   "parC_E84K": 14,
+   "mepR_A103V": 13,
+   "gyrA_S84A": 13,
+   "pbp4_E218K": 12,
+   "rpsJ_Y58D": 12,
+   "rpsJ_K57M": 11
+  }
+ },
+ "kp_omp_elements": {
+  "ompK35_G208VfsTer5": 560,
+  "ompK35_E42RfsTer47": 464,
+  "ompK36_D135DGD": 425,
+  "ompK35_E132K": 48,
+  "ompK36_T136TDT": 45,
+  "ompK35_G188AfsTer65": 29,
+  "ompK35_A13CfsTer14": 16,
+  "ompK35_Y108TerfsTer0": 8,
+  "ompK35_N29TfsTer34": 7,
+  "ompK35_G62AfsTer1": 7,
+  "ompK35_A59GfsTer21": 7,
+  "ompK35_E312Ter": 7,
+  "ompK35_Y329Ter": 6,
+  "ompK35_A170GfsTer83": 5,
+  "ompK35_F300LfsTer25": 4,
+  "ompK36_Q313Ter": 4,
+  "ompK36_D135DD": 4,
+  "ompK35_D159AfsTer8": 4,
+  "ompK35_W230Ter": 3,
+  "ompK36_Q70Ter": 3,
+  "ompK35_P12SfsTer10": 3,
+  "ompK35_Y173Ter": 3,
+  "ompK35_K185Ter": 3,
+  "ompK35_A229PfsTer24": 3,
+  "ompK35_Y76TerfsTer0": 2,
+  "ompK35_N116PfsTer1": 2,
+  "ompK35_G77VfsTer26": 2,
+  "ompK35_R60LfsTer31": 2,
+  "ompK36_A275insTer9": 2,
+  "ompK35_M39WfsTer24": 2
+ },
+ "kp_genomes_any_omp_point": 1276,
+ "kp_betalactam_subclass": {
+  "BETA-LACTAM": 3703,
+  "CARBAPENEM": 2631,
+  "CEPHALOSPORIN": 2165,
+  "CEFIDEROCOL/CEPHALOSPORIN": 391,
+  "CEFIDEROCOL": 12,
+  "CEFTAZIDIME-AVIBACTAM": 6
+ },
+ "kp_genomes_with_carbapenemase": 1434,
+ "kp_genomes_total_annotated": 2257
+}

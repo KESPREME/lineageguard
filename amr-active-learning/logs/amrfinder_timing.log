@@ -1,0 +1,13 @@
+2026-11-21T09:26:01 START ecoli_562.48346_t1 cmd=/workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder -n /workspace/lineageguard/al_redesign/assemblies/ecoli_562.48346.fasta -O Escherichia --threads 1 -d /workspace/lineageguard/al_redesign/amrfinder_db/latest -o /workspace/lineageguard/al_redesign/logs/amrfinder_timing/ecoli_562.48346_t1.tsv
+2026-11-21T09:26:23 END ecoli_562.48346_t1 wall_s=22.834 rc=0 rows=7 parent_rss_kb=5152
+2026-11-21T09:26:23 START ecoli_562.48349_t1 cmd=/workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder -n /workspace/lineageguard/al_redesign/assemblies/ecoli_562.48349.fasta -O Escherichia --threads 1 -d /workspace/lineageguard/al_redesign/amrfinder_db/latest -o /workspace/lineageguard/al_redesign/logs/amrfinder_timing/ecoli_562.48349_t1.tsv
+2026-11-21T09:26:46 END ecoli_562.48349_t1 wall_s=22.234 rc=0 rows=5 parent_rss_kb=5100
+2026-11-21T09:26:46 START ecoli_562.48348_t1 cmd=/workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder -n /workspace/lineageguard/al_redesign/assemblies/ecoli_562.48348.fasta -O Escherichia --threads 1 -d /workspace/lineageguard/al_redesign/amrfinder_db/latest -o /workspace/lineageguard/al_redesign/logs/amrfinder_timing/ecoli_562.48348_t1.tsv
+2026-11-21T09:27:08 END ecoli_562.48348_t1 wall_s=22.235 rc=0 rows=7 parent_rss_kb=5216
+2026-11-21T09:27:08 START ecoli_562.48346_t8 cmd=/workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder -n /workspace/lineageguard/al_redesign/assemblies/ecoli_562.48346.fasta -O Escherichia --threads 8 -d /workspace/lineageguard/al_redesign/amrfinder_db/latest -o /workspace/lineageguard/al_redesign/logs/amrfinder_timing/ecoli_562.48346_t8.tsv
+2026-11-21T09:27:15 END ecoli_562.48346_t8 wall_s=7.416 rc=0 rows=7 parent_rss_kb=5296
+2026-11-21T09:27:15 START ecoli_562.48349_t8 cmd=/workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder -n /workspace/lineageguard/al_redesign/assemblies/ecoli_562.48349.fasta -O Escherichia --threads 8 -d /workspace/lineageguard/al_redesign/amrfinder_db/latest -o /workspace/lineageguard/al_redesign/logs/amrfinder_timing/ecoli_562.48349_t8.tsv
+2026-11-21T09:27:23 END ecoli_562.48349_t8 wall_s=7.418 rc=0 rows=5 parent_rss_kb=5428
+2026-11-21T09:27:23 START ecoli_562.48348_t8 cmd=/workspace/lineageguard/al_redesign/amrfinder_env/bin/amrfinder -n /workspace/lineageguard/al_redesign/assemblies/ecoli_562.48348.fasta -O Escherichia --threads 8 -d /workspace/lineageguard/al_redesign/amrfinder_db/latest -o /workspace/lineageguard/al_redesign/logs/amrfinder_timing/ecoli_562.48348_t8.tsv
+2026-11-21T09:27:30 END ecoli_562.48348_t8 wall_s=7.015 rc=0 rows=7 parent_rss_kb=5276
+2026-11-21T09:27:30 ALL_DONE

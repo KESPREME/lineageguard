@@ -1,0 +1,12 @@
+71 kp:amikacin {'med_zs_auroc': 0.7925646551724138, 'med_zs_nauprc': 0.4983955035960576, 'med_oracle_gap': 0.05635639137533516, 'med_aug_gap': 0.23699200460037317, 'passes_screen_v51': True}
+71 kp:cefepime {'med_zs_auroc': 0.8489079842463302, 'med_zs_nauprc': 0.713532379868511, 'med_oracle_gap': -0.08958028088669723, 'med_aug_gap': 0.027739273144288257, 'passes_screen_v51': False}
+71 kp:cefoxitin {'med_zs_auroc': 0.6376811594202899, 'med_zs_nauprc': 0.29487300893120394, 'med_oracle_gap': 0.32917517992653333, 'med_aug_gap': 0.3305543527723329, 'passes_screen_v51': True}
+71 kp:gentamicin {'med_zs_auroc': 0.8989859503448483, 'med_zs_nauprc': 0.784769841669003, 'med_oracle_gap': 0.052027688948820816, 'med_aug_gap': 0.04059927345600478, 'passes_screen_v51': False}
+71 kp:imipenem {'med_zs_auroc': 0.9196037592776722, 'med_zs_nauprc': 0.7977780775746998, 'med_oracle_gap': -0.036750056078320936, 'med_aug_gap': -0.004559204947920115, 'passes_screen_v51': False}
+71 kp:meropenem {'med_zs_auroc': 0.914675709757677, 'med_zs_nauprc': 0.7756600300750727, 'med_oracle_gap': -0.061418649625211263, 'med_aug_gap': 0.04068060944138446, 'passes_screen_v51': False}
+71 kp:piperacillin_tazobactam {'med_zs_auroc': 0.5272772060884909, 'med_zs_nauprc': 0.056372933073703016, 'med_oracle_gap': 0.14332397127363503, 'med_aug_gap': 0.1388250422229647, 'passes_screen_v51': False}
+71 kp:tetracycline {'med_zs_auroc': 0.8036174815726917, 'med_zs_nauprc': 0.6641729107651114, 'med_oracle_gap': 0.04228676599553732, 'med_aug_gap': 0.14558365618311808, 'passes_screen_v51': True}
+71 kp:tobramycin {'med_zs_auroc': 0.8632208157524613, 'med_zs_nauprc': 0.7564207367053521, 'med_oracle_gap': 0.14379361971566074, 'med_aug_gap': 0.1741464247754616, 'passes_screen_v51': True}
+71 sa:ciprofloxacin {'med_zs_auroc': 0.970777772932746, 'med_zs_nauprc': 0.9328170885889899, 'med_oracle_gap': 0.04109747794597163, 'med_aug_gap': 0.04104610038000883, 'passes_screen_v51': False}
+71 sa:erythromycin {'med_zs_auroc': 0.9783571500962807, 'med_zs_nauprc': 0.8688130416436056, 'med_oracle_gap': 0.02549053933488654, 'med_aug_gap': 0.05394526004420014, 'passes_screen_v51': False}
+SENS_DONE 71

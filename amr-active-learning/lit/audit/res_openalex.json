@@ -1,0 +1,1558 @@
+{
+ "source": "openalex",
+ "utc": "2026-11-15T13:24:24.153198",
+ "results": {
+  "T1a": {
+   "theme": "T1",
+   "query": "active learning antimicrobial resistance genome prediction",
+   "n": 16737,
+   "top": [
+    [
+     "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+     2021,
+     "Bioinformatics",
+     "https://doi.org/10.1093/bioinformatics/btab681"
+    ],
+    [
+     "Antimicrobial Resistance Prediction in PATRIC and RAST",
+     2016,
+     "Scientific Reports",
+     "https://doi.org/10.1038/srep27930"
+    ],
+    [
+     "Genome-Based Prediction of Bacterial Antibiotic Resistance",
+     2018,
+     "Journal of Clinical Microbiology",
+     "https://doi.org/10.1128/jcm.01405-18"
+    ],
+    [
+     "Discovery of antimicrobial peptides in the global microbiome with machine learning",
+     2024,
+     "Cell",
+     "https://doi.org/10.1016/j.cell.2024.05.013"
+    ],
+    [
+     "Machine learning methods in predicting antimicrobial resistance",
+     2026,
+     "Clinical Microbiology and Antimicrobial Chemotherapy",
+     "https://doi.org/10.36488/cmac.2026.1.81-91"
+    ],
+    [
+     "Using Machine Learning to Predict Antimicrobial Resistance\u2015A Literature Review",
+     2023,
+     "Antibiotics",
+     "https://doi.org/10.3390/antibiotics12030452"
+    ],
+    [
+     "Machine Learning for Antimicrobial Resistance Prediction",
+     2023,
+     "The Biosis Bulletin: Bioscience and Information science Journal",
+     "https://doi.org/10.5281/zenodo.19549061"
+    ],
+    [
+     "Antimicrobial resistance: a concise update",
+     2024,
+     "The Lancet Microbe",
+     "https://doi.org/10.1016/j.lanmic.2024.07.010"
+    ],
+    [
+     "Keeping up with the pathogens: improved antimicrobial resistance detection and prediction from Pseudomonas aeruginosa genomes",
+     2024,
+     "Genome Medicine",
+     "https://doi.org/10.1186/s13073-024-01346-z"
+    ],
+    [
+     "Deep-AmPEP30: Improve Short Antimicrobial Peptides Prediction with Deep Learning",
+     2020,
+     "Molecular Therapy \u2014 Nucleic Acids",
+     "https://doi.org/10.1016/j.omtn.2020.05.006"
+    ],
+    [
+     "Machine learning with random subspace ensembles identifies antimicrobial resistance determinants from pan-genomes of three pathogens",
+     2020,
+     "PLoS Computational Biology",
+     "https://doi.org/10.1371/journal.pcbi.1007608"
+    ],
+    [
+     "Prediction of antimicrobial resistance of Klebsiella pneumoniae from genomic data through machine learning",
+     2024,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0309333"
+    ],
+    [
+     "Antimicrobial Resistance and Machine Learning: Challenges and Opportunities",
+     2022,
+     "IEEE Access",
+     "https://doi.org/10.1109/access.2022.3160213"
+    ],
+    [
+     "Genomic Prediction of Antimicrobial Resistance: Ready or Not, Here It Comes!",
+     2020,
+     "Clinical Chemistry",
+     "https://doi.org/10.1093/clinchem/hvaa172"
+    ],
+    [
+     "Using Genomics to Track Global Antimicrobial Resistance",
+     2019,
+     "Frontiers in Public Health",
+     "https://doi.org/10.3389/fpubh.2019.00242"
+    ]
+   ]
+  },
+  "T1b": {
+   "theme": "T1",
+   "query": "active learning antimicrobial susceptibility testing whole genome sequencing",
+   "n": 7662,
+   "top": [
+    [
+     "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+     2021,
+     "Bioinformatics",
+     "https://doi.org/10.1093/bioinformatics/btab681"
+    ],
+    [
+     "Single-Cell Identification, Drug Susceptibility Test, and Whole-genome Sequencing of Helicobacter pylori Directly from Gastric Biopsy by Clinical Antimicrobial Susceptibility Test Ramanometry",
+     2022,
+     "Clinical Chemistry",
+     "https://doi.org/10.1093/clinchem/hvac082"
+    ],
+    [
+     "Innovative and rapid antimicrobial susceptibility testing systems",
+     2020,
+     "Nature Reviews Microbiology",
+     "https://doi.org/10.1038/s41579-020-0327-x"
+    ],
+    [
+     "Developmental roadmap for antimicrobial susceptibility testing systems",
+     2018,
+     "Nature Reviews Microbiology",
+     "https://doi.org/10.1038/s41579-018-0098-9"
+    ],
+    [
+     "Prediction of antimicrobial susceptibility of pneumococci based on whole-genome sequencing data: a direct comparison of two genomic tools to conventional antimicrobial susceptibility testing",
+     2024,
+     "Journal of Clinical Microbiology",
+     "https://doi.org/10.1128/jcm.01079-24"
+    ],
+    [
+     "Whole genome sequencing and prediction of antimicrobial susceptibilities in non-tuberculous mycobacteria",
+     2022,
+     "Frontiers in Microbiology",
+     "https://doi.org/10.3389/fmicb.2022.1044515"
+    ],
+    [
+     "Antimicrobial Susceptibility Testing: A Comprehensive Review of Currently Used Methods",
+     2022,
+     "Antibiotics",
+     "https://doi.org/10.3390/antibiotics11040427"
+    ],
+    [
+     "Typing methods based on whole genome sequencing data",
+     2020,
+     "One Health Outlook",
+     "https://doi.org/10.1186/s42522-020-0010-1"
+    ],
+    [
+     "Evaluation of Machine Learning and Rules-Based Approaches for Predicting Antimicrobial Resistance Profiles in Gram-negative Bacilli from Whole Genome Sequence Data",
+     2016,
+     "Frontiers in Microbiology",
+     "https://doi.org/10.3389/fmicb.2016.01887"
+    ],
+    [
+     "Strategies for integrating whole-genome sequencing into antimicrobial resistance surveillance",
+     2026,
+     "BMC Genomics",
+     "https://doi.org/10.1186/s12864-026-13004-2"
+    ],
+    [
+     "Whole Genome Sequencing: Applications in Clinical Bacteriology",
+     2024,
+     "Medical Principles and Practice",
+     "https://doi.org/10.1159/000538002"
+    ],
+    [
+     "Integrating sequencing methods with machine learning for antimicrobial susceptibility testing in pediatric infections: current advances and future insights",
+     2025,
+     "Frontiers in Microbiology",
+     "https://doi.org/10.3389/fmicb.2025.1528696"
+    ],
+    [
+     "Next-generation rapid phenotypic antimicrobial susceptibility testing",
+     2024,
+     "Nature Communications",
+     "https://doi.org/10.1038/s41467-024-53930-x"
+    ],
+    [
+     "Decoding Helicobacter pylori Resistance: Machine Learning\u2013Enhanced Prediction of Antibiotic Susceptibility using Whole-Genome Sequencing",
+     2025,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.1101/2025.08.07.669068"
+    ],
+    [
+     "Using whole genome sequencing to accurately predict \u03b2-lactam antimicrobial susceptibility profiles of invasive Streptococcus pneumoniae isolated in Canada",
+     2020,
+     "Mspace (University of Manitoba)",
+     "https://openalex.org/W3110707015"
+    ]
+   ]
+  },
+  "T1c": {
+   "theme": "T1",
+   "query": "active learning tuberculosis drug resistance mutations",
+   "n": 10697,
+   "top": [
+    [
+     "Predicting Drug Resistance in Mycobacterium tuberculosis: A Machine Learning Approach to Genomic Mutation Analysis",
+     2025,
+     "Diagnostics",
+     "https://doi.org/10.3390/diagnostics15030279"
+    ],
+    [
+     "Prediction of Pyrazinamide Resistance in Mycobacterium Tuberculosis Using Structure-Based Machine Learning Approaches",
+     2019,
+     "JAC-Antimicrobial Resistance",
+     "https://doi.org/10.1093/jacamr/dlae037"
+    ],
+    [
+     "Application of Computational Methods in Understanding Mutations in Mycobacterium tuberculosis Drug Resistance",
+     2021,
+     "Frontiers in Molecular Biosciences",
+     "https://doi.org/10.3389/fmolb.2021.643849"
+    ],
+    [
+     "Investigating the impacts of resistance mutations in Mycobacterium tuberculosis in order to improve the selection of new drug targets",
+     2021,
+     "Apollo (University of Cambridge)",
+     "https://doi.org/10.17863/cam.75494"
+    ],
+    [
+     "Mutations in dnaA and a cryptic interaction site increase drug resistance in Mycobacterium tuberculosis",
+     2020,
+     "PLoS Pathogens",
+     "https://doi.org/10.1371/journal.ppat.1009063"
+    ],
+    [
+     "Rapid, antibiotic incubation-free determination of tuberculosis drug resistance using machine learning and Raman spectroscopy",
+     2024,
+     "Proceedings of the National Academy of Sciences",
+     "https://doi.org/10.1073/pnas.2315670121"
+    ],
+    [
+     "A modified decision tree approach to improve the prediction and mutation discovery for drug resistance in Mycobacterium tuberculosis",
+     2022,
+     "BMC Genomics",
+     "https://doi.org/10.1186/s12864-022-08291-4"
+    ],
+    [
+     "Identification and Characterization of Genetic Determinants of Isoniazid and Rifampicin Resistance in Mycobacterium tuberculosis in Southern India",
+     2019,
+     "Scientific Reports",
+     "https://doi.org/10.1038/s41598-019-46756-x"
+    ],
+    [
+     "A convolutional neural network highlights mutations relevant to antimicrobial resistance in Mycobacterium tuberculosis",
+     2022,
+     "Nature Communications",
+     "https://doi.org/10.1038/s41467-022-31236-0"
+    ],
+    [
+     "Artificial intelligence for screening drug resistance in tuberculosis",
+     2026,
+     "The Indian Journal of Medical Research",
+     "https://doi.org/10.25259/ijmr_1546_2025"
+    ],
+    [
+     "Isoniazid resistance levels of Mycobacterium tuberculosis can largely be predicted by high-confidence resistance-conferring mutations",
+     2018,
+     "Scientific Reports",
+     "https://doi.org/10.1038/s41598-018-21378-x"
+    ],
+    [
+     "Artificial Intelligence and Machine learning based prediction of resistant and susceptible mutations in Mycobacterium tuberculosis",
+     2020,
+     "Scientific Reports",
+     "https://doi.org/10.1038/s41598-020-62368-2"
+    ],
+    [
+     "In silico analysis of the functional implications of drug resistance associated mutations in Mycobacterium tuberculosis",
+     2025,
+     "Computational and Structural Biotechnology Journal",
+     "https://doi.org/10.1016/j.csbj.2025.11.054"
+    ],
+    [
+     "Computational analyses of drug resistance mutations in katG and emb complexes in Mycobacterium tuberculosis",
+     2024,
+     "Proteins Structure Function and Bioinformatics",
+     "https://doi.org/10.1002/prot.26684"
+    ],
+    [
+     "The Application of Artificial Intelligence in the Diagnosis and Drug Resistance Prediction of Pulmonary Tuberculosis",
+     2022,
+     "Frontiers in Medicine",
+     "https://doi.org/10.3389/fmed.2022.935080"
+    ]
+   ]
+  },
+  "T1d": {
+   "theme": "T1",
+   "query": "active learning genotype phenotype pathogen label acquisition",
+   "n": 6672,
+   "top": [
+    [
+     "Multi-omics: a bridge connecting genotype and phenotype for epilepsy?",
+     2025,
+     "Biomarker Research",
+     "https://doi.org/10.1186/s40364-025-00798-8"
+    ],
+    [
+     "GENOTYPE-PHENOTYPE OF NLRP3 GENETIC MUTATIONS OR POLYMORPHISMS",
+     2020,
+     "Zenodo (CERN European Organization for Nuclear Research)",
+     "https://doi.org/10.5281/zenodo.3908744"
+    ],
+    [
+     "Deep phenotyping platform for microscopic plant-pathogen interactions",
+     2025,
+     "Frontiers in Plant Science",
+     "https://doi.org/10.3389/fpls.2025.1462694"
+    ],
+    [
+     "Phenotype Inference from Genotype in RNA Viruses",
+     2018,
+     null,
+     "https://doi.org/10.1184/r1/6721049"
+    ],
+    [
+     "Mechanobiology as a tool for addressing the genotype-to-phenotype problem in microbiology",
+     2023,
+     "Biophysics Reviews",
+     "https://doi.org/10.1063/5.0142121"
+    ],
+    [
+     "High-throughput cytological profiling uncovers genotype-phenotype associations in Mycobacterium tuberculosis clinical isolates",
+     2025,
+     "mSystems",
+     "https://doi.org/10.1128/msystems.00972-25"
+    ],
+    [
+     "Machine learning in plant science and plant breeding",
+     2020,
+     "iScience",
+     "https://doi.org/10.1016/j.isci.2020.101890"
+    ],
+    [
+     "Phenotype\u2013Genotype Discordance in Antimicrobial Resistance of Acinetobacter baumannii: Implications for Diagnostics and Surveillance",
+     2026,
+     "Pathogens",
+     "https://doi.org/10.3390/pathogens15040381"
+    ],
+    [
+     "Genotype and phenotype data standardization, utilization and integration in the big data era for agricultural sciences",
+     2023,
+     "Database",
+     "https://doi.org/10.1093/database/baad088"
+    ],
+    [
+     "Echo2Pheno: a deep-learning application to uncover echocardiographic phenotypes in conscious mice",
+     2023,
+     "Mammalian Genome",
+     "https://doi.org/10.1007/s00335-023-09996-x"
+    ],
+    [
+     "Remote Sensing and Machine Learning in Crop Phenotyping and Management, with an Emphasis on Applications in Strawberry Farming",
+     2021,
+     "Remote Sensing",
+     "https://doi.org/10.3390/rs13030531"
+    ],
+    [
+     "Active Learning and Technology Approaches for Teaching Immunology to Undergraduate Students",
+     2020,
+     "Frontiers in Public Health",
+     "https://doi.org/10.3389/fpubh.2020.00114"
+    ],
+    [
+     "An Overview of Machine Learning Applications on Plant Phenotyping, with a Focus on Sunflower",
+     2024,
+     "Agronomy",
+     "https://doi.org/10.3390/agronomy14040719"
+    ],
+    [
+     "Learning gene networks underlying clinical phenotypes using SNP perturbation",
+     2020,
+     "PLoS Computational Biology",
+     "https://doi.org/10.1371/journal.pcbi.1007940"
+    ],
+    [
+     "035 Disease reactions of apple genotypes to several bitter rot pathogens",
+     1994,
+     "HortScience",
+     "https://doi.org/10.21273/hortsci.29.5.432f"
+    ]
+   ]
+  },
+  "T2a": {
+   "theme": "T2",
+   "query": "phylogeny-aware active learning batch selection",
+   "n": 771,
+   "top": [
+    [
+     "Phylogeny\u2010Aware Metabologenomics Accurately Assigns Natural Products to Biosynthetic Gene Clusters",
+     2026,
+     "Microbial Biotechnology",
+     "https://doi.org/10.1111/1751-7915.70298"
+    ],
+    [
+     "Adaptive graph learning of microbial phylogeny enables accurate and interpretable microbiome-based host phenotype prediction",
+     2026,
+     "Applied and Environmental Microbiology",
+     "https://doi.org/10.1128/aem.00788-26"
+    ],
+    [
+     "Phylogeny-Aware Chemoinformatic Analysis of Chemical Diversity in Lamiaceae Enables Iridoid Pathway Assembly and Discovery of Aucubin Synthase",
+     2022,
+     "Molecular Biology and Evolution",
+     "https://doi.org/10.1093/molbev/msac057"
+    ],
+    [
+     "Recent Progress on Methods for Estimating and Updating Large Phylogenies",
+     2021,
+     "Preprints.org",
+     "https://doi.org/10.20944/preprints202110.0258.v1"
+    ],
+    [
+     "Recent Progress on Methods for Estimating and Updating Large Phylogenies",
+     2022,
+     "Preprints.org",
+     "https://doi.org/10.20944/preprints202110.0258.v2"
+    ],
+    [
+     "Molecular Phylogeny and DNA Amplification Fingerprinting of Petunia",
+     1995,
+     "HortScience",
+     "https://doi.org/10.21273/hortsci.30.4.777"
+    ],
+    [
+     "Deep learning as a tool for ecology and evolution",
+     2022,
+     "Methods in Ecology and Evolution",
+     "https://doi.org/10.1111/2041-210x.13901"
+    ],
+    [
+     "Deep learning in spatially resolved transcriptomics: a comprehensive technical view",
+     2024,
+     "Briefings in Bioinformatics",
+     "https://doi.org/10.1093/bib/bbae082"
+    ],
+    [
+     "Sequencing-Free Protospacer-Adjacent Motif Discovery for Uncharacterized CRISPR-Cas9 Orthologs via Active Learning",
+     2026,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.64898/2026.10.20.760532"
+    ],
+    [
+     "Guided Self Learning",
+     2019,
+     "International Journal of Family Business and Management",
+     "https://doi.org/10.15226/2577-7815/3/1/00123"
+    ],
+    [
+     "Molecular phylogeny and ultrastructural studies of the periflagellar area of some benthic species of Prorocentrum (Dinophyceae).",
+     2006,
+     "Research at the University of Copenhagen (University of Copenhagen)",
+     "https://openalex.org/W7135833178"
+    ],
+    [
+     "A Novel Approach for Enhancing Large Language Model Reliability through Evolutionary Hallucination Risk Modeling with H-Tree Phylogeny",
+     2025,
+     "International journal of intelligent engineering and systems",
+     "https://doi.org/10.22266/ijies2025.1231.53"
+    ],
+    [
+     "Machine and deep learning meet genome-scale metabolic modeling",
+     2019,
+     "PLoS Computational Biology",
+     "https://doi.org/10.1371/journal.pcbi.1007084"
+    ],
+    [
+     "DeepPoseKit, a software toolkit for fast and robust animal pose estimation using deep learning",
+     2019,
+     "eLife",
+     "https://doi.org/10.7554/elife.47994"
+    ],
+    [
+     "Potential harmful cyanobacteria in drinking water reservoirs of Ho Chi Minh City, Vietnam - toxicity and molecular phylogeny.",
+     2006,
+     "Research at the University of Copenhagen (University of Copenhagen)",
+     "https://openalex.org/W7135696312"
+    ]
+   ]
+  },
+  "T2b": {
+   "theme": "T2",
+   "query": "phylogenetic diversity selection isolates for phenotyping",
+   "n": 52180,
+   "top": [
+    [
+     "Cataloging the phylogenetic diversity of human bladder bacterial isolates",
+     2024,
+     "Genome biology",
+     "https://doi.org/10.1186/s13059-024-03216-8"
+    ],
+    [
+     "Eco-phylogenetic diversity and relative pigment production in environmental Talaromyces purpurogenus isolates",
+     2026,
+     "International Microbiology",
+     "https://doi.org/10.1007/s10123-026-00847-8"
+    ],
+    [
+     "Phylogenetic diversity of stress signalling pathways in fungi",
+     2009,
+     "BMC Evolutionary Biology",
+     "https://doi.org/10.1186/1471-2148-9-44"
+    ],
+    [
+     "Reevaluation of the Phylogenetic Diversity and Global Distribution of the Genus \u201cCandidatusAccumulibacter\u201d",
+     2022,
+     "mSystems",
+     "https://doi.org/10.1128/msystems.00016-22"
+    ],
+    [
+     "DEVELOPMENTAL MUTANTS OFVOLVOX: DOES MUTATION RECREATE THE PATTERNS OF PHYLOGENETIC DIVERSITY?",
+     1991,
+     "Evolution",
+     "https://doi.org/10.1111/j.1558-5646.1991.tb02689.x"
+    ],
+    [
+     "Phylogenetic diversity, antimicrobial susceptibility and virulence gene profiles of Brachyspira hyodysenteriae isolates from pigs in Germany",
+     2018,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0190928"
+    ],
+    [
+     "Precise phylogenetic analysis of microbial isolates and genomes from metagenomes using PhyloPhlAn 3.0",
+     2020,
+     "Nature Communications",
+     "https://doi.org/10.1038/s41467-020-16366-7"
+    ],
+    [
+     "Phylogenetics and phylogenomics to understand fungal diversity",
+     2023,
+     null,
+     "https://doi.org/10.22541/au.167845826.61933731/v1"
+    ],
+    [
+     "Mapping of Genotype\u2013Phenotype Diversity among Clinical Isolates of Mycobacterium tuberculosis by Sequence-Based Transcriptional Profiling",
+     2013,
+     "Genome Biology and Evolution",
+     "https://doi.org/10.1093/gbe/evt138"
+    ],
+    [
+     "Phylogenetic diversity, trichothecene potential, and pathogenicity within Fusarium sambucinum species complex",
+     2021,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0245037"
+    ],
+    [
+     "Bayesian Inference of the Evolution of a Phenotype Distribution on a Phylogenetic Tree",
+     2016,
+     "Genetics",
+     "https://doi.org/10.1534/genetics.116.190496"
+    ],
+    [
+     "Population sequencing for phylogenetic diversity and transmission analyses",
+     2025,
+     "Proceedings of the National Academy of Sciences",
+     "https://doi.org/10.1073/pnas.2424797122"
+    ],
+    [
+     "PRRSV structure, replication and recombination: Origin of phenotype and genotype diversity",
+     2015,
+     "Virology",
+     "https://doi.org/10.1016/j.virol.2015.02.012"
+    ],
+    [
+     "Actinomycetes from Red Sea Sponges: Sources for Chemical and Phylogenetic Diversity",
+     2014,
+     "Marine Drugs",
+     "https://doi.org/10.3390/md12052771"
+    ],
+    [
+     "Phylogenetic Diversity, Antimicrobial Susceptibility and Virulence Characteristics of Escherichia coli Isolates from Pigeon Meat",
+     2019,
+     "Antibiotics",
+     "https://doi.org/10.3390/antibiotics8040259"
+    ]
+   ]
+  },
+  "T3a": {
+   "theme": "T3",
+   "query": "knowledge-guided active learning rule disagreement sample selection",
+   "n": 69566,
+   "top": [
+    [
+     "Knowledge-Driven Active Learning",
+     2023,
+     "Lecture notes in computer science",
+     "https://doi.org/10.1007/978-3-031-43412-9_3"
+    ],
+    [
+     "Bayesian Active Learning by Disagreements: A Geometric Perspective",
+     2021,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2105.02543"
+    ],
+    [
+     "A Survey of Deep Active Learning",
+     2021,
+     "ACM Computing Surveys",
+     "https://doi.org/10.1145/3472291"
+    ],
+    [
+     "Active Learning Literature Survey",
+     2009,
+     "Minds at UW (University of Wisconsin)",
+     "https://openalex.org/W2903158431"
+    ],
+    [
+     "A guide to machine learning for biologists",
+     2021,
+     "Nature Reviews Molecular Cell Biology",
+     "https://doi.org/10.1038/s41580-021-00407-0"
+    ],
+    [
+     "Towards optimal selection schedules for online active learning",
+     2026,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2610.23477"
+    ],
+    [
+     "Active learning for logistic regression: an evaluation",
+     2007,
+     "Machine Learning",
+     "https://doi.org/10.1007/s10994-007-5019-5"
+    ],
+    [
+     "Deep limitations? Examining expert disagreement over deep learning",
+     2021,
+     "Progress in Artificial Intelligence",
+     "https://doi.org/10.1007/s13748-021-00239-1"
+    ],
+    [
+     "An Evaluation of Selection Strategies for Active Learning with Regression",
+     2015,
+     "Arrow - TU Dublin (Technological University Dublin)",
+     "https://openalex.org/W2206764609"
+    ],
+    [
+     "From Selection to Generation: A Survey of LLM-based Active Learning",
+     2025,
+     "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+     "https://doi.org/10.18653/v1/2025.acl-long.708"
+    ],
+    [
+     "Informed Machine Learning - A Taxonomy and Survey of Integrating Prior Knowledge into Learning Systems",
+     2021,
+     "IEEE Transactions on Knowledge and Data Engineering",
+     "https://doi.org/10.1109/tkde.2021.3079836"
+    ],
+    [
+     "On Sample Selection for Continual Learning: A Video Streaming Case Study",
+     2024,
+     "ACM SIGCOMM Computer Communication Review",
+     "https://doi.org/10.1145/3687234.3687237"
+    ],
+    [
+     "Conformal Cross-Modal Active Learning",
+     2026,
+     null,
+     "https://doi.org/10.1109/cvprf71909.2026.00495"
+    ],
+    [
+     "Instructor strategies to aid implementation of active learning: a systematic literature review",
+     2021,
+     "International Journal of STEM Education",
+     "https://doi.org/10.1186/s40594-021-00270-7"
+    ],
+    [
+     "A Survey of Deep Active Learning for Foundation Models",
+     2023,
+     "Intelligent Computing",
+     "https://doi.org/10.34133/icomputing.0058"
+    ]
+   ]
+  },
+  "T3b": {
+   "theme": "T3",
+   "query": "resistance mechanism catalogue discordance prioritise isolates phenotypic testing",
+   "n": 31,
+   "top": [
+    [
+     "When resistance tests disagree: discordance-directed inference in Mycobacterium tuberculosis complex drug resistance",
+     2026,
+     "BIROn (Birkbeck, University of London)",
+     "https://openalex.org/W7214513312"
+    ],
+    [
+     "A phenotypic state variable for antimicrobial resistance: MIC-distribution entropy exposes population heterogeneity and phenotypically quiet genomic reservoirs",
+     2026,
+     "Frontiers in Microbiology",
+     "https://doi.org/10.3389/fmicb.2026.1976579"
+    ],
+    [
+     "Bedaquiline resistance in patients with drug-resistant tuberculosis in Cape Town, South Africa: a retrospective longitudinal cohort study",
+     2023,
+     "The Lancet Microbe",
+     "https://doi.org/10.1016/s2666-5247(23)00172-6"
+    ],
+    [
+     "Whole-genome sequencing analysis of Burkholderia pseudomallei comparing drug-resistant and pan-susceptible isolates reveals novel biomarkers for drug resistance",
+     2025,
+     "Infection Genetics and Evolution",
+     "https://doi.org/10.1016/j.meegid.2025.105779"
+    ],
+    [
+     "Genetic basis of in vitro resistance for reserved drugs against Mycobacterium tuberculosis",
+     2019,
+     "UpSpace Institutional Repository (University of Pretoria)",
+     "https://openalex.org/W7213486872"
+    ],
+    [
+     "Whole-Genome Sequencing Framework for Prioritizing Candidate Antimicrobial-Resistance Variants in Mycobacterium tuberculosis: A Nigeria-Focused Methodological Study",
+     2026,
+     "International Journal of Progressive Research in Engineering Management and Science",
+     "https://doi.org/10.58257/ijprems54475"
+    ],
+    [
+     "Updating the approaches to define susceptibility and resistance to anti-tuberculosis agents: implications for diagnosis and treatment",
+     2022,
+     "European Respiratory Journal",
+     "https://doi.org/10.1183/13993003.00166-2022"
+    ],
+    [
+     "Whole-genome analysis of drug resistance and transmission patterns in Mycobacterium tuberculosis from Khyber Pakhtunkhwa, Pakistan",
+     2026,
+     "Scientific Reports",
+     "https://doi.org/10.1038/s41598-026-62482-7"
+    ],
+    [
+     "Molecular surveillance of antimicrobial resistance in Bacillus cereus sensu lato: A proposed conceptual framework in the One Health context",
+     2026,
+     "Acta Veterinaria Brno",
+     "https://doi.org/10.2754/avb202695010071"
+    ],
+    [
+     "Speeding up drug susceptibility testing in Mycobacterium tuberculosis using RNA biomarkers",
+     2025,
+     "EBioMedicine",
+     "https://doi.org/10.1016/j.ebiom.2025.105611"
+    ],
+    [
+     "PredKlebAMR: A machine learning framework prioritizing sensitivity in Klebsiella pneumoniae resistance profiling",
+     2026,
+     "Scientific Reports",
+     "https://doi.org/10.1038/s41598-026-74806-8"
+    ],
+    [
+     "ARG-PASS v2.0 expands global resistome surveillance to reveal previously unrecognized antibiotic resistance genes reaching the human gut",
+     2026,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.64898/2026.10.21.760772"
+    ],
+    [
+     "From Phenotype to Genome: A Critical Evidence-Based Synthesis of Frosty Pod Rot (Moniliophthora roreri) Resistance in Cacao and a Proposed Evidence-Gated Framework to Support Genetic Gain",
+     2026,
+     "International Journal of Molecular Sciences",
+     "https://doi.org/10.3390/ijms27209294"
+    ],
+    [
+     "Oral microenvironmental dysregulation and female reproductive health: clinical evidence, immunological mechanisms, and bidirectional crosstalk",
+     2026,
+     "Frontiers in Immunology",
+     "https://doi.org/10.3389/fimmu.2026.2000537"
+    ],
+    [
+     "Genotype\u2013Phenotype Links Between Aminoglycoside-Modifying Enzymes and Aminoglycoside MICs in Aminoglycoside-Resistant Klebsiella pneumoniae in a Southern Vietnam Tertiary Hospital",
+     2026,
+     "Microorganisms",
+     "https://doi.org/10.3390/microorganisms14020463"
+    ]
+   ]
+  },
+  "T4a": {
+   "theme": "T4",
+   "query": "active learning distribution shift bacterial genomic prediction",
+   "n": 18764,
+   "top": [
+    [
+     "Genome-Based Prediction of Bacterial Antibiotic Resistance",
+     2018,
+     "Journal of Clinical Microbiology",
+     "https://doi.org/10.1128/jcm.01405-18"
+    ],
+    [
+     "Reliable machine learning models in genomic medicine using conformal prediction",
+     2025,
+     "Frontiers in Bioinformatics",
+     "https://doi.org/10.3389/fbinf.2025.1507448"
+    ],
+    [
+     "Improving genomic language model reliability under distribution shift",
+     2026,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.64898/2026.03.19.712858"
+    ],
+    [
+     "Genomic Prediction of (Mal)Adaptation Across Current and Future Climatic Landscapes",
+     2020,
+     "Annual Review of Ecology Evolution and Systematics",
+     "https://doi.org/10.1146/annurev-ecolsys-020720-042553"
+    ],
+    [
+     "Ten years of bacterial genome sequencing: comparative-genomics-based discoveries",
+     2006,
+     "Functional & Integrative Genomics",
+     "https://doi.org/10.1007/s10142-006-0027-2"
+    ],
+    [
+     "Integrating bacterial and viral genomic information enhances and extends the machine learning predictions of bacteriophage activity against pathogenic Escherichia coli",
+     2026,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.64898/2026.09.23.753777"
+    ],
+    [
+     "Genomic and ecological attributes of marine bacteriophages encoding bacterial virulence genes",
+     2020,
+     "BMC Genomics",
+     "https://doi.org/10.1186/s12864-020-6523-2"
+    ],
+    [
+     "Comprehensive prediction of chromosome dimer resolution sites in bacterial genomes",
+     2011,
+     "BMC Genomics",
+     "https://doi.org/10.1186/1471-2164-12-19"
+    ],
+    [
+     "Seven Clusters in Genomic Triplet Distributions",
+     2003,
+     "In Silico Biology",
+     "https://doi.org/10.3233/isb-00110"
+    ],
+    [
+     "Genomic approaches to stop the spread of bacterial infectious diseases",
+     2019,
+     "Minerva Access (University of Melbourne)",
+     "https://openalex.org/W3011089150"
+    ],
+    [
+     "Genomics enters the deep learning era",
+     2022,
+     "PeerJ",
+     "https://doi.org/10.7717/peerj.13613"
+    ],
+    [
+     "Smart breeding driven by big data, artificial intelligence, and integrated genomic-enviromic prediction",
+     2022,
+     "Molecular Plant",
+     "https://doi.org/10.1016/j.molp.2022.09.001"
+    ],
+    [
+     "Learning the distribution of single-cell chromosome conformations in bacteria reveals emergent order across genomic scales",
+     2021,
+     "Nature Communications",
+     "https://doi.org/10.1038/s41467-021-22189-x"
+    ],
+    [
+     "Deep learning for genomic selection of aquatic animals",
+     2024,
+     "Marine Life Science & Technology",
+     "https://doi.org/10.1007/s42995-024-00252-y"
+    ],
+    [
+     "Multiple instance learning for sequence data : Application on bacterial ionizing radiation resistance prediction",
+     2019,
+     "theses.fr (ABES)",
+     "https://doi.org/10.70675/fcf0c467zedc7z41a7z8211z965346e85f08"
+    ]
+   ]
+  },
+  "T4b": {
+   "theme": "T4",
+   "query": "antimicrobial resistance prediction lineage shift domain adaptation population structure",
+   "n": 3497,
+   "top": [
+    [
+     "Antimicrobial resistance in methicillin-resistant staphylococcus aureus",
+     2023,
+     "Saudi Journal of Biological Sciences",
+     "https://doi.org/10.1016/j.sjbs.2023.103604"
+    ],
+    [
+     "AMR-MoEGA: Antimicrobial Resistance Prediction using Mixture of Experts and Genetic Algorithms",
+     2025,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2511.12223"
+    ],
+    [
+     "A systematic review of whole genome sequencing evidence on zoonotic Brucella melitensis in Africa revealing lineage structure phylogenomic clusters antimicrobial resistance and genomic determinants",
+     2026,
+     "Research Square",
+     "https://doi.org/10.21203/rs.3.rs-9058123/v1"
+    ],
+    [
+     "Direct Antimicrobial Resistance Prediction from clinical MALDI-TOF mass spectra using Machine Learning",
+     2020,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.1101/2020.07.30.228411"
+    ],
+    [
+     "Computational paradigms for antimicrobial resistance prediction: integrating multi-omics, structural modeling, and foundation artificial intelligence systems",
+     2026,
+     "Briefings in Bioinformatics",
+     "https://doi.org/10.1093/bib/bbag219"
+    ],
+    [
+     "Antimicrobial Resistance: A Rising Global Threat to Public Health",
+     2025,
+     "Infection and Drug Resistance",
+     "https://doi.org/10.2147/idr.s530557"
+    ],
+    [
+     "Public health evolutionary biology of antimicrobial resistance: priorities for intervention",
+     2014,
+     "Evolutionary Applications",
+     "https://doi.org/10.1111/eva.12235"
+    ],
+    [
+     "Good microbes, bad genes? The dissemination of antimicrobial resistance in the human microbiome",
+     2022,
+     "Gut Microbes",
+     "https://doi.org/10.1080/19490976.2022.2055944"
+    ],
+    [
+     "Real-time genomic surveillance for enhanced control of infectious diseases and antimicrobial resistance",
+     2024,
+     "Frontiers in Science",
+     "https://doi.org/10.3389/fsci.2024.1298248"
+    ],
+    [
+     "Antimicrobial Resistance in the Global Health Network: Known Unknowns and Challenges for Efficient Responses in the 21st Century",
+     2023,
+     "Microorganisms",
+     "https://doi.org/10.3390/microorganisms11041050"
+    ],
+    [
+     "Antimicrobial Resistance and Virulence Mechanisms",
+     2022,
+     "MDPI eBooks",
+     "https://doi.org/10.3390/books978-3-0365-3905-8"
+    ],
+    [
+     "Interplay Between Antimicrobial Resistance and Global Environmental Change",
+     2023,
+     "Annual Review of Genetics",
+     "https://doi.org/10.1146/annurev-genet-022123-113904"
+    ],
+    [
+     "Microevolution and Its Impact on Hypervirulence, Antimicrobial Resistance, and Vaccine Escape in Neisseria meningitidis",
+     2023,
+     "Microorganisms",
+     "https://doi.org/10.3390/microorganisms11123005"
+    ],
+    [
+     "Laboratory Evolution of Antimicrobial Resistance in Bacteria to Develop Rational Treatment Strategies",
+     2024,
+     "Antibiotics",
+     "https://doi.org/10.3390/antibiotics13010094"
+    ],
+    [
+     "Phylogeographic analysis of Staphylococcus nepalensis reveals global occurrence of antimicrobial-resistant lineages carrying the sal(E) resistance gene",
+     2026,
+     "Molecular Biology Reports",
+     "https://doi.org/10.1007/s11033-026-12601-4"
+    ]
+   ]
+  },
+  "C1": {
+   "theme": "C",
+   "query": "selective phenotyping genetic mapping design",
+   "n": 152834,
+   "top": [
+    [
+     "Selective Phenotyping for Increased Efficiency in Genetic Mapping Studies",
+     2004,
+     "Genetics",
+     "https://doi.org/10.1534/genetics.104.027524"
+    ],
+    [
+     "Genetic Power Calculator: design of linkage and association genetic mapping studies of complex traits",
+     2002,
+     "Bioinformatics",
+     "https://doi.org/10.1093/bioinformatics/19.1.149"
+    ],
+    [
+     "Genetic mapping of quantitative trait loci in crops",
+     2016,
+     "The Crop Journal",
+     "https://doi.org/10.1016/j.cj.2016.06.003"
+    ],
+    [
+     "Design of training populations for selective phenotyping in genomic prediction",
+     2019,
+     "Scientific Reports",
+     "https://doi.org/10.1038/s41598-018-38081-6"
+    ],
+    [
+     "Efficiency of selective genotyping for genetic analysis of complex traits and potential applications in crop improvement",
+     2010,
+     "Molecular Breeding",
+     "https://doi.org/10.1007/s11032-010-9390-8"
+    ],
+    [
+     "Analysis of multiple phenotypes in genome-wide genetic mapping studies",
+     2013,
+     "BMC Bioinformatics",
+     "https://doi.org/10.1186/1471-2105-14-151"
+    ],
+    [
+     "Rapid SNP Discovery and Genetic Mapping Using Sequenced RAD Markers",
+     2008,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0003376"
+    ],
+    [
+     "Complex disease and phenotype mapping in the domestic dog",
+     2016,
+     "Nature Communications",
+     "https://doi.org/10.1038/ncomms10460"
+    ],
+    [
+     "Drug resistance and genetic mapping in Plasmodium falciparum",
+     2008,
+     "Current Genetics",
+     "https://doi.org/10.1007/s00294-008-0214-x"
+    ],
+    [
+     "Chromosomal Mapping of Genetic Loci Controlling Absence Epilepsy Phenotypes in the WAG/Rij Rat",
+     2004,
+     "Epilepsia",
+     "https://doi.org/10.1111/j.0013-9580.2004.13104.x"
+    ],
+    [
+     "Parallel mapping of genotypes to phenotypes contributing to overall biological fitness",
+     2008,
+     "Metabolic Engineering",
+     "https://doi.org/10.1016/j.ymben.2008.08.003"
+    ],
+    [
+     "Genetic mapping of canine fear and aggression",
+     2016,
+     "BMC Genomics",
+     "https://doi.org/10.1186/s12864-016-2936-3"
+    ],
+    [
+     "Trait-based mapping to identify the genetic factors underlying anaerobic germination of rice: Phenotyping, GXE, and QTL mapping",
+     2020,
+     "BMC Genetics",
+     "https://doi.org/10.1186/s12863-020-0808-y"
+    ],
+    [
+     "Statistical power of association using the extreme discordant phenotype design",
+     2006,
+     "Pharmacogenetics and Genomics",
+     "https://doi.org/10.1097/01.fpc.0000204995.99429.0f"
+    ],
+    [
+     "Mapping Pathological Phenotypes in a Mouse Model of CDKL5 Disorder",
+     2014,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0091613"
+    ]
+   ]
+  },
+  "C2": {
+   "theme": "C",
+   "query": "training population optimization genomic selection population structure CDmean",
+   "n": 81,
+   "top": [
+    [
+     "Training set optimization under population structure in genomic selection",
+     2014,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-014-2418-4"
+    ],
+    [
+     "A comparison of methods for training population optimization in genomic selection",
+     2023,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-023-04265-6"
+    ],
+    [
+     "Training Population Optimization for Genomic Selection",
+     2019,
+     "The Plant Genome",
+     "https://doi.org/10.3835/plantgenome2019.04.0028"
+    ],
+    [
+     "Training Population Optimization for Genomic Selection in Miscanthus",
+     2020,
+     "G3 Genes Genomes Genetics",
+     "https://doi.org/10.1534/g3.120.401402"
+    ],
+    [
+     "Training set optimization of genomic prediction by means of EthAcc",
+     2019,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0205629"
+    ],
+    [
+     "Genomic prediction of fruit texture and training population optimization towards the application of genomic selection in apple",
+     2020,
+     "Horticulture Research",
+     "https://doi.org/10.1038/s41438-020-00370-5"
+    ],
+    [
+     "Genomic prediction and training set optimization in a structured Mediterranean oat population",
+     2021,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-021-03916-w"
+    ],
+    [
+     "Predicting genomic selection efficiency to optimize calibration set and to assess prediction accuracy in highly structured populations",
+     2017,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-017-2956-7"
+    ],
+    [
+     "Genomic selection optimization in blueberry: Data\u2010driven methods for marker and training population design",
+     2024,
+     "The Plant Genome",
+     "https://doi.org/10.1002/tpg2.20488"
+    ],
+    [
+     "Training population selection and use of fixed effects to optimize genomic predictions in a historical USA winter wheat panel",
+     2019,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-019-03276-6"
+    ],
+    [
+     "Optimizing Plant Breeding Programs for Genomic Selection",
+     2022,
+     "Agronomy",
+     "https://doi.org/10.3390/agronomy12030714"
+    ],
+    [
+     "Training Set Optimization for Sparse Phenotyping in Genomic Selection: A Conceptual Overview",
+     2021,
+     "Frontiers in Plant Science",
+     "https://doi.org/10.3389/fpls.2021.715910"
+    ],
+    [
+     "Genomic Prediction in Pea: Effect of Marker Density and Training Population Size and Composition on Prediction Accuracy",
+     2015,
+     "Frontiers in Plant Science",
+     "https://doi.org/10.3389/fpls.2015.00941"
+    ],
+    [
+     "TrainSel: An R Package for Selection of Training Populations",
+     2021,
+     "Frontiers in Genetics",
+     "https://doi.org/10.3389/fgene.2021.655287"
+    ],
+    [
+     "Optimization of Multi-Generation Multi-location Genomic Prediction Models for Recurrent Genomic Selection in an Upland Rice Population",
+     2023,
+     "Rice",
+     "https://doi.org/10.1186/s12284-023-00661-0"
+    ]
+   ]
+  },
+  "C3": {
+   "theme": "C",
+   "query": "active learning genomic selection which individuals to phenotype",
+   "n": 68259,
+   "top": [
+    [
+     "Deep learning for genomic selection of aquatic animals",
+     2024,
+     "Marine Life Science & Technology",
+     "https://doi.org/10.1007/s42995-024-00252-y"
+    ],
+    [
+     "On the Accuracy of Genomic Selection",
+     2016,
+     "PLoS ONE",
+     "https://doi.org/10.1371/journal.pone.0156086"
+    ],
+    [
+     "Crop genomic selection with deep learning and environmental data: A survey",
+     2023,
+     "Frontiers in Artificial Intelligence",
+     "https://doi.org/10.3389/frai.2022.1040295"
+    ],
+    [
+     "Image-based plant phenotyping with incremental learning and active contours",
+     2013,
+     "Ecological Informatics",
+     "https://doi.org/10.1016/j.ecoinf.2013.07.004"
+    ],
+    [
+     "Genomic selection methods for crop improvement: Current status and prospects",
+     2018,
+     "The Crop Journal",
+     "https://doi.org/10.1016/j.cj.2018.03.001"
+    ],
+    [
+     "Advancing Bromegrass Breeding Through Imaging Phenotyping and Genomic Selection: A Review",
+     2020,
+     "Frontiers in Plant Science",
+     "https://doi.org/10.3389/fpls.2019.01673"
+    ],
+    [
+     "Classification algorithms for phenotype prediction in genomics and proteomics",
+     2007,
+     "Frontiers in bioscience",
+     "https://doi.org/10.2741/2712"
+    ],
+    [
+     "A Stacking Ensemble Learning Framework for Genomic Prediction",
+     2021,
+     "Frontiers in Genetics",
+     "https://doi.org/10.3389/fgene.2021.600040"
+    ],
+    [
+     "Genomic Selection for Forest Tree Improvement: Methods, Achievements and Perspectives",
+     2020,
+     "Forests",
+     "https://doi.org/10.3390/f11111190"
+    ],
+    [
+     "Genomic selection in plant breeding: Key factors shaping two decades of progress",
+     2024,
+     "Molecular Plant",
+     "https://doi.org/10.1016/j.molp.2024.03.007"
+    ],
+    [
+     "lme4GS: An R-Package for Genomic Selection",
+     2021,
+     "Frontiers in Genetics",
+     "https://doi.org/10.3389/fgene.2021.680569"
+    ],
+    [
+     "Next-generation genomics in plant breeding: Integrating genomic selection, high-throughput phenotyping, and gene editing",
+     2025,
+     "International Journal of Advanced Biochemistry Research",
+     "https://doi.org/10.33545/26174693.2025.v9.i7sb.4753"
+    ],
+    [
+     "Integrated Approach in Genomic Selection to Accelerate Genetic Gain in Sugarcane",
+     2022,
+     "Plants",
+     "https://doi.org/10.3390/plants11162139"
+    ],
+    [
+     "Evolution of Genetics Organisations\u2019 Strategies through the Implementation of Genomic Selection: Learnings and Prospects",
+     2022,
+     "Agriculture",
+     "https://doi.org/10.3390/agriculture12101524"
+    ],
+    [
+     "Cropformer: An interpretable deep learning framework for crop genomic prediction",
+     2024,
+     "Plant Communications",
+     "https://doi.org/10.1016/j.xplc.2024.101223"
+    ]
+   ]
+  },
+  "C4": {
+   "theme": "C",
+   "query": "phylogenetic paired comparison bacterial GWAS sister isolates discordant",
+   "n": 17,
+   "top": [
+    [
+     "Multi-omics analysis identifies loci associated with pyrethroid resistance across sister species in the Anopheles gambiae species complex",
+     2026,
+     "BMC Genomics",
+     "https://doi.org/10.1186/s12864-026-13109-8"
+    ],
+    [
+     "Comparative and Functional Genomic Analysis of the Methanobrevibacter smithii Pan Genome",
+     2012,
+     "Open Scholarship Institutional Repository (Washington University in St. Louis)",
+     "https://doi.org/10.7936/k7hd7sp5"
+    ],
+    [
+     "Comparative genomics to probe virulence mechanisms and evolution in the coffee pathogen Hemileia vastatrix.",
+     2026,
+     "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+     "https://openalex.org/W7214268368"
+    ],
+    [
+     "Beyond the pan-genome: current perspectives on the functional and practical outcomes of the distributed genome hypothesis",
+     2020,
+     "Biochemical Society Transactions",
+     "https://doi.org/10.1042/bst20190713"
+    ],
+    [
+     "Statistical Methods, Analyses and Applications for Next-Generation Sequencing Studies.",
+     2015,
+     "Deep Blue (University of Michigan)",
+     "https://openalex.org/W3195817351"
+    ],
+    [
+     "Current Methods for Recombination Detection in Bacteria",
+     2022,
+     "International Journal of Molecular Sciences",
+     "https://doi.org/10.3390/ijms23116257"
+    ],
+    [
+     "Pangenome analysis of human and aquaculture Streptococcus agalactiae identifies integrative conjugative elements as major carriers of antimicrobial resistance asymmetry",
+     2026,
+     "Research Square",
+     "https://doi.org/10.21203/rs.3.rs-11578512/v1"
+    ],
+    [
+     "Identification de marques \u00e9pig\u00e9n\u00e9tiques marqueurs de pr\u00e9disposition aux maladies m\u00e9taboliques",
+     2018,
+     "HAL",
+     "https://openalex.org/W2950722132"
+    ],
+    [
+     "Extant variation in the maize pan-genome",
+     2019,
+     "University of Minnesota Digital Conservancy (University of Minnesota)",
+     "https://openalex.org/W2969778641"
+    ],
+    [
+     "Epistatic regulation of an adaptive phenotype increases population resilience to fluctuating environments",
+     2025,
+     "VBN Forskningsportal (Aalborg Universitet)",
+     "https://openalex.org/W7111527519"
+    ],
+    [
+     "Investigating the effect of Bifidobacterium on the host intestinal epithelium in health and disease",
+     2017,
+     "UEA Digital Repository (University of East Anglia)",
+     "https://openalex.org/W2940042602"
+    ],
+    [
+     "Looking at the present to gain knowledge on the past: what might be the primeval function of the phytochelatin synthase enzyme?",
+     2017,
+     "CINECA IRIS Institutial research information system (University of Pisa)",
+     "https://openalex.org/W2784367686"
+    ],
+    [
+     "Emerging Frontiers in the Study of Molecular Evolution",
+     2020,
+     "Journal of Molecular Evolution",
+     "https://doi.org/10.1007/s00239-020-09932-6"
+    ],
+    [
+     "The genetics of contemporary evolution in an invasive perennial sunflower",
+     2017,
+     "cIRcle (University of British Columbia)",
+     "https://doi.org/10.14288/1.0347673"
+    ],
+    [
+     "LTRpred2:De novo annotation of intact LTR-retrotransposons across the Eukaryotic Tree of Life",
+     2024,
+     "Discovery Research Portal (University of Dundee)",
+     "https://openalex.org/W7112553547"
+    ]
+   ]
+  },
+  "C5": {
+   "theme": "C",
+   "query": "active learning spurious correlation confounding disambiguating examples",
+   "n": 434,
+   "top": [
+    [
+     "The Clever Hans Mirage: A Comprehensive Survey on Spurious Correlations in Machine Learning",
+     2024,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2402.12715"
+    ],
+    [
+     "The pragmatic frames of spurious correlations in machine learning: Interpreting how and why they matter",
+     2026,
+     "Big Data & Society",
+     "https://doi.org/10.1177/20539517261447575"
+    ],
+    [
+     "Disambiguating brain functional connectivity",
+     2018,
+     "NeuroImage",
+     "https://doi.org/10.1016/j.neuroimage.2018.01.053"
+    ],
+    [
+     "Active Learning - An Explicit Treatment of Unreliable Parameters",
+     2008,
+     "ERA",
+     "https://openalex.org/W2150892595"
+    ],
+    [
+     "Causally Robust Reward Learning from Reason-Augmented Preference Feedback",
+     2026,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2603.04861"
+    ],
+    [
+     "Advanced deep active learning & data subset selection: unifying principles with information-theory intuitions",
+     2023,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.5287/ora-koewoxvaw"
+    ],
+    [
+     "Conceptual challenges for interpretable machine learning",
+     2022,
+     "Synthese",
+     "https://doi.org/10.1007/s11229-022-03485-5"
+    ],
+    [
+     "Simple Plans or Sophisticated Habits? State, Transition and Learning Interactions in the Two-Step Task",
+     2015,
+     "PLoS Computational Biology",
+     "https://doi.org/10.1371/journal.pcbi.1004648"
+    ],
+    [
+     "Learning by Watching: A Review of Video-Based Learning Approaches for Robot Manipulation",
+     2025,
+     "IEEE Access",
+     "https://doi.org/10.1109/access.2025.3624723"
+    ],
+    [
+     "Learning-related representational changes reveal dissociable integration and separation signatures in the hippocampus and prefrontal cortex",
+     2015,
+     "Nature Communications",
+     "https://doi.org/10.1038/ncomms9151"
+    ],
+    [
+     "Hyperbolic Deep Reinforcement Learning",
+     2022,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2210.01542"
+    ],
+    [
+     "Chroma-VAE: Mitigating Shortcut Learning with Generative Classifiers",
+     2022,
+     "neural information processing systems",
+     "https://doi.org/10.52202/068431-1480"
+    ],
+    [
+     "Why Online Reinforcement Learning is Causal",
+     2024,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2403.04221"
+    ],
+    [
+     "Learning Human Proxy Functions to Optimize Machine Learning Systems for Sociotechnical Context",
+     2023,
+     "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+     "https://openalex.org/W7112027944"
+    ],
+    [
+     "Knowledge Graphs Meet Multi-Modal Learning: A Comprehensive Survey",
+     2024,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.2402.05391"
+    ]
+   ]
+  },
+  "C6": {
+   "theme": "C",
+   "query": "optimal experimental design sample selection residualized population structure D-optimal genotypes",
+   "n": 31057,
+   "top": [
+    [
+     "Training set optimization under population structure in genomic selection",
+     2014,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-014-2418-4"
+    ],
+    [
+     "Optimal Design for a Causal Structure",
+     2019,
+     "Lincoln (University of Nebraska)",
+     "https://openalex.org/W2968129261"
+    ],
+    [
+     "A hybrid deep learning-based approach for optimal genotype by environment selection",
+     2024,
+     "Frontiers in Artificial Intelligence",
+     "https://doi.org/10.3389/frai.2024.1312115"
+    ],
+    [
+     "Optimal Experimental Design of Field Trials using Differential Evolution",
+     2017,
+     "arXiv (Cornell University)",
+     "https://doi.org/10.48550/arxiv.1702.00815"
+    ],
+    [
+     "Optimising Genomic Selection in Wheat: Effect of Marker Density, Population Size and Population Structure on Prediction Accuracy",
+     2018,
+     "G3 Genes Genomes Genetics",
+     "https://doi.org/10.1534/g3.118.200311"
+    ],
+    [
+     "Estimating the optimal number of samples to determine the effective population size in livestock",
+     2025,
+     "Frontiers in Genetics",
+     "https://doi.org/10.3389/fgene.2025.1588986"
+    ],
+    [
+     "Training Population Optimization for Genomic Selection",
+     2019,
+     "The Plant Genome",
+     "https://doi.org/10.3835/plantgenome2019.04.0028"
+    ],
+    [
+     "Optimum design of family structure and allocation of resources in association mapping with lines from multiple crosses",
+     2012,
+     "Heredity",
+     "https://doi.org/10.1038/hdy.2012.63"
+    ],
+    [
+     "Genomic Prediction in Maize Breeding Populations with Genotyping-by-Sequencing",
+     2013,
+     "G3 Genes Genomes Genetics",
+     "https://doi.org/10.1534/g3.113.008227"
+    ],
+    [
+     "Genotyping-by-sequencing and genomic selection applications in hexaploid triticale",
+     2021,
+     "G3 Genes Genomes Genetics",
+     "https://doi.org/10.1093/g3journal/jkab413"
+    ],
+    [
+     "How Population Structure Impacts Genomic Selection Accuracy in Cross-Validation: Implications for Practical Breeding",
+     2020,
+     "Frontiers in Plant Science",
+     "https://doi.org/10.3389/fpls.2020.592977"
+    ],
+    [
+     "A comparison of methods for training population optimization in genomic selection",
+     2023,
+     "Theoretical and Applied Genetics",
+     "https://doi.org/10.1007/s00122-023-04265-6"
+    ],
+    [
+     "STPGA: Selection of training populations with a genetic algorithm",
+     2017,
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     "https://doi.org/10.1101/111989"
+    ],
+    [
+     "Optimizing Low-Cost Genotyping and Imputation Strategies for Genomic Selection in Atlantic Salmon",
+     2019,
+     "G3 Genes Genomes Genetics",
+     "https://doi.org/10.1534/g3.119.400800"
+    ],
+    [
+     "Determining the Optimal Age For Selection by Modelling the Age-Related Trends in Genetic Parameters in Eucalyptus Hybrid Populations",
+     2009,
+     "Silvae genetica/Silvae Genetica",
+     "https://doi.org/10.1515/sg-2009-0014"
+    ]
+   ]
+  }
+ }
+}

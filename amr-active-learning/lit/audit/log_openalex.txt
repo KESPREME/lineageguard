@@ -1,0 +1,18 @@
+openalex T1a 16737 
+openalex T1b 7662 
+openalex T1c 10697 
+openalex T1d 6672 
+openalex T2a 771 
+openalex T2b 52180 
+openalex T3a 69566 
+openalex T3b 31 
+openalex T4a 18764 
+openalex T4b 3497 
+openalex C1 152834 
+openalex C2 81 
+openalex C3 68259 
+openalex C4 17 
+openalex C5 434 
+openalex C6 31057 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

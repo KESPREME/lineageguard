@@ -1,0 +1,24 @@
+PILOT PAIR = ciprofloxacin
+pseudo-target clades = ['clade_2', 'training', 'clade_3'] (all eligible: ['clade_2', 'clade_3', 'training', 'val'])
+probe committee fit wall = 3.86s
+m0 grid (B1 random, 2 seeds/clade)...
+  m0=25 mean random gain(B50-B0)=0.0978
+  m0=50 mean random gain(B50-B0)=0.1165
+  m0=100 mean random gain(B50-B0)=0.1324
+LOCKED m0=100
+clade=clade_2 seed=11 done (92s)
+clade=clade_2 seed=23 done (89s)
+clade=clade_2 seed=37 done (90s)
+clade=clade_2 seed=53 done (91s)
+clade=clade_2 seed=71 done (195s)
+clade=training seed=11 done (78s)
+clade=training seed=23 done (79s)
+clade=training seed=37 done (78s)
+clade=training seed=53 done (340s)
+clade=training seed=71 done (84s)
+clade=clade_3 seed=11 done (99s)
+clade=clade_3 seed=23 done (98s)
+clade=clade_3 seed=37 done (100s)
+clade=clade_3 seed=53 done (107s)
+clade=clade_3 seed=71 done (101s)
+PILOT_DONE total_wall=1726s peak_rss=1.71GiB

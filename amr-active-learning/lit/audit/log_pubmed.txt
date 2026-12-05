@@ -1,0 +1,18 @@
+pubmed T1a 2 
+pubmed T1b 0 
+pubmed T1c 10 
+pubmed T1d 0 
+pubmed T2a 10 
+pubmed T2b 6 
+pubmed T3a 41 
+pubmed T3b 16 
+pubmed T4a 1 
+pubmed T4b 7 
+pubmed C1 23 
+pubmed C2 114 
+pubmed C3 1 
+pubmed C4 5 
+pubmed C5 23 
+pubmed C6 7 
+/workspace/lineageguard/al_redesign/lit/audit/audit.py:109: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  json.dump(dict(source=src,utc=datetime.datetime.utcnow().isoformat(),results=res),open(f"res_{src}.json","w"),indent=1)

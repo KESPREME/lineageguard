@@ -1,0 +1,44 @@
+Q: Biased sampling driven by bacterial population structure con 
+  -> 10.1371/journal.pbio.3003539 | Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobia | PLoS Biol | 2025 | Yu Y, Wheeler NE, Barquist L. | PMID 41401143
+Q: Developing an in silico minimum inhibitory concentration pan 
+  -> 10.1038/s41598-017-18972-w | Developing an in silico minimum inhibitory concentration panel test for Klebsiella pneumoniae. | Sci Rep | 2018 | Nguyen M, Brettin T, Long SW, Musser JM, Olsen RJ, Olson R,  | PMID 29323230
+Q: Optimising machine learning prediction of minimum inhibitory 
+  -> 10.1099/mgen.0.001222 | Optimising machine learning prediction of minimum inhibitory concentrations in &lt;i&gt;Klebsiella pneumoniae& | Microb Genom | 2024 | Batisti Biffignandi G, Chindelevitch L, Corbella M, Feil EJ, | PMID 38529944
+Q: Piperacillin/tazobactam-resistant, cephalosporin-susceptible 
+  -> 10.1099/mgen.0.000789 | Piperacillin/tazobactam-resistant, cephalosporin-susceptible <i>Escherichia coli</i> bloodstream infections ar | Microb Genom | 2022 | Edwards T, Heinz E, van Aartsen J, Howard A, Roberts P, Corl | PMID 35404783
+Q: Reconciling the potentially irreconcilable? Genotypic and ph 
+  -> 10.1128/aac.02026-19 | Reconciling the Potentially Irreconcilable? Genotypic and Phenotypic Amoxicillin-Clavulanate Resistance in <i> | Antimicrob Agents Chemother | 2020 | Davies TJ, Stoesser N, Sheppard AE, Abuoun M, Fowler P, Swan | PMID 32205351
+Q: Assessing computational predictions of antimicrobial resista 
+  -> 10.1093/bib/bbae206 | Assessing computational predictions of antimicrobial resistance phenotypes from microbial genomes. | Brief Bioinform | 2024 | Hu K, Meyer F, Deng ZL, Asgari E, Kuo TH, Münch PC, McHardy  | PMID 38706320
+Q: Explainable Deep Learning Approach for Multilabel Classifica 
+  -> None | Rapid Fire Presentations | Global Spine Journal | 2025 |  | PMID None
+Q: Resistance to piperacillin/tazobactam in Escherichia coli re 
+  -> 10.1093/jac/dkz349 | Resistance to piperacillin/tazobactam in Escherichia coli resulting from extensive IS26-associated gene amplif | J Antimicrob Chemother | 2019 | Hansen KH, Andreasen MR, Pedersen MS, Westh H, Jelsbak L, Sc | PMID 31411684
+Q: Extensive Gene Amplification as a Mechanism for Piperacillin 
+  -> 10.1128/mbio.00583-18 | Extensive Gene Amplification as a Mechanism for Piperacillin-Tazobactam Resistance in Escherichia coli. | mBio | 2018 | Schechter LM, Creely DP, Garner CD, Shortridge D, Nguyen H,  | PMID 29691340
+Q: Breaking Down the Breakpoints: Rationale for the 2022 Clinic 
+  -> 10.1093/cid/ciac688 | Breaking Down the Breakpoints: Rationale for the 2022 Clinical and Laboratory Standards Institute Revised Pipe | Clin Infect Dis | 2023 | Tamma PD, Harris PNA, Mathers AJ, Wenzler E, Humphries RM. | PMID 36001445
+Q: Overview of changes in the Clinical and Laboratory Standards 
+  -> 10.1128/jcm.01623-23 | Overview of changes in the Clinical and Laboratory Standards Institute Performance Standards for Antimicrobial | J Clin Microbiol | 2025 | Schuetz AN, Ferrell A, Hindler JA, Humphries R, Bobenchik AM | PMID 40772786
+Q: Confidence-based prediction of antibiotic resistance at the  
+  -> 10.1128/mbio.03431-25 | Confidence-based prediction of antibiotic resistance at the patient level. | mBio | 2026 | Inda-Díaz JS, Johnning A, Hessel M, Sjöberg A, Lokrantz A, H | PMID 41575464
+Q: Bridging generalizability and reproducibility in machine lea 
+  -> 10.1128/msphere.00647-26 | Bridging generalizability and reproducibility in machine learning-based antimicrobial resistance prediction. | mSphere | 2026 | Elseifi N, Rogers H, Ferraro M, Boucher C. | PMID 42992836
+Q: Neural networks combining curated resistance genes and genom 
+  -> 10.3389/fbinf.2026.1885813 | A comparative analysis of graph neural networks and classical machine learning for carbapenem-resistance predi | Front Bioinform | 2026 | Shaik IS, Sarmadi M. | PMID 42865492
+Q: Predictive power of whole-genome sequencing for antimicrobia 
+  -> 10.3389/fcimb.2026.1859508 | Harnessing interpretable deep learning to predict resistance in &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt;. | Front Cell Infect Microbiol | 2026 | Araujo NDMF, Chagas MDS, Santos MF, Pereira RFA, Brum RC, Pi | PMID 42291306
+Q: Estimating the effect of antimicrobial resistance genes on m 
+  -> 10.1101/2024.05.15.24307162 | Estimating the effect of antimicrobial resistance genes on minimum inhibitory concentration in<i>Escherichia c | None | 2024 | Lipworth S, Chau K, Oakley S, Barrett L, Crook D, Peto T, Wa | PMID None
+Q: Carbapenem and cefoxitin resistance of Klebsiella pneumoniae 
+  -> 10.3390/antibiotics15010037 | Antibiotic Resistance in <i>Klebsiella pneumoniae</i> and Related Enterobacterales: Molecular Mechanisms, Mobi | Antibiotics (Basel) | 2026 | Zdarska V, Arcari G, Kolar M, Mlynarcik P. | PMID 41594074
+Q: Learning with noisy labels Natarajan Dhillon Ravikumar Tewar 
+  -> None |  | None | None |  | PMID None
+Q: Making deep neural networks robust to label noise: a loss co 
+  -> 10.1371/journal.pone.0359526 | A coarse-to-fine modulation classification scheme utilizing Transformers and Liquid Neural Networks for Smart  | PLoS One | 2026 | Hu F, Huang Y, Lin X, Huang G. | PMID 42932332
+Q: Prediction of antimicrobial resistance in Gram-negative bact 
+  -> 10.3389/fgene.2025.1651917 | aiGeneR 3.0: an enhanced deep network model for resistant strain identification and multi-drug resistance pred | Front Genet | 2025 | Nayak DSK, Pati A, Panigrahi A, Khan M, Alabdullah B, Sahoo  | PMID 41199746
+Q: Uncovering species- and drug-class-specific antimicrobial re 
+  -> 10.1093/bib/bbag451 | Uncovering species- and drug-class-specific antimicrobial resistance mechanisms from large-scale whole-genome  | Brief Bioinform | 2026 | Cheon NJ, Cuong Nguyen X, Unno T. | PMID 42658718
+Q: Rationale for revised cefepime breakpoints Enterobacteriacea 
+  -> 10.3390/pharmaceutics18111349 | Aztreonam-Avibactam (Emblaveo&lt;sup&gt;®&lt;/sup&gt;) for Carbapenem-Resistant and Metallo-β-Lactamase-Produc | Pharmaceutics | 2026 | Ritiu SA, Wellmann N, Popovici SE, Baloi A, Papurica M, Toma | PMID 43093634

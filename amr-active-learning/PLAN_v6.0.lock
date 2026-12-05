@@ -1,0 +1,10 @@
+file: PLAN_v6.0.md
+sha256: d29adddce69acf11159903b3731abbcdfe1fd0434ade797deee95331d235aee8
+catalogue_lists: v6/catalogue_lists.tsv
+catalogue_lists_sha256: a123e9335be4937b0249c8a446aa10a057b59785ce5fc3bbf3d22e1e0556fb2a
+dryrun_report: v6/dryrun_schema_report.txt
+dryrun_sha256: a69553fa209484ad5d68f676c97265a74340611faf56b1ca66bf87ada955ca3e
+lgal_commit: aba06b34bfde39b00abdb5b4d6f968583a73f158
+locked_at: 2026-12-02 19:13:03 IST (UTC+05:30)
+status: pre-registered internal development study (PLAN_v6.0 §0). Not confirmatory. No retroactive upgrade.
+note: locked after the §10 checklist. Sealed outer labels were not opened. No 60-seed evaluation was started at lock.

@@ -1,0 +1,2808 @@
+{
+ "pairs": {
+  "kp:amikacin": {
+   "species": "kp",
+   "drug": "amikacin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 389,
+     "S": 65
+    },
+    "clade_2": {
+     "R": 64,
+     "S": 375
+    },
+    "clade_3": {
+     "R": 97,
+     "S": 380
+    },
+    "clade_4": {
+     "R": 36,
+     "S": 605
+    },
+    "training": {
+     "R": 243,
+     "S": 100
+    },
+    "val": {
+     "R": 31,
+     "S": 315
+    }
+   },
+   "n_labelled_clade_rows": 2011,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 454,
+     "R": 389,
+     "S": 65
+    },
+    "clade_2": {
+     "n": 439,
+     "R": 64,
+     "S": 375
+    },
+    "clade_3": {
+     "n": 477,
+     "R": 97,
+     "S": 380
+    },
+    "clade_4": {
+     "n": 641,
+     "R": 36,
+     "S": 605
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 343,
+     "R": 243,
+     "S": 100
+    },
+    "val": {
+     "n": 346,
+     "R": 31,
+     "S": 315
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.00405,
+     "between_median": 0.3842,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.29335,
+     "between_median": 0.3596,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.2846,
+     "between_median": 0.37615,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.002225,
+     "between_median": 0.39885,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 6,
+    "n_amr_cols": 67,
+    "det_pattern": "(aac|aph|ant|aad|arma|rmt|npma)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "aacA4",
+     "ant1",
+     "aadB",
+     "ant1_1",
+     "rmtB",
+     "ant1_2"
+    ],
+    "counts": {
+     "R+": 774,
+     "N": 0,
+     "U?": 1237
+    }
+   },
+   "screen": {
+    "drug": "amikacin",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 3,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1557,
+      "n_pool": 318,
+      "n_test": 136,
+      "prev_test": 0.8455882352941176,
+      "prev_clade": 0.8568281938325991,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.29955947136563876,
+       "dprev": 0.011239958538481476,
+       "constrained_ok": true,
+       "n_clusters": 243
+      },
+      "zs_auroc": 0.7262939958592133,
+      "zs_nauprc": 0.470523892559295,
+      "oracle_nauprc": 0.16146135109964002,
+      "aug_oracle_nauprc": 0.5323561019440901,
+      "aug_auroc": 0.7213250517598343,
+      "oracle_gap": -0.30906254145965495,
+      "aug_gap": 0.06183220938479511
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1572,
+      "n_pool": 307,
+      "n_test": 132,
+      "prev_test": 0.17424242424242425,
+      "prev_clade": 0.14578587699316628,
+      "split": {
+       "draw": 1,
+       "test_frac": 0.30068337129840544,
+       "dprev": 0.028456547249257974,
+       "constrained_ok": true,
+       "n_clusters": 92
+      },
+      "zs_auroc": 0.6996410051854807,
+      "zs_nauprc": 0.16773102524621478,
+      "oracle_nauprc": 0.15183166998979417,
+      "aug_oracle_nauprc": 0.14449880177749835,
+      "aug_auroc": 0.7064220183486238,
+      "oracle_gap": -0.01589935525642061,
+      "aug_gap": -0.023232223468716423
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1534,
+      "n_pool": 334,
+      "n_test": 143,
+      "prev_test": 0.18181818181818182,
+      "prev_clade": 0.20335429769392033,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.29979035639413,
+       "dprev": 0.021536115875738504,
+       "constrained_ok": true,
+       "n_clusters": 169
+      },
+      "zs_auroc": 0.8021038790269559,
+      "zs_nauprc": 0.364684209581537,
+      "oracle_nauprc": 0.3934217796492021,
+      "aug_oracle_nauprc": 0.518350011244346,
+      "aug_auroc": 0.8293885601577909,
+      "oracle_gap": 0.028737570067665086,
+      "aug_gap": 0.15366580166280897
+     }
+    ],
+    "med_zs_auroc": 0.7262939958592133,
+    "med_zs_nauprc": 0.364684209581537,
+    "med_oracle_gap": -0.01589935525642061,
+    "med_aug_gap": 0.06183220938479511,
+    "pass_auroc": true,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 52.051642656326294
+  },
+  "kp:cefepime": {
+   "species": "kp",
+   "drug": "cefepime",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 367,
+     "S": 26
+    },
+    "clade_2": {
+     "R": 202,
+     "S": 148
+    },
+    "clade_3": {
+     "R": 219,
+     "S": 94
+    },
+    "clade_4": {
+     "R": 321,
+     "S": 200
+    },
+    "training": {
+     "R": 223,
+     "S": 18
+    },
+    "val": {
+     "R": 172,
+     "S": 126
+    }
+   },
+   "n_labelled_clade_rows": 1577,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 393,
+     "R": 367,
+     "S": 26
+    },
+    "clade_2": {
+     "n": 350,
+     "R": 202,
+     "S": 148
+    },
+    "clade_3": {
+     "n": 313,
+     "R": 219,
+     "S": 94
+    },
+    "clade_4": {
+     "n": 521,
+     "R": 321,
+     "S": 200
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 241,
+     "R": 223,
+     "S": 18
+    },
+    "val": {
+     "n": 298,
+     "R": 172,
+     "S": 126
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.0043,
+     "between_median": 0.38765,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.29045,
+     "between_median": 0.3595,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.2848,
+     "between_median": 0.37575,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0021,
+     "between_median": 0.4143,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 9,
+    "n_amr_cols": 67,
+    "det_pattern": "(ctx-m|ctxm|kpc|ndm|vim|imp-|oxa-48|oxa48|cmy|dha)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "dhaK_1",
+     "dhaM",
+     "dhaL",
+     "ndmA",
+     "dhaT",
+     "dhaB",
+     "dhaK_2",
+     "dhaR",
+     "dhaL_1"
+    ],
+    "counts": {
+     "R+": 1577,
+     "N": 0,
+     "U?": 0
+    }
+   },
+   "screen": {
+    "drug": "cefepime",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 3,
+    "rows": [
+     {
+      "clade": "clade_2",
+      "n_source": 1227,
+      "n_pool": 242,
+      "n_test": 108,
+      "prev_test": 0.5277777777777778,
+      "prev_clade": 0.5771428571428572,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.30857142857142855,
+       "dprev": 0.04936507936507939,
+       "constrained_ok": true,
+       "n_clusters": 87
+      },
+      "zs_auroc": 0.848641210870313,
+      "zs_nauprc": 0.7459054414996827,
+      "oracle_nauprc": 0.7505738494529824,
+      "aug_oracle_nauprc": 0.814447886799142,
+      "aug_auroc": 0.893360853113175,
+      "oracle_gap": 0.0046684079532997025,
+      "aug_gap": 0.0685424452994593
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1264,
+      "n_pool": 217,
+      "n_test": 96,
+      "prev_test": 0.7395833333333334,
+      "prev_clade": 0.6996805111821086,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.30670926517571884,
+       "dprev": 0.03990282215122476,
+       "constrained_ok": true,
+       "n_clusters": 103
+      },
+      "zs_auroc": 0.9385915492957746,
+      "zs_nauprc": 0.9099843604235198,
+      "oracle_nauprc": 0.8613315278604144,
+      "aug_oracle_nauprc": 0.8707405991045807,
+      "aug_auroc": 0.9335211267605634,
+      "oracle_gap": -0.048652832563105375,
+      "aug_gap": -0.03924376131893914
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1056,
+      "n_pool": 365,
+      "n_test": 156,
+      "prev_test": 0.6602564102564102,
+      "prev_clade": 0.6161228406909789,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.29942418426103645,
+       "dprev": 0.04413356956543135,
+       "constrained_ok": true,
+       "n_clusters": 285
+      },
+      "zs_auroc": 0.48488734200403005,
+      "zs_nauprc": 0.03881137813719891,
+      "oracle_nauprc": 0.4842339349443953,
+      "aug_oracle_nauprc": 0.5747743833674602,
+      "aug_auroc": 0.7461073456677048,
+      "oracle_gap": 0.4454225568071964,
+      "aug_gap": 0.5359630052302613
+     }
+    ],
+    "med_zs_auroc": 0.848641210870313,
+    "med_zs_nauprc": 0.7459054414996827,
+    "med_oracle_gap": 0.0046684079532997025,
+    "med_aug_gap": 0.0685424452994593,
+    "pass_auroc": true,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 38.01573872566223
+  },
+  "kp:cefoxitin": {
+   "species": "kp",
+   "drug": "cefoxitin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 303,
+     "S": 36
+    },
+    "clade_2": {
+     "R": 116,
+     "S": 198
+    },
+    "clade_3": {
+     "R": 71,
+     "S": 209
+    },
+    "clade_4": {
+     "R": 406,
+     "S": 163
+    },
+    "training": {
+     "R": 166,
+     "S": 41
+    },
+    "val": {
+     "R": 75,
+     "S": 195
+    }
+   },
+   "n_labelled_clade_rows": 1502,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 339,
+     "R": 303,
+     "S": 36
+    },
+    "clade_2": {
+     "n": 314,
+     "R": 116,
+     "S": 198
+    },
+    "clade_3": {
+     "n": 280,
+     "R": 71,
+     "S": 209
+    },
+    "clade_4": {
+     "n": 569,
+     "R": 406,
+     "S": 163
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 207,
+     "R": 166,
+     "S": 41
+    },
+    "val": {
+     "n": 270,
+     "R": 75,
+     "S": 195
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.0045,
+     "between_median": 0.38755,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.2894,
+     "between_median": 0.3593,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.2828,
+     "between_median": 0.37325,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0018,
+     "between_median": 0.39735,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 13,
+    "n_amr_cols": 67,
+    "det_pattern": "(cmy|dha|fox|acc|mox|act-|kpc|ndm|vim|imp-|oxa-48|oxa48)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "dhaK_1",
+     "dhaM",
+     "dhaL",
+     "ndmA",
+     "dhaT",
+     "moxC",
+     "dhaB",
+     "dhaK_2",
+     "accD",
+     "dhaR",
+     "accB_2",
+     "accC_2",
+     "dhaL_1"
+    ],
+    "counts": {
+     "R+": 1502,
+     "N": 0,
+     "U?": 0
+    }
+   },
+   "screen": {
+    "drug": "cefoxitin",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 3,
+    "rows": [
+     {
+      "clade": "clade_2",
+      "n_source": 1188,
+      "n_pool": 211,
+      "n_test": 103,
+      "prev_test": 0.33980582524271846,
+      "prev_clade": 0.36942675159235666,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.32802547770700635,
+       "dprev": 0.0296209263496382,
+       "constrained_ok": true,
+       "n_clusters": 79
+      },
+      "zs_auroc": 0.6327731092436975,
+      "zs_nauprc": 0.4134563850652371,
+      "oracle_nauprc": 0.40684751333772234,
+      "aug_oracle_nauprc": 0.5007123953578028,
+      "aug_auroc": 0.6941176470588235,
+      "oracle_gap": -0.006608871727514731,
+      "aug_gap": 0.08725601029256569
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1222,
+      "n_pool": 196,
+      "n_test": 84,
+      "prev_test": 0.21428571428571427,
+      "prev_clade": 0.25357142857142856,
+      "split": {
+       "draw": 1,
+       "test_frac": 0.3,
+       "dprev": 0.039285714285714285,
+       "constrained_ok": true,
+       "n_clusters": 89
+      },
+      "zs_auroc": 0.5749158249158249,
+      "zs_nauprc": 0.3050396226468032,
+      "oracle_nauprc": 0.25485360214555164,
+      "aug_oracle_nauprc": 0.3224984038219979,
+      "aug_auroc": 0.6691919191919192,
+      "oracle_gap": -0.05018602050125154,
+      "aug_gap": 0.017458781175194726
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 933,
+      "n_pool": 398,
+      "n_test": 171,
+      "prev_test": 0.6666666666666666,
+      "prev_clade": 0.7135325131810193,
+      "split": {
+       "draw": 4,
+       "test_frac": 0.30052724077328646,
+       "dprev": 0.04686584651435266,
+       "constrained_ok": true,
+       "n_clusters": 313
+      },
+      "zs_auroc": 0.6301939058171746,
+      "zs_nauprc": 0.4010911526152306,
+      "oracle_nauprc": 0.8573537941438635,
+      "aug_oracle_nauprc": 0.8820715191358899,
+      "aug_auroc": 0.9182825484764543,
+      "oracle_gap": 0.4562626415286329,
+      "aug_gap": 0.4809803665206593
+     }
+    ],
+    "med_zs_auroc": 0.6301939058171746,
+    "med_zs_nauprc": 0.4010911526152306,
+    "med_oracle_gap": -0.006608871727514731,
+    "med_aug_gap": 0.08725601029256569,
+    "pass_auroc": true,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 34.28246521949768
+  },
+  "kp:gentamicin": {
+   "species": "kp",
+   "drug": "gentamicin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 170,
+     "S": 284
+    },
+    "clade_2": {
+     "R": 252,
+     "S": 300
+    },
+    "clade_3": {
+     "R": 351,
+     "S": 242
+    },
+    "clade_4": {
+     "R": 426,
+     "S": 226
+    },
+    "training": {
+     "R": 229,
+     "S": 117
+    },
+    "val": {
+     "R": 157,
+     "S": 304
+    }
+   },
+   "n_labelled_clade_rows": 2251,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 454,
+     "R": 170,
+     "S": 284
+    },
+    "clade_2": {
+     "n": 552,
+     "R": 252,
+     "S": 300
+    },
+    "clade_3": {
+     "n": 593,
+     "R": 351,
+     "S": 242
+    },
+    "clade_4": {
+     "n": 652,
+     "R": 426,
+     "S": 226
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 346,
+     "R": 229,
+     "S": 117
+    },
+    "val": {
+     "n": 461,
+     "R": 157,
+     "S": 304
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.00405,
+     "between_median": 0.38345,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.29335,
+     "between_median": 0.3597,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.28575,
+     "between_median": 0.3757,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.00225,
+     "between_median": 0.39675,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 6,
+    "n_amr_cols": 67,
+    "det_pattern": "(aac|aph|ant|aad|arma|rmt|npma)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "aacA4",
+     "ant1",
+     "aadB",
+     "ant1_1",
+     "rmtB",
+     "ant1_2"
+    ],
+    "counts": {
+     "R+": 859,
+     "N": 0,
+     "U?": 1392
+    }
+   },
+   "screen": {
+    "drug": "gentamicin",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 4,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1797,
+      "n_pool": 318,
+      "n_test": 136,
+      "prev_test": 0.36764705882352944,
+      "prev_clade": 0.3744493392070485,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.29955947136563876,
+       "dprev": 0.006802280383519044,
+       "constrained_ok": true,
+       "n_clusters": 244
+      },
+      "zs_auroc": 0.5823255813953488,
+      "zs_nauprc": 0.14423040864925343,
+      "oracle_nauprc": 0.44018558944350844,
+      "aug_oracle_nauprc": 0.42936310275027234,
+      "aug_auroc": 0.683953488372093,
+      "oracle_gap": 0.295955180794255,
+      "aug_gap": 0.28513269410101894
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1699,
+      "n_pool": 386,
+      "n_test": 166,
+      "prev_test": 0.43373493975903615,
+      "prev_clade": 0.45652173913043476,
+      "split": {
+       "draw": 3,
+       "test_frac": 0.3007246376811594,
+       "dprev": 0.022786799371398603,
+       "constrained_ok": true,
+       "n_clusters": 110
+      },
+      "zs_auroc": 0.8625886524822697,
+      "zs_nauprc": 0.7156989000512263,
+      "oracle_nauprc": 0.6375440384042731,
+      "aug_oracle_nauprc": 0.7882357339364354,
+      "aug_auroc": 0.8874113475177305,
+      "oracle_gap": -0.07815486164695318,
+      "aug_gap": 0.07253683388520915
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1658,
+      "n_pool": 415,
+      "n_test": 178,
+      "prev_test": 0.5561797752808989,
+      "prev_clade": 0.5919055649241147,
+      "split": {
+       "draw": 10,
+       "test_frac": 0.30016863406408095,
+       "dprev": 0.03572578964321582,
+       "constrained_ok": true,
+       "n_clusters": 213
+      },
+      "zs_auroc": 0.9685462217107786,
+      "zs_nauprc": 0.8812642966142925,
+      "oracle_nauprc": 0.9623182081475412,
+      "aug_oracle_nauprc": 0.9649875558780976,
+      "aug_auroc": 0.975962153177343,
+      "oracle_gap": 0.0810539115332487,
+      "aug_gap": 0.08372325926380508
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1599,
+      "n_pool": 456,
+      "n_test": 196,
+      "prev_test": 0.6173469387755102,
+      "prev_clade": 0.6533742331288344,
+      "split": {
+       "draw": 1,
+       "test_frac": 0.3006134969325153,
+       "dprev": 0.03602729435332419,
+       "constrained_ok": true,
+       "n_clusters": 336
+      },
+      "zs_auroc": 0.9620936639118457,
+      "zs_nauprc": 0.9554132973364331,
+      "oracle_nauprc": 0.9547783635960582,
+      "aug_oracle_nauprc": 0.9594293155411573,
+      "aug_auroc": 0.9672727272727273,
+      "oracle_gap": -0.0006349337403749322,
+      "aug_gap": 0.004016018204724192
+     }
+    ],
+    "med_zs_auroc": 0.9123411581970577,
+    "med_zs_nauprc": 0.7984815983327593,
+    "med_oracle_gap": 0.040209488896436885,
+    "med_aug_gap": 0.07813004657450712,
+    "pass_auroc": false,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 61.31165957450867
+  },
+  "kp:imipenem": {
+   "species": "kp",
+   "drug": "imipenem",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 352,
+     "S": 99
+    },
+    "clade_2": {
+     "R": 92,
+     "S": 301
+    },
+    "clade_3": {
+     "R": 66,
+     "S": 342
+    },
+    "clade_4": {
+     "R": 204,
+     "S": 429
+    },
+    "training": {
+     "R": 281,
+     "S": 96
+    },
+    "val": {
+     "R": 38,
+     "S": 324
+    }
+   },
+   "n_labelled_clade_rows": 1885,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 451,
+     "R": 352,
+     "S": 99
+    },
+    "clade_2": {
+     "n": 393,
+     "R": 92,
+     "S": 301
+    },
+    "clade_3": {
+     "n": 408,
+     "R": 66,
+     "S": 342
+    },
+    "clade_4": {
+     "n": 633,
+     "R": 204,
+     "S": 429
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 377,
+     "R": 281,
+     "S": 96
+    },
+    "val": {
+     "n": 362,
+     "R": 38,
+     "S": 324
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.00415,
+     "between_median": 0.38545,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.2915,
+     "between_median": 0.35945,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.2883,
+     "between_median": 0.37655,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0023,
+     "between_median": 0.39705,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 1,
+    "n_amr_cols": 67,
+    "det_pattern": "(kpc|ndm|vim|imp-|oxa-48|oxa48|oxa-181|oxa-232|carbapenem)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "ndmA"
+    ],
+    "counts": {
+     "R+": 1801,
+     "N": 0,
+     "U?": 84
+    }
+   },
+   "screen": {
+    "drug": "imipenem",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 4,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1434,
+      "n_pool": 315,
+      "n_test": 136,
+      "prev_test": 0.8235294117647058,
+      "prev_clade": 0.7804878048780488,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30155210643015523,
+       "dprev": 0.043041606886657036,
+       "constrained_ok": true,
+       "n_clusters": 243
+      },
+      "zs_auroc": 0.9341517857142857,
+      "zs_nauprc": 0.874203425262731,
+      "oracle_nauprc": 0.872970100118201,
+      "aug_oracle_nauprc": 0.905444101617185,
+      "aug_auroc": 0.9460565476190477,
+      "oracle_gap": -0.0012333251445300064,
+      "aug_gap": 0.031240676354454044
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1492,
+      "n_pool": 273,
+      "n_test": 120,
+      "prev_test": 0.2,
+      "prev_clade": 0.2340966921119593,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.3053435114503817,
+       "dprev": 0.03409669211195929,
+       "constrained_ok": true,
+       "n_clusters": 104
+      },
+      "zs_auroc": 0.880642361111111,
+      "zs_nauprc": 0.7057383463090189,
+      "oracle_nauprc": 0.6917830936722413,
+      "aug_oracle_nauprc": 0.7026987421920811,
+      "aug_auroc": 0.90625,
+      "oracle_gap": -0.013955252636777549,
+      "aug_gap": -0.003039604116937822
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1477,
+      "n_pool": 285,
+      "n_test": 123,
+      "prev_test": 0.13821138211382114,
+      "prev_clade": 0.16176470588235295,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.3014705882352941,
+       "dprev": 0.02355332376853181,
+       "constrained_ok": true,
+       "n_clusters": 147
+      },
+      "zs_auroc": 0.7319644839067703,
+      "zs_nauprc": 0.2930119589518376,
+      "oracle_nauprc": 0.21758114426116568,
+      "aug_oracle_nauprc": 0.2901230403811705,
+      "aug_auroc": 0.8224195338512763,
+      "oracle_gap": -0.07543081469067195,
+      "aug_gap": -0.0028889185706671427
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1252,
+      "n_pool": 442,
+      "n_test": 191,
+      "prev_test": 0.29842931937172773,
+      "prev_clade": 0.3222748815165877,
+      "split": {
+       "draw": 1,
+       "test_frac": 0.30173775671406006,
+       "dprev": 0.023845562144859944,
+       "constrained_ok": true,
+       "n_clusters": 319
+      },
+      "zs_auroc": 0.9637339617700968,
+      "zs_nauprc": 0.9361985529528469,
+      "oracle_nauprc": 0.8904746477940528,
+      "aug_oracle_nauprc": 0.9274432095031548,
+      "aug_auroc": 0.9601990049751242,
+      "oracle_gap": -0.0457239051587941,
+      "aug_gap": -0.008755343449692088
+     }
+    ],
+    "med_zs_auroc": 0.9073970734126984,
+    "med_zs_nauprc": 0.7899708857858749,
+    "med_oracle_gap": -0.029839578897785823,
+    "med_aug_gap": -0.0029642613438024823,
+    "pass_auroc": false,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 55.268837690353394
+  },
+  "kp:meropenem": {
+   "species": "kp",
+   "drug": "meropenem",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 357,
+     "S": 96
+    },
+    "clade_2": {
+     "R": 100,
+     "S": 326
+    },
+    "clade_3": {
+     "R": 84,
+     "S": 338
+    },
+    "clade_4": {
+     "R": 214,
+     "S": 424
+    },
+    "training": {
+     "R": 286,
+     "S": 97
+    },
+    "val": {
+     "R": 47,
+     "S": 299
+    }
+   },
+   "n_labelled_clade_rows": 1939,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 453,
+     "R": 357,
+     "S": 96
+    },
+    "clade_2": {
+     "n": 426,
+     "R": 100,
+     "S": 326
+    },
+    "clade_3": {
+     "n": 422,
+     "R": 84,
+     "S": 338
+    },
+    "clade_4": {
+     "n": 638,
+     "R": 214,
+     "S": 424
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 383,
+     "R": 286,
+     "S": 97
+    },
+    "val": {
+     "n": 346,
+     "R": 47,
+     "S": 299
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.00425,
+     "between_median": 0.3847,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.292,
+     "between_median": 0.35935,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.28675,
+     "between_median": 0.3759,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0022,
+     "between_median": 0.3969,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 1,
+    "n_amr_cols": 67,
+    "det_pattern": "(kpc|ndm|vim|imp-|oxa-48|oxa48|oxa-181|oxa-232|carbapenem)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "ndmA"
+    ],
+    "counts": {
+     "R+": 1853,
+     "N": 0,
+     "U?": 86
+    }
+   },
+   "screen": {
+    "drug": "meropenem",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 4,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1486,
+      "n_pool": 317,
+      "n_test": 136,
+      "prev_test": 0.8161764705882353,
+      "prev_clade": 0.7880794701986755,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30022075055187636,
+       "dprev": 0.028097000389559756,
+       "constrained_ok": true,
+       "n_clusters": 239
+      },
+      "zs_auroc": 0.9495495495495495,
+      "zs_nauprc": 0.902174191927773,
+      "oracle_nauprc": 0.892431061044879,
+      "aug_oracle_nauprc": 0.9081594254776957,
+      "aug_auroc": 0.9394594594594593,
+      "oracle_gap": -0.009743130882894024,
+      "aug_gap": 0.005985233549922642
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1513,
+      "n_pool": 298,
+      "n_test": 128,
+      "prev_test": 0.1875,
+      "prev_clade": 0.2347417840375587,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.3004694835680751,
+       "dprev": 0.04724178403755869,
+       "constrained_ok": true,
+       "n_clusters": 95
+      },
+      "zs_auroc": 0.8705929487179488,
+      "zs_nauprc": 0.5542180668324858,
+      "oracle_nauprc": 0.7535566529578215,
+      "aug_oracle_nauprc": 0.7845818083651886,
+      "aug_auroc": 0.9447115384615385,
+      "oracle_gap": 0.19933858612533573,
+      "aug_gap": 0.2303637415327029
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1517,
+      "n_pool": 295,
+      "n_test": 127,
+      "prev_test": 0.2283464566929134,
+      "prev_clade": 0.1990521327014218,
+      "split": {
+       "draw": 1,
+       "test_frac": 0.3009478672985782,
+       "dprev": 0.029294323991491594,
+       "constrained_ok": true,
+       "n_clusters": 154
+      },
+      "zs_auroc": 0.8578465869106262,
+      "zs_nauprc": 0.5270129557191625,
+      "oracle_nauprc": 0.7231127011194203,
+      "aug_oracle_nauprc": 0.7462668720222841,
+      "aug_auroc": 0.9208304011259677,
+      "oracle_gap": 0.19609974540025776,
+      "aug_gap": 0.21925391630312163
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1301,
+      "n_pool": 447,
+      "n_test": 191,
+      "prev_test": 0.29842931937172773,
+      "prev_clade": 0.335423197492163,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.2993730407523511,
+       "dprev": 0.03699387812043525,
+       "constrained_ok": true,
+       "n_clusters": 322
+      },
+      "zs_auroc": 0.9126734747316052,
+      "zs_nauprc": 0.724865700996811,
+      "oracle_nauprc": 0.8902742741259072,
+      "aug_oracle_nauprc": 0.8874410763785289,
+      "aug_auroc": 0.9409531290913851,
+      "oracle_gap": 0.16540857312909618,
+      "aug_gap": 0.16257537538171785
+     }
+    ],
+    "med_zs_auroc": 0.8916332117247769,
+    "med_zs_nauprc": 0.6395418839146484,
+    "med_oracle_gap": 0.18075415926467697,
+    "med_aug_gap": 0.19091464584241974,
+    "pass_auroc": false,
+    "pass_nauprc": true,
+    "pass_aug_gap": true,
+    "passes_screen_v51": false
+   },
+   "wall_s": 93.76743078231812
+  },
+  "kp:nitrofurantoin": {
+   "species": "kp",
+   "drug": "nitrofurantoin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 169,
+     "S": 2
+    },
+    "clade_2": {
+     "R": 119,
+     "S": 80
+    },
+    "clade_3": {
+     "R": 103,
+     "S": 67
+    },
+    "clade_4": {
+     "R": 312,
+     "S": 51
+    },
+    "training": {
+     "R": 85,
+     "S": 2
+    },
+    "val": {
+     "R": 86,
+     "S": 58
+    }
+   },
+   "n_labelled_clade_rows": 903,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 171,
+     "R": 169,
+     "S": 2
+    },
+    "clade_2": {
+     "n": 199,
+     "R": 119,
+     "S": 80
+    },
+    "clade_3": {
+     "n": 170,
+     "R": 103,
+     "S": 67
+    },
+    "clade_4": {
+     "n": 363,
+     "R": 312,
+     "S": 51
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 87,
+     "R": 85,
+     "S": 2
+    },
+    "val": {
+     "n": 144,
+     "R": 86,
+     "S": 58
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.0031,
+     "between_median": 0.45505,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.2887,
+     "between_median": 0.35955,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.28185,
+     "between_median": 0.3711,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.00235,
+     "between_median": 0.3757,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 3,
+    "n_amr_cols": 67,
+    "det_pattern": "(oqx)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "oqxB19",
+     "oqxB3",
+     "oqxB32"
+    ],
+    "counts": {
+     "R+": 864,
+     "N": 0,
+     "U?": 39
+    }
+   },
+   "screen": {
+    "eligible": false,
+    "reason": "1 eligible verified clades (<2)"
+   },
+   "wall_s": 4.694428205490112
+  },
+  "kp:piperacillin_tazobactam": {
+   "species": "kp",
+   "drug": "piperacillin_tazobactam",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 180,
+     "S": 249
+    },
+    "clade_2": {
+     "R": 129,
+     "S": 285
+    },
+    "clade_3": {
+     "R": 144,
+     "S": 275
+    },
+    "clade_4": {
+     "R": 260,
+     "S": 354
+    },
+    "training": {
+     "R": 90,
+     "S": 172
+    },
+    "val": {
+     "R": 117,
+     "S": 268
+    }
+   },
+   "n_labelled_clade_rows": 1876,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 429,
+     "R": 180,
+     "S": 249
+    },
+    "clade_2": {
+     "n": 414,
+     "R": 129,
+     "S": 285
+    },
+    "clade_3": {
+     "n": 419,
+     "R": 144,
+     "S": 275
+    },
+    "clade_4": {
+     "n": 614,
+     "R": 260,
+     "S": 354
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 262,
+     "R": 90,
+     "S": 172
+    },
+    "val": {
+     "n": 385,
+     "R": 117,
+     "S": 268
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.0042,
+     "between_median": 0.3859,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.29075,
+     "between_median": 0.3598,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.2868,
+     "between_median": 0.37625,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.00215,
+     "between_median": 0.3983,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 9,
+    "n_amr_cols": 67,
+    "det_pattern": "(ctx-m|ctxm|kpc|ndm|vim|imp-|oxa-|tem|cmy|dha)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "dhaK_1",
+     "dhaM",
+     "dhaL",
+     "ndmA",
+     "dhaT",
+     "dhaB",
+     "dhaK_2",
+     "dhaR",
+     "dhaL_1"
+    ],
+    "counts": {
+     "R+": 1876,
+     "N": 0,
+     "U?": 0
+    }
+   },
+   "screen": {
+    "drug": "piperacillin_tazobactam",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 4,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1447,
+      "n_pool": 289,
+      "n_test": 140,
+      "prev_test": 0.39285714285714285,
+      "prev_clade": 0.4195804195804196,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.32634032634032634,
+       "dprev": 0.026723276723276734,
+       "constrained_ok": true,
+       "n_clusters": 226
+      },
+      "zs_auroc": 0.4697326203208556,
+      "zs_nauprc": 0.0026264569237356883,
+      "oracle_nauprc": 0.12192183523535849,
+      "aug_oracle_nauprc": 0.1074257445488779,
+      "aug_auroc": 0.6006417112299465,
+      "oracle_gap": 0.1192953783116228,
+      "aug_gap": 0.10479928762514222
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1462,
+      "n_pool": 288,
+      "n_test": 126,
+      "prev_test": 0.2777777777777778,
+      "prev_clade": 0.3115942028985507,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30434782608695654,
+       "dprev": 0.03381642512077293,
+       "constrained_ok": true,
+       "n_clusters": 104
+      },
+      "zs_auroc": 0.6411302982731554,
+      "zs_nauprc": 0.25236932973757853,
+      "oracle_nauprc": 0.3582999551450502,
+      "aug_oracle_nauprc": 0.19182752016058638,
+      "aug_auroc": 0.6326530612244897,
+      "oracle_gap": 0.10593062540747167,
+      "aug_gap": -0.06054180957699215
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1457,
+      "n_pool": 293,
+      "n_test": 126,
+      "prev_test": 0.373015873015873,
+      "prev_clade": 0.3436754176610978,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30071599045346065,
+       "dprev": 0.029340455354775197,
+       "constrained_ok": true,
+       "n_clusters": 158
+      },
+      "zs_auroc": 0.6660382440075411,
+      "zs_nauprc": 0.23567648055563478,
+      "oracle_nauprc": 0.3127238073622625,
+      "aug_oracle_nauprc": 0.29128050129908545,
+      "aug_auroc": 0.706975491516294,
+      "oracle_gap": 0.07704732680662774,
+      "aug_gap": 0.055604020743450666
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1262,
+      "n_pool": 430,
+      "n_test": 184,
+      "prev_test": 0.375,
+      "prev_clade": 0.4234527687296417,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.2996742671009772,
+       "dprev": 0.048452768729641715,
+       "constrained_ok": true,
+       "n_clusters": 318
+      },
+      "zs_auroc": 0.47712665406427224,
+      "zs_nauprc": -0.02470365927497724,
+      "oracle_nauprc": 0.2967998410226661,
+      "aug_oracle_nauprc": 0.3280081010958245,
+      "aug_auroc": 0.6912413358538122,
+      "oracle_gap": 0.32150350029764335,
+      "aug_gap": 0.35271176037080176
+     }
+    ],
+    "med_zs_auroc": 0.5591284761687139,
+    "med_zs_nauprc": 0.11915146873968524,
+    "med_oracle_gap": 0.11261300185954723,
+    "med_aug_gap": 0.08020165418429645,
+    "pass_auroc": false,
+    "pass_nauprc": false,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 56.81759452819824
+  },
+  "kp:tetracycline": {
+   "species": "kp",
+   "drug": "tetracycline",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 63,
+     "S": 247
+    },
+    "clade_2": {
+     "R": 168,
+     "S": 100
+    },
+    "clade_3": {
+     "R": 184,
+     "S": 71
+    },
+    "clade_4": {
+     "R": 316,
+     "S": 225
+    },
+    "training": {
+     "R": 40,
+     "S": 105
+    },
+    "val": {
+     "R": 140,
+     "S": 99
+    }
+   },
+   "n_labelled_clade_rows": 1374,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 310,
+     "R": 63,
+     "S": 247
+    },
+    "clade_2": {
+     "n": 268,
+     "R": 168,
+     "S": 100
+    },
+    "clade_3": {
+     "n": 255,
+     "R": 184,
+     "S": 71
+    },
+    "clade_4": {
+     "n": 541,
+     "R": 316,
+     "S": 225
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 145,
+     "R": 40,
+     "S": 105
+    },
+    "val": {
+     "n": 239,
+     "R": 140,
+     "S": 99
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.0043,
+     "between_median": 0.4539,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.2879,
+     "between_median": 0.35925,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.28505,
+     "between_median": 0.375,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0018,
+     "between_median": 0.40145,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 4,
+    "n_amr_cols": 67,
+    "det_pattern": "(tet)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "tetA",
+     "tetR",
+     "tet(X)",
+     "tetA_2"
+    ],
+    "counts": {
+     "R+": 294,
+     "N": 0,
+     "U?": 1080
+    }
+   },
+   "screen": {
+    "drug": "tetracycline",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 4,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1064,
+      "n_pool": 217,
+      "n_test": 93,
+      "prev_test": 0.22580645161290322,
+      "prev_clade": 0.2032258064516129,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.3,
+       "dprev": 0.022580645161290325,
+       "constrained_ok": true,
+       "n_clusters": 174
+      },
+      "zs_auroc": 0.6785714285714285,
+      "zs_nauprc": 0.3747374211185696,
+      "oracle_nauprc": 0.2605815588253354,
+      "aug_oracle_nauprc": 0.35460188117819574,
+      "aug_auroc": 0.6686507936507936,
+      "oracle_gap": -0.11415586229323421,
+      "aug_gap": -0.02013553994037387
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1106,
+      "n_pool": 188,
+      "n_test": 80,
+      "prev_test": 0.6,
+      "prev_clade": 0.6268656716417911,
+      "split": {
+       "draw": 2,
+       "test_frac": 0.29850746268656714,
+       "dprev": 0.0268656716417911,
+       "constrained_ok": true,
+       "n_clusters": 78
+      },
+      "zs_auroc": 0.9329427083333333,
+      "zs_nauprc": 0.9100710378263155,
+      "oracle_nauprc": 0.8891624104395226,
+      "aug_oracle_nauprc": 0.9113356439743483,
+      "aug_auroc": 0.9283854166666667,
+      "oracle_gap": -0.02090862738679289,
+      "aug_gap": 0.0012646061480328097
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1119,
+      "n_pool": 176,
+      "n_test": 79,
+      "prev_test": 0.7215189873417721,
+      "prev_clade": 0.7215686274509804,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30980392156862746,
+       "dprev": 4.9640109208271e-05,
+       "constrained_ok": true,
+       "n_clusters": 89
+      },
+      "zs_auroc": 0.9641148325358851,
+      "zs_nauprc": 0.9542190656631381,
+      "oracle_nauprc": 0.7060794286660391,
+      "aug_oracle_nauprc": 0.9709405112647823,
+      "aug_auroc": 0.9760765550239234,
+      "oracle_gap": -0.24813963699709896,
+      "aug_gap": 0.016721445601644236
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 833,
+      "n_pool": 378,
+      "n_test": 163,
+      "prev_test": 0.5644171779141104,
+      "prev_clade": 0.5841035120147874,
+      "split": {
+       "draw": 1,
+       "test_frac": 0.30129390018484287,
+       "dprev": 0.019686334100676994,
+       "constrained_ok": true,
+       "n_clusters": 291
+      },
+      "zs_auroc": 0.7395897121861604,
+      "zs_nauprc": 0.6594712758819938,
+      "oracle_nauprc": 0.8479327546969622,
+      "aug_oracle_nauprc": 0.8531828041245829,
+      "aug_auroc": 0.881047152480098,
+      "oracle_gap": 0.18846147881496833,
+      "aug_gap": 0.19371152824258908
+     }
+    ],
+    "med_zs_auroc": 0.8362662102597469,
+    "med_zs_nauprc": 0.7847711568541547,
+    "med_oracle_gap": -0.06753224484001355,
+    "med_aug_gap": 0.008993025874838523,
+    "pass_auroc": true,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 37.66350841522217
+  },
+  "kp:tobramycin": {
+   "species": "kp",
+   "drug": "tobramycin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 418,
+     "S": 15
+    },
+    "clade_2": {
+     "R": 240,
+     "S": 150
+    },
+    "clade_3": {
+     "R": 264,
+     "S": 119
+    },
+    "clade_4": {
+     "R": 298,
+     "S": 317
+    },
+    "training": {
+     "R": 264,
+     "S": 19
+    },
+    "val": {
+     "R": 179,
+     "S": 143
+    }
+   },
+   "n_labelled_clade_rows": 1821,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 433,
+     "R": 418,
+     "S": 15
+    },
+    "clade_2": {
+     "n": 390,
+     "R": 240,
+     "S": 150
+    },
+    "clade_3": {
+     "n": 383,
+     "R": 264,
+     "S": 119
+    },
+    "clade_4": {
+     "n": 615,
+     "R": 298,
+     "S": 317
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 283,
+     "R": 264,
+     "S": 19
+    },
+    "val": {
+     "n": 322,
+     "R": 179,
+     "S": 143
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.00405,
+     "between_median": 0.38285,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.2933,
+     "between_median": 0.359,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.2818,
+     "between_median": 0.3735,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0019,
+     "between_median": 0.3967,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 6,
+    "n_amr_cols": 67,
+    "det_pattern": "(aac|aph|ant|aad|arma|rmt|npma)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "aacA4",
+     "ant1",
+     "aadB",
+     "ant1_1",
+     "rmtB",
+     "ant1_2"
+    ],
+    "counts": {
+     "R+": 662,
+     "N": 0,
+     "U?": 1159
+    }
+   },
+   "screen": {
+    "drug": "tobramycin",
+    "species": "kp",
+    "eligible": true,
+    "n_clades": 3,
+    "rows": [
+     {
+      "clade": "clade_2",
+      "n_source": 1431,
+      "n_pool": 266,
+      "n_test": 124,
+      "prev_test": 0.5967741935483871,
+      "prev_clade": 0.6153846153846154,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.31794871794871793,
+       "dprev": 0.018610421836228297,
+       "constrained_ok": true,
+       "n_clusters": 83
+      },
+      "zs_auroc": 0.8632432432432433,
+      "zs_nauprc": 0.7617077715202966,
+      "oracle_nauprc": 0.649704673824419,
+      "aug_oracle_nauprc": 0.7740064352031527,
+      "aug_auroc": 0.8810810810810811,
+      "oracle_gap": -0.11200309769587757,
+      "aug_gap": 0.012298663682856148
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1438,
+      "n_pool": 261,
+      "n_test": 122,
+      "prev_test": 0.6557377049180327,
+      "prev_clade": 0.6892950391644909,
+      "split": {
+       "draw": 9,
+       "test_frac": 0.3185378590078329,
+       "dprev": 0.033557334246458126,
+       "constrained_ok": true,
+       "n_clusters": 133
+      },
+      "zs_auroc": 0.8976190476190476,
+      "zs_nauprc": 0.8594393614322657,
+      "oracle_nauprc": 0.9120073293053014,
+      "aug_oracle_nauprc": 0.9317037038391224,
+      "aug_auroc": 0.9511904761904761,
+      "oracle_gap": 0.05256796787303564,
+      "aug_gap": 0.07226434240685664
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1206,
+      "n_pool": 431,
+      "n_test": 184,
+      "prev_test": 0.4673913043478261,
+      "prev_clade": 0.4845528455284553,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.2991869918699187,
+       "dprev": 0.01716154118062918,
+       "constrained_ok": true,
+       "n_clusters": 318
+      },
+      "zs_auroc": 0.7304224015187469,
+      "zs_nauprc": 0.5183369345464865,
+      "oracle_nauprc": 0.7835677226165598,
+      "aug_oracle_nauprc": 0.8088426421542565,
+      "aug_auroc": 0.90828191741813,
+      "oracle_gap": 0.2652307880700733,
+      "aug_gap": 0.29050570760776995
+     }
+    ],
+    "med_zs_auroc": 0.8632432432432433,
+    "med_zs_nauprc": 0.7617077715202966,
+    "med_oracle_gap": 0.05256796787303564,
+    "med_aug_gap": 0.07226434240685664,
+    "pass_auroc": true,
+    "pass_nauprc": true,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 44.81792068481445
+  },
+  "sa:cefoxitin": {
+   "species": "sa",
+   "drug": "cefoxitin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 98,
+     "S": 39
+    },
+    "clade_2": {
+     "R": 60,
+     "S": 72
+    },
+    "clade_3": {
+     "R": 166,
+     "S": 20
+    },
+    "clade_4": {
+     "R": 260,
+     "S": 0
+    },
+    "training": {
+     "R": 202,
+     "S": 116
+    },
+    "val": {
+     "R": 83,
+     "S": 0
+    }
+   },
+   "n_labelled_clade_rows": 715,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 137,
+     "R": 98,
+     "S": 39
+    },
+    "clade_2": {
+     "n": 132,
+     "R": 60,
+     "S": 72
+    },
+    "clade_3": {
+     "n": 186,
+     "R": 166,
+     "S": 20
+    },
+    "clade_4": {
+     "n": 260,
+     "R": 260,
+     "S": 0
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 318,
+     "R": 202,
+     "S": 116
+    },
+    "val": {
+     "n": 83,
+     "R": 83,
+     "S": 0
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.13515,
+     "between_median": 0.41345,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.1324,
+     "between_median": 0.4015,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.1557,
+     "between_median": 0.24307499999999999,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0014,
+     "between_median": 0.41685,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [],
+   "catalogue_proxy": {
+    "n_det_cols": 3,
+    "n_amr_cols": 29,
+    "det_pattern": "(meca|mecc)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "mecA",
+     "mecA_1",
+     "mecA_2"
+    ],
+    "counts": {
+     "R+": 685,
+     "N": 0,
+     "U?": 30
+    }
+   },
+   "screen": {
+    "eligible": false,
+    "reason": "0 eligible verified clades (<2)"
+   },
+   "wall_s": 3.1731550693511963
+  },
+  "sa:ciprofloxacin": {
+   "species": "sa",
+   "drug": "ciprofloxacin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 185,
+     "S": 221
+    },
+    "clade_2": {
+     "R": 23,
+     "S": 261
+    },
+    "clade_3": {
+     "R": 87,
+     "S": 187
+    },
+    "clade_4": {
+     "R": 406,
+     "S": 3
+    },
+    "training": {
+     "R": 112,
+     "S": 525
+    },
+    "val": {
+     "R": 132,
+     "S": 1
+    }
+   },
+   "n_labelled_clade_rows": 1373,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 406,
+     "R": 185,
+     "S": 221
+    },
+    "clade_2": {
+     "n": 284,
+     "R": 23,
+     "S": 261
+    },
+    "clade_3": {
+     "n": 274,
+     "R": 87,
+     "S": 187
+    },
+    "clade_4": {
+     "n": 409,
+     "R": 406,
+     "S": 3
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 637,
+     "R": 112,
+     "S": 525
+    },
+    "val": {
+     "n": 133,
+     "R": 132,
+     "S": 1
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.08845,
+     "between_median": 0.41445,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.1328,
+     "between_median": 0.20895,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.15645,
+     "between_median": 0.2409,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0012,
+     "between_median": 0.42175,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_3"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 0,
+    "n_amr_cols": 29,
+    "det_pattern": "(qnr)",
+    "n_eligible_drug": false,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [],
+    "counts": {
+     "R+": 0,
+     "N": 0,
+     "U?": 1373
+    }
+   },
+   "screen": {
+    "drug": "ciprofloxacin",
+    "species": "sa",
+    "eligible": true,
+    "n_clades": 2,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 967,
+      "n_pool": 284,
+      "n_test": 122,
+      "prev_test": 0.4098360655737705,
+      "prev_clade": 0.45566502463054187,
+      "split": {
+       "draw": 18,
+       "test_frac": 0.30049261083743845,
+       "dprev": 0.04582895905677137,
+       "constrained_ok": true,
+       "n_clusters": 168
+      },
+      "zs_auroc": 0.9994444444444445,
+      "zs_nauprc": 0.9986577342047931,
+      "oracle_nauprc": 0.9934909484089339,
+      "aug_oracle_nauprc": 0.996539065519825,
+      "aug_auroc": 0.9986111111111111,
+      "oracle_gap": -0.005166785795859163,
+      "aug_gap": -0.002118668684968128
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1099,
+      "n_pool": 192,
+      "n_test": 82,
+      "prev_test": 0.2682926829268293,
+      "prev_clade": 0.3175182481751825,
+      "split": {
+       "draw": 486,
+       "test_frac": 0.29927007299270075,
+       "dprev": 0.0492255652483532,
+       "constrained_ok": true,
+       "n_clusters": 133
+      },
+      "zs_auroc": 0.9462121212121213,
+      "zs_nauprc": 0.8673769725071734,
+      "oracle_nauprc": 0.8858745054962548,
+      "aug_oracle_nauprc": 0.8925767209503128,
+      "aug_auroc": 0.9310606060606061,
+      "oracle_gap": 0.01849753298908141,
+      "aug_gap": 0.025199748443139436
+     }
+    ],
+    "med_zs_auroc": 0.9728282828282828,
+    "med_zs_nauprc": 0.9330173533559832,
+    "med_oracle_gap": 0.006665373596611124,
+    "med_aug_gap": 0.011540539879085654,
+    "pass_auroc": false,
+    "pass_nauprc": false,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 21.754252433776855
+  },
+  "sa:clindamycin": {
+   "species": "sa",
+   "drug": "clindamycin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 172,
+     "S": 167
+    },
+    "clade_2": {
+     "R": 20,
+     "S": 155
+    },
+    "clade_3": {
+     "R": 19,
+     "S": 73
+    },
+    "clade_4": {
+     "R": 108,
+     "S": 29
+    },
+    "training": {
+     "R": 81,
+     "S": 261
+    },
+    "val": {
+     "R": 1,
+     "S": 0
+    }
+   },
+   "n_labelled_clade_rows": 743,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 339,
+     "R": 172,
+     "S": 167
+    },
+    "clade_2": {
+     "n": 175,
+     "R": 20,
+     "S": 155
+    },
+    "clade_3": {
+     "n": 92,
+     "R": 19,
+     "S": 73
+    },
+    "clade_4": {
+     "n": 137,
+     "R": 108,
+     "S": 29
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 342,
+     "R": 81,
+     "S": 261
+    },
+    "val": {
+     "n": 1,
+     "R": 1,
+     "S": 0
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.0856,
+     "between_median": 0.20845,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.13465,
+     "between_median": 0.20035,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.1329,
+     "between_median": 0.21225,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0005,
+     "between_median": 0.4245,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 4,
+    "n_amr_cols": 29,
+    "det_pattern": "(erm|lnu|lin[ab]|vga|lsa|cfr)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "ermC'",
+     "ermA1",
+     "vga(A)",
+     "ermC"
+    ],
+    "counts": {
+     "R+": 167,
+     "N": 0,
+     "U?": 576
+    }
+   },
+   "screen": {
+    "eligible": false,
+    "reason": "1 eligible verified clades (<2)"
+   },
+   "wall_s": 2.7369399070739746
+  },
+  "sa:erythromycin": {
+   "species": "sa",
+   "drug": "erythromycin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 261,
+     "S": 246
+    },
+    "clade_2": {
+     "R": 42,
+     "S": 331
+    },
+    "clade_3": {
+     "R": 87,
+     "S": 211
+    },
+    "clade_4": {
+     "R": 267,
+     "S": 149
+    },
+    "training": {
+     "R": 175,
+     "S": 592
+    },
+    "val": {
+     "R": 64,
+     "S": 75
+    }
+   },
+   "n_labelled_clade_rows": 1594,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 507,
+     "R": 261,
+     "S": 246
+    },
+    "clade_2": {
+     "n": 373,
+     "R": 42,
+     "S": 331
+    },
+    "clade_3": {
+     "n": 298,
+     "R": 87,
+     "S": 211
+    },
+    "clade_4": {
+     "n": 416,
+     "R": 267,
+     "S": 149
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 767,
+     "R": 175,
+     "S": 592
+    },
+    "val": {
+     "n": 139,
+     "R": 64,
+     "S": 75
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.1077,
+     "between_median": 0.23905,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.1336,
+     "between_median": 0.20595,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.15225,
+     "between_median": 0.23865,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.0012,
+     "between_median": 0.42095,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "catalogue_proxy": {
+    "n_det_cols": 5,
+    "n_amr_cols": 29,
+    "det_pattern": "(erm|msr|mph|mef|ere)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "msrAB",
+     "ermC'",
+     "ermA1",
+     "msr(A)",
+     "ermC"
+    ],
+    "counts": {
+     "R+": 1594,
+     "N": 0,
+     "U?": 0
+    }
+   },
+   "screen": {
+    "drug": "erythromycin",
+    "species": "sa",
+    "eligible": true,
+    "n_clades": 4,
+    "rows": [
+     {
+      "clade": "clade_1",
+      "n_source": 1087,
+      "n_pool": 355,
+      "n_test": 152,
+      "prev_test": 0.48026315789473684,
+      "prev_clade": 0.514792899408284,
+      "split": {
+       "draw": 63,
+       "test_frac": 0.29980276134122286,
+       "dprev": 0.03452974151354715,
+       "constrained_ok": true,
+       "n_clusters": 198
+      },
+      "zs_auroc": 0.9869949713889371,
+      "zs_nauprc": 0.9789692402124747,
+      "oracle_nauprc": 0.9185232649063425,
+      "aug_oracle_nauprc": 0.974929537965115,
+      "aug_auroc": 0.9817929599445118,
+      "oracle_gap": -0.06044597530613216,
+      "aug_gap": -0.004039702247359722
+     },
+     {
+      "clade": "clade_2",
+      "n_source": 1221,
+      "n_pool": 259,
+      "n_test": 114,
+      "prev_test": 0.11403508771929824,
+      "prev_clade": 0.1126005361930295,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30563002680965146,
+       "dprev": 0.001434551526268743,
+       "constrained_ok": true,
+       "n_clusters": 139
+      },
+      "zs_auroc": 0.9725818735719726,
+      "zs_nauprc": 0.8096324661554711,
+      "oracle_nauprc": 0.6541876904816951,
+      "aug_oracle_nauprc": 0.8554676600373479,
+      "aug_auroc": 0.9611576542269612,
+      "oracle_gap": -0.15544477567377601,
+      "aug_gap": 0.045835193881876735
+     },
+     {
+      "clade": "clade_3",
+      "n_source": 1296,
+      "n_pool": 209,
+      "n_test": 89,
+      "prev_test": 0.24719101123595505,
+      "prev_clade": 0.29194630872483224,
+      "split": {
+       "draw": 7,
+       "test_frac": 0.2986577181208054,
+       "dprev": 0.04475529748887719,
+       "constrained_ok": true,
+       "n_clusters": 132
+      },
+      "zs_auroc": 0.9993215739484396,
+      "zs_nauprc": 0.9973747861483099,
+      "oracle_nauprc": 0.9595464935115511,
+      "aug_oracle_nauprc": 1.0,
+      "aug_auroc": 1.0,
+      "oracle_gap": -0.0378282926367588,
+      "aug_gap": 0.0026252138516901224
+     },
+     {
+      "clade": "clade_4",
+      "n_source": 1178,
+      "n_pool": 289,
+      "n_test": 127,
+      "prev_test": 0.6141732283464567,
+      "prev_clade": 0.6418269230769231,
+      "split": {
+       "draw": 0,
+       "test_frac": 0.30528846153846156,
+       "dprev": 0.027653694730466416,
+       "constrained_ok": true,
+       "n_clusters": 145
+      },
+      "zs_auroc": 0.8631606488749347,
+      "zs_nauprc": 0.8306725011699511,
+      "oracle_nauprc": 0.99016026518227,
+      "aug_oracle_nauprc": 0.9867637690527707,
+      "aug_auroc": 0.9897959183673469,
+      "oracle_gap": 0.1594877640123189,
+      "aug_gap": 0.15609126788281968
+     }
+    ],
+    "med_zs_auroc": 0.9797884224804548,
+    "med_zs_nauprc": 0.9048208706912129,
+    "med_oracle_gap": -0.04913713397144548,
+    "med_aug_gap": 0.02423020386678343,
+    "pass_auroc": false,
+    "pass_nauprc": false,
+    "pass_aug_gap": false,
+    "passes_screen_v51": false
+   },
+   "wall_s": 41.36045241355896
+  },
+  "sa:methicillin": {
+   "species": "sa",
+   "drug": "methicillin",
+   "raw_counts_by_split": {
+    "clade_1": {
+     "R": 77,
+     "S": 119
+    },
+    "clade_2": {
+     "R": 19,
+     "S": 205
+    },
+    "clade_3": {
+     "R": 59,
+     "S": 109
+    },
+    "clade_4": {
+     "R": 338,
+     "S": 4
+    },
+    "training": {
+     "R": 596,
+     "S": 434
+    },
+    "val": {
+     "R": 62,
+     "S": 10
+    }
+   },
+   "n_labelled_clade_rows": 930,
+   "n_dropped_nofeat": 0,
+   "clade_counts": {
+    "clade_1": {
+     "n": 196,
+     "R": 77,
+     "S": 119
+    },
+    "clade_2": {
+     "n": 224,
+     "R": 19,
+     "S": 205
+    },
+    "clade_3": {
+     "n": 168,
+     "R": 59,
+     "S": 109
+    },
+    "clade_4": {
+     "n": 342,
+     "R": 338,
+     "S": 4
+    }
+   },
+   "audit_table_non_clade": {
+    "training": {
+     "n": 1030,
+     "R": 596,
+     "S": 434
+    },
+    "val": {
+     "n": 72,
+     "R": 62,
+     "S": 10
+    }
+   },
+   "clade_verification": {
+    "clade_1": {
+     "within_median": 0.13675,
+     "between_median": 0.4137,
+     "verified": true
+    },
+    "clade_2": {
+     "within_median": 0.1324,
+     "between_median": 0.4016,
+     "verified": true
+    },
+    "clade_3": {
+     "within_median": 0.0124,
+     "between_median": 0.188,
+     "verified": true
+    },
+    "clade_4": {
+     "within_median": 0.00155,
+     "between_median": 0.4209,
+     "verified": true
+    }
+   },
+   "verified_clades": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "eligible_clades": [],
+   "catalogue_proxy": {
+    "n_det_cols": 3,
+    "n_amr_cols": 29,
+    "det_pattern": "(meca|mecc)",
+    "n_eligible_drug": true,
+    "source": "pangenome-annotation proxy (UNQUALIFIED)",
+    "det_genes": [
+     "mecA",
+     "mecA_1",
+     "mecA_2"
+    ],
+    "counts": {
+     "R+": 877,
+     "N": 0,
+     "U?": 53
+    }
+   },
+   "screen": {
+    "eligible": false,
+    "reason": "0 eligible verified clades (<2)"
+   },
+   "wall_s": 4.3215651512146
+  }
+ },
+ "pilot_pairs": []
+}
