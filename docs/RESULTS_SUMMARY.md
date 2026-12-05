@@ -14,7 +14,7 @@ Source: `lineageguard-tb/paper/FACTS.md`, `lineageguard-tb/Results_Chapter.md`, 
 | Stage 6, other drugs, ETH | Fail | Brier ceiling median 0.0038508437001524287 against delta 0.005316659573926244 |
 | D, LLM editor against equal-label baselines, EMB, k = 50 | Practical equivalence, no benefit | Mean difference (frozen head minus editor) 0.000057392070197206936, 95% interval [-0.000060455497010789976, 0.00017251326933924284]. No-edit kept on 66 of 80 draws. |
 | Stage 8, exploratory confirmation, fold L4 | No arm beats the strongest baseline by delta | Strongest baseline Brier 0.09537617479397312. Brier(frozen head) minus Brier(L2-SP) mean 0.00175653897422684, 95% interval over seeds [0.0006781778044548822, 0.0028849943420790032]. `beats_delta` is false. |
-| E, ordinal MIC model, EMB | Primary passed (SECONDARY source, re-check before citing) | RPS -15.0%, Brier-type score 0.09268 to 0.07877 |
+| E, ordinal MIC model, EMB | Primary passed (SECONDARY source, re-check before citing) | RPS -15.0%, from 0.09268 to 0.07877 |
 | E2, E against a fair two-parameter refit, EMB | Fail (SECONDARY source) | Ratio 0.11, lower bound 0.049 against pre-set 0.05 |
 | F, ETH discrimination, post-audit rerun | Primary failed, 0 passes | AUROC +0.04570117984383437, AUPRC +0.029861500767750293, sensitivity -0.02384291725105192 |
 
