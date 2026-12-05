@@ -1,0 +1,884 @@
+{
+ "pair_cap": 0.05,
+ "clade_cap": 0.1,
+ "pairs": {
+  "kp:amikacin": {
+   "n_labelled": 2011,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 2011,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 454,
+      "n_excluded": 0,
+      "n_included": 454,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 389,
+      "S_included": 65,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 439,
+      "n_excluded": 0,
+      "n_included": 439,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 64,
+      "S_included": 375,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 477,
+      "n_excluded": 0,
+      "n_included": 477,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 97,
+      "S_included": 380,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 641,
+      "n_excluded": 0,
+      "n_included": 641,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 36,
+      "S_included": 605,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": false
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 3,
+    "screenable": true
+   },
+   "wall_s": 16.846659898757935
+  },
+  "kp:cefepime": {
+   "n_labelled": 1577,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1577,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 393,
+      "n_excluded": 0,
+      "n_included": 393,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 367,
+      "S_included": 26,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": false
+     },
+     "clade_2": {
+      "n_labelled": 350,
+      "n_excluded": 0,
+      "n_included": 350,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 202,
+      "S_included": 148,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 313,
+      "n_excluded": 0,
+      "n_included": 313,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 219,
+      "S_included": 94,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 521,
+      "n_excluded": 0,
+      "n_included": 521,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 321,
+      "S_included": 200,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 3,
+    "screenable": true
+   },
+   "wall_s": 13.564450740814209
+  },
+  "kp:cefoxitin": {
+   "n_labelled": 1502,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1502,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 339,
+      "n_excluded": 0,
+      "n_included": 339,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 303,
+      "S_included": 36,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": false
+     },
+     "clade_2": {
+      "n_labelled": 314,
+      "n_excluded": 0,
+      "n_included": 314,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 116,
+      "S_included": 198,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 280,
+      "n_excluded": 0,
+      "n_included": 280,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 71,
+      "S_included": 209,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 569,
+      "n_excluded": 0,
+      "n_included": 569,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 406,
+      "S_included": 163,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 3,
+    "screenable": true
+   },
+   "wall_s": 10.65542721748352
+  },
+  "kp:gentamicin": {
+   "n_labelled": 2251,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 2251,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 454,
+      "n_excluded": 0,
+      "n_included": 454,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 170,
+      "S_included": 284,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 552,
+      "n_excluded": 0,
+      "n_included": 552,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 252,
+      "S_included": 300,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 593,
+      "n_excluded": 0,
+      "n_included": 593,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 351,
+      "S_included": 242,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 652,
+      "n_excluded": 0,
+      "n_included": 652,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 426,
+      "S_included": 226,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 4,
+    "screenable": true
+   },
+   "wall_s": 18.938925981521606
+  },
+  "kp:imipenem": {
+   "n_labelled": 1885,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1885,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 451,
+      "n_excluded": 0,
+      "n_included": 451,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 352,
+      "S_included": 99,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 393,
+      "n_excluded": 0,
+      "n_included": 393,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 92,
+      "S_included": 301,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 408,
+      "n_excluded": 0,
+      "n_included": 408,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 66,
+      "S_included": 342,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 633,
+      "n_excluded": 0,
+      "n_included": 633,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 204,
+      "S_included": 429,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 4,
+    "screenable": true
+   },
+   "wall_s": 20.51613998413086
+  },
+  "kp:meropenem": {
+   "n_labelled": 1939,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1939,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 453,
+      "n_excluded": 0,
+      "n_included": 453,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 357,
+      "S_included": 96,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 426,
+      "n_excluded": 0,
+      "n_included": 426,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 100,
+      "S_included": 326,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 422,
+      "n_excluded": 0,
+      "n_included": 422,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 84,
+      "S_included": 338,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 638,
+      "n_excluded": 0,
+      "n_included": 638,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 214,
+      "S_included": 424,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 4,
+    "screenable": true
+   },
+   "wall_s": 19.198834896087646
+  },
+  "kp:piperacillin_tazobactam": {
+   "n_labelled": 1876,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1876,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 429,
+      "n_excluded": 0,
+      "n_included": 429,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 180,
+      "S_included": 249,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 414,
+      "n_excluded": 0,
+      "n_included": 414,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 129,
+      "S_included": 285,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 419,
+      "n_excluded": 0,
+      "n_included": 419,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 144,
+      "S_included": 275,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 614,
+      "n_excluded": 0,
+      "n_included": 614,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 260,
+      "S_included": 354,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 4,
+    "screenable": true
+   },
+   "wall_s": 16.976077556610107
+  },
+  "kp:tetracycline": {
+   "n_labelled": 1374,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1374,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 310,
+      "n_excluded": 0,
+      "n_included": 310,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 63,
+      "S_included": 247,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 268,
+      "n_excluded": 0,
+      "n_included": 268,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 168,
+      "S_included": 100,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 255,
+      "n_excluded": 0,
+      "n_included": 255,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 184,
+      "S_included": 71,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 541,
+      "n_excluded": 0,
+      "n_included": 541,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 316,
+      "S_included": 225,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 4,
+    "screenable": true
+   },
+   "wall_s": 8.55656361579895
+  },
+  "kp:tobramycin": {
+   "n_labelled": 1821,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1821,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 433,
+      "n_excluded": 0,
+      "n_included": 433,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 418,
+      "S_included": 15,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": false
+     },
+     "clade_2": {
+      "n_labelled": 390,
+      "n_excluded": 0,
+      "n_included": 390,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 240,
+      "S_included": 150,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 383,
+      "n_excluded": 0,
+      "n_included": 383,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 264,
+      "S_included": 119,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 615,
+      "n_excluded": 0,
+      "n_included": 615,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 298,
+      "S_included": 317,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 3,
+    "screenable": true
+   },
+   "wall_s": 18.860435962677002
+  },
+  "sa:ciprofloxacin": {
+   "n_labelled": 1373,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1373,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 406,
+      "n_excluded": 0,
+      "n_included": 406,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 185,
+      "S_included": 221,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 284,
+      "n_excluded": 0,
+      "n_included": 284,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 23,
+      "S_included": 261,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": false
+     },
+     "clade_3": {
+      "n_labelled": 274,
+      "n_excluded": 0,
+      "n_included": 274,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 87,
+      "S_included": 187,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 409,
+      "n_excluded": 0,
+      "n_included": 409,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 406,
+      "S_included": 3,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": false
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_3"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 2,
+    "screenable": true
+   },
+   "wall_s": 11.221983432769775
+  },
+  "sa:erythromycin": {
+   "n_labelled": 1594,
+   "verified": [
+    "clade_1",
+    "clade_2",
+    "clade_3",
+    "clade_4"
+   ],
+   "missingness": {
+    "n_denominator": 1594,
+    "n_excluded": 0,
+    "pair_frac": 0.0,
+    "pair_ok": true,
+    "per_clade": {
+     "clade_1": {
+      "n_labelled": 507,
+      "n_excluded": 0,
+      "n_included": 507,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 261,
+      "S_included": 246,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_2": {
+      "n_labelled": 373,
+      "n_excluded": 0,
+      "n_included": 373,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 42,
+      "S_included": 331,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_3": {
+      "n_labelled": 298,
+      "n_excluded": 0,
+      "n_included": 298,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 87,
+      "S_included": 211,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     },
+     "clade_4": {
+      "n_labelled": 416,
+      "n_excluded": 0,
+      "n_included": 416,
+      "frac_excluded": 0.0,
+      "over_cap": false,
+      "R_included": 267,
+      "S_included": 149,
+      "R_excluded": 0,
+      "S_excluded": 0,
+      "c3_eligible": true
+     }
+    },
+    "heldout_eligible": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "l0_clades": [
+     "clade_1",
+     "clade_2",
+     "clade_3",
+     "clade_4"
+    ],
+    "n_heldout_eligible": 4,
+    "screenable": true
+   },
+   "wall_s": 13.603466510772705
+  }
+ },
+ "status": "development",
+ "n_screenable": 11,
+ "n_over_pair_cap": 0,
+ "wall_s": 168.93971180915833
+}

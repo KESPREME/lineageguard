@@ -1,0 +1,34 @@
+{
+ "parse_ok": true,
+ "complete": true,
+ "bad_header": 0,
+ "row_nf": 0,
+ "pd_fail": [],
+ "belong": [],
+ "header_only": {
+  "kp": 2
+ },
+ "n_unmapped": 317,
+ "n_unmapped_rows": 11331,
+ "n_tsv": {
+  "kp": 2259,
+  "sa": 1617
+ },
+ "n_valid": {
+  "kp": 2259,
+  "sa": 1617
+ },
+ "n_ids": {
+  "kp": 2259,
+  "sa": 1617
+ },
+ "n_missing": {
+  "kp": 0,
+  "sa": 0
+ },
+ "missing": {
+  "kp": [],
+  "sa": []
+ },
+ "time": "2026-12-02 19:10:13 IST"
+}
