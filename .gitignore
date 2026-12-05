@@ -1,0 +1,66 @@
+# Python and build output
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*-venv/
+node_modules/
+*.aux
+*.log.tmp
+
+# Secrets and keys (never commit)
+.env
+.env.*
+*.key
+*.pem
+*.age
+*.age2
+*.lgseal
+seal.key
+id_*
+*.p12
+credentials*
+secrets*
+
+# Sealed or held-out label material
+data/sealed/
+clade_k*
+*tprime*
+*T_prime*
+
+# Raw and large data. Fetch these from the sources listed in docs/PROVENANCE.md.
+/data/
+data_g/
+**/data/mendeley_*/
+**/data/AMR_prediction/
+**/data/raw/
+**/loco/data/
+**/dev_sanity/data/
+**/dev856_annot/fna/
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.parquet
+*.vcf.gz
+*.Rtab.gz
+*.gz
+*.zip
+*.tgz
+*.bam
+*.bai
+*.fasta
+*.fna
+*.fa
+
+# Third-party sources and scraped dumps
+*_sources/
+.firecrawl/
+*.html
+
+# NSE and exchange data (redistribution restricted)
+trading-desk/procurement/tri_raw/
+trading-desk/procurement/nifty50_tri_ntr_daily.csv
+NIFTY*.csv
