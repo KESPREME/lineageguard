@@ -1,0 +1,11 @@
+{
+ "finished": "2026-11-14T22:42:23+0530",
+ "n": 100,
+ "done": 100,
+ "failed": [],
+ "wall_s": 3305.5,
+ "bytes_total": 11110789100,
+ "aggregate_MBps": 3.361,
+ "per_stream_MBps_median": 1.5001256120527309,
+ "parallel": 4
+}

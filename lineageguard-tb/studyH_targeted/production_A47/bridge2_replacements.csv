@@ -1,0 +1,11 @@
+sample_id,kind,runs,genome_id,UNIQUEID,stratum,lineage,replacement_rank
+ERR4830811,reads,ERR4830811,,site.06.subj.06TB_0979.lab.06MIL1974.iso.1,A_large_del,L3,1
+ERR4797400,reads,ERR4797400,,site.04.subj.01072.lab.719974.iso.1,A_large_del,L2,2
+ERR4829162,reads,ERR4829162,,site.06.subj.N1076.lab.06MIL1580.iso.1,B_ethA_small_indel,L4,1
+ERR4828974,reads,ERR4828974,,site.06.subj.06TB_0549.lab.06MIL1227.iso.1,B_ethA_small_indel,L4,2
+ERR13260236,reads,ERR13260236,,site.05.subj.LR-3753.lab.CR-01057-15.iso.1,C_carrier,L4,1
+ERR8975442,reads,ERR8975442,,site.10.subj.YA00089648.lab.YA00089648.iso.1,C_carrier,L4,2
+ERR4832052,reads,ERR4832052,,site.08.subj.02TB1949.lab.23445.iso.1,C_carrier,L2,3
+ERR4828636,reads,ERR4828636,,site.08.subj.05TB11024.lab.23963.iso.1,C_carrier,L2,4
+ERR4810755,reads,ERR4810755,,site.02.subj.0539.lab.242302-14.iso.1,D_random,L4,1
+ERR4829010,reads,ERR4829010,,site.06.subj.06TB_0489.lab.06MIL1167.iso.1,D_random,L2,2

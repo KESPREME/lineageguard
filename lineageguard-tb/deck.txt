@@ -1,0 +1,105 @@
+=== Slide 1 ===
+ZEROTH REVIEW
+LineageGuard-AMR
+LLM-Guided Post-hoc Weight Editing for Lineage-Robust Antimicrobial Resistance Prediction
+Project Category: RESEARCH
+Moksh Maheshwari - RA2312701010009
+Nipun Gupta - RA2312701010025
+Guide: Dr. A Robert Singh
+2026–2027
+1
+=== Slide 2 ===
+Abstract
+Antimicrobial resistance (AMR) is a major global health threat, and machine learning can predict resistance from bacterial genomes. However, related bacterial lineages can cause models to learn lineage-associated markers instead of true resistance determinants, leading random-split evaluations to overestimate performance on unseen lineages.
+LineageGuard-AMR benchmarks AMR prediction under isolate-stratified and lineage-held-out data splits to examine how lineage structure affects model generalization. It also investigates large language model (LLM)-guided post-hoc editing of trained model weights to mitigate lineage-driven shortcuts without retraining.
+The LLM uses annotated weight information, including feature names, lineage associations and known resistance status, to guide editing. The approach is compared with rule-based masking, regularization and other baselines on real genomic data and a planted-confound benchmark; no results are claimed at this stage.
+2
+=== Slide 3 ===
+Introduction and Problem
+Antimicrobial resistance (AMR) is a major global health challenge, as bacteria evolve to survive antimicrobial drugs, making infections increasingly difficult to treat. Genome sequencing combined with antimicrobial susceptibility testing (AST) enables machine learning models to predict resistance using genomic features such as SNPs and genes [1].
+Bacterial populations are structured into closely related lineages. When isolates from the same lineage appear in both training and testing datasets, models may learn lineage-associated patterns rather than genuine resistance determinants [3, 5].
+This lineage overlap can result in overestimated evaluation performance and poor generalization when models encounter previously unseen bacterial lineages. Therefore, lineage-held-out evaluation is important for assessing the reliability of AMR prediction models [5].
+Existing approaches to mitigating lineage dependency often require model retraining or manually designed feature weighting. This project investigates the use of Large Language Models (LLMs) to identify and modify lineage-associated shortcuts directly in trained model weights, without retraining [11].
+3
+=== Slide 4 ===
+Literature Survey (1/3)
+AMR prediction, data and domain knowledge
+Author & Year | Research Paper Title | Methodology | Key Findings | Limitations / Research Gap and Relevance
+Green et al. (2022) | A convolutional neural network highlights mutations relevant to antimicrobial resistance in M. tuberculosis. Nat. Commun. 13:3817 | Multi-drug CNN (13 antibiotics, 18 loci) and single-drug CNNs; saliency maps; 10,201 isolates | MD-CNN AUCs 82.6–99.5%; saliency flagged 18 sites not previously linked to resistance | Cross-validated on pooled isolates; lineage robustness not an aim. Relevance: a published model we can train or edit
+CRyPTIC Consortium (2022) | A data compendium associating the genomes of 12,289 M. tuberculosis isolates with quantitative resistance phenotypes to 13 antibiotics. PLoS Biol. 20(8):e3001721 | Open dataset: whole-genome sequences plus MICs for 13 drugs, measured in one assay | Largest matched genotype–phenotype dataset for M. tuberculosis; 6,814 isolates resistant to at least one drug | Not designed to estimate real-world prevalence or error rates. Relevance: candidate dataset
+WHO (2023) | Catalogue of mutations in M. tuberculosis complex and their association with drug resistance, 2nd ed. Geneva: WHO | Expert-graded variant catalogue built from over 52,000 isolates in 67 countries, 13 medicines | Lists over 30,000 variants across 63 genes with resistance associations | A reference, not a predictor. Relevance: domain knowledge for the LLM to judge real resistance signals
+4
+=== Slide 5 ===
+Literature Survey (2/3)
+Lineage dependency and population-structure confounding
+Author & Year | Research Paper Title | Methodology | Key Findings | Limitations / Research Gap and Relevance
+Billows et al. (2023) | Feature weighted models to address lineage dependency in drug-resistance prediction from M. tuberculosis genome sequences. Bioinformatics 39(7):btad428 | Random forests with stratification, feature selection and feature weighting; 18,396 isolates | Performance varied with training lineages; weighting and selection reduced lineage dependency | Hand-built weights; only two major lineages stratified. Relevance: confirms the problem; baseline idea
+Yurtseven et al. (2023) | Machine learning and phylogenetic analysis allow for predicting antibiotic resistance in M. tuberculosis. BMC Microbiol. 23:404 | Phylogeny-related parallelism score (PRPS) used alongside ML | Using phylogeny improved performance and surfaced more biologically relevant features | Feature-level score, not a model repair. Relevance: informs our feature annotation
+Yu, Wheeler & Barquist (2025) | Biased sampling driven by bacterial population structure confounds ML prediction of AMR. PLoS Biol. 23(12):e3003539 | Over 24,000 genomes, five pathogens; engineered confounding; 6,740 models analysed | Models perform poorly under confounding; more training data does not rescue them | Diagnoses the problem, proposes no repair. Relevance: template for our planted-confound benchmark
+5
+5
+=== Slide 6 ===
+Literature Survey (3/3)
+Post-hoc model editing and LLMs
+Author & Year | Research Paper Title | Methodology | Key Findings | Limitations / Research Gap and Relevance
+Hakemi et al. (2025) | Single-weight model editing for post-hoc spurious correlation neutralization. arXiv:2501.14182 | Treats spurious features as fictitious sub-classes and removes them by editing a single weight | No group labels needed; competitive with state-of-the-art mitigation methods | Vision-focused; uses activations and gradients, not domain knowledge. Relevance: non-LLM post-hoc baseline
+Sun et al. (2025) | Mitigating shortcut learning via smart data augmentation based on large language model. COLING 2025, pp. 8160–8172 | LLM identifies shortcuts and generates anti-shortcut data; dual validation | Average improvement of 5.61% across NLP tasks | NLP only; requires retraining. Relevance: precedent for LLMs detecting shortcuts
+Takehi et al. (2026) | Sparks of Weight-Space Programming: LLMs can natively read and write neural network weights (preprint/blog, Nov. 2026) | A general-purpose LLM reads and writes weights directly, without gradient descent or helper models | Identified a network’s training game from 17,253 raw weights; wrote game-playing networks; edited Qwen weights to improve math | Early signs; benchmark still in development; small networks, frontier LLM. Relevance: the technique we adapt
+6
+=== Slide 7 ===
+Research Gaps
+Existing AMR prediction models may learn lineage-associated patterns rather than genuine resistance determinants due to overlap between training and testing isolates, resulting in overestimated performance and poor generalization to unseen lineages.
+Most existing approaches for mitigating lineage dependency rely on model retraining or manually designed feature weights, limiting their applicability when modifying already trained models.
+Conventional shortcut mitigation methods often lack biological domain knowledge, making it difficult to distinguish genuine antimicrobial resistance determinants from lineage-associated features.
+The application of LLM-guided post-hoc weight editing for identifying and mitigating lineage-driven shortcuts in genomic machine learning models remains largely unexplored.
+Existing weight-editing approaches require further validation on genomic datasets and lineage-shift scenarios, with systematic evaluation of calibration, confidence intervals, reproducibility and generalization performance.
+7
+=== Slide 8 ===
+Objectives
+To establish a reproducible AMR prediction benchmark using public genomic and antimicrobial susceptibility data, incorporating quality control, lineage identification and lineage-held-out data splits.
+To develop baseline machine learning models, including Logistic Regression and Multi-Layer Perceptron (MLP), for evaluating antimicrobial resistance prediction under different data-splitting strategies.
+To investigate existing mitigation approaches, including rule-based masking, L1 regularization, Group DRO and single-weight model editing, for reducing lineage-dependent predictions.
+To develop an LLM-guided post-hoc weight editing framework that uses annotated genomic features, lineage associations and known resistance information to identify and mitigate lineage-driven shortcuts without retraining.
+To evaluate the proposed framework against baseline methods using isolate-stratified and lineage-held-out testing, ROC-AUC, PR-AUC, Brier scores, confidence intervals and ablation studies.
+8
+=== Slide 9 ===
+Justification of Project SDG
+SDG 3 – Good Health and Well-being
+Addresses antimicrobial resistance (AMR), a major global public health challenge that threatens the effectiveness of antimicrobial treatments and makes infections increasingly difficult to treat.
+Supports research into genomic-based antimicrobial resistance prediction using machine learning, helping investigate resistance-associated patterns in bacterial genomes.
+Promotes more reliable AMR prediction by investigating lineage-driven shortcuts that can cause machine learning models to perform poorly on previously unseen bacterial lineages.
+Aligns with SDG Target 3.d, which emphasizes strengthening the capacity to manage global health risks, including antimicrobial resistance and emerging infectious threats.
+Contributes to future AMR research by developing reproducible benchmarking and model-editing approaches that may support more reliable genomic resistance prediction and surveillance.
+9
+=== Slide 10 ===
+Proposed Approach
+10
+=== Slide 11 ===
+Plan of Action: 12-Week Gantt Chart
+Activity | W1 | W2 | W3 | W4 | W5 | W6 | W7 | W8 | W9 | W10 | W11 | W12
+Literature survey and problem definition |  |  |  |  |  |  |  |  |  |  |  | 
+Dataset selection and pathogen–drug choice |  |  |  |  |  |  |  |  |  |  |  | 
+Data QC, feature extraction and annotation |  |  |  |  |  |  |  |  |  |  |  | 
+Lineage identification and splits |  |  |  |  |  |  |  |  |  |  |  | 
+Baseline models (LR, MLP) |  |  |  |  |  |  |  |  |  |  |  | 
+Non-LLM baselines (masking, L1, Group DRO) |  |  |  |  |  |  |  |  |  |  |  | 
+Planted-confound benchmark |  |  |  |  |  |  |  |  |  |  |  | 
+LLM editing pipeline |  |  |  |  |  |  |  |  |  |  |  | 
+Evaluation, ablations and controls |  |  |  |  |  |  |  |  |  |  |  | 
+Report and paper draft |  |  |  |  |  |  |  |  |  |  |  | 
+11
+=== Slide 12 ===
+References
+[1] M. N. Anahtar, J. H. Yang, and S. Kanjilal, “Applications of machine learning to the problem of antimicrobial resistance: an emerging model for translational research,” J. Clin. Microbiol., vol. 59, no. 7, e01260-20, 2021.
+[2] A. G. Green et al., “A convolutional neural network highlights mutations relevant to antimicrobial resistance in Mycobacterium tuberculosis,” Nat. Commun., vol. 13, 3817, 2022.
+[3] N. Billows et al., “Feature weighted models to address lineage dependency in drug-resistance prediction from Mycobacterium tuberculosis genome sequences,” Bioinformatics, vol. 39, no. 7, btad428, 2023.
+[4] A. Yurtseven et al., “Machine learning and phylogenetic analysis allow for predicting antibiotic resistance in M. tuberculosis,” BMC Microbiol., vol. 23, 404, 2023.
+[5] Y. Yu, N. E. Wheeler, and L. Barquist, “Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance,” PLoS Biol., vol. 23, no. 12, e3003539, 2025.
+[6] L. Freschi et al., “Population structure, biogeography and transmissibility of Mycobacterium tuberculosis,” Nat. Commun., vol. 12, 6099, 2021.
+[7] The CRyPTIC Consortium, “A data compendium associating the genomes of 12,289 Mycobacterium tuberculosis isolates with quantitative resistance phenotypes to 13 antibiotics,” PLoS Biol., vol. 20, no. 8, e3001721, 2022.
+[8] World Health Organization, Catalogue of Mutations in Mycobacterium tuberculosis Complex and Their Association with Drug Resistance, 2nd ed. Geneva, Switzerland: WHO, 2023.
+[9] S. Hakemi, N. Akhtar, G. M. Hassan, and A. Mian, “Single-weight model editing for post-hoc spurious correlation neutralization,” arXiv:2501.14182, 2025.
+[10] X. Sun et al., “Mitigating shortcut learning via smart data augmentation based on large language model,” in Proc. COLING, Abu Dhabi, UAE, 2025, pp. 8160–8172.
+[11] R. Takehi et al., “Sparks of weight-space programming: LLMs can natively read and write neural network weights,” preprint/blog, Nov. 2, 2026. [Online]. Available: rikiyat.github.io/blog/weight-space-programming
+[12] Ge et al., “Supervised adversarial alignment of single-cell RNA-seq data,” J. Comput. Biol., vol. 28, no. 5, pp. 501–513, 2021.
+12

@@ -1,0 +1,20 @@
+Reviewer calculations, 2026-11-10 IST; independent Bernoulli reference only, not cluster-adjusted or paired-comparison power.
+Formula: Wilson score CI (z=1.95996398454); planning n=ceil(z² p(1-p)/h²).
+n_R=50, TP=48, sensitivity=0.960, Wilson95CI=[0.8654,0.9890]
+n_R=100, TP=95, sensitivity=0.950, Wilson95CI=[0.8882,0.9785]
+n_R=200, TP=190, sensitivity=0.950, Wilson95CI=[0.9104,0.9726]
+n_R=500, TP=475, sensitivity=0.950, Wilson95CI=[0.9272,0.9659]
+n_R=50, TP=45, sensitivity=0.900, Wilson95CI=[0.7864,0.9565]
+n_R=100, TP=90, sensitivity=0.900, Wilson95CI=[0.8256,0.9448]
+n_R=200, TP=180, sensitivity=0.900, Wilson95CI=[0.8506,0.9343]
+n_R=500, TP=450, sensitivity=0.900, Wilson95CI=[0.8706,0.9233]
+Planning p=0.95, halfwidth=0.03: n=203 independent observations in relevant reference class
+Planning p=0.95, halfwidth=0.02: n=457 independent observations in relevant reference class
+Planning p=0.95, halfwidth=0.01: n=1825 independent observations in relevant reference class
+Planning p=0.90, halfwidth=0.03: n=385 independent observations in relevant reference class
+Planning p=0.90, halfwidth=0.02: n=865 independent observations in relevant reference class
+Planning p=0.90, halfwidth=0.01: n=3458 independent observations in relevant reference class
+Planning p=0.98, halfwidth=0.03: n=84 independent observations in relevant reference class
+Planning p=0.98, halfwidth=0.02: n=189 independent observations in relevant reference class
+Planning p=0.98, halfwidth=0.01: n=753 independent observations in relevant reference class
+Example clustering illustration only: mean block size 5 and ICC .2 -> DE=1+(5-1)*.2=1.8; n_R=203 -> ceil(203*1.8)=366 raw resistant isolates. Unequal/crossed phylogenetic clusters require simulation instead.

@@ -1,0 +1,44 @@
+{
+ "n_isolates": 100,
+ "n_done": 100,
+ "failed": [],
+ "G1": {
+  "compared": 1608,
+  "matched": 1593,
+  "ours_only": 0,
+  "cryptic_only": 15,
+  "concordance": 0.99067,
+  "pass_": true
+ },
+ "G1_target_only": {
+  "compared": 157,
+  "matched": 152,
+  "ours_only": 0,
+  "cryptic_only": 5,
+  "concordance": 0.96815
+ },
+ "G2": {
+  "agree": 98,
+  "of": 100,
+  "pass_": false,
+  "discordant": [
+   {
+    "sample_id": "ERR4797044",
+    "pred_cryptic": "U",
+    "pred_ours": "R"
+   },
+   {
+    "sample_id": "ERR2184288",
+    "pred_cryptic": "U",
+    "pred_ours": "R"
+   }
+  ]
+ },
+ "G3": {
+  "cryptic_large_del_isolates": 9,
+  "detected": 9,
+  "pass_": true,
+  "missed": []
+ },
+ "PASS": false
+}

@@ -1,0 +1,837 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T20:32:10.591721+00:00",
+    "ist": "2026-11-11T02:02:10.591721+05:30"
+  },
+  "sealed_files_opened": false,
+  "label": "DEV-ONLY",
+  "rule": "AP-2 median of greedy H_oracle at the max over B and kappa. AP-4 applied to the common-space call.",
+  "drugs": {
+    "RIF": {
+      "common_space": {
+        "space": "common",
+        "n_eligible": 6,
+        "pseudo_targets": [
+          {
+            "fold": "fold_L2",
+            "lineage": "L3",
+            "h_oracle": 0.00021117711780446052,
+            "b0_brier": 0.03674444064549634
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L4",
+            "h_oracle": 0.0015025547259418723,
+            "b0_brier": 0.03949621339653631
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L2",
+            "h_oracle": 0.00011331657728630429,
+            "b0_brier": 0.03017608788120599
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L4",
+            "h_oracle": 0.0013818930486267575,
+            "b0_brier": 0.03628328630502187
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L2",
+            "h_oracle": 0.0012889623804714298,
+            "b0_brier": 0.03330923938352329
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L3",
+            "h_oracle": 0.0009793901717126338,
+            "b0_brier": 0.040077543318471145
+          }
+        ],
+        "median_h_oracle": 0.0011341762760920318,
+        "min_h_oracle": 0.00011331657728630429,
+        "max_h_oracle": 0.0015025547259418723,
+        "median_unedited_brier": 0.036513863475259103,
+        "fraction": 0.05,
+        "scaled": 0.0018256931737629552,
+        "floor": 0.005,
+        "floor_binds": true,
+        "delta": 0.005,
+        "vetoed": true,
+        "outcome": "insufficient_headroom",
+        "hypothesis_tested": false
+      },
+      "stage2_group45_only_space": {
+        "space": "stage2_group45_only",
+        "n_eligible": 6,
+        "pseudo_targets": [
+          {
+            "fold": "fold_L2",
+            "lineage": "L3",
+            "h_oracle": 0.00013532097940292115,
+            "b0_brier": 0.03674444064549634
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L4",
+            "h_oracle": 0.0014974140559587193,
+            "b0_brier": 0.03949621339653631
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L2",
+            "h_oracle": 3.7393341281079934e-05,
+            "b0_brier": 0.03017608788120599
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L4",
+            "h_oracle": 0.0013608225423680786,
+            "b0_brier": 0.03628328630502187
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L2",
+            "h_oracle": 0.00128564615373504,
+            "b0_brier": 0.03330923938352329
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L3",
+            "h_oracle": 0.0008192970928119145,
+            "b0_brier": 0.040077543318471145
+          }
+        ],
+        "median_h_oracle": 0.0010524716232734772,
+        "min_h_oracle": 3.7393341281079934e-05,
+        "max_h_oracle": 0.0014974140559587193,
+        "median_unedited_brier": 0.036513863475259103,
+        "fraction": 0.05,
+        "scaled": 0.0018256931737629552,
+        "floor": 0.005,
+        "floor_binds": true,
+        "delta": 0.005,
+        "vetoed": true,
+        "outcome": "insufficient_headroom",
+        "hypothesis_tested": false
+      },
+      "mechanical_call": {
+        "space": "common",
+        "n_eligible": 6,
+        "pseudo_targets": [
+          {
+            "fold": "fold_L2",
+            "lineage": "L3",
+            "h_oracle": 0.00021117711780446052,
+            "b0_brier": 0.03674444064549634
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L4",
+            "h_oracle": 0.0015025547259418723,
+            "b0_brier": 0.03949621339653631
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L2",
+            "h_oracle": 0.00011331657728630429,
+            "b0_brier": 0.03017608788120599
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L4",
+            "h_oracle": 0.0013818930486267575,
+            "b0_brier": 0.03628328630502187
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L2",
+            "h_oracle": 0.0012889623804714298,
+            "b0_brier": 0.03330923938352329
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L3",
+            "h_oracle": 0.0009793901717126338,
+            "b0_brier": 0.040077543318471145
+          }
+        ],
+        "median_h_oracle": 0.0011341762760920318,
+        "min_h_oracle": 0.00011331657728630429,
+        "max_h_oracle": 0.0015025547259418723,
+        "median_unedited_brier": 0.036513863475259103,
+        "fraction": 0.05,
+        "scaled": 0.0018256931737629552,
+        "floor": 0.005,
+        "floor_binds": true,
+        "delta": 0.005,
+        "vetoed": true,
+        "outcome": "insufficient_headroom",
+        "hypothesis_tested": false
+      },
+      "mechanical_space": "common",
+      "ap4": {
+        "applied": true,
+        "label": "insufficient_headroom",
+        "hypothesis_tested": false,
+        "still_reported_descriptively": [
+          "theta",
+          "tost",
+          "safety_coprimaries"
+        ],
+        "lead": "Study B under its own veto",
+        "secondaries": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "room_pooled_bootstrap": {
+        "status": "computed",
+        "procedure": "sample-size-weighted mean of per-target Room draws; 5th percentile",
+        "point": 0.0002670829179033981,
+        "lower_5th_percentile": 0.00017586380572784459,
+        "low_expected_llm_room": false,
+        "hypothesis_still_tested": true
+      },
+      "per_target": [
+        {
+          "drug": "RIF",
+          "fold": "fold_L2",
+          "lineage": "L3",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 310,
+          "h_oracle": 0.00021117711780446052,
+          "b0_brier": 0.03674444064549634,
+          "h_e3": -0.00019958215483457248,
+          "room": 0.000410759272639033,
+          "n": 843
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L2",
+          "lineage": "L3",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 310,
+          "h_oracle": 0.00013532097940292115,
+          "b0_brier": 0.03674444064549634,
+          "h_e3": -0.00019958215483457248,
+          "room": 0.0003349031342374936,
+          "n": 843
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L2",
+          "lineage": "L4",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 864,
+          "h_oracle": 0.0015025547259418723,
+          "b0_brier": 0.03949621339653631,
+          "h_e3": 0.0010259351335401568,
+          "room": 0.00047661959240171553,
+          "n": 5729
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L2",
+          "lineage": "L4",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 864,
+          "h_oracle": 0.0014974140559587193,
+          "b0_brier": 0.03949621339653631,
+          "h_e3": 0.0010259351335401568,
+          "room": 0.00047147892241856254,
+          "n": 5729
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L3",
+          "lineage": "L2",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 850,
+          "h_oracle": 0.00011331657728630429,
+          "b0_brier": 0.03017608788120599,
+          "h_e3": -4.4724999556829126e-05,
+          "room": 0.0001580415768431334,
+          "n": 4069
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L3",
+          "lineage": "L2",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 850,
+          "h_oracle": 3.7393341281079934e-05,
+          "b0_brier": 0.03017608788120599,
+          "h_e3": -4.4724999556829126e-05,
+          "room": 8.211834083790906e-05,
+          "n": 4069
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L3",
+          "lineage": "L4",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 864,
+          "h_oracle": 0.0013818930486267575,
+          "b0_brier": 0.03628328630502187,
+          "h_e3": 0.0013414497738881564,
+          "room": 4.044327473860104e-05,
+          "n": 5729
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L3",
+          "lineage": "L4",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 864,
+          "h_oracle": 0.0013608225423680786,
+          "b0_brier": 0.03628328630502187,
+          "h_e3": 0.0013414497738881564,
+          "room": 1.9372768479922198e-05,
+          "n": 5729
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L4",
+          "lineage": "L2",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 850,
+          "h_oracle": 0.0012889623804714298,
+          "b0_brier": 0.03330923938352329,
+          "h_e3": 0.0009484443432642639,
+          "room": 0.0003405180372071659,
+          "n": 4069
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L4",
+          "lineage": "L2",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 850,
+          "h_oracle": 0.00128564615373504,
+          "b0_brier": 0.03330923938352329,
+          "h_e3": 0.0009484443432642639,
+          "room": 0.0003372018104707761,
+          "n": 4069
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L4",
+          "lineage": "L3",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 310,
+          "h_oracle": 0.0009793901717126338,
+          "b0_brier": 0.040077543318471145,
+          "h_e3": 0.0005858134534474507,
+          "room": 0.0003935767182651831,
+          "n": 843
+        },
+        {
+          "drug": "RIF",
+          "fold": "fold_L4",
+          "lineage": "L3",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 310,
+          "h_oracle": 0.0008192970928119145,
+          "b0_brier": 0.040077543318471145,
+          "h_e3": 0.0005858134534474507,
+          "room": 0.00023348363936446376,
+          "n": 843
+        }
+      ]
+    },
+    "INH": {
+      "common_space": {
+        "space": "common",
+        "n_eligible": 9,
+        "pseudo_targets": [
+          {
+            "fold": "fold_L2",
+            "lineage": "L1",
+            "h_oracle": 0.0032935845702830313,
+            "b0_brier": 0.050256515005668856
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L3",
+            "h_oracle": 0.000424218898658367,
+            "b0_brier": 0.03745252668181209
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L4",
+            "h_oracle": 0.002473586841962201,
+            "b0_brier": 0.03623013974877331
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L1",
+            "h_oracle": 0.0037144047898539576,
+            "b0_brier": 0.04572054515733301
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L2",
+            "h_oracle": 0.0004643523469639553,
+            "b0_brier": 0.028296239983746672
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L4",
+            "h_oracle": 0.00383421031837574,
+            "b0_brier": 0.03572344453845015
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L1",
+            "h_oracle": 0.006678214004192398,
+            "b0_brier": 0.05351125878262608
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L2",
+            "h_oracle": 0.0003994415862622405,
+            "b0_brier": 0.02977307501020309
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L3",
+            "h_oracle": 0.00020865066503282514,
+            "b0_brier": 0.034400997902864876
+          }
+        ],
+        "median_h_oracle": 0.002473586841962201,
+        "min_h_oracle": 0.00020865066503282514,
+        "max_h_oracle": 0.006678214004192398,
+        "median_unedited_brier": 0.03623013974877331,
+        "fraction": 0.05,
+        "scaled": 0.0018115069874386656,
+        "floor": 0.005,
+        "floor_binds": true,
+        "delta": 0.005,
+        "vetoed": true,
+        "outcome": "insufficient_headroom",
+        "hypothesis_tested": false
+      },
+      "stage2_group45_only_space": {
+        "space": "stage2_group45_only",
+        "n_eligible": 9,
+        "pseudo_targets": [
+          {
+            "fold": "fold_L2",
+            "lineage": "L1",
+            "h_oracle": 0.000529672471103651,
+            "b0_brier": 0.050256515005668856
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L3",
+            "h_oracle": 0.0003383143882725384,
+            "b0_brier": 0.03745252668181209
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L4",
+            "h_oracle": 0.0024136744660665788,
+            "b0_brier": 0.03623013974877331
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L1",
+            "h_oracle": 0.0010385029933979717,
+            "b0_brier": 0.04572054515733301
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L2",
+            "h_oracle": 0.00044095061511133585,
+            "b0_brier": 0.028296239983746672
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L4",
+            "h_oracle": 0.0031409770499669157,
+            "b0_brier": 0.03572344453845015
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L1",
+            "h_oracle": 0.0015965937560304191,
+            "b0_brier": 0.05351125878262608
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L2",
+            "h_oracle": 0.0002564607040570453,
+            "b0_brier": 0.02977307501020309
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L3",
+            "h_oracle": 0.00011539037562936089,
+            "b0_brier": 0.034400997902864876
+          }
+        ],
+        "median_h_oracle": 0.000529672471103651,
+        "min_h_oracle": 0.00011539037562936089,
+        "max_h_oracle": 0.0031409770499669157,
+        "median_unedited_brier": 0.03623013974877331,
+        "fraction": 0.05,
+        "scaled": 0.0018115069874386656,
+        "floor": 0.005,
+        "floor_binds": true,
+        "delta": 0.005,
+        "vetoed": true,
+        "outcome": "insufficient_headroom",
+        "hypothesis_tested": false
+      },
+      "mechanical_call": {
+        "space": "common",
+        "n_eligible": 9,
+        "pseudo_targets": [
+          {
+            "fold": "fold_L2",
+            "lineage": "L1",
+            "h_oracle": 0.0032935845702830313,
+            "b0_brier": 0.050256515005668856
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L3",
+            "h_oracle": 0.000424218898658367,
+            "b0_brier": 0.03745252668181209
+          },
+          {
+            "fold": "fold_L2",
+            "lineage": "L4",
+            "h_oracle": 0.002473586841962201,
+            "b0_brier": 0.03623013974877331
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L1",
+            "h_oracle": 0.0037144047898539576,
+            "b0_brier": 0.04572054515733301
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L2",
+            "h_oracle": 0.0004643523469639553,
+            "b0_brier": 0.028296239983746672
+          },
+          {
+            "fold": "fold_L3",
+            "lineage": "L4",
+            "h_oracle": 0.00383421031837574,
+            "b0_brier": 0.03572344453845015
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L1",
+            "h_oracle": 0.006678214004192398,
+            "b0_brier": 0.05351125878262608
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L2",
+            "h_oracle": 0.0003994415862622405,
+            "b0_brier": 0.02977307501020309
+          },
+          {
+            "fold": "fold_L4",
+            "lineage": "L3",
+            "h_oracle": 0.00020865066503282514,
+            "b0_brier": 0.034400997902864876
+          }
+        ],
+        "median_h_oracle": 0.002473586841962201,
+        "min_h_oracle": 0.00020865066503282514,
+        "max_h_oracle": 0.006678214004192398,
+        "median_unedited_brier": 0.03623013974877331,
+        "fraction": 0.05,
+        "scaled": 0.0018115069874386656,
+        "floor": 0.005,
+        "floor_binds": true,
+        "delta": 0.005,
+        "vetoed": true,
+        "outcome": "insufficient_headroom",
+        "hypothesis_tested": false
+      },
+      "mechanical_space": "common",
+      "ap4": {
+        "applied": true,
+        "label": "insufficient_headroom",
+        "hypothesis_tested": false,
+        "still_reported_descriptively": [
+          "theta",
+          "tost",
+          "safety_coprimaries"
+        ],
+        "lead": "Study B under its own veto",
+        "secondaries": [
+          "S3",
+          "S4",
+          "S5"
+        ]
+      },
+      "room_pooled_bootstrap": {
+        "status": "computed",
+        "procedure": "sample-size-weighted mean of per-target Room draws; 5th percentile",
+        "point": 0.0018122495939729606,
+        "lower_5th_percentile": 0.0012086601184943871,
+        "low_expected_llm_room": false,
+        "hypothesis_still_tested": true
+      },
+      "per_target": [
+        {
+          "drug": "INH",
+          "fold": "fold_L2",
+          "lineage": "L1",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 131,
+          "h_oracle": 0.0032935845702830313,
+          "b0_brier": 0.050256515005668856,
+          "h_e3": -1.4134011627357779e-05,
+          "room": 0.003307718581910389,
+          "n": 572
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L2",
+          "lineage": "L1",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 131,
+          "h_oracle": 0.000529672471103651,
+          "b0_brier": 0.050256515005668856,
+          "h_e3": -1.4134011627357779e-05,
+          "room": 0.0005438064827310088,
+          "n": 572
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L2",
+          "lineage": "L3",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 349,
+          "h_oracle": 0.000424218898658367,
+          "b0_brier": 0.03745252668181209,
+          "h_e3": -0.0001720045006583168,
+          "room": 0.0005962233993166838,
+          "n": 868
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L2",
+          "lineage": "L3",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 349,
+          "h_oracle": 0.0003383143882725384,
+          "b0_brier": 0.03745252668181209,
+          "h_e3": -0.0001720045006583168,
+          "room": 0.0005103188889308552,
+          "n": 868
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L2",
+          "lineage": "L4",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 1196,
+          "h_oracle": 0.002473586841962201,
+          "b0_brier": 0.03623013974877331,
+          "h_e3": 0.0007165184033274402,
+          "room": 0.001757068438634761,
+          "n": 5974
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L2",
+          "lineage": "L4",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 1196,
+          "h_oracle": 0.0024136744660665788,
+          "b0_brier": 0.03623013974877331,
+          "h_e3": 0.0007165184033274402,
+          "room": 0.0016971560627391385,
+          "n": 5974
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L3",
+          "lineage": "L1",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 131,
+          "h_oracle": 0.0037144047898539576,
+          "b0_brier": 0.04572054515733301,
+          "h_e3": 1.7191370390946814e-05,
+          "room": 0.0036972134194630107,
+          "n": 572
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L3",
+          "lineage": "L1",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 131,
+          "h_oracle": 0.0010385029933979717,
+          "b0_brier": 0.04572054515733301,
+          "h_e3": 1.7191370390946814e-05,
+          "room": 0.0010213116230070249,
+          "n": 572
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L3",
+          "lineage": "L2",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 1049,
+          "h_oracle": 0.0004643523469639553,
+          "b0_brier": 0.028296239983746672,
+          "h_e3": -0.00013458231270037369,
+          "room": 0.000598934659664329,
+          "n": 4103
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L3",
+          "lineage": "L2",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 1049,
+          "h_oracle": 0.00044095061511133585,
+          "b0_brier": 0.028296239983746672,
+          "h_e3": -0.00013458231270037369,
+          "room": 0.0005755329278117095,
+          "n": 4103
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L3",
+          "lineage": "L4",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 1196,
+          "h_oracle": 0.00383421031837574,
+          "b0_brier": 0.03572344453845015,
+          "h_e3": 0.0005777050904327632,
+          "room": 0.003256505227942977,
+          "n": 5974
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L3",
+          "lineage": "L4",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 1196,
+          "h_oracle": 0.0031409770499669157,
+          "b0_brier": 0.03572344453845015,
+          "h_e3": 0.0005777050904327632,
+          "room": 0.0025632719595341524,
+          "n": 5974
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L4",
+          "lineage": "L1",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 131,
+          "h_oracle": 0.006678214004192398,
+          "b0_brier": 0.05351125878262608,
+          "h_e3": 0.0,
+          "room": 0.006678214004192398,
+          "n": 572
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L4",
+          "lineage": "L1",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 131,
+          "h_oracle": 0.0015965937560304191,
+          "b0_brier": 0.05351125878262608,
+          "h_e3": 0.0,
+          "room": 0.0015965937560304191,
+          "n": 572
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L4",
+          "lineage": "L2",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 1049,
+          "h_oracle": 0.0003994415862622405,
+          "b0_brier": 0.02977307501020309,
+          "h_e3": 0.0,
+          "room": 0.0003994415862622405,
+          "n": 4103
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L4",
+          "lineage": "L2",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 1049,
+          "h_oracle": 0.0002564607040570453,
+          "b0_brier": 0.02977307501020309,
+          "h_e3": 0.0,
+          "room": 0.0002564607040570453,
+          "n": 4103
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L4",
+          "lineage": "L3",
+          "space": "common",
+          "eligible": true,
+          "resistant_12snp_blocks": 349,
+          "h_oracle": 0.00020865066503282514,
+          "b0_brier": 0.034400997902864876,
+          "h_e3": 0.0,
+          "room": 0.00020865066503282514,
+          "n": 868
+        },
+        {
+          "drug": "INH",
+          "fold": "fold_L4",
+          "lineage": "L3",
+          "space": "stage2_group45_only",
+          "eligible": true,
+          "resistant_12snp_blocks": 349,
+          "h_oracle": 0.00011539037562936089,
+          "b0_brier": 0.034400997902864876,
+          "h_e3": 0.0,
+          "room": 0.00011539037562936089,
+          "n": 868
+        }
+      ]
+    }
+  }
+}

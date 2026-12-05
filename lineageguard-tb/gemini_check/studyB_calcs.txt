@@ -1,0 +1,14 @@
+drug lineage R S prev | k: E[R in support], P(0 R in support), SE(logit intercept from k)
+RIF L1 121 471 0.204 | k=10: E[R]=2.0 P0=0.102 SE=0.78 ; k=25: E[R]=5.1 P0=0.003 SE=0.50
+RIF L2 1939 2353 0.452 | k=10: E[R]=4.5 P0=0.002 SE=0.64 ; k=25: E[R]=11.3 P0=0.000 SE=0.40
+RIF L3 379 473 0.445 | k=10: E[R]=4.4 P0=0.003 SE=0.64 ; k=25: E[R]=11.1 P0=0.000 SE=0.40
+RIF L4 1956 3825 0.338 | k=10: E[R]=3.4 P0=0.016 SE=0.67 ; k=25: E[R]=8.5 P0=0.000 SE=0.42
+INH L1 175 430 0.289 | k=10: E[R]=2.9 P0=0.033 SE=0.70 ; k=25: E[R]=7.2 P0=0.000 SE=0.44
+INH L2 2473 1869 0.570 | k=10: E[R]=5.7 P0=0.000 SE=0.64 ; k=25: E[R]=14.2 P0=0.000 SE=0.40
+INH L3 411 464 0.470 | k=10: E[R]=4.7 P0=0.002 SE=0.63 ; k=25: E[R]=11.7 P0=0.000 SE=0.40
+INH L4 2664 3361 0.442 | k=10: E[R]=4.4 P0=0.003 SE=0.64 ; k=25: E[R]=11.1 P0=0.000 SE=0.40
+Se=0.9, n_R=5 -> Wald 95% half-width 0.263
+Se=0.9, n_R=10 -> Wald 95% half-width 0.186
+Se=0.9, n_R=25 -> Wald 95% half-width 0.118
+Se=0.9, n_R=121 -> Wald 95% half-width 0.053
+Se=0.9, n_R=370 -> Wald 95% half-width 0.031

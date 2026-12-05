@@ -1,0 +1,33 @@
+{
+  "access_date": "2026-11-10 IST",
+  "version": "v3.4.1",
+  "doi": "10.5281/zenodo.22128395",
+  "join_rows": 53897,
+  "join_uniqueids": 53897,
+  "lineage_counts": {
+    "lineage4": 24952,
+    "lineage2": 16363,
+    "lineage3": 6739,
+    "lineage1": 4569,
+    "mixed": 734,
+    "lineageBovis": 188,
+    "lineageBovis.BCG": 97,
+    "lineage6": 88,
+    "lineage5": 79,
+    "clade_animal_A3": 72,
+    "lineageCaprae": 8,
+    "lineage7": 4,
+    "clade_animal_A2": 4
+  },
+  "file_hashes": {
+    "GENOMES.parquet": "04ef90eacc6ee1fe2aa0013f98d67f2291cfc832e828d91a794ec94c6f7bb3e2",
+    "DST_SAMPLES.parquet": "229ddf6548cf76603123565c6e06ddaa911bd41fb2e136e75c7931dfaeee1c99",
+    "UKMYC_PHENOTYPES.parquet": "e374887ab49379f8ed11fcbbfd1b6793c5ad17453cf0a25ad3513c0d1e5058a4",
+    "UKMYC_PLATES.parquet": "f59cfda1f006615ef058d81ae075446f33db977bb1469a1ea45aa5ed7279c1b9",
+    "PLATE_LAYOUT.parquet": "3f006b4520608ee6b7632fb18b387597d249c89f56244798ab28b63f9afa1854",
+    "SITES.csv.gz": "55ca943fd4bd7add39edc26168bec64ab75486a28010e40aab643f412a7d9e94"
+  },
+  "endpoint_count_selection": "READINGDAY=14, PHENOTYPE_QUALITY=HIGH, BINARY_PHENOTYPE R or S, LINEAGE1-4; before TRUST_PHENOTYPES and sequence/patient de-duplication",
+  "filtered_endpoint_count_selection": "READINGDAY=14; PHENOTYPE_QUALITY=HIGH; BINARY_PHENOTYPE R/S; TRUST_PHENOTYPES=true; DUPLICATED_IMAGE=false; GENOMES LINEAGE1-4 joined to DST_SAMPLES; before sequence QC, patient/genome de-duplication",
+  "filtered_count_table": "role1_current_filtered_endpoint_counts.csv"
+}

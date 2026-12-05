@@ -1,0 +1,149 @@
+# Amendments
+
+Protocol v2 is still a draft. Nothing here changes the primary endpoint, the value of δ, the margins, or H1/H2. Clarifications are marked as such. Every entry records an effect on sealed data of none.
+
+## A1. Stage 1 dev pilot ran before Freeze 1
+
+- **UTC:** 2026-11-10T17:48:43Z (the Stage 1 summary stamp). This entry was written 2026-11-10T18:24:05Z.
+- **IST:** 2026-11-10T23:18:43+05:30 (Stage 1 summary). Entry written 2026-11-10T23:54:05+05:30.
+- **What changed:** Nothing in the protocol text. This entry records that a development pilot was run before Freeze 1.
+- **Reason:** Protocol §1.2 places Freeze 1 before the pilot. Stage 1 ran the pilot while the protocol was still a draft and the Section 18 decisions were unset.
+- **Informed by dev pilot (fold_L4 source):** yes. The pilot is the event being recorded.
+- **Effect on sealed data:** none. The pilot read only `data/derived/folds/fold_L4/source/` (lineages L1–L3). No sealed file was decrypted. `unseal` was not called.
+
+What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` (DEV-ONLY, not a sealed-lineage result):
+
+- Role 1 pre-dedup counts matched the attached table for RIF and INH on L1–L4.
+- After subject de-duplication: RIF 11,203 isolates (R by lineage L1 119, L2 1,847, L3 370, L4 1,939); INH 11,517 (L1 163, L2 2,289, L3 405, L4 2,635).
+- On the fold_L4 source, RIF E3 macro-Brier was 0.039132 against B0 0.039509. INH E3 macro-Brier was 0.052232 against B0 0.046431. The E3 grid had no identity (no-edit) point.
+- Oracle ΔBrier on that source (L1, L2, L3): RIF 0.001009, 0.000929, 0.000997; INH 0.007306, 0.000377, 0.002326.
+- The stub language-model backend made no edits. No external model was called.
+- Genomic 12-SNP blocks were not computed. Confirmatory block counts were left UNKNOWN.
+
+## A2. The editor grid includes the identity edit
+
+- **UTC:** 2026-11-10T18:48:47Z
+- **IST:** 2026-11-11T00:18:47+05:30
+- **What changed:** E1, E2, E3, E4, E5, and the R2 scaffold now include an identity (no-edit) point. That point is eligible for the same inner-fold argmin as the other points. The grid uses protocol budgets B ∈ {5, 10, 20} and κ ∈ {0.1, 0.25, 0.5}. Thresholds stay {2, 3} and multipliers stay {0.5, 0}, the levels named in the Stage 1 configuration. R1 is drawn for 200 seeds at the budget of the selected E3 point. The S1 output includes L minus B0. The R2 scaffold has no distilled rubric, so its only point is the identity edit.
+- **Reason:** A grid with no no-edit point cannot select the unedited model when every edit is worse. Stage 1 ran only B = 10 and κ = 0.25. Adding the identity point is a parity correction. The numeric value of δ is unchanged, and so are the endpoint, the margins, and H1/H2.
+- **Informed by dev pilot (fold_L4 source):** yes. On that pilot every INH E3 point that was run had a higher macro-Brier than B0.
+- **Effect on sealed data:** none. The argmin reads fold_L4 source pseudo-targets only.
+
+## A3. Recipient sealing is added as tooling and is not applied to the real folds
+
+- **UTC:** 2026-11-10T19:10:53Z
+- **IST:** 2026-11-11T00:40:53+05:30
+- **What changed:** A second sealing path can encrypt to an X25519 public key. The outer runner now refuses to proceed unless a private-key path is supplied and the registered salted commitment matches. The symmetric seal of the real folds is unchanged.
+- **Reason:** The development side should be able to seal without holding a decryption key. The custodian who would hold the private key has not been named (open decision U1), so the real folds were not re-sealed and `data/custodian/seal.key` was not deleted. A retirement record with `deleted: false` was appended to `logs/key_retirement.jsonl`.
+- **Informed by dev pilot (fold_L4 source):** no. This is tooling, not a result of the pilot.
+- **Effect on sealed data:** none. No sealed file was read, rewritten, or deleted. Tests use throwaway keys.
+
+## A4. AP-1. WHO join semantics (clarification)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** clarification. Not a change to the endpoint, δ, the margins, or H1/H2.
+- **What changed:** Protein-coding rows in protein-level genes are matched at amino-acid level when the reference codon translates to the named amino acid and at least one listed genomic position lies in that codon. The match class is `amino_acid_level_match_codon_verified`. Position identity is required for nucleotide-level genes (the fabG1 coding region, furA, aftA), promoters, intergenic rows, indels, and rRNA. A collision that is resolvable by genome position and alternate base keeps the position-specific grade. An unresolved collision takes the most severe grade and is logged per isolate.
+- **Reason:** The workbook defines `variant` as an amino-acid name for protein-level genes, and it defines genomic position as the join key for indels, intergenic, and ribosomal rows. fabG1, furA, and aftA are the nucleotide-level exceptions.
+- **Informed by dev pilot (fold_L4 source / U3):** no. This is a label-free mapping audit.
+- **Effect on sealed data:** none.
+
+## A5. AP-2. What the veto statistic is (clarification)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off. The median rule is unchanged. δ is unchanged.
+- **What changed:** A pseudo-target is eligible when it has at least 100 resistant 12-SNP blocks. The two masks are both reported; they agree that RIF L1 fails that count. The veto statistic is H_oracle at the maximum over the (B, κ) grid, then the median over eligible pseudo-targets in folds L2, L3, and L4. L1-inclusive selection and 5-SNP blocks are labelled sensitivities. They are not the veto.
+- **Reason:** The protocol says "best achievable within the allowed grid" and does not drop L1 pseudo-targets that meet the count rule. The count rule itself was already pre-registered.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. Fold_L4 source counts showed RIF L1 at 87 resistant 12-SNP blocks.
+- **Effect on sealed data:** none.
+
+## A6. AP-3. One action space for every editor (comparator definition)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off.
+- **What changed:** The validator, E1–E5, R1, R2, the oracle, and the LLM backend share one action space. Group 4/5 and silent blocks may use {1, 0.75, 0.5, 0}. Group 3, unlisted, and pooled non-silent blocks may use {1, 0.75, 0.5} and may not use 0. Protected blocks may use {1} only. E3 gains a pre-specified Group 3/unlisted branch that uses the same annotation points at threshold + 1 and multipliers {0.75, 0.5}. That branch is added to the existing grid. Identity stays first. The grid's budgets, κ values, and Group 4/5 thresholds are not extended. The oracle is reported in this space and in the Stage 2 space (E3-style Group 4/5 only, including scale 0).
+- **Reason:** Equal-action comparison. An editor that can zero a Group 3 block is not the same comparator as one that cannot. Scale 0 on Group 3 or unlisted variants would treat them as neutral, which the protocol forbids.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The asymmetry was visible in the Stage 2 code, and the fold_L4 pilot showed an INH E3 null beside leftover oracle headroom. The justification recorded here is the parity rule. The INH number is the reason the change is marked as pilot-informed.
+- **Effect on sealed data:** none.
+
+## A7. AP-4. What happens if Family A is vetoed (U8)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off. Written and committed before any U3 pilot output is computed or viewed.
+- **What changed:** If the pre-registered veto fires, Family A is labelled "insufficient headroom" and is not tested. θ, the TOST interval, and the safety co-primaries are still computed and reported as descriptive results. Study B (H2) becomes the lead confirmatory family, under its own pre-registered veto. Secondaries S3, S4, and S5 are reported as planned.
+- **Reason:** The consequence of a veto has to be fixed before the cross-fold headroom numbers exist. Deciding it afterwards would be a forking path.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The fold_L4 headroom figures were already below δ on most pseudo-targets. This entry does not use fold_L2 or fold_L3 labels.
+- **Effect on sealed data:** none.
+
+## A8. AP-5. Expectation statement for RIF (no rule change)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** expectation statement. No rule change.
+- **What changed:** Nothing in the decision rule. The pre-registered expectation is: RIF headroom is expected to fall short of δ. If RIF is tested anyway, a TOST equivalence result is uninformative about benefit. The informative RIF outputs are safety (no harm) and the S3 edit audit.
+- **Reason:** The greedy oracle on the fold_L4 source reaches about a fifth of δ. Equivalence inside ±δ would then be almost guaranteed unless an editor harms by a large amount, so it must not be written up as evidence that an editor helped.
+- **Informed by dev pilot (fold_L4 source / U3):** yes.
+- **Effect on sealed data:** none.
+
+## A9. AP-6. Relabel INH as the primary drug (considered and rejected)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** considered and rejected.
+- **What changed:** Nothing. RIF and INH stay symmetric under Holm. "Primary" is not reassigned.
+- **Reason:** The swap would not change a test, an α, or a decision. The only above-δ headroom seen so far is on INH L1, which is not a confirmatory outer target. Making the swap after seeing that number would be results-driven.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The rejection is informed by those figures.
+- **Effect on sealed data:** none.
+
+## A10. AP-7. Change δ or its floor (considered and rejected)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** considered and rejected.
+- **What changed:** Nothing. δ stays max(0.005, 0.05 × the unedited source pseudo-target Brier). The floor stays 0.005. The margins stay 0.02 and 0.01, still pending guide sign-off.
+- **Reason:** Changing δ after seeing the headroom would move the veto bar to fit the pilot.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The rejection is informed by those figures.
+- **Effect on sealed data:** none.
+
+## A11. AP-8. The editor model is a pinned local open-weights model
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED. Protocol §8.1 change, pending team and guide sign-off.
+- **What changed:** The primary editor model is `microsoft/Phi-4-mini-instruct` at revision `cfbefacb99257ffa30c83adab238a50856ac3083`. There is no hosted API arm. The optional replicate is `meta-llama/Llama-3.2-3B-Instruct` at `0cb88a4f764b7a12671c53f0838cd831a0843b95`. It is gated and is not downloaded here. R stays 5. Identical greedy runs are reported as a determinism check (Fleiss κ expected to be 1), not hidden. Budget is 0 USD and 0 INR. The CPU-hour cap of 72 is PROPOSED and is not derived from a benchmark.
+- **Reason:** The published training cutoff is June 2024 for public data, with training in November–December 2024, which is before the WHO 3rd-edition cutoff. The weights are MIT-licensed and small enough for CPU. A hosted free tier was rejected because its data-use terms and cutoff were not acceptable under the protocol.
+- **Informed by dev pilot (fold_L4 source / U3):** no. The choice is about cost, reproducibility, and the cutoff.
+- **Effect on sealed data:** none. Stage 3 calls the model only on synthetic packs.
+
+## A12. AP-9. The custodian scores frozen vectors (clarification of §5.2)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** clarification. Pending custodian consent. Not executed.
+- **What changed:** Nothing is re-sealed. The recorded plan is that every Study A edited coefficient vector, including an LLM edit, is produced on `source_k` and hashed at Freeze 2. The custodian's single run scores those frozen vectors on `sealed_k`. The custodian does not run an LLM.
+- **Reason:** Study A never shows target data to an arm. Scoring frozen vectors keeps held-out rows out of every prompt.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none. `seal.key` is not deleted. No fold is re-sealed.
+
+## A13. AP-10. Standard age replaces the custom recipient format (tooling)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** tooling. Not applied to the real folds.
+- **What changed:** The recipient format to be used once a public key exists is standard `age`, not the custom LGAGE1 framing. The commitment salt will sit inside the encrypted payload. Transition steps are scripts that refuse to run until a custodian `age1` recipient is on file and a confirmation flag is passed. Those scripts are not run in Stage 3.
+- **Reason:** A custodian's `age-keygen` recipient is an `age1…` string. The custom framing cannot open it, and the custodian should be able to decrypt with an independent tool.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none.
+
+## A14. Prompt text states the per-block multipliers (clarification of AP-3)
+
+- **UTC:** 2026-11-10T20:23:30Z
+- **IST:** 2026-11-11T01:53:30+05:30
+- **Status:** clarification of AP-3. Not a new grid.
+- **What changed:** The system prompt and the task template now say that each block lists its own allowed multipliers, and that 0 is not offered for Group 3, unlisted, or pooled non-silent blocks. The task template no longer uses the word "lineage". An annotation-only template and a synthetic exemplar file were added. No CRyPTIC pack is sent to a model.
+- **Reason:** The shared action space is not the single set {1, 0.75, 0.5, 0}. The prompt has to say so, or a model will propose a multiplier the validator must reject.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none.

@@ -1,0 +1,443 @@
+[
+ {
+  "sample": "ERR1035204",
+  "N_pairs_cap": "1310357",
+  "pairs_obtained": "1310357",
+  "bytes_downloaded": "247395156",
+  "tmp_peak_bytes": "247395156",
+  "t_download_s": "347.3",
+  "t_map_s": "22.8",
+  "t_post_s": "12.5",
+  "t_genome_call_s": "32.7",
+  "t_region_call_s": "0.5",
+  "wall_s": "416.0",
+  "cpu_s": 165.2,
+  "maxrss_MB": 868,
+  "full_fastq_bytes": "797577437",
+  "frac_downloaded": 0.31,
+  "pct_primary_mapped": "95.36",
+  "genome_median_depth": "53",
+  "genome_frac_ge5x": "0.985443",
+  "genome_cov_pct": "98.8346",
+  "target_min_depth": 25,
+  "target_frac_ge10x": 1.0,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    30,
+    49,
+    1.0
+   ],
+   "fabG1": [
+    42,
+    57,
+    1.0
+   ],
+   "inhA": [
+    34,
+    55,
+    1.0
+   ],
+   "ethA": [
+    39,
+    62,
+    1.0
+   ],
+   "ethR": [
+    34,
+    53,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1060,
+  "region_mixed_sites": 0,
+  "stored_bytes": 2076935,
+  "calls": [],
+  "coll": [
+   "lineage4.3",
+   "lineage4.3.4",
+   "lineage4.3.4.1",
+   "lineage4.9**"
+  ]
+ },
+ {
+  "sample": "ERR4797852",
+  "N_pairs_cap": "1764613",
+  "pairs_obtained": "942742",
+  "bytes_downloaded": "162951067",
+  "tmp_peak_bytes": "162951067",
+  "t_download_s": "112.7",
+  "t_map_s": "17.5",
+  "t_post_s": "9.0",
+  "t_genome_call_s": "27.6",
+  "t_region_call_s": "0.4",
+  "wall_s": "167.3",
+  "cpu_s": 126.5,
+  "maxrss_MB": 780,
+  "full_fastq_bytes": "256904314",
+  "frac_downloaded": 0.634,
+  "pct_primary_mapped": "98.96",
+  "genome_median_depth": "57",
+  "genome_frac_ge5x": "0.985906",
+  "genome_cov_pct": "99.065",
+  "target_min_depth": 12,
+  "target_frac_ge10x": 1.0,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    32,
+    50,
+    1.0
+   ],
+   "fabG1": [
+    40,
+    55,
+    1.0
+   ],
+   "inhA": [
+    27,
+    43,
+    1.0
+   ],
+   "ethA": [
+    47,
+    88,
+    1.0
+   ],
+   "ethR": [
+    44,
+    58,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1784,
+  "region_mixed_sites": 0,
+  "stored_bytes": 1336170,
+  "calls": [
+   "ethA@a-11g",
+   "fabG1@c-15t",
+   "mshA@A187V"
+  ],
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage2.2.1.1",
+   "lineage4**",
+   "lineage4.9**"
+  ]
+ },
+ {
+  "sample": "SRR24222947",
+  "N_pairs_cap": "556106",
+  "pairs_obtained": "556106",
+  "bytes_downloaded": "102024795",
+  "tmp_peak_bytes": "102024795",
+  "t_download_s": "63.0",
+  "t_map_s": "16.5",
+  "t_post_s": "7.9",
+  "t_genome_call_s": "33.2",
+  "t_region_call_s": "0.4",
+  "wall_s": "121.1",
+  "cpu_s": 138.0,
+  "maxrss_MB": 612,
+  "full_fastq_bytes": "174889652",
+  "frac_downloaded": 0.583,
+  "pct_primary_mapped": "99.00",
+  "genome_median_depth": "58",
+  "genome_frac_ge5x": "0.983186",
+  "genome_cov_pct": "98.9529",
+  "target_min_depth": 13,
+  "target_frac_ge10x": 1.0,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    38,
+    57,
+    1.0
+   ],
+   "fabG1": [
+    39,
+    58,
+    1.0
+   ],
+   "inhA": [
+    36,
+    52,
+    1.0
+   ],
+   "ethA": [
+    65,
+    84,
+    1.0
+   ],
+   "ethR": [
+    38,
+    58,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1807,
+  "region_mixed_sites": 0,
+  "stored_bytes": 986601,
+  "calls": [
+   "ethA@S266R"
+  ],
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage4**",
+   "lineage4.9**"
+  ]
+ },
+ {
+  "sample": "SRR28351289",
+  "N_pairs_cap": "876464",
+  "pairs_obtained": "876464",
+  "bytes_downloaded": "156663856",
+  "tmp_peak_bytes": "156663856",
+  "t_download_s": "85.0",
+  "t_map_s": "17.0",
+  "t_post_s": "8.7",
+  "t_genome_call_s": "17.9",
+  "t_region_call_s": "0.3",
+  "wall_s": "129.0",
+  "cpu_s": 115.3,
+  "maxrss_MB": 733,
+  "full_fastq_bytes": "488789933",
+  "frac_downloaded": 0.321,
+  "pct_primary_mapped": "99.28",
+  "genome_median_depth": "47",
+  "genome_frac_ge5x": "0.985034",
+  "genome_cov_pct": "99.0842",
+  "target_min_depth": 4,
+  "target_frac_ge10x": 0.9955,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    6,
+    30,
+    1.0
+   ],
+   "fabG1": [
+    13,
+    48,
+    1.0
+   ],
+   "inhA": [
+    25,
+    61,
+    1.0
+   ],
+   "ethA": [
+    37,
+    59,
+    1.0
+   ],
+   "ethR": [
+    24,
+    47,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1761,
+  "region_mixed_sites": 0,
+  "stored_bytes": 1282612,
+  "calls": [
+   "ethA@Y276H",
+   "fabG1@c-15t",
+   "mshA@A187V"
+  ],
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage4**",
+   "lineage4.9**"
+  ]
+ },
+ {
+  "sample": "SRR28351297",
+  "N_pairs_cap": "876464",
+  "pairs_obtained": "876464",
+  "bytes_downloaded": "163394089",
+  "tmp_peak_bytes": "163394089",
+  "t_download_s": "125.7",
+  "t_map_s": "16.7",
+  "t_post_s": "9.3",
+  "t_genome_call_s": "22.3",
+  "t_region_call_s": "0.4",
+  "wall_s": "174.5",
+  "cpu_s": 118.9,
+  "maxrss_MB": 734,
+  "full_fastq_bytes": "757134309",
+  "frac_downloaded": 0.216,
+  "pct_primary_mapped": "99.85",
+  "genome_median_depth": "53",
+  "genome_frac_ge5x": "0.989507",
+  "genome_cov_pct": "99.236",
+  "target_min_depth": 9,
+  "target_frac_ge10x": 0.9999,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    24,
+    43,
+    1.0
+   ],
+   "fabG1": [
+    31,
+    47,
+    1.0
+   ],
+   "inhA": [
+    28,
+    49,
+    1.0
+   ],
+   "ethA": [
+    38,
+    63,
+    1.0
+   ],
+   "ethR": [
+    35,
+    53,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1771,
+  "region_mixed_sites": 0,
+  "stored_bytes": 1299400,
+  "calls": [
+   "mshA@A187V"
+  ],
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage4**",
+   "lineage4.9**"
+  ]
+ },
+ {
+  "sample": "SRR30673514",
+  "N_pairs_cap": "876464",
+  "pairs_obtained": "876464",
+  "bytes_downloaded": "163130831",
+  "tmp_peak_bytes": "163130831",
+  "t_download_s": "121.8",
+  "t_map_s": "15.3",
+  "t_post_s": "8.8",
+  "t_genome_call_s": "20.1",
+  "t_region_call_s": "0.4",
+  "wall_s": "166.4",
+  "cpu_s": 109.2,
+  "maxrss_MB": 734,
+  "full_fastq_bytes": "623718234",
+  "frac_downloaded": 0.262,
+  "pct_primary_mapped": "98.59",
+  "genome_median_depth": "56",
+  "genome_frac_ge5x": "0.992239",
+  "genome_cov_pct": "99.2625",
+  "target_min_depth": 27,
+  "target_frac_ge10x": 1.0,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    34,
+    55,
+    1.0
+   ],
+   "fabG1": [
+    34,
+    53,
+    1.0
+   ],
+   "inhA": [
+    31,
+    45,
+    1.0
+   ],
+   "ethA": [
+    32,
+    52,
+    1.0
+   ],
+   "ethR": [
+    48,
+    70,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1824,
+  "region_mixed_sites": 0,
+  "stored_bytes": 1245357,
+  "calls": [
+   "ethA@837_ins_ga",
+   "mshA@A187V"
+  ],
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage4**",
+   "lineage4.9**"
+  ]
+ },
+ {
+  "sample": "SRR33542748",
+  "N_pairs_cap": "882307",
+  "pairs_obtained": "882307",
+  "bytes_downloaded": "133850189",
+  "tmp_peak_bytes": "133850189",
+  "t_download_s": "365.5",
+  "t_map_s": "15.9",
+  "t_post_s": "8.4",
+  "t_genome_call_s": "31.3",
+  "t_region_call_s": "0.4",
+  "wall_s": "421.6",
+  "cpu_s": 122.7,
+  "maxrss_MB": 727,
+  "full_fastq_bytes": "354013127",
+  "frac_downloaded": 0.378,
+  "pct_primary_mapped": "99.50",
+  "genome_median_depth": "59",
+  "genome_frac_ge5x": "0.993501",
+  "genome_cov_pct": "99.3844",
+  "target_min_depth": 34,
+  "target_frac_ge10x": 1.0,
+  "gene_min_median_fracge5": {
+   "mshA": [
+    42,
+    62,
+    1.0
+   ],
+   "fabG1": [
+    45,
+    52,
+    1.0
+   ],
+   "inhA": [
+    43,
+    55,
+    1.0
+   ],
+   "ethA": [
+    42,
+    57,
+    1.0
+   ],
+   "ethR": [
+    40,
+    51,
+    1.0
+   ]
+  },
+  "genome_variant_sites": 1048,
+  "region_mixed_sites": 0,
+  "stored_bytes": 921469,
+  "calls": [],
+  "coll": [
+   "lineage4.4",
+   "lineage4.4.1",
+   "lineage4.4.1.1",
+   "lineage4.9**"
+  ]
+ }
+]

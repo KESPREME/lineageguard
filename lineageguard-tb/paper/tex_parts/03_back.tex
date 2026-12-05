@@ -1,0 +1,56 @@
+\section{Discussion}
+
+The development results support a plain conclusion. For rifampicin and isoniazid, a catalogue-protected penalised logistic model already transfers across the major lineages in this cohort with little remaining Brier error in the part of the model an editor is allowed to change. The pre-registered oracles said so, and the gates closed Studies A and B. For ethambutol, where the Stage 6 screen found headroom, a few labels from the target lineage do improve the Brier score. They do so almost entirely by refitting the intercept. A frozen LLM that proposes bounded coefficient multipliers, and that is allowed to decline to edit, adds nothing measurable beyond that intercept update. The 90\% interval at $k=50$ lies inside $\pm 0.005$, which is the pre-registered definition of practical equivalence with the strongest baseline.
+
+That finding is easier to understand once the acceptance rule is taken seriously. The editor kept no-edit on 66 of 80 confirmatory draws at the primary budget, and on 349 of 480 draws overall. In those cases the scored editor is the frozen-head fit. The comparison is then a comparison of a method with itself, plus a minority of draws in which one block was accepted and did not move the mean by a scientifically interesting amount. This is what a conservative, calibration-preserving acceptance rule is for. It is also why a narrative that ``the editor beat identity'' would be misleading. The editor beats identity at $k\ge 25$ because the intercept is refit, not because the proposed weights do useful work.
+
+The result sits next to prior art rather than against it. BIG-TB already showed that leave-one-major-lineage-out AUCs for rifampicin and isoniazid can remain high \citep{tasmin2026bigtb}. The WHO catalogues already document strong Group 1 and Group 2 sensitivity by lineage for those drugs \citep{who2026catalogue3}. WeightLoop already showed that an LLM-written editor can improve a biological predictor relative to identity, and that it often does not beat a full refit on the same labels \citep{li2026weightloop}. MuseAMR already showed that tuberculosis resistance models can be adapted with few labelled isolates, by fine-tuning a deep network rather than by editing logistic coefficients \citep{liu2026museamr}. The increment here is the controlled comparison: a catalogue-protected logistic editor, equal information, a Brier and calibration gate, sealed lineage folds, and a pre-registered willingness to report a null. On the development data, that comparison says that the cheap intercept refit is enough.
+
+The same gates also prevented selective reporting. Several development observations could have been presented, out of context, as support for LLM editing: a lower Brier than identity on three of five rifampicin and isoniazid fold\_L4 packs; an isoniazid L1 oracle gain above $\delta$; three isoniazid ceiling gains above $\delta$; and, in Study D, a small mean advantage of the editor over identity and over E1 to E5. Under the pre-registered rules, each of those observations is either below the median veto, non-confirmatory, smaller than $\delta$, or already explained by the intercept refit. A gated null is the result.
+
+The lower Brier after a $k$-label intercept update is an association on these development draws. It is not evidence that the intercept is a causal parameter of resistance, and it is not evidence that the same update will hold on sealed outer lineages or in a new cohort. Site and lineage are partly confounded, and WHO grades were learned in part from labels that overlap this cohort, so absolute performance is optimistic. The paper does not claim that lineage signal should always be removed, and it does not claim that any variant causes or does not cause resistance.
+
+\section{Limitations}
+
+The sealed outer held-out evaluation has not been run. Freeze 1 has not been signed. Every numerical result in this paper is a development-fold pseudo-target result. A preprint or a registered-report-style manuscript can be written on that basis. A journal reviewer can reasonably ask for the one-time outer run, and that run should be executed only after sign-off, once, with the frozen script.
+
+The outer lineages are not independent of development. Each of L2, L3, and L4 has already served as a pseudo-target in other folds, on the same isolates. Any later outer run is a pre-registered re-estimation with a different training set, not independent validation.
+
+WHO and CRyPTIC circularity cannot be removed inside this cohort. Absolute performance of any grade-using model, including the apparent transfer of B0, is therefore optimistic. BIG-TB is also not independent of CRyPTIC.
+
+The editor is not a pinned artifact. Grok 4.7 has no recorded weight hash, no revision, no exposed temperature or seed, and an UNVERIFIED training cut-off. Another session can behave differently. The temporal regrading audit (protocol outcome S4) was not run, because that audit is valid only if the cut-off precedes 30 October 2026.
+
+The custodian arrangement is only partly in place. A re-seal to an age X25519 recipient was performed, and the old symmetric key was shredded, with verification recorded as passed. An offline private-key backup is UNVERIFIED. The complete re-seal hash manifest was not copied into this manuscript. Independent custody still requires Freeze 1.
+
+Headroom was estimated by a greedy oracle, with a beam check that moved almost no Study A rows. A beam is still not an exhaustive search. In Study B, the regularisation parameter for the ridge update was selected on the same draws that were scored, which is optimistic for those descriptive arms, and the Study B ``room'' quantity was not computed because of a recorded loop-scoping defect. The Grok check on rifampicin and isoniazid covers five packs and has no interval estimates. Several protocol amendments still await guide sign-off. A published SNP-mask version was not pinned. The registry choice (OSF or a Git tag plus a Zenodo DOI) is still open.
+
+There is no external cohort. The endpoint is a research ECOFF-based binary phenotype, not clinical resistance. No clinical evaluation was performed. Residual error, especially among rifampicin-susceptible isolates that carry protected \textit{rpoB} variants, may include reference-standard noise. That possibility was not tested. The MuseAMR network was not reimplemented, so the frozen-head adapter is an analogue, not a reproduction. Leave-one-lineage-out on lineages 1 to 4 is the BIG-TB setup and is not a contribution of this study.
+
+\section{Conclusion}
+
+This paper reports a pre-registered, leakage-audited benchmark of a catalogue-protected LLM coefficient editor for \textit{M. tuberculosis} resistance prediction under leave-one-lineage-out folds. On development data, rifampicin and isoniazid had insufficient editorial headroom to test the original hypotheses. Ethambutol had headroom, and a few target-lineage labels reduced the Brier score. The reduction is already achieved by refitting the intercept on those labels. LLM weight edits add nothing measurable on top of that update. The sealed outer evaluation remains to be run, subject to Freeze 1 sign-off. Until that run exists, the result should be read as a development-stage, registered-report-style finding, not as a confirmed held-out result, and not as a clinical claim.
+
+\section*{Data and code availability}
+
+Phenotype and genotype source data are the CRyPTIC Consortium Dataset v3.4.1, available from Zenodo under a CC-BY 4.0 licence \citep{cryptic2026zenodo}. Analysis code, protocol text, amendment logs, development outputs, and the Study D result file live in the project repository \texttt{nipun-gupta/tmp-7983f18cbb93bd4d} on branch \texttt{main}. Relevant tags include \texttt{studyd-plan} (inclusion rule, committed before any Study D fit) and \texttt{studyd-dev-null} (development result). The Study D numbers in this paper were taken from \texttt{outputs/stage7/studyd\_results.json}, with the Stage 6 gates from the committed Stage 6 report. Sealed outer labels remain sealed and are not released with this manuscript. A public registry choice (OSF, or a Git tag plus a Zenodo DOI) has not yet been made.
+
+\section*{Author contributions}
+
+Nipun Gupta and Moksh Maheshwari designed the study under the draft protocol, wrote and ran the development analyses, and drafted the manuscript. A. Robert Singh supervised the project, is the proposed test custodian, and is the last author. Freeze 1 sign-off, which would make the protocol binding and would authorise the one-time outer run, has not been given at the time of writing.
+
+\section*{Acknowledgements}
+
+The authors thank A. Robert Singh for supervision of this major project. No message, request, or manuscript was sent to Dr Singh or to any third party in the preparation of this preprint file. The CRyPTIC Consortium produced the public dataset on which the work is based.
+
+\section*{Use of AI tools}
+
+The LLM editor evaluated in this study is a frozen Grok 4.7 session. It is part of the method, not an author. AI tools also assisted with analysis code and with drafting of this manuscript, under author supervision. Every numerical claim was checked against committed development outputs or against the sources named in the text. No AI system is listed as an author, and none meets the criteria for authorship.
+
+\section*{Competing interests}
+
+The authors declare that they have no competing interests.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

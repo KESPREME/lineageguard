@@ -1,0 +1,43 @@
+{
+  "source": "https://ftp.ebi.ac.uk/pub/databases/cryptic/release_june2022/reuse/CRyPTIC_reuse_table_20240917.csv",
+  "access_date": "2026-11-10 IST",
+  "sha256": "f785ae87f2bfb7f39f08d2ca2618a1925a290c39bfdfd5a535995b1827541c1b",
+  "n_rows": 12287,
+  "unique_ena": 12287,
+  "drug_label_counts": {
+    "INH": {
+      "S": 6161,
+      "R": 5907,
+      "NA": 218,
+      "": 1
+    },
+    "RIF": {
+      "S": 7414,
+      "R": 4683,
+      "NA": 188,
+      "": 2
+    },
+    "EMB": {
+      "S": 8336,
+      "I": 1559,
+      "R": 2261,
+      "NA": 131
+    },
+    "ETH": {
+      "S": 9431,
+      "I": 972,
+      "R": 1727,
+      "NA": 157
+    },
+    "LEV": {
+      "S": 10016,
+      "R": 2145,
+      "NA": 126
+    },
+    "BDQ": {
+      "NA": 221,
+      "S": 11957,
+      "R": 109
+    }
+  }
+}

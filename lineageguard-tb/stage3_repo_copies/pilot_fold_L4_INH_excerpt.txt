@@ -1,0 +1,500 @@
+            {
+              "name": "B20_k0.1_m0.5",
+              "mean_brier": 0.039299783908327814,
+              "n_edited": 9
+            },
+            {
+              "name": "B20_k0.1_m0.0",
+              "mean_brier": 0.03929660781023329,
+              "n_edited": 9
+            },
+            {
+              "name": "B20_k0.25_m0.5",
+              "mean_brier": 0.039299783908327814,
+              "n_edited": 9
+            },
+            {
+              "name": "B20_k0.25_m0.0",
+              "mean_brier": 0.03939294764525508,
+              "n_edited": 9
+            },
+            {
+              "name": "B20_k0.5_m0.5",
+              "mean_brier": 0.03934904758329872,
+              "n_edited": 10
+            },
+            {
+              "name": "B20_k0.5_m0.0",
+              "mean_brier": 0.03939294764525508,
+              "n_edited": 9
+            }
+          ]
+        },
+        "E4_mean_brier": 0.03922844389856469,
+        "E5_mean_brier": 0.03922844389856469,
+        "E4_selected": "identity",
+        "E5_selected": "identity",
+        "R1": {
+          "seeds": 200,
+          "mean_brier": 0.03922844389856468,
+          "sd_brier": 6.956306463039096e-18,
+          "min_brier": 0.03922844389856469,
+          "max_brier": 0.03922844389856469
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.03922844389856469,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 0,
+          "rank_1_is_best": 1
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L1"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.032087036456533984,
+            "b0_brier": 0.05351125878262608,
+            "e3_brier": 0.05351125878262608,
+            "e3_minus_b0": 0.0
+          },
+          {
+            "scored_on": [
+              "L2"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.04395612834274548,
+            "b0_brier": 0.02977307501020309,
+            "e3_brier": 0.02977307501020309,
+            "e3_minus_b0": 0.0
+          },
+          {
+            "scored_on": [
+              "L3"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.04164216689641459,
+            "b0_brier": 0.034400997902864876,
+            "e3_brier": 0.034400997902864876,
+            "e3_minus_b0": 0.0
+          }
+        ],
+        "pseudo_targets": [
+          {
+            "pseudo_target": [
+              "L1"
+            ],
+            "n": 572,
+            "resistant": 163,
+            "b0_brier": 0.05351125878262608,
+            "e3_brier": 0.05351125878262608,
+            "e3_minus_b0_brier": 0.0,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 150,
+                  "mean_brier": 0.038732299272454265,
+                  "sum_brier": 5.80984489086814,
+                  "share_of_sum": 0.18981185863692462
+                },
+                "R_not_protected": {
+                  "n": 13,
+                  "mean_brier": 0.9107678128224372,
+                  "sum_brier": 11.839981566691684,
+                  "share_of_sum": 0.3868208101274904
+                },
+                "S_protected": {
+                  "n": 49,
+                  "mean_brier": 0.1688965523267992,
+                  "sum_brier": 8.275931064013161,
+                  "share_of_sum": 0.270380687732383
+                },
+                "S_not_protected": {
+                  "n": 360,
+                  "mean_brier": 0.01300745139469206,
+                  "sum_brier": 4.682682502089142,
+                  "share_of_sum": 0.15298664350320218
+                }
+              },
+              "sum_brier": 30.60844002366212,
+              "n": 572
+            },
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 43,
+                "brier": 0.050083383505969144,
+                "b0_brier": 0.05351125878262608,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 43,
+                "brier": 0.048671222092210184,
+                "b0_brier": 0.05351125878262608,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "oracle": {
+              "common": [
+                {
+                  "kappa": 0.1,
+                  "at_budget": {
+                    "5": {
+                      "edits_used": 5,
+                      "delta_brier": 0.006623532346800312,
+                      "brier": 0.04688772643582577
+                    },
+                    "10": {
+                      "edits_used": 7,
+                      "delta_brier": 0.006626779710303322,
+                      "brier": 0.04688447907232276
+                    },
+                    "20": {
+                      "edits_used": 7,
+                      "delta_brier": 0.006626779710303322,
+                      "brier": 0.04688447907232276
+                    }
+                  },
+                  "n_steps": 7,
+                  "steps": [
+                    {
+                      "edits": 0,
+                      "brier": 0.05351125878262608,
+                      "delta_brier": 0.0,
+                      "block": null,
+                      "scale": 1.0
+                    },
+                    {
+                      "edits": 1,
+                      "brier": 0.04833271460954967,
+                      "delta_brier": 0.005178544173076408,
+                      "block": "B0072",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 3.3839517867903486,
+                      "carriers": 188,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.03387765049963441,
+                        "S2": 0.056451612903225805
+                      }
+                    },
+                    {
+                      "edits": 2,
+                      "brier": 0.04699700741397937,
+                      "delta_brier": 0.006514251368646709,
+                      "block": "B0074",
+                      "scale": 0.0,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "synonymous"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 1.1154849426336024,
+                      "carriers": 36,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.005849378503534,
+                        "S2": 0.013824884792626729
+                      }
+                    },
+                    {
+                      "edits": 3,
+                      "brier": 0.0469283115500335,
+                      "delta_brier": 0.006582947232592583,
+                      "block": "B0063",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -1.871136414616903,
+                      "carriers": 16,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.003168413356080916,
+                        "S2": 0.0034562211981566822
+                      }
+                    },
+                    {
+                      "edits": 4,
+                      "brier": 0.04690027136803745,
+                      "delta_brier": 0.006610987414588633,
+                      "block": "B0028",
+                      "scale": 0.0,
+                      "grade_class": "group45_or_silent",
+                      "consequence": [
+                        "synonymous"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -0.17542061319708557,
+                      "carriers": 102,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.024859858640019498,
+                        "S2": 0.0
+                      }
+                    },
+                    {
+                      "edits": 5,
+                      "brier": 0.04688772643582577,
+                      "delta_brier": 0.006623532346800312,
+                      "block": "B0054",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -0.3514156965855487,
+                      "carriers": 6,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.0009748964172556666,
+                        "S2": 0.002304147465437788
+                      }
+                    },
+                    {
+                      "edits": 6,
+                      "brier": 0.04688504878623232,
+                      "delta_brier": 0.00662620999639376,
+                      "block": "B0073",
+                      "scale": 0.75,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "promoter"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 0.8436857975505485,
+                      "carriers": 12,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.0024372410431391664,
+                        "S2": 0.002304147465437788
+                      }
+                    },
+                    {
+                      "edits": 7,
+                      "brier": 0.04688447907232276,
+                      "delta_brier": 0.006626779710303322,
+                      "block": "B0044",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -0.08249345121698035,
+                      "carriers": 5,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.0012186205215695832,
+                        "S2": 0.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kappa": 0.25,
+                  "at_budget": {
+                    "5": {
+                      "edits_used": 5,
+                      "delta_brier": 0.006623532346800312,
+                      "brier": 0.04688772643582577
+                    },
+                    "10": {
+                      "edits_used": 7,
+                      "delta_brier": 0.006626779710303322,
+                      "brier": 0.04688447907232276
+                    },
+                    "20": {
+                      "edits_used": 7,
+                      "delta_brier": 0.006626779710303322,
+                      "brier": 0.04688447907232276
+                    }
+                  },
+                  "n_steps": 7,
+                  "steps": [
+                    {
+                      "edits": 0,
+                      "brier": 0.05351125878262608,
+                      "delta_brier": 0.0,
+                      "block": null,
+                      "scale": 1.0
+                    },
+                    {
+                      "edits": 1,
+                      "brier": 0.04833271460954967,
+                      "delta_brier": 0.005178544173076408,
+                      "block": "B0072",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 3.3839517867903486,
+                      "carriers": 188,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.03387765049963441,
+                        "S2": 0.056451612903225805
+                      }
+                    },
+                    {
+                      "edits": 2,
+                      "brier": 0.04699700741397937,
+                      "delta_brier": 0.006514251368646709,
+                      "block": "B0074",
+                      "scale": 0.0,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "synonymous"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 1.1154849426336024,
+                      "carriers": 36,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.005849378503534,
+                        "S2": 0.013824884792626729
+                      }
+                    },
+                    {
+                      "edits": 3,
+                      "brier": 0.0469283115500335,
+                      "delta_brier": 0.006582947232592583,
+                      "block": "B0063",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -1.871136414616903,
+                      "carriers": 16,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.003168413356080916,
+                        "S2": 0.0034562211981566822
+                      }
+                    },
+                    {
+                      "edits": 4,
+                      "brier": 0.04690027136803745,
+                      "delta_brier": 0.006610987414588633,
+                      "block": "B0028",
+                      "scale": 0.0,
+                      "grade_class": "group45_or_silent",
+                      "consequence": [
+                        "synonymous"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -0.17542061319708557,
+                      "carriers": 102,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.024859858640019498,
+                        "S2": 0.0
+                      }
+                    },
+                    {
+                      "edits": 5,
+                      "brier": 0.04688772643582577,
+                      "delta_brier": 0.006623532346800312,
+                      "block": "B0054",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -0.3514156965855487,
+                      "carriers": 6,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.0009748964172556666,
+                        "S2": 0.002304147465437788
+                      }
+                    },
+                    {
+                      "edits": 6,
+                      "brier": 0.04688504878623232,
+                      "delta_brier": 0.00662620999639376,
+                      "block": "B0073",
+                      "scale": 0.75,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "promoter"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 0.8436857975505485,
+                      "carriers": 12,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.0024372410431391664,
+                        "S2": 0.002304147465437788
+                      }
+                    },
+                    {
+                      "edits": 7,
+                      "brier": 0.04688447907232276,
+                      "delta_brier": 0.006626779710303322,
+                      "block": "B0044",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "negative",
+                      "beta_sum": -0.08249345121698035,
+                      "carriers": 5,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.0012186205215695832,
+                        "S2": 0.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "kappa": 0.5,
+                  "at_budget": {
+                    "5": {
+                      "edits_used": 5,
+                      "delta_brier": 0.006662334315532585,
+                      "brier": 0.046848924467093496
+                    },
+                    "10": {
+                      "edits_used": 8,
+                      "delta_brier": 0.006678214004192398,
+                      "brier": 0.04683304477843368
+                    },
+                    "20": {
+                      "edits_used": 8,
+                      "delta_brier": 0.006678214004192398,
+                      "brier": 0.04683304477843368
+                    }
+                  },
+                  "n_steps": 8,
+                  "steps": [
+                    {
+                      "edits": 0,
+                      "brier": 0.05351125878262608,
+                      "delta_brier": 0.0,
+                      "block": null,
+                      "scale": 1.0
+                    },
+                    {
+                      "edits": 1,
+                      "brier": 0.04833271460954967,
+                      "delta_brier": 0.005178544173076408,
+                      "block": "B0072",
+                      "scale": 0.5,
+                      "grade_class": "group3_unlisted_or_pooled",
+                      "consequence": [
+                        "missense"
+                      ],
+                      "beta_sign": "positive",
+                      "beta_sum": 3.3839517867903486,
+                      "carriers": 188,
+                      "stratum_carrier_fraction": {
+                        "S1": 0.03387765049963441,
+                        "S2": 0.056451612903225805
+                      }
+                    },
+                    {
+                      "edits": 2,
+                      "brier": 0.04699700741397937,

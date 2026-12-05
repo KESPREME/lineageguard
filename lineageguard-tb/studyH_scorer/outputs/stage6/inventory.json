@@ -1,0 +1,248 @@
+{
+  "drugs": {
+    "ETH": {
+      "gene_coordinates": {
+        "Rv0077c": {
+          "coordinates": {
+            "gene": "Rv0077c",
+            "start": 85636,
+            "end": 86466,
+            "strand": "-"
+          }
+        },
+        "Rv0078": {
+          "coordinates": {
+            "gene": "Rv0078",
+            "start": 86528,
+            "end": 87133,
+            "strand": "+"
+          }
+        },
+        "Rv0565c": {
+          "coordinates": {
+            "gene": "Rv0565c",
+            "start": 656010,
+            "end": 657470,
+            "strand": "-"
+          }
+        },
+        "Rv3083": {
+          "coordinates": {
+            "gene": "Rv3083",
+            "start": 3448504,
+            "end": 3449991,
+            "strand": "+"
+          }
+        },
+        "ethA": {
+          "coordinates": {
+            "gene": "ethA",
+            "start": 4326004,
+            "end": 4327473,
+            "strand": "-"
+          }
+        },
+        "ethR": {
+          "coordinates": {
+            "gene": "ethR",
+            "start": 4327549,
+            "end": 4328199,
+            "strand": "+"
+          }
+        },
+        "inhA": {
+          "coordinates": {
+            "gene": "inhA",
+            "start": 1674202,
+            "end": 1675011,
+            "strand": "+"
+          }
+        },
+        "mshA": {
+          "coordinates": {
+            "gene": "mshA",
+            "start": 575348,
+            "end": 576790,
+            "strand": "+"
+          }
+        },
+        "mshC": {
+          "coordinates": {
+            "gene": "mshC",
+            "start": 2391215,
+            "end": 2392459,
+            "strand": "-"
+          }
+        }
+      }
+    },
+    "CFZ": {
+      "gene_coordinates": {
+        "Rv0678": {
+          "coordinates": {
+            "gene": "Rv0678",
+            "start": 778990,
+            "end": 779487,
+            "strand": "+"
+          }
+        },
+        "Rv1453": {
+          "coordinates": {
+            "gene": "Rv1453",
+            "start": 1638381,
+            "end": 1639646,
+            "strand": "+"
+          }
+        },
+        "Rv1979c": {
+          "coordinates": {
+            "gene": "Rv1979c",
+            "start": 2221719,
+            "end": 2223164,
+            "strand": "-"
+          }
+        },
+        "Rv2983": {
+          "coordinates": {
+            "gene": "Rv2983",
+            "start": 3339118,
+            "end": 3339762,
+            "strand": "+"
+          }
+        },
+        "fbiA": {
+          "coordinates": {
+            "gene": "fbiA",
+            "start": 3640543,
+            "end": 3641538,
+            "strand": "+"
+          }
+        },
+        "fbiB": {
+          "coordinates": {
+            "gene": "fbiB",
+            "start": 3641535,
+            "end": 3642881,
+            "strand": "+"
+          }
+        },
+        "fbiC": {
+          "coordinates": {
+            "gene": "fbiC",
+            "start": 1302931,
+            "end": 1305501,
+            "strand": "+"
+          }
+        },
+        "fgd1": {
+          "coordinates": {
+            "gene": "fgd1",
+            "start": 490783,
+            "end": 491793,
+            "strand": "+"
+          }
+        },
+        "mmpL5": {
+          "coordinates": {
+            "gene": "mmpL5",
+            "start": 775586,
+            "end": 778480,
+            "strand": "-"
+          }
+        },
+        "mmpS5": {
+          "coordinates": {
+            "gene": "mmpS5",
+            "start": 778477,
+            "end": 778905,
+            "strand": "-"
+          }
+        },
+        "pepQ": {
+          "coordinates": {
+            "gene": "pepQ",
+            "start": 2859300,
+            "end": 2860418,
+            "strand": "-"
+          }
+        }
+      }
+    },
+    "BDQ": {
+      "gene_coordinates": {
+        "Rv0678": {
+          "coordinates": {
+            "gene": "Rv0678",
+            "start": 778990,
+            "end": 779487,
+            "strand": "+"
+          }
+        },
+        "Rv1979c": {
+          "coordinates": {
+            "gene": "Rv1979c",
+            "start": 2221719,
+            "end": 2223164,
+            "strand": "-"
+          }
+        },
+        "atpE": {
+          "coordinates": {
+            "gene": "atpE",
+            "start": 1461045,
+            "end": 1461290,
+            "strand": "+"
+          }
+        },
+        "lpqB": {
+          "coordinates": {
+            "gene": "lpqB",
+            "start": 3623159,
+            "end": 3624910,
+            "strand": "-"
+          }
+        },
+        "mmpL5": {
+          "coordinates": {
+            "gene": "mmpL5",
+            "start": 775586,
+            "end": 778480,
+            "strand": "-"
+          }
+        },
+        "mmpS5": {
+          "coordinates": {
+            "gene": "mmpS5",
+            "start": 778477,
+            "end": 778905,
+            "strand": "-"
+          }
+        },
+        "mtrA": {
+          "coordinates": {
+            "gene": "mtrA",
+            "start": 3626663,
+            "end": 3627349,
+            "strand": "-"
+          }
+        },
+        "mtrB": {
+          "coordinates": {
+            "gene": "mtrB",
+            "start": 3624910,
+            "end": 3626613,
+            "strand": "-"
+          }
+        },
+        "pepQ": {
+          "coordinates": {
+            "gene": "pepQ",
+            "start": 2859300,
+            "end": 2860418,
+            "strand": "-"
+          }
+        }
+      }
+    }
+  }
+}

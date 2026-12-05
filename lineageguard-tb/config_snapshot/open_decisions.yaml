@@ -1,0 +1,61 @@
+# Section 18 of protocol v2. Values are the v2 default where one is stated.
+# null means the decision is unset. Stage 1 does not resolve these.
+protocol: v2.0
+status: UNSET_UNTIL_FREEZE_1
+
+llm:
+  provider: null
+  snapshot_id: null
+  stated_training_cutoff: null
+  data_use_terms: null
+  region: null
+  api_version: null
+  open_weights_replicate: null
+  open_weights_model: null
+  open_weights_hash: null
+
+budget:
+  total_usd: null
+  total_inr: null
+  token_cap: null
+  # Section 11.2 drop order is specified; it is not a decision to drop any arm.
+  tier2_drop_order: [X3, X2, X6, X5, E7]
+
+custodian:
+  identity: null
+  # Recommended in Section 1.1; not appointed here.
+  recommendation: "Dr. A Robert Singh or a nominated lab member who does not develop models or prompts"
+
+registry:
+  choice: null
+  allowed: ["osf", "git_tag_plus_zenodo"]
+
+margins:
+  # Defaults stated in Section 3.2. Justification and guide sign-off are still open.
+  m_se: 0.02
+  m_sp: 0.01
+  status: default_pending_freeze_1_signoff
+  delta_rule: "max(0.005, 0.05 * unedited source pseudo-target Brier from the pilot)"
+  delta_absolute_floor: 0.005
+  delta_source_brier_fraction: 0.05
+
+leakage_mitigation:
+  # Section 12.5. A is the pre-registered default. B is the open alternative.
+  choice: A
+  alternative_B_sacrificial_lineage: null
+  note: "Choice A is the v2 default (veto-only global use of the pilot). It is not a team resolution of the open decision."
+
+snp_mask:
+  # Section 4.3. Whether to use a mask list shipped with a pipeline is open.
+  mask_list_path: null
+  mask_list_version: null
+  use_shipped_pipeline_mask: null
+  # The distance code can apply an explicit interval mask when a list is supplied.
+  # With mask_list_path null, distances are not described as masked.
+  run_l1_held_out_fold: true
+
+tier2_tier3:
+  # Section 6. Tier 2 may be dropped before Freeze 2 for time, with a logged deviation.
+  # Stage 1 does not drop them and does not execute them.
+  tier2_enabled: null
+  tier3_enabled: null

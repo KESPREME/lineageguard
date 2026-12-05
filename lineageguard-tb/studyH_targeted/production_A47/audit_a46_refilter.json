@@ -1,0 +1,24 @@
+{
+ "0.9_0": {
+  "matched": 1593,
+  "ours_only": 0,
+  "cryptic_only": 15,
+  "conc": 0.99067,
+  "t_matched": 152,
+  "t_ours_only": 0,
+  "t_cryptic_only": 5,
+  "t_conc": 0.96815,
+  "our_calls_on_cryptic_null_or_minor": 0
+ },
+ "0.75_5": {
+  "matched": 1598,
+  "ours_only": 0,
+  "cryptic_only": 10,
+  "conc": 0.99378,
+  "t_matched": 155,
+  "t_ours_only": 0,
+  "t_cryptic_only": 2,
+  "t_conc": 0.98726,
+  "our_calls_on_cryptic_null_or_minor": 0
+ }
+}

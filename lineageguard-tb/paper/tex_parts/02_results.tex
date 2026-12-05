@@ -1,0 +1,218 @@
+\section{Results}
+
+Every result in this section is a development-fold, source-side pseudo-target result. No sealed file was opened. The output records for Study D set \texttt{sealed\_files\_opened} to false. No number below is a confirmatory held-out result, and none is a clinical claim. Figure~\ref{fig:design} summarises the design and marks the sealed path as not taken.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\sffamily\small,
+  box/.style={draw, rounded corners=2.5pt, align=center, inner sep=6pt, text width=3.55cm, minimum height=1.35cm},
+  sealed/.style={box, draw=black!70, densely dashed, fill=gray!8},
+  done/.style={box, fill=blue!6},
+  null/.style={box, fill=red!6},
+  lead/.style={box, fill=green!8},
+  arr/.style={-{Latex[length=2mm]}, thick, black!70},
+  lab/.style={font=\sffamily\scriptsize\itshape, text=black!60}
+]
+\node[done] (data) {CRyPTIC v3.4.1\\cohort, lineages L1 to L4};
+\node[done, right=0.55cm of data] (folds) {Leave-one-lineage-out\\L2, L3, L4 as source folds.\\L1 is descriptive only};
+\node[sealed, right=0.55cm of folds] (seal) {Sealed outer lineage\\Encrypted with age\\(X25519). Not opened};
+\node[null, below=1.05cm of data] (ab) {Studies A and B\\Rifampicin, isoniazid\\Headroom veto fired};
+\node[null, right=0.55cm of ab] (s5) {Stage 5 ceiling (G0)\\failed for both drugs.\\No Study C method run};
+\node[lead, right=0.55cm of s5] (s6) {Stage 6 screen\\Ethambutol carried.\\ETH and MXF failed a gate};
+\node[done, below=1.05cm of ab] (sd) {Study D, ethambutol\\$k\in\{10,25,50,100\}$ labels\\on source-side pseudo-targets};
+\node[done, right=0.55cm of sd] (cmp) {Equal-information methods:\\LLM editor, frozen-head\\intercept refit, E1 to E5, adapters};
+\node[lead, right=0.55cm of cmp] (out) {Dev result at $k=50$:\\practical equivalence.\\Editor adds no measurable gain};
+\draw[arr] (data) -- (folds);
+\draw[arr] (folds) -- (seal);
+\draw[arr] (folds) -- (s5.north);
+\draw[arr] (folds) -- (ab.north);
+\draw[arr] (ab) -- (s5);
+\draw[arr] (s5) -- (s6);
+\draw[arr] (s6) -- (out.north);
+\draw[arr] (ab) -- (sd);
+\draw[arr] (sd) -- (cmp);
+\draw[arr] (cmp) -- (out);
+\node[lab, below=0.12cm of seal] {Pending Freeze 1 and a one-time outer run};
+\end{tikzpicture}%
+}
+\caption{Study design. Development used only source-side data of folds L2, L3, and L4, with one source lineage held out at a time as a pseudo-target. Studies A and B, and the Stage~5 ceiling, closed rifampicin and isoniazid before any editor claim. Stage~6 carried only ethambutol into Study~D. The dashed box is the sealed outer lineage. That path has not been taken.}
+\label{fig:design}
+\end{figure}
+
+\subsection{Studies A and B were not tested}
+
+On six eligible rifampicin pseudo-targets and nine eligible isoniazid pseudo-targets, the median greedy-oracle gain in the common action space was $0.001134$ for rifampicin and $0.002474$ for isoniazid, against $\delta=0.005$ (Table~\ref{tab:ab-veto}). Under AP-4, H1-RIF and H1-INH are labelled ``insufficient headroom; hypothesis not tested.'' Family A is empty for Holm correction. A width-50 beam search moved only three of fifteen rows, by at most $0.000012$, and did not change the call. One non-confirmatory isoniazid point, fold\_L4 held against L1, had an oracle gain of $0.006678$, above $\delta$. The veto uses the median, and L1 is not a confirmatory outer target.
+
+Study B's own veto, AP-11, used 50 pre-registered support draws at $n=50$ isolates on the same pseudo-targets. The median of the per-target mean oracle gains was $0.000896$ for rifampicin and $0.002646$ for isoniazid, again below $\delta$. H2 was therefore also labelled insufficient headroom, and no sealed Study B run is required. On the same draws, an intercept-only recalibration on 50 labels (arm F1) increased the query-set Brier score on average in every fold. A ridge warm-start update changed the Brier score by less than $0.001$ on average. Adding E3 edits to that update contributed nothing further on these draws. The LLM editor given support-set counts ($L_k$) was not run in Study B.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Headroom vetoes for Studies A and B on development pseudo-targets. $\delta=0.005$. Gains are Brier reductions relative to the unedited model. Full-precision medians are $0.0011341762760920318$ and $0.002473586841962201$ (Study A) and $0.0008958454699072931$ and $0.002645683528951527$ (Study B).}
+\label{tab:ab-veto}
+{\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{llrccc}
+\toprule
+Study & Drug & Pseudo-targets & Median oracle gain & $\delta$ & Outcome \\
+\midrule
+A (zero labels) & Rifampicin & 6 & 0.001134 & 0.005 & Insufficient headroom \\
+A (zero labels) & Isoniazid & 9 & 0.002474 & 0.005 & Insufficient headroom \\
+B ($n=50$ labels) & Rifampicin & 6 & 0.000896 & 0.005 & Insufficient headroom \\
+B ($n=50$ labels) & Isoniazid & 9 & 0.002646 & 0.005 & Insufficient headroom \\
+\bottomrule
+\end{tabular}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Sealed files were not opened. The Study A median is the median greedy-oracle gain in the common action space. The Study B median is the median, over pseudo-targets, of the mean oracle gain across 50 support draws.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{The target-trained ceiling failed for rifampicin and isoniazid}
+
+Stage 5 asked whether a model of the same family, trained on the pseudo-target itself by 5-fold 12-SNP-cluster cross-fitting, beat B0 by at least $\delta$ on the median. The median ceiling gain was $0.000682$ for rifampicin and $0.003584$ for isoniazid. Gate G0 therefore failed for both drugs, and no Study C method was run. Three individual isoniazid pseudo-targets exceeded $\delta$ (gains $0.007343$, $0.006847$, and $0.005891$). Those three points have no confidence interval in the frozen plan, one of them is the non-confirmatory L1 target, and none of them changes the median gate. On five of fifteen rows the target-trained cross-fit had a higher Brier score than the source-trained model, so the ceiling is a reference, not a strict upper bound.
+
+\subsection{Stage 6 carried only ethambutol}
+
+Ten drugs met the pre-committed count rule and were scored on the ceiling, attenuation, and SSX gates (Table~\ref{tab:stage6}). Ethambutol was the only drug carried forward. Its median ceiling gain was $0.008505$, its median attenuation headroom was $0.005042$, and its median SSX gain was $0.009788$, all against $\delta=0.005$, on nine pseudo-targets. Ethionamide passed the SSX gate (median $0.006760$) and failed the ceiling gate (median $0.003851$), so it was not carried. Moxifloxacin passed the ceiling gate (median $0.006401$) and failed both headroom gates (attenuation $0.001757$, SSX $0.001256$). Rifampicin and isoniazid were not refit in this screen. They remain the Study A and Study B nulls.
+
+A zero-label editor was still called on the three fold\_L4 ethambutol pseudo-targets after the prompts had been hashed and committed. The median gain versus identity was $-0.002642$, and the median gain versus E3 was $-0.010299$. The realised zero-label edits therefore did not beat identity or E3, even though the ethambutol oracle had cleared the headroom gate. That result is a development check, not a Study D result.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Stage 6 headroom screen, median gains by drug. $\delta=\max(0.005,\ 0.05\times{}$ the median unedited source Brier$)$. A drug is carried only when the median ceiling gain, and the median in at least one action space, are each at least $\delta$.}
+\label{tab:stage6}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrcrcrc}
+\toprule
+Drug & $n$ & $\delta$ & Ceiling & G0 & Attenuation & Att.\ gate & SSX & Carried \\
+\midrule
+Amikacin & 9 & 0.005 & 0.000100 & No & 0.000094 & No & 0.000580 & No \\
+Bedaquiline & 6 & 0.005 & 0.000592 & No & 0.000278 & No & 0.001002 & No \\
+Clofazimine & 9 & 0.005 & 0.003864 & No & 0.001980 & No & 0.002332 & No \\
+Delamanid & 9 & 0.005 & 0.000371 & No & 0.000089 & No & 0.000289 & No \\
+Ethambutol & 9 & 0.005 & 0.008505 & Yes & 0.005042 & Yes & 0.009788 & Yes \\
+Ethionamide & 9 & 0.005317 & 0.003851 & No & 0.004169 & No & 0.006760 & No \\
+Kanamycin & 9 & 0.005 & $-0.002291$ & No & 0.000155 & No & 0.000773 & No \\
+Levofloxacin & 9 & 0.005 & 0.002131 & No & 0.000887 & No & 0.001218 & No \\
+Linezolid & 7 & 0.005 & $-0.000026$ & No & 0.000006 & No & 0.000251 & No \\
+Moxifloxacin & 9 & 0.005 & 0.006401 & Yes & 0.001757 & No & 0.001256 & No \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Medians are rounded to six decimal places from \texttt{outputs/stage6/gates.json} as reported in the Stage 6 report. $n$ is the number of scored pseudo-targets. L1 rows are non-confirmatory and are included in these medians.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Study D confirmatory targets}
+
+The inclusion rule left four confirmatory ethambutol pseudo-targets and two descriptive L1 targets (Table~\ref{tab:targets}). Fold L2 was excluded. The held-out outer lineage was never sampled.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Ethambutol pseudo-targets considered for Study D, with ceiling, attenuation, and SSX gains copied from the Stage 6 ethambutol file. Confirmatory rows enter the primary mean. Descriptive L1 rows do not.}
+\label{tab:targets}
+\begin{tabular}{llrrrrr}
+\toprule
+Role & Fold / lineage & $n$ & Resistant & Ceiling & Attenuation & SSX \\
+\midrule
+Confirmatory & L3 / L2 & 3832 & 1035 & 0.009670 & 0.005042 & 0.008788 \\
+Confirmatory & L3 / L4 & 5423 & 762 & 0.019607 & 0.011342 & 0.012939 \\
+Confirmatory & L4 / L2 & 3832 & 1035 & 0.008568 & 0.002570 & 0.005890 \\
+Confirmatory & L4 / L3 & 785 & 162 & 0.014029 & 0.013794 & 0.017928 \\
+Descriptive & L3 / L1 & 538 & 71 & 0.005418 & 0.005271 & 0.010403 \\
+Descriptive & L4 / L1 & 538 & 71 & 0.008505 & 0.007919 & 0.012440 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Excluded ethambutol rows, not shown, are fold L2 against L1 (ceiling gain $0.003189$), L3 (ceiling gain negative), and L4 (ceiling gain negative).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Study D primary result: practical equivalence with the intercept refit}
+
+At the pre-registered primary of $k=50$, the strongest baseline on these draws was the frozen-head intercept refit. The estimand is the Brier score of that baseline minus the Brier score of the editor, averaged over the four confirmatory targets and then over seeds 1 to 20. The mean was $0.000057392070197206936$, reported here as $0.0000574$. The 95\% interval was $[-0.000060455497010789976, 0.00017251326933924284]$, or $[-0.0000605, 0.000173]$ at seven decimal places. The 90\% interval was $[-0.000045577403157294266, 0.00015621486314809695]$, or $[-0.0000456, 0.000156]$. The point is far below $0.005$, and the 95\% interval includes values below 0, so Study D does not clear the superiority bar. The 90\% interval lies inside $(-0.005, 0.005)$. That is practical equivalence with the frozen-head baseline, not clearance.
+
+On the 80 confirmatory $k=50$ draws, the acceptance rule kept no-edit on 66. The other 14 accepted one block. Across all 480 Study D draws, 349 kept no-edit. When no-edit is accepted, the editor \emph{is} the frozen-head fit: source coefficients unchanged, intercept refit on that draw's $k$ labels. The near-zero primary contrast is therefore the expected result of a procedure that usually declines to edit.
+
+\subsection{Brier scores by label budget}
+
+Table~\ref{tab:studyd-brier} reports the confirmatory mean Brier score of every method at $k=10$, $25$, $50$, and $100$, with percentile 95\% intervals over the 20 seeds. Figure~\ref{fig:brier} plots the same means and intervals, except for the warm-start adapter, which lies well above the other methods and would compress the scale.
+
+The editor and the frozen-head intercept refit overlap at every $k$. At $k=50$ their means are $0.093069$ and $0.093126$. At $k=100$ they are $0.092584$ and $0.092587$. The unedited identity model stays near $0.1027$ at every budget, as it must, because it does not use the $k$ labels. Relative to identity, both the editor and the frozen-head fit therefore improve by about $0.0096$ at $k=50$. Almost all of that improvement is already present in the intercept refit.
+
+The strongest baseline by $k$ was retraining on source plus $k$ labels at $k=10$, and the frozen-head intercept refit at $k=25$, $50$, and $100$. At $k=10$ the editor's mean Brier, $0.103281$, was higher than the retrain mean, $0.101643$. At $k=25$, $50$, and $100$ the editor's mean was lower than identity, E1 to E5, retrain, importance weights, Platt scaling, isotonic recalibration, and warm start, and it was not lower than the frozen head by $0.005$. Platt scaling approached the frozen-head fit as $k$ grew. Isotonic recalibration was worse at small $k$ and still slightly worse at $k=100$. Warm start was the worst method at every $k$ (mean $0.168596$ at $k=10$, falling only to $0.116612$ at $k=100$). Deterministic editors E1 to E5 stayed close to identity at every budget.
+
+On the descriptive L1 targets at $k=50$, which are not in the primary mean, the frozen-head mean Brier was $0.049281$ (95\% interval $0.048013$ to $0.050560$) and the editor mean was $0.049535$ ($0.048269$ to $0.050777$). The editor was not better than the intercept refit on those targets either.
+
+A descriptive, non-confirmatory check of the same Grok editor on five fold\_L4 rifampicin and isoniazid pseudo-targets, reported earlier under AP-12, is consistent with this pattern. Differences from identity were all below $0.001$. E3 had a lower Brier score than the editor on both rifampicin targets. Arms L and X1, which differ in whether coefficients are shown, returned identical edits on all five of those packs.
+
+\begin{table}[p]
+\centering
+\begin{threeparttable}
+\caption{Study D confirmatory mean Brier scores, with percentile 95\% intervals over seeds 1 to 20. Each cell is the mean over seeds of the mean over the four confirmatory ethambutol pseudo-targets. The interval is shown on the second line of the cell. The bootstrap uses 2,000 resamples and seed 20261110. Primary $k=50$. Lower is better.}
+\label{tab:studyd-brier}
+\setlength{\tabcolsep}{3.2pt}
+{\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & $k=10$ & $k=25$ & $k=50$ & $k=100$ \\
+\midrule
+LLM editor & 0.103281 & 0.096411 & 0.093069 & 0.092584 \\
+ & {[}0.098575, 0.107798{]} & {[}0.094529, 0.098398{]} & {[}0.091916, 0.094381{]} & {[}0.091776, 0.093518{]} \\
+\addlinespace
+Frozen-head intercept refit & 0.103282 & 0.096418 & 0.093126 & 0.092587 \\
+ & {[}0.098575, 0.107799{]} & {[}0.094535, 0.098406{]} & {[}0.092003, 0.094376{]} & {[}0.091789, 0.093516{]} \\
+\addlinespace
+Platt scaling on $k$ & 0.105600 & 0.098340 & 0.094327 & 0.092588 \\
+ & {[}0.101181, 0.110126{]} & {[}0.096848, 0.099915{]} & {[}0.092951, 0.095696{]} & {[}0.091768, 0.093466{]} \\
+\addlinespace
+Isotonic recalibration on $k$ & 0.119618 & 0.105504 & 0.097576 & 0.093267 \\
+ & {[}0.115066, 0.123802{]} & {[}0.102844, 0.108347{]} & {[}0.095655, 0.099618{]} & {[}0.092184, 0.094419{]} \\
+\addlinespace
+Importance reweighting & 0.104269 & 0.098024 & 0.095061 & 0.095016 \\
+ & {[}0.102153, 0.106566{]} & {[}0.096460, 0.099586{]} & {[}0.094125, 0.096034{]} & {[}0.094150, 0.095885{]} \\
+\addlinespace
+Retrain on source plus $k$ & 0.101643 & 0.097963 & 0.096109 & 0.094359 \\
+ & {[}0.100728, 0.102492{]} & {[}0.097013, 0.098938{]} & {[}0.095483, 0.096752{]} & {[}0.093517, 0.095258{]} \\
+\addlinespace
+E2 & 0.102032 & 0.101747 & 0.102002 & 0.101842 \\
+ & {[}0.101900, 0.102144{]} & {[}0.101459, 0.102006{]} & {[}0.101789, 0.102209{]} & {[}0.101287, 0.102325{]} \\
+\addlinespace
+E1 & 0.102386 & 0.102109 & 0.102358 & 0.102216 \\
+ & {[}0.102254, 0.102497{]} & {[}0.101827, 0.102361{]} & {[}0.102145, 0.102564{]} & {[}0.101679, 0.102687{]} \\
+\addlinespace
+E5 & 0.102704 & 0.102310 & 0.102632 & 0.102172 \\
+ & {[}0.102572, 0.102816{]} & {[}0.101805, 0.102676{]} & {[}0.102421, 0.102835{]} & {[}0.101313, 0.102896{]} \\
+\addlinespace
+E3 & 0.102704 & 0.102417 & 0.102651 & 0.102507 \\
+ & {[}0.102572, 0.102816{]} & {[}0.102124, 0.102678{]} & {[}0.102439, 0.102854{]} & {[}0.101943, 0.102993{]} \\
+\addlinespace
+E4 & 0.102704 & 0.102535 & 0.102651 & 0.102873 \\
+ & {[}0.102572, 0.102816{]} & {[}0.102331, 0.102737{]} & {[}0.102439, 0.102854{]} & {[}0.102457, 0.103291{]} \\
+\addlinespace
+Identity (no $k$ labels) & 0.102704 & 0.102545 & 0.102674 & 0.102907 \\
+ & {[}0.102572, 0.102816{]} & {[}0.102333, 0.102750{]} & {[}0.102460, 0.102881{]} & {[}0.102475, 0.103335{]} \\
+\addlinespace
+Warm start on $k$ & 0.168596 & 0.150418 & 0.132971 & 0.116612 \\
+ & {[}0.162931, 0.175532{]} & {[}0.147965, 0.153094{]} & {[}0.130500, 0.135425{]} & {[}0.115105, 0.118129{]} \\
+\bottomrule
+\end{tabular}
+}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Sealed files were not opened. Source: \texttt{outputs/stage7/studyd\_results.json}, time-stamped 23:18:51 IST (Asia/Calcutta) on 11 November 2026. The strongest baseline is retrain at $k=10$ and the frozen-head intercept refit at $k=25$, $50$, and $100$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/brier_vs_k.pdf}
+\caption{Confirmatory mean Brier score as a function of the number of target-lineage labels, $k$, for Study D ethambutol pseudo-targets. Points are means over seeds 1 to 20 of the mean over the four confirmatory targets. Vertical bars are percentile 95\% intervals from 2,000 seed resamples. Panel A shows the LLM editor and the equal-label statistical adapters, together with the unedited identity model. The editor and the frozen-head intercept refit overlap at every $k$. Panel B shows the same editor against deterministic editors E1 to E5 and identity, on a tighter vertical scale. The warm-start adapter is omitted from both panels because its means (0.168596, 0.150418, 0.132971, and 0.116612) lie well above the other methods; those values are in Table~\ref{tab:studyd-brier}. All values are development-fold results. Sealed files were not opened.}
+\label{fig:brier}
+\end{figure}
+

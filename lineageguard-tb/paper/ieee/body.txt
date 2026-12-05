@@ -1,0 +1,304 @@
+   Machine-Learning Rescue of Catalogue-Negative
+  Ethionamide Resistance Does Not Transfer Across
+       Mycobacterium tuberculosis Lineages: A
+                Gate-Audited Study
+                                   Nipun Gupta, Moksh Maheshwari and A. Robert Singh
+                            SRM Institute of Science and Technology, Kattankulathur, Chennai, India
+
+
+   Abstract—Mutation catalogues miss part of ethionamide (ETH)         terminants [18], [19]. Lineages and sublineages are deﬁned
+resistance in Mycobacterium tuberculosis. Machine-learning (ML)        by SNP barcodes [20], [21].
+models are often proposed to rescue the isolates that a catalogue         This paper asks whether a catalogue-plus-ML rescue of
+calls negative. We tested such a rescue under leave-one-lineage-
+out evaluation on CRyPTIC data, using internally locked, hash-         catalogue-negative isolates keeps its speciﬁcity when the target
+versioned analysis plans. Stage 1 applied the WHO 2nd-edition          lineage is absent from training. Our contributions are empiri-
+catalogue. Stage 2, a penalised logistic model, ﬂagged catalogue-      cal.
+negative isolates at a source-lineage false-positive spend of 0.015.
+                                                                          • A gated leave-one-lineage-out test of ETH rescue on
+A pre-set intersection-union gate required a sensitivity gain with
+lower bound above +0.01 and a speciﬁcity change with lower                  CRyPTIC data, with the failed gate and its per-lineage
+bound above −0.03. Pooled over held-out lineages 2, 3 and 4,                breakdown.
+sensitivity rose by 0.070 (95% CI 0.038 to 0.130) and speciﬁcity          • An allele-level audit that links most lineage 2 false res-
+fell by 0.045 (95% CI −0.085 to −0.031), so the gate failed.                cues to uncatalogued, sublineage-restricted ethA alleles,
+Lineage 2 held 366 of the 413 false rescues. Of those 366,
+                                                                            consistent with [18], [19].
+163 carried ethA S266R, an uncatalogued allele restricted to
+one sublineage. A post-hoc parsimony split ﬂagged only N345K,             • A record of an exploratory follow-up (Study H) and of
+because S266R showed nine parsimony origins. Two read-level                 two failed genotyping bridges, reported with all devia-
+bridge studies for a planned external test failed their gates, so           tions.
+we report no external result. All ﬁndings are development-stage
+associations, not clinical validation.
+                                                                       The structure-adjusted association analysis (pyseer and Firth
+   Index Terms—tuberculosis, ethionamide, drug resistance pre-         regression) and the targeted genotyping pipeline use standard
+diction, lineage shift, leave-one-lineage-out, negative results        tools. We do not claim them as methodological novelty.
+
+                       I. I NTRODUCTION                                              II. P ROTOCOL , DATA AND METHODS
+
+   The WHO mutation catalogue is the reference for genotypic           A. Protocol
+drug-susceptibility prediction in M. tuberculosis [1], [2]. For           We executed an internally locked, gate-audited evaluation
+ETH, a large share of resistant isolates carries no graded             using hash-versioned analysis plans committed before fold
+mutation. Resistance needs activation by the EthA mono-                and bridge execution. The commits sat in a private repository
+oxygenase, and an early clinical study found many new ethA             before submission, and they include documented development
+and ethR changes, with no known mechanism in 19% of ETH-               runs made before Freeze 1 (amendment A1) and a pre-
+resistant isolates [3]. Several groups add a statistical or ML         bridge pipeline amendment (A47). We therefore distinguish
+stage to the catalogue [4]–[9]. Multivariable regression grading       this internal auditing protocol from public pre-registration
+raised ETH sensitivity by 9.4 percentage points and lowered            [22], [23]. Study G is labelled post-hoc-informed internal
+speciﬁcity by 3.7 points, on metrics the authors describe as in-       validation, because its plan was written after Study F had used
+sample [10]. Catalogue evaluations also depend on applying             the same CRyPTIC ETH labels. Study H was designed after
+every grading rule and on edge cases [11], [12].                       Study G.
+   Population structure can inﬂate such gains. In Escherichia
+coli, population structure alone predicted resistance with accu-       B. Data and Stage 1
+racy 0.79 [13]. ML performance for susceptibility prediction              We used CRyPTIC v3.4.1 genotypes and predictions [24].
+varies by drug, dataset and species [14]. Structured sampling          Stage 1 applied the WHO 2nd edition (WHO-UCN-GTB-PCI-
+can confound AMR models [15], and lineage-aware models                 2023.5) [2] so that calls match CRyPTIC PREDICTIONS. Our
+and lineage-split benchmarks exist for tuberculosis [16], [17].        Stage-1 calls agreed with those predictions for 0.997 of 54,041
+For ETH in particular, ethA S266R and other alleles were               isolates. The WHO 3rd edition appeared on 30 October 2026
+reported as phylogenetic markers rather than resistance de-            [25], before our November 2026 plans, and we did not use it.
+Its graded list classiﬁes S266R, N345K, A381P and P334A as                                              TABLE I
+uncertain signiﬁcance for ETH.                                                 G ATE OUTCOMES ON CRY PTIC DEVELOPMENT DATA . A LL ROWS ARE
+                                                                                        DEVELOPMENT- STAGE OR POST- HOC - INFORMED .
+   The Study G cohort after excluding 24 isolates with a
+catalogue prediction of F had 1,451 resistant (R) and 9,241               Study               Key result                                                                  Gate
+susceptible (S) isolates in lineages L2 to L4 (L2 4,112 isolates,         A, B                Oracle gain RIF 0.0011, 0.0009; INH 0.0025, 0.0026                          Veto
+L3 836, L4 5,768 before exclusion).                                       C                   Target ceiling RIF 0.0007, INH 0.0036                                       G0 fail
+                                                                          D                   EMB ∆Brier 5.7 × 10−5 , 90% CI in ±0.005                                    Equiv.
+C. Study G: leave-one-lineage-out rescue                                  F                   ETH ∆AUROC 0.046, ∆sens −0.024                                              Fail
+   For each target lineage in L2, L3 and L4, Stage 2 was                  Study G, held-out lineage: rescued R/R, rescued S/S, ∆sens, ∆spec
+ﬁtted on the other lineages. It is a logistic regression with             L2       92/622, 366/3,481, +0.148, −0.105
+                                                                          L3       5/52, 10/783, +0.096, −0.013
+an L2 penalty (C = 1) over nested feature rungs. The rung                 L4       5/777, 37/4,977, +0.006, −0.007
+was chosen by leave-one-source-lineage-out partial AUROC,                 Pooled +0.070 [0.038, 0.130], −0.045 [−0.085, −0.031] G1 fail
+and the simplest rung within one SE of the best was kept.                 H (FC4) Firth β 2.50 (SE 0.14); LMM β 0.167 (SE 0.007)                                          Assoc.
+The threshold τ ﬂagged 1.5% of source catalogue-negative S                H1–H3 External test not run                                                                     Untested
+isolates (source spend 0.015). Rescued isolates were called R.
+The primary gate G1 was an intersection-union test: pooled
+                                                                                             (a) Study G rescues by fold                            (b) Carriers vs Fitch origins
+∆sens lower bound > +0.01 and pooled ∆spec lower bound
+                                                                                       400                   R
+> −0.03. The speciﬁcity margin came from the published                                              366
+                                                                                                             S: S266R
+
+
+
+
+                                                                    Isolates rescued
+ETH trade-off [10]. Intervals used a site-cluster bootstrap                            300
+                                                                                                             S: A381P
+
+
+
+
+                                                                                                                              Fitch origins
+                                                                                                             S: P334A
+(B = 5000) that reﬁtted features, model and threshold.                                                       S: other                         101
+                                                                                                                                                                   S266R (374, 9)
+
+                                                                                       200                   S: not audited                               P334A (41, 5)
+D. Study H: exploratory clade-restriction split
+                                                                                               92                                                               A381P (204, 2)
+   Study H reﬁtted the score on 9,281 catalogue-negative                               100
+isolates (300 R). It split uncatalogued ethA non-synonymous                                                            37                                     N345K (147, 1)
+                                                                                                           5 10    5                          100
+alleles into clade-restricted and convergent classes. An allele                          0
+                                                                                                L2         L3       L4                              100        101        102
+was clade-restricted when Fitch parsimony [26] on a FastTree
+                                                                                                    Held-out lineage                                 Carriers (Study H cohort)
+tree [27] of 11,289 isolates gave one origin and it had at
+least 10 carriers. The threshold was the worst-lineage 0.99
+                                                                    Fig. 1. (a) Study G rescues by held-out lineage. L2 susceptible rescues are
+quantile of catalogue-negative S scores. Before any external        split by the ethA clade-marker allele they carry. L3 and L4 were not audited at
+use, falsiﬁcation check FC4 tested whether the masked conver-       allele level. (b) Uncatalogued ethA alleles in the Study H cohort (n = 306):
+gent exposure stayed associated with resistance after structure     carriers against Fitch origins. The shaded band marks the clade-restriction
+                                                                    rule (one origin, at least 10 carriers). Labels give (carriers, origins).
+adjustment. It used a pyseer 1.3.11 linear mixed model [28]
+and a Firth logit [29] with 20 genotype principal components
+[30] and site, both on 10,148 core sites with resistance loci
+                                                                    no-edit option on 66 of 80 draws. An ETH headroom screen
+removed.
+                                                                    failed (ceiling 0.0039 vs δ = 0.0053). In Study F, a full logistic
+E. Genotyping bridges                                               ETH model raised AUROC over a baseline model by 0.046,
+   The plan named CRyPTIC clockwork with Minos [31] as              but sensitivity fell by 0.024 and no primary endpoint passed.
+the genotyper. Amendments A46 and A47 replaced it with a
+streamed pipeline: bwa-mem [32] and bcftools [33] on reads          B. Study G failed its speciﬁcity gate
+capped at 60× depth, with QC over 65 target regions. Each
+version had to reproduce CRyPTIC calls on CRyPTIC isolates             Pooled over the three folds, the rescue raised sensitivity
+(a bridge) before the external test. After bridge 1, A47 added      by 0.070 (95% CI 0.038 to 0.130) and lowered speciﬁcity by
+a genome-order check on the ﬁrst reads, a full-ﬁle retry, three     0.045 (95% CI −0.085 to −0.031). The sensitivity leg cleared
+QC rules, a fraction-of-reads-supporting (FRS) threshold of         its margin. The speciﬁcity leg did not, and G1 failed (bootstrap
+0.75 with at least 5 alternate reads, and read-resolved deletion    p = 0.978). Across folds the rescue recovered 102 of 1,451
+tokens. Bridge 2 had ﬁve gates (Table II), all required.            R isolates and misclassiﬁed 413 of 9,241 S isolates. The
+                                                                    secondary tests were not run, as the ﬁxed sequence required.
+                         III. R ESULTS
+                                                                    Falsiﬁcation checks FC1 to FC3 passed. FC4 could not be
+A. Studies A to F                                                   run in Study G because pyseer and genome-wide principal
+   Earlier studies on the same data tested LLM-written and          components were not available, and we report it as failed.
+few-label adaptation of resistance models (Table I). Studies           The L2 fold drove the failure (Table I, Fig. 1a). It con-
+A and B were vetoed because median oracle headroom for              tributed 366 of the 413 false rescues and 92 of the 102 true
+rifampicin and isoniazid fell below δ = 0.005. Study C failed       rescues. The source spend was 0.015, but 366 of 3,124 L2
+its ceiling gate. In Study D on ethambutol, an LLM editor was       catalogue-negative S isolates were ﬂagged (0.117, 7.8 times
+practically equivalent to equal-label baselines, and it kept the    the source spend). L3 and L4 stayed close to the spend.
+C. Allele-level audit of lineage 2                                                          TABLE II
+                                                                   B RIDGE GATES ON CRY PTIC ISOLATES ( OUR CALLS VS CRY PTIC).
+   Of the 366 L2 false rescues, 284 sat on a tied score tier
+at τ . That tier is the score of an isolate whose only feature       Gate                 Bridge 1 (A46)         Bridge 2 (A47)
+is one rare non-synonymous ethA allele. Among the 366,
+                                                                     Variant agreement    1,593/1,608 (99.07%)   1,633/1,640 (99.57%)
+163 carried S266R, 23 A381P and 21 P334A. None carried               Five ETH genes       152/157 (96.8%)        144/145 (99.31%)
+N345K, which is restricted to L1. These four alleles were            ETH call (Stage 1)   98/100, fail           98/98
+deﬁned from genotypes alone. Each is carried by most isolates        Large deletions      9/9                    15/15
+                                                                     Runs passing QC      not gated              98/105 (93.3%), fail
+of one sublineage: S266R by 97.2% of lineage 2.2.3, A381P            Verdict              Fail                   Fail (G5)
+by 76.1% of 2.2.1, P334A by 79.6% of 2.2.2 and N345K
+by 100% of 1.2.2. Of 558 L2 catalogue-negative S isolates
+with an uncatalogued ethA missense allele, 357 carried one       on 15 November 2026, about one minute before the bridge-2
+of the four, against 20 of 77 R carriers. The other 159 false    batch started.
+rescues carried other missense, loss-of-function or promoter
+variants. None of the four had catalogue-negative carriers                                 IV. D ISCUSSION
+outside its own lineage, so the source model saw them only as       The main result is negative. A catalogue-plus-ML rescue
+rare non-synonymous changes. This pattern is an association      that raised ETH sensitivity under leave-one-lineage-out eval-
+in development data. It agrees with reports that S266R is a      uation lost speciﬁcity beyond the pre-set margin, and one
+phylogenetic marker [18], [19].                                  held-out lineage carried most of the loss. In that lineage,
+                                                                 the false rescues concentrated on uncatalogued ethA alleles
+D. Study H: parsimony missed the main marker
+                                                                 that track sublineages and were unseen in training. A source-
+   The Fitch rule ﬂagged one of 306 uncatalogued ethA alleles,   calibrated threshold then ﬂagged 7.8 times its intended share
+N345K (147 carriers, one origin). S266R had 374 carriers and     of susceptible isolates. Pooled or in-sample evaluation would
+nine origins, A381P 204 and two, and P334A 41 and ﬁve            not expose this, because the same alleles appear in training
+(Fig. 1b). S266R therefore stayed in the convergent class. The   and test.
+locked score still ﬂagged 78 of 3,110 L2 S isolates in-sample       The audit does not claim a new marker. S266R was already
+at the worst-lineage threshold.                                  reported as phylogenetic [18], [19]. What the audit adds is
+   FC4 passed as an association test. The masked convergent      a measured effect of such alleles on a rescue model under
+exposure had pooled β = 0.167 (SE 0.007) in the pyseer           lineage shift. A simple parsimony rule did not remove the main
+model and β = 2.50 (SE 0.14) in the Firth model, with            marker, because S266R had several apparent origins on the
+positive L2 and L4 slopes in both. This shows association        tree. FC4 shows that convergent uncatalogued ethA variation
+after structure adjustment in post-hoc-informed data. It does    stays associated with resistance after adjustment. Association
+not show causation or transfer across lineages. Endpoints H1     at the population level did not give speciﬁcity in a new lineage.
+to H3 needed the external test and remain untested.                 Limitations. All results are on CRyPTIC development data,
+                                                                 and Studies G and H were informed by earlier looks at the
+E. Genotyping bridges
+                                                                 same labels. Plans were locked internally, not in a public
+   Table II compares the bridges. Bridge 1 failed its ETH-call   registry. The allele audit covers L2 only. We used the 2nd
+gate (98 of 100). Three runs had genome-ordered reads, so the    edition of the catalogue. The 3rd edition grades the four
+60× cap covered 51%, 47% and 77% of the genome. They             marker alleles as uncertain signiﬁcance, but other 3rd-edition
+caused 11 of the 15 missed variants. An FRS cut-off of 0.9       changes were not assessed. Neither bridge passed, so the
+dropped four true indels (FRS 0.86 to 0.89). Read order in       pipeline is not validated. A one-shot external test on an
+archived FASTQ ﬁles from aligned submissions was already         independent cohort remains future work, and any later run of
+described in human data [34].                                    the frozen model on it would be a post-hoc analysis. Nothing
+   Bridge 2 used A47 on 100 new isolates plus 5 activated        here is a clinical evaluation.
+replacements. Concordance on QC-passing isolates met G1 to
+G4. Seven runs failed QC, six of them in one sampling stratum,                             V. C ONCLUSION
+which ran out of replacements. G5 failed (98 of 105, 93.3%          Under leave-one-lineage-out evaluation, ML rescue of
+against 98%). By the pre-set rule, Study H is exploratory and    catalogue-negative ETH resistance failed its pre-set speciﬁcity
+the external test was not run.                                   gate. Most false rescues in lineage 2 carried uncatalogued,
+                                                                 sublineage-restricted ethA alleles. Rescue models for ETH
+F. Deviations
+                                                                 should be tested on held-out lineages before any pooled gain
+   The ﬁrst bridge-2 gate run crashed before any comparison,     is reported.
+because of brace quoting in the scorer command passed by the
+launch script. After the ﬁx, the gate was rerun. The hashes of                            ACKNOWLEDGMENT
+the manifest, replacements, pipeline, gate code, gate plan and     We thank the CRyPTIC Consortium for the public data. AI
+genotype tables matched the recorded values, so the inputs and   tools assisted with analysis code and manuscript drafting under
+gate code did not change. A47 was committed at 00:39 IST         author supervision. No AI system is an author.
+                              R EFERENCES                                             from large-scale pan-genome data,” PLOS Computational Biology,
+                                                                                      vol. 14, no. 12, p. e1006258, 2018. [Online]. Available: https:
+ [1] T. M. Walker, P. Miotto, C. U. Köser, P. W. Fowler, J. Knaggs,                   //doi.org/10.1371/journal.pcbi.1006258
+     Z. Iqbal, M. Hunt, L. Chindelevitch, M. R. Farhat, D. M. Cirillo et al.,    [14] A. L. Hicks, N. Wheeler, L. Sánchez-Busó, J. L. Rakeman, S. R. Harris,
+     “The 2021 WHO catalogue of Mycobacterium tuberculosis complex                    and Y. H. Grad, “Evaluation of parameters affecting performance
+     mutations associated with drug resistance: a genotypic analysis,” The            and reliability of machine learning-based antibiotic susceptibility
+     Lancet Microbe, vol. 3, no. 4, pp. e265–e273, 2022. [Online]. Available:         testing from whole genome sequencing data,” PLOS Computational
+     https://doi.org/10.1016/S2666-5247(21)00301-3                                    Biology, vol. 15, no. 9, p. e1007349, 2019. [Online]. Available:
+ [2] World Health Organization, “Catalogue of mutations in Mycobacterium              https://doi.org/10.1371/journal.pcbi.1007349
+     tuberculosis complex and their association with drug resistance,            [15] Y. Yu, N. E. Wheeler, and L. Barquist, “Biased sampling driven by
+     2nd ed.” Geneva, 2023, iSBN 9789240082410. Published 15                          bacterial population structure confounds machine learning prediction of
+     November 2023. [Online]. Available: https://www.who.int/publications/            antimicrobial resistance,” PLOS Biology, vol. 23, no. 12, p. e3003539,
+     i/item/9789240082410                                                             2025. [Online]. Available: https://doi.org/10.1371/journal.pbio.3003539
+ [3] F. Brossier, N. Veziris, C. Truffot-Pernot, V. Jarlier, and W. Sougakoff,   [16] N. Billows, J. E. Phelan, D. Xia, Y. Peng, T. G. Clark, and Y.-M.
+     “Molecular Investigation of Resistance to the Antituberculous Drug               Chang, “Feature weighted models to address lineage dependency in
+     Ethionamide in Multidrug-Resistant Clinical Isolates of Mycobacterium            drug-resistance prediction from Mycobacterium tuberculosis genome
+     tuberculosis,” Antimicrobial Agents and Chemotherapy, vol. 55, no. 1,            sequences,” Bioinformatics, vol. 39, no. 7, p. btad428, 2023. [Online].
+     pp. 355–360, 2011. [Online]. Available: https://doi.org/10.1128/aac.             Available: https://doi.org/10.1093/bioinformatics/btad428
+     01030-10                                                                    [17] M. Tasmin, S. Mohanty, S. Kulkarni, M. R. Farhat, and A. G. Green,
+ [4] P. Mahé, M. El Azami, P. Barlas, and M. Tournoud, “A large                       “BIG-TB: A benchmark for evaluating prediction and interpretability
+     scale evaluation of TBProﬁler and Mykrobe for antibiotic resistance              of sequence-based machine learning using Mycobacterium tuberculosis
+     prediction in Mycobacterium tuberculosis,” PeerJ, vol. 7, p. e6857,              genomes,” bioRxiv/medRxiv preprint, 2026, preprint, not peer reviewed.
+     2019. [Online]. Available: https://doi.org/10.7717/peerj.6857                    [Online]. Available: https://doi.org/10.64898/2026.01.30.702134
+ [5] M. L. Chen, A. Doddi, J. Royer, L. Freschi, M. Schito, M. Ezewudo,          [18] M. Merker, T. A. Kohl, I. Barilar, S. Andres, P. W. Fowler,
+     I. S. Kohane, A. Beam, and M. Farhat, “Beyond multidrug                          E. Chryssanthou, K. Ängeby, P. Jureen, D. Moradigaravand, J. Parkhill
+     resistance: Leveraging rare variants with machine and statistical                et al., “Phylogenetically informative mutations in genes implicated
+     learning models in Mycobacterium tuberculosis resistance prediction,”            in antibiotic resistance in Mycobacterium tuberculosis complex,”
+     EBioMedicine, vol. 43, pp. 356–369, 2019. [Online]. Available:                   Genome Medicine, vol. 12, no. 1, p. 27, 2020. [Online]. Available:
+     https://doi.org/10.1016/j.ebiom.2019.04.016                                      https://doi.org/10.1186/s13073-020-00726-5
+ [6] M. I. Gröschel, M. Owens, L. Freschi, R. Vargas, M. G. Marin,               [19] T. Maitre, F. Morel, F. Brossier, W. Sougakoff, J. Jaffre, S. Cheng,
+     J. Phelan, Z. Iqbal, A. Dixit, and M. R. Farhat, “GenTB: A user-friendly         N. Veziris, A. Aubry, and on behalf of the NRC-MyRMA, “How a PCR
+     genome-based predictor for tuberculosis resistance powered by machine            Sequencing Strategy Can Bring New Data to Improve the Diagnosis of
+     learning,” Genome Medicine, vol. 13, no. 1, p. 138, 2021. [Online].              Ethionamide Resistance,” Microorganisms, vol. 10, no. 7, p. 1436, 2022.
+     Available: https://doi.org/10.1186/s13073-021-00953-4                            [Online]. Available: https://doi.org/10.3390/microorganisms10071436
+ [7] A. G. Green, C. H. Yoon, M. L. Chen, Y. Ektefaie, M. Fina,                  [20] F. Coll, R. McNerney, J. A. Guerra-Assunção, J. R. Glynn, J. Perdigão,
+     L. Freschi, M. I. Gröschel, I. Kohane, A. Beam, and M. Farhat,                   M. Viveiros, I. Portugal, A. Pain, N. Martin, and T. G. Clark, “A
+     “A convolutional neural network highlights mutations relevant to                 robust SNP barcode for typing Mycobacterium tuberculosis complex
+     antimicrobial resistance in Mycobacterium tuberculosis,” Nature                  strains,” Nature Communications, vol. 5, no. 1, p. 4812, 2014. [Online].
+     Communications, vol. 13, no. 1, p. 3817, 2022. [Online]. Available:              Available: https://doi.org/10.1038/ncomms5812
+     https://doi.org/10.1038/s41467-022-31236-0                                  [21] G. Napier, S. Campino, Y. Merid, M. Abebe, Y. Woldeamanuel,
+ [8] Y. Chen, X. Zhang, J. Liang, Q. Jiang, M. Peierdun, P. Xu,                       A. Aseffa, M. L. Hibberd, J. Phelan, and T. G. Clark, “Robust
+     H. E. Takiff, and Q. Gao, “Advantages of updated WHO mutation                    barcoding and identiﬁcation of Mycobacterium tuberculosis lineages
+     catalog combined with existing whole-genome sequencing-based                     for epidemiological and clinical studies,” Genome Medicine, vol. 12,
+     approaches for Mycobacterium tuberculosis resistance prediction,”                no. 1, p. 114, 2020. [Online]. Available: https://doi.org/10.1186/
+     Genome Medicine, vol. 17, no. 1, p. 31, 2025. [Online]. Available:               s13073-020-00817-3
+     https://doi.org/10.1186/s13073-025-01458-0                                  [22] J. M. Hofman, A. Chatzimparmpas, A. Sharma, D. J. Watts,
+ [9] J. G. Saliba, W. Zheng, Q. Shu, L. Li, C. Wu, Y. Xie, C. J. Lyon, J. Qu,         and J. Hullman, “Pre-registration for Predictive Modeling,”
+     H. Huang, B. Ying et al., “Enhanced diagnosis of multi-drug-resistant            arXiv:2311.18807, 2023, preprint, not peer reviewed. [Online].
+     microbes using group association modeling and machine learning,”                 Available: https://doi.org/10.48550/arXiv.2311.18807
+     Nature Communications, vol. 16, no. 1, p. 2933, 2025. [Online].             [23] A. Kleppe, O.-J. Skrede, K. Liestøl, D. J. Kerr, and H. E. Danielsen,
+     Available: https://doi.org/10.1038/s41467-025-58214-6                            “Guidelines for study protocols describing predeﬁned validations of
+[10] S. G. Kulkarni, S. Laurent, P. Miotto, T. M. Walker, L. Chindelevitch,           prediction models in medical deep learning and beyond,” Nature
+     C.-M. Nathanson, N. Ismail, T. C. Rodwell, and M. R. Farhat,                     Machine Intelligence, vol. 6, no. 1, pp. 2–3, 2024. [Online]. Available:
+     “Multivariable regression models improve accuracy and sensitive                  https://doi.org/10.1038/s42256-023-00774-7
+     grading of antibiotic resistance mutations in Mycobacterium                 [24] The CRyPTIC Consortium, “A data compendium associating
+     tuberculosis,” Nature Communications, vol. 16, no. 1, p. 2149,                   the genomes of 12,289 Mycobacterium tuberculosis isolates
+     2025. [Online]. Available: https://doi.org/10.1038/s41467-025-57174-1            with quantitative resistance phenotypes to 13 antibiotics,” PLOS
+[11] S. Laurent, J. E. Phelan, L. Chindelevitch, T. M. Walker, D. M.                  Biology, vol. 20, no. 8, p. e3001721, 2022. [Online]. Available:
+     Cirillo, A. Suresh, T. C. Rodwell, P. Miotto, and C. U. Köser,                   https://doi.org/10.1371/journal.pbio.3001721
+     “All parts of the WHO Mycobacterium tuberculosis mutation catalog           [25] World Health Organization, “Catalogue of mutations in Mycobacterium
+     need to be applied when evaluating its performance,” Microbiology                tuberculosis complex and their association with drug resistance,
+     Spectrum, vol. 13, no. 5, pp. e02 157–24, 2025. [Online]. Available:             3rd ed.” Geneva, 2026, iSBN 978-92-4-012465-3. Published 30
+     https://doi.org/10.1128/spectrum.02157-24                                        October 2026. [Online]. Available: https://www.who.int/publications/i/
+[12] N. Hermans, J. Phelan, R. Sorrentino, F. Boysen, N. L. Sherry, P. Miotto,        item/9789240124653
+     D. M. Cirillo, L. Chindelevitch, T. C. Rodwell, I. Barilar, S. Niemann,     [26] W. M. Fitch, “Toward Deﬁning the Course of Evolution: Minimum
+     S. Andres, A. Mischnik, K. Horan, K. Bond, M. Globan, M. Rubinstein,             Change for a Speciﬁc Tree Topology,” Systematic Zoology, vol. 20,
+     Y. Losev, T. G. Clark, S. Mitarai, A. Iskakova, A. Slyzkyi, C. U.                no. 4, p. 406, 1971. [Online]. Available: https://doi.org/10.2307/2412116
+     Köser, K. Kremer, and R. Anthony, “Implications of edge cases               [27] M. N. Price, P. S. Dehal, and A. P. Arkin, “FastTree 2 Approximately
+     for antimicrobial susceptibility predictions for rifampin, delamanid,            Maximum-Likelihood Trees for Large Alignments,” PLoS ONE, vol. 5,
+     and pretomanid with the WHO Mycobacterium tuberculosis mutation                  no. 3, p. e9490, 2010. [Online]. Available: https://doi.org/10.1371/
+     catalog,” Microbiology Spectrum, vol. 14, no. 10, pp. e01 821–26,                journal.pone.0009490
+     2026. [Online]. Available: https://doi.org/10.1128/spectrum.01821-26        [28] J. A. Lees, M. Galardini, S. D. Bentley, J. N. Weiser, and
+[13] D. Moradigaravand, M. Palm, A. Farewell, V. Mustonen, J. Warringer,              J. Corander, “pyseer: a comprehensive tool for microbial pangenome-
+     and L. Parts, “Prediction of antibiotic resistance in Escherichia coli           wide association studies,” Bioinformatics, vol. 34, no. 24, pp. 4310–
+     4312, 2018. [Online]. Available: https://doi.org/10.1093/bioinformatics/
+     bty539
+[29] D. Firth, “Bias reduction of maximum likelihood estimates,” Biometrika,
+     vol. 80, no. 1, pp. 27–38, 1993. [Online]. Available: https:
+     //doi.org/10.1093/biomet/80.1.27
+[30] A. L. Price, N. J. Patterson, R. M. Plenge, M. E. Weinblatt,
+     N. A. Shadick, and D. Reich, “Principal components analysis
+     corrects for stratiﬁcation in genome-wide association studies,” Nature
+     Genetics, vol. 38, no. 8, pp. 904–909, 2006. [Online]. Available:
+     https://doi.org/10.1038/ng1847
+[31] M. Hunt, B. Letcher, K. M. Malone, G. Nguyen, M. B. Hall, R. M.
+     Colquhoun, L. Lima, M. C. Schatz, S. Ramakrishnan, CRyPTIC
+     consortium et al., “Minos: variant adjudication and joint genotyping of
+     cohorts of bacterial genomes,” Genome Biology, vol. 23, no. 1, p. 147,
+     2022. [Online]. Available: https://doi.org/10.1186/s13059-022-02714-x
+[32] H. Li, “Aligning sequence reads, clone sequences and assembly contigs
+     with BWA-MEM,” arXiv:1303.3997, 2013, preprint, not peer reviewed.
+     [Online]. Available: https://arxiv.org/abs/1303.3997
+[33] P. Danecek, J. K. Bonﬁeld, J. Liddle, J. Marshall, V. Ohan,
+     M. O. Pollard, A. Whitwham, T. Keane, S. A. McCarthy, R. M.
+     Davies, and H. Li, “Twelve years of SAMtools and BCFtools,”
+     GigaScience, vol. 10, no. 2, p. giab008, 2021. [Online]. Available:
+     https://doi.org/10.1093/gigascience/giab008
+[34] M. Kulma, “The ﬁrst reads are not a random sample: in archive
+     FASTQ ﬁles from aligned submissions, the ﬁrst two million reads
+     can overstate a telomeric-repeat signal 7- to 10-fold,” Zenodo, version
+     v3, published 18 October 2026, 2026, preprint, not peer reviewed.
+     [Online]. Available: https://doi.org/10.5281/zenodo.23123220
+

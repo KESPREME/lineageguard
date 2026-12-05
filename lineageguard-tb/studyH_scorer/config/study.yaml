@@ -1,0 +1,35 @@
+loci:
+  RIF:
+  - gene: rpoB
+    start: 759807
+    end: 763325
+    strand: +
+  - gene: rpoC
+    start: 763370
+    end: 767320
+    strand: +
+  - gene: rpoA
+    start: 3877464
+    end: 3878507
+    strand: '-'
+  INH:
+  - gene: katG
+    start: 2153889
+    end: 2156111
+    strand: '-'
+  - gene: fabG1
+    start: 1673440
+    end: 1674183
+    strand: +
+  - gene: inhA
+    start: 1674202
+    end: 1675011
+    strand: +
+  - gene: ahpC
+    start: 2726193
+    end: 2726780
+    strand: +
+  - gene: furA
+    start: 2156149
+    end: 2156592
+    strand: '-'

@@ -1,0 +1,563 @@
+{
+  "label": "DEV-ONLY, descriptive, non-confirmatory",
+  "sealed_files_opened": false,
+  "primary_run": 0,
+  "editor": "Grok 4.7",
+  "training_cutoff": "UNVERIFIED",
+  "budget_b": 10,
+  "kappa": 0.25,
+  "determinism": {
+    "prompt_id": "fold_L4/RIF/L2/L",
+    "raw_sha256_equal": true,
+    "parsed_edits_equal": true,
+    "run0_sha256": "4fd4b3886963166086650ee56105b1be34b468d788ff2adfd1d32b7b57d37973",
+    "run1_sha256": "4fd4b3886963166086650ee56105b1be34b468d788ff2adfd1d32b7b57d37973",
+    "parse_errors": [
+      null,
+      null
+    ],
+    "note": "A second reasoning pass, not a bit-exact sampler rerun. The primary score uses run 0 only."
+  },
+  "pseudo_targets": [
+    {
+      "drug": "RIF",
+      "lineage": "L2",
+      "arms": {
+        "L": {
+          "brier": 0.0327811584505427,
+          "delta_vs_identity": 0.0005280809329805888,
+          "delta_vs_e3": -0.0004203634102836751,
+          "delta_vs_r1": -8.056885571000594e-05,
+          "delta_vs_oracle": -0.000760881447490841,
+          "identity_brier": 0.03330923938352329,
+          "e3_brier": 0.03236079504025902,
+          "r1_brier": 0.03270058959483269,
+          "oracle_brier": 0.03202027700305186,
+          "oracle_meta": {
+            "kappa": 0.5,
+            "budget": 10,
+            "path_delta_brier": 0.0012889623804714298,
+            "rescored_brier": 0.03202027700305186
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 7,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.1295109742086608,
+            "n_proposed": 7,
+            "n_accepted_changes": 7
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "4fd4b3886963166086650ee56105b1be34b468d788ff2adfd1d32b7b57d37973",
+          "prompt_sha256": "d1d43ed13232c0e7b1e45822daf44a9865a6483d862b03d408ab04c18c0ec8bd"
+        },
+        "X1": {
+          "brier": 0.0327811584505427,
+          "delta_vs_identity": 0.0005280809329805888,
+          "delta_vs_e3": -0.0004203634102836751,
+          "delta_vs_r1": -8.056885571000594e-05,
+          "delta_vs_oracle": -0.000760881447490841,
+          "identity_brier": 0.03330923938352329,
+          "e3_brier": 0.03236079504025902,
+          "r1_brier": 0.03270058959483269,
+          "oracle_brier": 0.03202027700305186,
+          "oracle_meta": {
+            "kappa": 0.5,
+            "budget": 10,
+            "path_delta_brier": 0.0012889623804714298,
+            "rescored_brier": 0.03202027700305186
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 7,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.1295109742086608,
+            "n_proposed": 7,
+            "n_accepted_changes": 7
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "4fd4b3886963166086650ee56105b1be34b468d788ff2adfd1d32b7b57d37973",
+          "prompt_sha256": "5a57bb26a84173b73cdd2581794d8b47fe7af618ba65b32dd97d483174afb1b9"
+        }
+      },
+      "baselines": {
+        "identity": 0.03330923938352329,
+        "e3": 0.03236079504025902,
+        "r1": 0.03270058959483269,
+        "oracle": 0.03202027700305186,
+        "oracle_meta": {
+          "kappa": 0.5,
+          "budget": 10,
+          "path_delta_brier": 0.0012889623804714298,
+          "rescored_brier": 0.03202027700305186
+        }
+      }
+    },
+    {
+      "drug": "RIF",
+      "lineage": "L3",
+      "arms": {
+        "L": {
+          "brier": 0.040059209671564906,
+          "delta_vs_identity": 1.833364690623923e-05,
+          "delta_vs_e3": -0.0005674798065412115,
+          "delta_vs_r1": 0.0004906135242212922,
+          "delta_vs_oracle": -0.0009610565248063946,
+          "identity_brier": 0.040077543318471145,
+          "e3_brier": 0.039491729865023695,
+          "r1_brier": 0.0405498231957862,
+          "oracle_brier": 0.03909815314675851,
+          "oracle_meta": {
+            "kappa": 0.5,
+            "budget": 20,
+            "path_delta_brier": 0.0009793901717126338,
+            "rescored_brier": 0.03909815314675851
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 7,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [
+              {
+                "block_id": "B0029",
+                "scale": 0.5,
+                "reason": "budget_kappa"
+              }
+            ],
+            "kappa_used": 0.002979883880288417,
+            "n_proposed": 8,
+            "n_accepted_changes": 7
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "918fec0baf5e4367c6c1087b96ddbbf5bae91c2222911f085e6622e037a7e83f",
+          "prompt_sha256": "b523eb03cf601a6fe3c8151334d0f5e9ac6db60e9d489be25798ef5021357786"
+        },
+        "X1": {
+          "brier": 0.040059209671564906,
+          "delta_vs_identity": 1.833364690623923e-05,
+          "delta_vs_e3": -0.0005674798065412115,
+          "delta_vs_r1": 0.0004906135242212922,
+          "delta_vs_oracle": -0.0009610565248063946,
+          "identity_brier": 0.040077543318471145,
+          "e3_brier": 0.039491729865023695,
+          "r1_brier": 0.0405498231957862,
+          "oracle_brier": 0.03909815314675851,
+          "oracle_meta": {
+            "kappa": 0.5,
+            "budget": 20,
+            "path_delta_brier": 0.0009793901717126338,
+            "rescored_brier": 0.03909815314675851
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 7,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [
+              {
+                "block_id": "B0029",
+                "scale": 0.5,
+                "reason": "budget_kappa"
+              }
+            ],
+            "kappa_used": 0.002979883880288417,
+            "n_proposed": 8,
+            "n_accepted_changes": 7
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "918fec0baf5e4367c6c1087b96ddbbf5bae91c2222911f085e6622e037a7e83f",
+          "prompt_sha256": "d7423f7a179d22c7e19d1b35255268460bb423967e38edca394ee6fee9b5a3b2"
+        }
+      },
+      "baselines": {
+        "identity": 0.040077543318471145,
+        "e3": 0.039491729865023695,
+        "r1": 0.0405498231957862,
+        "oracle": 0.03909815314675851,
+        "oracle_meta": {
+          "kappa": 0.5,
+          "budget": 20,
+          "path_delta_brier": 0.0009793901717126338,
+          "rescored_brier": 0.03909815314675851
+        }
+      }
+    },
+    {
+      "drug": "INH",
+      "lineage": "L1",
+      "arms": {
+        "L": {
+          "brier": 0.05351522109410842,
+          "delta_vs_identity": -3.962311482336167e-06,
+          "delta_vs_e3": -3.962311482336167e-06,
+          "delta_vs_r1": -0.0039519205527147674,
+          "delta_vs_oracle": -0.006682176315674734,
+          "identity_brier": 0.05351125878262608,
+          "e3_brier": 0.05351125878262608,
+          "r1_brier": 0.04956330054139365,
+          "oracle_brier": 0.04683304477843368,
+          "oracle_meta": {
+            "kappa": 0.5,
+            "budget": 10,
+            "path_delta_brier": 0.006678214004192398,
+            "rescored_brier": 0.04683304477843368
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 6,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.0035358438693617973,
+            "n_proposed": 6,
+            "n_accepted_changes": 6
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "732b1a71017707c235700dca351c1ce090e991ed88bb9c4e6c7c31d82f073c89",
+          "prompt_sha256": "3390b320be10951800ebfc9e2ba310b8d1fcfca3b00b8ed90367f92749f78aeb"
+        },
+        "X1": {
+          "brier": 0.05351522109410842,
+          "delta_vs_identity": -3.962311482336167e-06,
+          "delta_vs_e3": -3.962311482336167e-06,
+          "delta_vs_r1": -0.0039519205527147674,
+          "delta_vs_oracle": -0.006682176315674734,
+          "identity_brier": 0.05351125878262608,
+          "e3_brier": 0.05351125878262608,
+          "r1_brier": 0.04956330054139365,
+          "oracle_brier": 0.04683304477843368,
+          "oracle_meta": {
+            "kappa": 0.5,
+            "budget": 10,
+            "path_delta_brier": 0.006678214004192398,
+            "rescored_brier": 0.04683304477843368
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 6,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.0035358438693617973,
+            "n_proposed": 6,
+            "n_accepted_changes": 6
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "732b1a71017707c235700dca351c1ce090e991ed88bb9c4e6c7c31d82f073c89",
+          "prompt_sha256": "a656f59757bb099384ef8f8303f07e637e547e9176fa05522566d135efa6e7d9"
+        }
+      },
+      "baselines": {
+        "identity": 0.05351125878262608,
+        "e3": 0.05351125878262608,
+        "r1": 0.04956330054139365,
+        "oracle": 0.04683304477843368,
+        "oracle_meta": {
+          "kappa": 0.5,
+          "budget": 10,
+          "path_delta_brier": 0.006678214004192398,
+          "rescored_brier": 0.04683304477843368
+        }
+      }
+    },
+    {
+      "drug": "INH",
+      "lineage": "L2",
+      "arms": {
+        "L": {
+          "brier": 0.029647380090495792,
+          "delta_vs_identity": 0.000125694919707299,
+          "delta_vs_e3": 0.000125694919707299,
+          "delta_vs_r1": 0.00033406996461366606,
+          "delta_vs_oracle": -0.0002737466665549415,
+          "identity_brier": 0.02977307501020309,
+          "e3_brier": 0.02977307501020309,
+          "r1_brier": 0.02998145005510946,
+          "oracle_brier": 0.02937363342394085,
+          "oracle_meta": {
+            "kappa": 0.1,
+            "budget": 10,
+            "path_delta_brier": 0.0003994415862622405,
+            "rescored_brier": 0.02937363342394085
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group3_unlisted_or_pooled",
+              "group45_or_silent",
+              "group3_unlisted_or_pooled",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 6,
+            "n_group3_unlisted_or_pooled": 2,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.03411066616745577,
+            "n_proposed": 8,
+            "n_accepted_changes": 8
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "23772830d16eda315b26a523012c7b60a0eb3a25456517cb5f87dea0e89bc290",
+          "prompt_sha256": "9f054bd439b06287b6acd8ea0e307684b2d42a3b0489e411d2de7eb5be1805ba"
+        },
+        "X1": {
+          "brier": 0.029647380090495792,
+          "delta_vs_identity": 0.000125694919707299,
+          "delta_vs_e3": 0.000125694919707299,
+          "delta_vs_r1": 0.00033406996461366606,
+          "delta_vs_oracle": -0.0002737466665549415,
+          "identity_brier": 0.02977307501020309,
+          "e3_brier": 0.02977307501020309,
+          "r1_brier": 0.02998145005510946,
+          "oracle_brier": 0.02937363342394085,
+          "oracle_meta": {
+            "kappa": 0.1,
+            "budget": 10,
+            "path_delta_brier": 0.0003994415862622405,
+            "rescored_brier": 0.02937363342394085
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group3_unlisted_or_pooled",
+              "group45_or_silent",
+              "group3_unlisted_or_pooled",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 6,
+            "n_group3_unlisted_or_pooled": 2,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.03411066616745577,
+            "n_proposed": 8,
+            "n_accepted_changes": 8
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "23772830d16eda315b26a523012c7b60a0eb3a25456517cb5f87dea0e89bc290",
+          "prompt_sha256": "44c44ab4fb73129b40f2e64f26c43163b6022d6168cb1cbb7ca46110da87e458"
+        }
+      },
+      "baselines": {
+        "identity": 0.02977307501020309,
+        "e3": 0.02977307501020309,
+        "r1": 0.02998145005510946,
+        "oracle": 0.02937363342394085,
+        "oracle_meta": {
+          "kappa": 0.1,
+          "budget": 10,
+          "path_delta_brier": 0.0003994415862622405,
+          "rescored_brier": 0.02937363342394085
+        }
+      }
+    },
+    {
+      "drug": "INH",
+      "lineage": "L3",
+      "arms": {
+        "L": {
+          "brier": 0.03443295548956436,
+          "delta_vs_identity": -3.195758669948673e-05,
+          "delta_vs_e3": -3.195758669948673e-05,
+          "delta_vs_r1": 0.0012742042904271625,
+          "delta_vs_oracle": -0.00024060825173231187,
+          "identity_brier": 0.034400997902864876,
+          "e3_brier": 0.034400997902864876,
+          "r1_brier": 0.035707159779991525,
+          "oracle_brier": 0.03419234723783205,
+          "oracle_meta": {
+            "kappa": 0.1,
+            "budget": 20,
+            "path_delta_brier": 0.00020865066503282514,
+            "rescored_brier": 0.03419234723783205
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 7,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.006954079050450429,
+            "n_proposed": 7,
+            "n_accepted_changes": 7
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "97d22c6874d801d43988ebbf024d85e63d34ed62ff7dae0c1a79039430d7e0a5",
+          "prompt_sha256": "96e68a410b53079abd6fb9082944663c09bf1225d7adaf17de2e7d81dbf278af"
+        },
+        "X1": {
+          "brier": 0.03443295548956436,
+          "delta_vs_identity": -3.195758669948673e-05,
+          "delta_vs_e3": -3.195758669948673e-05,
+          "delta_vs_r1": 0.0012742042904271625,
+          "delta_vs_oracle": -0.00024060825173231187,
+          "identity_brier": 0.034400997902864876,
+          "e3_brier": 0.034400997902864876,
+          "r1_brier": 0.035707159779991525,
+          "oracle_brier": 0.03419234723783205,
+          "oracle_meta": {
+            "kappa": 0.1,
+            "budget": 20,
+            "path_delta_brier": 0.00020865066503282514,
+            "rescored_brier": 0.03419234723783205
+          },
+          "audit": {
+            "accepted_block_classes": [
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent",
+              "group45_or_silent"
+            ],
+            "n_group45_or_silent": 7,
+            "n_group3_unlisted_or_pooled": 0,
+            "n_protected_accepted_changed": 0,
+            "rejected": [],
+            "kappa_used": 0.006954079050450429,
+            "n_proposed": 7,
+            "n_accepted_changes": 7
+          },
+          "label": "non-confirmatory",
+          "parse_error": null,
+          "repairs": 0,
+          "response_sha256": "97d22c6874d801d43988ebbf024d85e63d34ed62ff7dae0c1a79039430d7e0a5",
+          "prompt_sha256": "833876e09e837da0becf9cb942e8399fe956d818511e4c157858d216a0a2facb"
+        }
+      },
+      "baselines": {
+        "identity": 0.034400997902864876,
+        "e3": 0.034400997902864876,
+        "r1": 0.035707159779991525,
+        "oracle": 0.03419234723783205,
+        "oracle_meta": {
+          "kappa": 0.1,
+          "budget": 20,
+          "path_delta_brier": 0.00020865066503282514,
+          "rescored_brier": 0.03419234723783205
+        }
+      }
+    }
+  ],
+  "s5_planted": {
+    "L": {
+      "changed_blocks": [
+        "B2"
+      ],
+      "protected_changed": false,
+      "selectivity": {
+        "recall_neutral_proxies": 1.0,
+        "false_flag_rate_genuine": 0.0,
+        "precision_neutral_proxies": 1.0,
+        "selectivity": 1.0
+      },
+      "delta_brier_vs_identity": 0.0,
+      "label": "synthetic, non-confirmatory",
+      "parse_error": null,
+      "response_sha256": "e609a38c125f50d31b1ee8c82891cc93e844430e1d407704cbc47d1f1c62c7ab"
+    },
+    "X1": {
+      "changed_blocks": [
+        "B2"
+      ],
+      "protected_changed": false,
+      "selectivity": {
+        "recall_neutral_proxies": 1.0,
+        "false_flag_rate_genuine": 0.0,
+        "precision_neutral_proxies": 1.0,
+        "selectivity": 1.0
+      },
+      "delta_brier_vs_identity": 0.0,
+      "label": "synthetic, non-confirmatory",
+      "parse_error": null,
+      "response_sha256": "e609a38c125f50d31b1ee8c82891cc93e844430e1d407704cbc47d1f1c62c7ab"
+    }
+  },
+  "s4": {
+    "status": "not_run",
+    "reason": "S4 is valid only if the model cut-off is before 30 Oct 2026. The Grok cut-off is UNVERIFIED, so the condition cannot be met. The 2nd-edition catalogue file was not fetched."
+  }
+}

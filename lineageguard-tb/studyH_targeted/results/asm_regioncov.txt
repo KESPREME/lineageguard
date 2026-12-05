@@ -1,0 +1,5 @@
+1773.23416 target_bp=27371 covered_once=1.0000 covered>=1=1.0000 {'coll': 1.0, 'mshA_pad300': 1.0, 'fabG1-inhA_promoter_pad300': 1.0, 'ethA-ethR_pad1000': 1.0}
+1773.18430 target_bp=27371 covered_once=1.0000 covered>=1=1.0000 {'coll': 1.0, 'mshA_pad300': 1.0, 'fabG1-inhA_promoter_pad300': 1.0, 'ethA-ethR_pad1000': 1.0}
+1773.50669 target_bp=27371 covered_once=1.0000 covered>=1=1.0000 {'coll': 1.0, 'mshA_pad300': 1.0, 'fabG1-inhA_promoter_pad300': 1.0, 'ethA-ethR_pad1000': 1.0}
+1773.42173 target_bp=27371 covered_once=1.0000 covered>=1=1.0000 {'coll': 1.0, 'mshA_pad300': 1.0, 'fabG1-inhA_promoter_pad300': 1.0, 'ethA-ethR_pad1000': 1.0}
+1773.202 target_bp=27371 covered_once=1.0000 covered>=1=1.0000 {'coll': 1.0, 'mshA_pad300': 1.0, 'fabG1-inhA_promoter_pad300': 1.0, 'ethA-ethR_pad1000': 1.0}

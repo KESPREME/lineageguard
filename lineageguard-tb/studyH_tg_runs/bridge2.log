@@ -1,0 +1,11 @@
+100 rows; 0 replacements activated
+{"finished": "2026-11-15T16:20:06+0530", "n": 100, "done": 100, "failed": [], "wall_s": 56388.2, "bytes_total": 17593807805, "aggregate_MBps": 0.312, "per_stream_MBps_median": 0.7927181335511537, "parallel": 4, "pipeline_version": "tg-v2.1-A47", "min_frs": 0.75, "min_alt": 5, "qc_fail_after_full_file": ["ERR2510416", "ERR3287586", "ERR4812092", "ERR4812871", "ERR4813051", "ERR4813309", "ERR8975182"], "full_file_retry": ["ERR2184424", "ERR2184463", "ERR3287514", "ERR3287517", "ERR3287586", "ERR4812092", "ERR8975182"], "whole_mode_genome_ordered": []}
+105 rows; 5 replacements activated
+{"finished": "2026-11-15T16:26:06+0530", "n": 105, "done": 105, "failed": [], "wall_s": 358.8, "bytes_total": 880596679, "aggregate_MBps": 2.454, "per_stream_MBps_median": 1.4367141735624867, "parallel": 4, "pipeline_version": "tg-v2.1-A47", "min_frs": 0.75, "min_alt": 5, "qc_fail_after_full_file": ["ERR2510416", "ERR3287586", "ERR4812092", "ERR4812871", "ERR4813051", "ERR4813309", "ERR8975182"], "full_file_retry": ["ERR2184424", "ERR2184463", "ERR3287514", "ERR3287517", "ERR3287586", "ERR4812092", "ERR8975182"], "whole_mode_genome_ordered": []}
+105 rows; 5 replacements activated
+Traceback (most recent call last):
+  File "/workspace/tg/prod/bridge2_gate.py", line 83, in <module>
+    r=subprocess.run(cmd.format(input=f'{OUT}/scorer_input_long.tsv',output=so),shell=True,capture_output=True,text=True)
+                     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: unexpected '{' in field name
+BRIDGE2_GATE_RERUN_AFTER_SCORER_CMD_QUOTING_FIX Sun Nov 15 16:30:09 IST 2026

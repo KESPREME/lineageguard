@@ -1,0 +1,7 @@
+uid,acc,biosample,status,contign50,ftp,submitter,seqreleasedate,coverage
+166071,GCF_000666165.1,SAMN02673330,Scaffold,204427,ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/666/165/GCA_000666165.1_Myco_tube_MAL020165_V1,Broad Institute,2014/05/01 00:00,96
+166061,GCF_000666145.1,SAMN02673329,Scaffold,294133,ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/666/145/GCA_000666145.1_Myco_tube_MAL020151_V1,Broad Institute,2014/05/01 00:00,120
+166041,GCF_000666105.1,SAMN02673327,Scaffold,484008,ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/666/105/GCA_000666105.1_Myco_tube_MAL020139_V1,Broad Institute,2014/05/01 00:00,130
+166031,GCF_000666085.1,SAMN02673326,Scaffold,341624,ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/666/085/GCA_000666085.1_Myco_tube_MAL010119_V1,Broad Institute,2014/05/01 00:00,122
+166011,GCF_000666045.1,SAMN02673324,Scaffold,556509,ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/666/045/GCA_000666045.1_Myco_tube_MAL010077_V1,Broad Institute,2014/05/01 00:00,118
+166001,GCF_000666025.1,SAMN02673323,Scaffold,519425,ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/666/025/GCA_000666025.1_Myco_tube_MAL010075_V1,Broad Institute,2014/05/01 00:00,126

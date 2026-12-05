@@ -1,0 +1,101 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{threeparttable}
+\usepackage{multirow}
+\usepackage[round,authoryear,sort]{natbib}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,chains}
+\usepackage{siunitx}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black,citecolor=blue!50!black]{hyperref}
+
+\setstretch{1.15}
+\emergencystretch=3em
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.25em,topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=0.25em,topsep=0.35em}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\sisetup{round-mode=places,detect-all}
+
+\title{Few target labels, not LLM weight edits, drive lineage adaptation in tuberculosis resistance prediction: a pre-registered benchmark}
+\author{%
+  Nipun Gupta\textsuperscript{1}%
+  \and Moksh Maheshwari\textsuperscript{1}%
+  \and A. Robert Singh\textsuperscript{1}\\[0.6em]
+  \textsuperscript{1}SRM Institute of Science and Technology,\\
+  SRM Nagar, Kattankulathur 603 203, Chengalpattu District, Tamil Nadu, India
+}
+\date{11 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent\textbf{Background.}
+Models that predict \textit{Mycobacterium tuberculosis} drug resistance from whole-genome variants can pick up lineage-associated features whose value may not transfer. Leave-one-major-lineage-out evaluation already exists in the BIG-TB benchmark. Bounded, LLM-written edits of biological predictors already exist in WeightLoop. Few-label adaptation of tuberculosis resistance models already exists in MuseAMR. This paper tests a narrower question: whether a frozen, catalogue-protected LLM coefficient editor improves a penalised logistic model under leave-one-lineage-out evaluation when every method is given the same few target-lineage labels.
+
+\noindent\textbf{Methods.}
+The cohort is drawn from CRyPTIC dataset v3.4.1. Outer folds hold out lineages L1 to L4. Lineage L1 is descriptive only. The source model is an elastic-net logistic regression. World Health Organization (WHO) Group 1 and Group 2 variants, and \textit{ahpC}, are protected from editing. The editor is a frozen Grok 4.7 session. Its training cut-off is UNVERIFIED. Its weight-file hash and revision are null. Comparators include deterministic editors E1 to E5, the unedited model, and equal-label statistical adapters. One adapter, a frozen-head intercept refit, is a feasible MuseAMR analogue and does not reproduce the MuseAMR network. Studies A and B, on rifampicin and isoniazid, were subject to pre-registered headroom gates AP-4 and AP-11. Study D was restricted to ethambutol after a committed Stage 6 screen. The primary metric is the Brier score. The minimum effect of interest is $\delta=\max(0.005,\ 0.05\times{}$ the unedited source Brier$)$. Practical equivalence is a two one-sided test: the 90\% interval must lie inside $(-\delta,+\delta)$. Labels of the outer held-out lineage remain sealed.
+
+\noindent\textbf{Results.}
+Every number in this paper comes from development-fold pseudo-targets. The sealed outer evaluation has not been run. It remains pending Freeze 1 sign-off. Studies A and B were not tested, because median oracle headroom for rifampicin and isoniazid fell below $\delta=0.005$. Of ten other screened drugs, only ethambutol passed the Stage 6 inclusion rule. At the pre-registered Study D primary of $k=50$ labels, averaged over four confirmatory pseudo-targets and 20 draws, the mean Brier difference between the strongest baseline (the frozen-head intercept refit) and the editor was $0.0000574$ (95\% interval $-0.0000605$ to $0.000173$). The 90\% interval, $-0.0000456$ to $0.000156$, lies inside $\pm 0.005$. That is practical equivalence, not clearance of the superiority bar. The editor kept the no-edit option on 66 of 80 confirmatory draws. Almost all of the reduction from the unedited mean Brier of $0.102674$ to the editor mean of $0.093069$ is already present in the intercept refit.
+
+\noindent\textbf{Conclusions.}
+On these development folds, a few target-lineage labels improve ethambutol predictions mainly by refitting the intercept. LLM weight edits add nothing measurable once that update is allowed. The study is an internal, pre-registered benchmark. It is not a clinical validation, and it is not a result on sealed outer lineages. A one-time held-out run still requires Freeze 1 sign-off.
+\end{abstract}
+
+\section{Introduction}
+
+Drug-resistant tuberculosis remains a public-health problem, and whole-genome sequencing is now a standard way to infer resistance phenotypes from \textit{M. tuberculosis} isolates. Catalogue-based rules, and statistical models that use catalogue-annotated variants, already recover much of the signal for first-line drugs such as rifampicin and isoniazid \citep{who2023catalogue2,who2026catalogue3,chen2025}. That strength has a counterpart. The organism has a clonal, lineage-structured population, so a model can also pick up variants that travel with lineage or sampling site rather than with the phenotype of interest \citep{billows2023,yu2025}. A predictor that looks accurate within the lineages it was trained on can then degrade, or can look more accurate than it should, when a new lineage appears.
+
+Leave-one-major-lineage-out evaluation is one way to measure that risk. The BIG-TB benchmark already defines held-out test sets by top-level lineages 1 to 4 and reports high held-out AUCs for rifampicin and isoniazid in its public repository \citep{tasmin2026bigtb}. That split is therefore not a contribution of the present work. What remains open is a more specific modelling question. If a logistic model is already constrained to protect established catalogue determinants, can a language model improve lineage transfer by writing bounded edits to the fitted coefficients? And if a few labels from the target lineage are available, do those edits add anything beyond an ordinary statistical update that sees the same labels?
+
+Both pieces of that question have close prior art. WeightLoop shows that a fixed language model can write a bounded, reusable editor of biological predictors, including ridge coefficients, and that the editor may choose a no-operation when validation does not improve \citep{li2026weightloop}. MuseAMR shows that a deep multimodal tuberculosis resistance model can be adapted with small local or new-drug label sets, including $k=5$ or $k=20$ resistant isolates \citep{liu2026museamr}. The experiment reported here is narrower than either of those papers. It tests a catalogue-protected, post-fit coefficient editor on a penalised logistic model, under sealed leave-one-lineage-out folds, with every method given the same information and the same label budget, and with a pre-registered rule for how small a Brier improvement may be called a success.
+
+The LineageGuard-AMR protocol (draft v2, 10 November 2026) was written to make a null result reportable. Studies A and B asked whether the editor helps for rifampicin and isoniazid with zero, or a few, target labels. Pre-registered headroom gates closed both studies on development data before any sealed evaluation. A later screen of other drugs, Stage 6, found usable headroom only for ethambutol. Study D then gave the editor, and a set of equal-information baselines, $k\in\{10,25,50,100\}$ labels from source-side ethambutol pseudo-targets. The inclusion rule, the label budgets, and the acceptance rule were committed before any Study D fit.
+
+This paper reports that development work as an honest benchmark. The main finding is simple. On the confirmatory ethambutol pseudo-targets, refitting the intercept on $k$ target labels captures almost all of the available Brier gain. The LLM's proposed weight edits add nothing measurable beyond that intercept update. Studies A and B remain nulls under their gates. No result in this manuscript is a sealed outer-fold result. The one-time held-out evaluation has not been run, and Freeze 1 sign-off is still pending. Association is not causation, and the paper makes no clinical-validation claim.
+
+\section{Related work}
+
+\subsection{Lineage shift and leave-one-lineage-out evaluation}
+
+Billows and colleagues compared global, combined, and lineage-specific random forests, and used stratification, feature selection, and feature weighting, including split-selection weights, to reduce lineage dependency in resistance prediction from 18,396 \textit{M. tuberculosis} complex isolates \citep{billows2023}. Lineage-specific models sometimes had greater sensitivity than a global model. That paper is prior art for lineage-aware weighting. It is not a test of post-fit LLM edits of logistic coefficients, and it is not a sealed leave-one-lineage-out editor experiment.
+
+Tasmin and colleagues introduced BIG-TB, a curated set of more than 17,000 genomes with resistance phenotypes and canonical variants, and used it to compare simple machine-learning baselines with DNA and protein foundation models \citep{tasmin2026bigtb}. The current official repository, opened on 11 November 2026, describes a lineage-aware evaluation that holds out top-level lineages 1 to 4. Author-reported mean held-out-lineage AUCs on that living README include approximately 0.960 to 0.963 for rifampicin and 0.903 to 0.922 for isoniazid. Those figures were not reproduced here, and they are not a journal version of record. They already show that, for those two drugs, leave-one-major-lineage-out performance can stay close to in-distribution performance. Leave-one-lineage-out evaluation of a whole-genome tuberculosis resistance predictor is therefore already done. The present study uses that split. It does not introduce it.
+
+Other work documents lineage-associated resistance, or population-structure confounding, without being a substitute for this experiment. Hao and colleagues reported catalogue-based mutation profiling and machine-learning prediction in 160 clinical isolates from Kashi, Xinjiang, with enrichment of multidrug-resistant strains in lineage 2 \citep{hao2026}. The opened abstract does not describe leave-one-lineage-out evaluation. Yu, Wheeler, and Barquist showed, in more than 24,000 genomes from five pathogens other than \textit{M. tuberculosis}, that biased sampling driven by population structure can confound resistance prediction, and that a larger sample size did not remove extreme biases in their designed settings \citep{yu2025}. They also note that some lineage-predictive associations may reflect real biology. Kulkarni and colleagues found that adding lineage barcodes to convolutional models of minimum inhibitory concentrations improved cross-validated accuracy for several drugs, decreased it for a small pyrazinamide set, and did not significantly change rifampicin or isoniazid accuracy \citep{kulkarni2026cnn}. Cross-validation benefit is not the same as unseen-lineage generalisation, and a strict contrast between biology and lineage is not supported by that result.
+
+\subsection{Catalogue-constrained tuberculosis models}
+
+The WHO catalogues of mutations in the \textit{M. tuberculosis} complex are the usual knowledge source for genomic resistance prediction \citep{who2023catalogue2,who2026catalogue3}. The third edition landing page, opened on 11 November 2026, states that the catalogue draws on more than 71,000 isolates from more than 75 countries. The PDF and graded-mutation spreadsheet were not re-parsed for this manuscript, so those totals are quoted as catalogue-facing figures and were not independently reproduced. Chen and colleagues compared an updated WHO catalogue with existing whole-genome tools and ensembles \citep{chen2025}. Pal and Mohanty compared machine-learning markers with the catalogue on an independent CRyPTIC test set \citep{pal2025}. Catalogue-constrained or knowledge-constrained modelling of tuberculosis resistance is therefore already done. The protection rules in this study (Group 1 and Group 2 variants, and \textit{ahpC}, cannot be edited; Group 3 and unlisted variants are not forced to zero) are good practice. They are not a new method class.
+
+A further, practical caveat follows from how the catalogues were built. CRyPTIC broth-microdilution data are a Category 3 source for the second and third editions, and the WHO grading algorithm was adapted from CRyPTIC methods. Absolute performance of any grade-using model on this cohort is therefore optimistic. In the primary contrasts below, every editor sees the same grades, so the circularity cannot by itself create an LLM-specific advantage through the grades. It can still interact with model pretraining.
+
+\subsection{LLM interventions on weights, features, and tuberculosis genomes}
+
+Language models have been used to propose feature priors, to correct outputs, and, more recently, to edit parameters. WeightLoop is the closest biological overlap \citep{li2026weightloop}. A fixed language model writes a bounded editor once. Measured experimental outcomes then select persistent updates, with an explicit no-operation if validation does not improve. The biological setting is offline replay of public cellular functional screens, not tuberculosis and not lineage shift. In the single-round neural experiment the process starts with 25 target labels and uses 75 more support labels. Author-reported ranking utility improved over the unchanged model in seven of eight endpoint and budget settings, and over random edits in all eight. It did not beat a full 100-label refit in most settings. One of eight settings was worse than identity. A claim of first LLM weight editing in biology or genomics is therefore not tenable. WeightLoop is mandatory prior art for Study D, because Study D also gives the editor a small labelled support set.
+
+Related November 2026 notes show that language models can read and write raw network weights in other domains, including a genomic language model, but they are not isolate-level tuberculosis AST studies \citep{takehi2026sparks,wu2026dnabert2}. Language models have also been trained or prompted on tuberculosis genomes or on catalogue text. Testagrose and colleagues trained a transformer, LLMTB, to predict resistance from gene-level tokens on CRyPTIC assemblies \citep{testagrose2025llmtb}. That is sequence-level prediction, not post-fit coefficient editing of a catalogue-protected logistic model.
+
+\subsection{Few-label adaptation}
+
+Liu and colleagues presented MuseAMR, a multimodal, multi-label deep-learning framework trained on 10,886 isolates and externally validated on 18,334 isolates from six global regions \citep{liu2026museamr}. The article is a preprint and had not been peer-reviewed when it was opened on 11 November 2026. To address regional distribution shifts, the authors fine-tune with 10\% or 50\% of local samples. For emerging drugs they transfer a pretrained backbone using $k=5$ or $k=20$ resistant isolates, matched with susceptible isolates at a 1:5 ratio. During regional fine-tuning, embedding, residual, and gating layers were frozen, and cross-attention and classifier layers remained trainable. They report F1 and sensitivity-style gains. Brier and expected calibration error were not the primary acceptance metrics in the opened text, and leave-one-lineage-out evaluation was not described. A paper cannot say that few-shot adaptation of tuberculosis whole-genome resistance models has not been done.
+
+Nair and colleagues studied few-shot classification of novel antimicrobial-resistance mechanisms across gene databases, which is a different task from isolate-level tuberculosis phenotype prediction \citep{nair2026fewshot}. The IEEE full text was not opened, so claims beyond the abstract are unverified.
+
+\subsection{What this study may still claim}
+
+No individual ingredient above is new. The remainder is a narrow evaluation claim, and only as a candidate gap, not as a proof of priority. This paper provides a pre-registered, leakage-audited, equal-information test of a catalogue-protected LLM coefficient editor under sealed leave-one-lineage-out evaluation. Every method is given the same knowledge pack or the same $k$ labels. Established determinants are protected. Calibration is part of acceptance. A null under those rules is a valid benchmark finding. The paper does not claim to introduce leave-one-lineage-out tuberculosis evaluation, catalogue-constrained resistance modelling, few-shot tuberculosis resistance adaptation, or LLM weight editing in biology.
+

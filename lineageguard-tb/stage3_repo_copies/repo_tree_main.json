@@ -1,0 +1,1214 @@
+{
+ "sha": "58368e651eb809bfb1c64827d9fe97cf7b9d4297",
+ "entries": [
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ab8852985617ff2e5d74702a8ae1d888afc9751c",
+   "size": 156
+  },
+  {
+   "path": "AMENDMENTS.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "5f82a48d9cc8a6d2323dbbad85506224fe3349fd",
+   "size": 14283
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ad9659c4760b7ff3b6616a33072bf68e312967cd",
+   "size": 3315
+  },
+  {
+   "path": "STAGE1_REPORT.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "a44a015929773b513cedf56cb473a8e0f09a2db2",
+   "size": 17644
+  },
+  {
+   "path": "STAGE2_REPORT.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "2abdf57523c440cc8ee6a69eea895cf13ca85469",
+   "size": 26832
+  },
+  {
+   "path": "STAGE3_REPORT.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8e8e2358593657f349b7deaddc6b75c3ddbe90b7",
+   "size": 15757
+  },
+  {
+   "path": "checks",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "99ddbf03eb810637345029720e44ea98229a2cb0"
+  },
+  {
+   "path": "checks/role1_current_filtered_endpoint_counts.csv",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "33d49ae378cc54ba4372b2a21f47cc1051f380df",
+   "size": 445
+  },
+  {
+   "path": "checks/role4_sample_size_calculations.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "9f44e660ade56ca63238efddd45ab1d75ab17a82",
+   "size": 1738
+  },
+  {
+   "path": "config",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "dc272c091a5e9f70f411cd8090941bf42beb48e4"
+  },
+  {
+   "path": "config/gene_classes.yaml",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8c829a421882671d16a2bc7bc9fb78d21d850f76",
+   "size": 1936
+  },
+  {
+   "path": "config/model_pin.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "9d06ff3909f3e1b2e6128d19f040d504ab92a6e7",
+   "size": 864
+  },
+  {
+   "path": "config/open_decisions.yaml",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "71badfd4de9ca08b50354f17b6c7e3ff9818da7a",
+   "size": 4270
+  },
+  {
+   "path": "config/prompts",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "e4d5172aeaee6c680d1db9813ab9fcb3150d24f7"
+  },
+  {
+   "path": "config/prompts/exemplars_synthetic.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f10bf30735f78266cdb0c643b9be77f05332b5a5",
+   "size": 1627
+  },
+  {
+   "path": "config/prompts/exemplars_synthetic.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "6346fb204d91b7dd4c40bf25d82b470b70e5d4fb",
+   "size": 456
+  },
+  {
+   "path": "config/prompts/system.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "9eacca50fc6546bc20d298fd628649905ffc75ef",
+   "size": 1586
+  },
+  {
+   "path": "config/prompts/task_template.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ff5b67ec86badf1f21079d527adfcf4c1a2aa720",
+   "size": 614
+  },
+  {
+   "path": "config/prompts/x1_task.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "5c72311a1dcf128e0c47381910ed68e11c3ee965",
+   "size": 333
+  },
+  {
+   "path": "config/study.yaml",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "a0e0285952f015cb35065b032a2a0d2024937361",
+   "size": 4762
+  },
+  {
+   "path": "core",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "90b09635d876740a55fb091885aab076c4753f93"
+  },
+  {
+   "path": "core/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "c19932637de7d916ce39043728969b7cf2650483",
+   "size": 58
+  },
+  {
+   "path": "core/age_seal.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f1eaea571074c8f8a1ac45d273a4ca9ca383e44c",
+   "size": 4066
+  },
+  {
+   "path": "core/audit.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0659273ec14338e82f7ac032c90147c6bed3003e",
+   "size": 1860
+  },
+  {
+   "path": "core/config.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "3327b679066c9cd27a05ca5b46c854d0c0799c73",
+   "size": 1179
+  },
+  {
+   "path": "core/errors.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "85afaf0c3d75049a26e6dd408aeb8d7cb1587c07",
+   "size": 559
+  },
+  {
+   "path": "core/hashing.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "035122b8c4dc1b5baafce971454b6e9665b24540",
+   "size": 918
+  },
+  {
+   "path": "core/paths.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "1799217c8e3df18eccc86acd453d4cf49444bccb",
+   "size": 1243
+  },
+  {
+   "path": "core/sealing.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e72130cc0691a9784827c9ab59c2b7ad6cac6248",
+   "size": 3402
+  },
+  {
+   "path": "core/timeutil.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "1032aefd359bf3e45e46d64b52f81843f087b596",
+   "size": 300
+  },
+  {
+   "path": "data_build",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "6c92f7517a626a07d915315ec3100614de16e93f"
+  },
+  {
+   "path": "data_build/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "66bd0ec6c54eeee73f06d52be7b35cabd4172fe8",
+   "size": 79
+  },
+  {
+   "path": "data_build/custodian",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "00e05b41a36fc6a7dd28defc7710d66e1c5e62c3"
+  },
+  {
+   "path": "data_build/custodian/resistant_block_feasibility.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "19e6ac1874669d510cc0283d2cb161b8fd2a8049",
+   "size": 948
+  },
+  {
+   "path": "data_build/dedup.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "9b5a967a27f0ace8be30550e2a3932e3dfcf4a2f",
+   "size": 3947
+  },
+  {
+   "path": "data_build/distance.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b1f330aceffd151d5ff29d6c1f5024ea3381d5a4",
+   "size": 3817
+  },
+  {
+   "path": "data_build/folds.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b885838659e6b672990aaa4cd78b244469a21f80",
+   "size": 4233
+  },
+  {
+   "path": "data_build/io_tables.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "60068511341aae24c896dd385c99657242008e29",
+   "size": 1296
+  },
+  {
+   "path": "data_build/labels.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "429667e9dd56d6279064eecd21495b7bd416cc48",
+   "size": 6817
+  },
+  {
+   "path": "data_build/masks.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "dd52b2497787b25eaedadf7ec8a1ebc2e033d144",
+   "size": 4083
+  },
+  {
+   "path": "data_build/mic.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "290a63322829b432fae333943262c28f65d4c123",
+   "size": 1693
+  },
+  {
+   "path": "data_build/snp_blocks.c",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "26f419d5a78ce489cca7676c00c8d65ddcbc2103",
+   "size": 16815
+  },
+  {
+   "path": "data_build/variant_positions.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "613f6a9ff2fa7f1ba6ee870d132fd74ed34837e1",
+   "size": 2258
+  },
+  {
+   "path": "docs",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "3f7389083b30dd3023c4da85f4207c29e617afdd"
+  },
+  {
+   "path": "docs/protocol",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "6f41c2aed618ab124059d20679888378741f6842"
+  },
+  {
+   "path": "docs/protocol/Gemini_Critique_Assessment.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e1f487682c564e15382937ba0111a5f3152d5b98",
+   "size": 35002
+  },
+  {
+   "path": "docs/protocol/LineageGuard_Protocol_v2.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "c68d9e2138694c70b92fc9a6c57acc048d628d10",
+   "size": 60112
+  },
+  {
+   "path": "docs/protocol/LineageGuard_Senior_Review.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "6daa22166af054a176de1dd0a2b8f174e3537f9b",
+   "size": 62375
+  },
+  {
+   "path": "editors",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "f56b152757dc77116576c319e00e1058e0c3d4c2"
+  },
+  {
+   "path": "editors/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0bd31171bba08c0045f60261c423d1a109b81d48",
+   "size": 70
+  },
+  {
+   "path": "editors/action_space.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "c0f25a581ce43da6b0a1234b15ae7b172e0e812b",
+   "size": 2343
+  },
+  {
+   "path": "editors/aggregate.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "43fd1f41048ccdd373f3c8509f0d8b7af039384f",
+   "size": 2945
+  },
+  {
+   "path": "editors/contract.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "2396c53451c6fdb21658cfd3381cbfe65fbaace0",
+   "size": 3965
+  },
+  {
+   "path": "editors/deterministic.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4945a0f51886a7e622f56996cfd386bf3fa3a258",
+   "size": 4877
+  },
+  {
+   "path": "editors/grid.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e41626a2c9434c683bb1bbea1103c28afc4661e8",
+   "size": 16788
+  },
+  {
+   "path": "editors/llm_backend",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "5de38fbe29dbae5aa8f01bbf51a1d55df1a58bfb"
+  },
+  {
+   "path": "editors/llm_backend/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b06efe48953170190a386390b8c6393254078ab1",
+   "size": 80
+  },
+  {
+   "path": "editors/llm_backend/base.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "a50cfe6e0dd7bf39630f1fb820ad813dfccb0607",
+   "size": 266
+  },
+  {
+   "path": "editors/llm_backend/guard.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "fc22dbabbcaa33d51c8e2b02906d9a82e5662b2f",
+   "size": 1205
+  },
+  {
+   "path": "editors/llm_backend/local_hf.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0f0ec893a5a22dcaf78b5c6498d141d7c5b10aeb",
+   "size": 4817
+  },
+  {
+   "path": "editors/llm_backend/mock.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "14dd811f4c38de61e7d342811a68158bbd49e8dc",
+   "size": 1163
+  },
+  {
+   "path": "editors/llm_backend/stub.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "52720511fde11e37db3013574dd0337bec39e28f",
+   "size": 1026
+  },
+  {
+   "path": "editors/llm_editor.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b3d27a47fc36c5528dbf15d7edd87b6df6fe060d",
+   "size": 5037
+  },
+  {
+   "path": "editors/random_edit.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "79c566a3818ba7c819aff565cdb39b412b1f3e2f",
+   "size": 1905
+  },
+  {
+   "path": "eval",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "00f31054ee4227614f125951bf4fb383d98fff20"
+  },
+  {
+   "path": "eval/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "71cc771f09db7881c3fc45abc2e83fb8136ca5c0",
+   "size": 122
+  },
+  {
+   "path": "eval/bootstrap.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b8d9381d03c567a54b67c7b58bf635b89592a30d",
+   "size": 3411
+  },
+  {
+   "path": "eval/decisions.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "39d6e5c2f5996796c62c8ee94f8d5dcf4c7c3854",
+   "size": 2489
+  },
+  {
+   "path": "eval/headroom.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "c89b3b9ab9e27ef8b0894281adcfdf8f27f2cd7b",
+   "size": 4222
+  },
+  {
+   "path": "eval/metrics.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4283e559879c403628894e1d0a7b33844ad332f0",
+   "size": 3186
+  },
+  {
+   "path": "eval/outer.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b8dee3bcd62b7f5625e3060f5b91117105ff7480",
+   "size": 1087
+  },
+  {
+   "path": "eval/planted.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "60db2240ab65d51caa25bd9063d7056a90d1a3e7",
+   "size": 2722
+  },
+  {
+   "path": "eval/samplesize.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e6083e754ef5b7e3c575c215892b9c27709038ed",
+   "size": 312
+  },
+  {
+   "path": "features",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "8f3f4769c1a1a9d611041e6e00fda006bdaba3f9"
+  },
+  {
+   "path": "features/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ac5dad78fca1b233f6a60382c1d70653f5883fab",
+   "size": 84
+  },
+  {
+   "path": "features/alleles.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7867c40257bfcdec45d6ecb65afd8b05959700d1",
+   "size": 10059
+  },
+  {
+   "path": "features/blosum62.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "faadc2634279436d92070e197a96d334a8cf10e8",
+   "size": 1947
+  },
+  {
+   "path": "features/catalogue.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7e7a861c02c4475abd8e0e0fab293c51c9936b5f",
+   "size": 5864
+  },
+  {
+   "path": "features/collisions.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "d5fb4194289f31e275cdb1053313671b027a6b6a",
+   "size": 3672
+  },
+  {
+   "path": "features/consequence.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "32e2d50e89d742ed4bdcba6267f7aa353706c27b",
+   "size": 2093
+  },
+  {
+   "path": "features/linkage.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b9177eb38b6a76673d3ddc55c3c55c5a7de5afc7",
+   "size": 1786
+  },
+  {
+   "path": "features/llm_pack.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8eb3dc3dd3291949275c8a111820a502292fd8ef",
+   "size": 3288
+  },
+  {
+   "path": "features/matrix.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e76c8661d53e7a7c58b3b96f655199bf4cc4ed63",
+   "size": 14549
+  },
+  {
+   "path": "features/pack.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f68e1e8e239a956cfb1fcc0d4d13b28c7b1ad607",
+   "size": 3921
+  },
+  {
+   "path": "features/rules.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "693cb75a5879f59ae1ceeb426ee7fc1c3809cf40",
+   "size": 1797
+  },
+  {
+   "path": "features/structure.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "92e4d0407db9a0b00e8102f970e2c47e4acb2105",
+   "size": 7438
+  },
+  {
+   "path": "features/whitelist.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "67ff1370dd162d4ea173c4a58d84b4b09bc56d8e",
+   "size": 1741
+  },
+  {
+   "path": "features/who_map.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8880bd98e83a6cbabb112fa4bda15cbffa33992a",
+   "size": 18254
+  },
+  {
+   "path": "manifests",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "bd602dd157312409780e2b1dd233ee3287db375c"
+  },
+  {
+   "path": "manifests/data_manifest.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "43db22f9159c0258590c58aa4deaf04a05581dca",
+   "size": 10722
+  },
+  {
+   "path": "manifests/freeze1_rc1_manifest.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7d1bfbe3caad18497d234cd1a013c1c0d2ed13a1",
+   "size": 9291
+  },
+  {
+   "path": "masks",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "b492527b9e3b220506604844ef59bfbfb38b58d5"
+  },
+  {
+   "path": "masks/marin-rlc.bed",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4f5192cec63557fcf06071b4a19cc74b7a3bfc1c",
+   "size": 21711
+  },
+  {
+   "path": "models",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "46800666b8fffc487fa85d8331f79b428b9a6ad3"
+  },
+  {
+   "path": "models/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "682827f1c8f36310574a451662cdcc9c7b808b33",
+   "size": 82
+  },
+  {
+   "path": "models/arms.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8c523205d922d460a93786649982f571be1e9f04",
+   "size": 13505
+  },
+  {
+   "path": "models/logistic.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f6b31211dd29cf454572a12e5f2a7a9898b77ec4",
+   "size": 1610
+  },
+  {
+   "path": "models/splits.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "bc7cbfd95e34f9eeec3d0834db1fafb350f0904f",
+   "size": 2571
+  },
+  {
+   "path": "outputs",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "226a7dd7268a670ed69a0caaf5eb4c332e132256"
+  },
+  {
+   "path": "outputs/stage1",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "5c7f1dbab885f363cb9702323f053b1b2842cf39"
+  },
+  {
+   "path": "outputs/stage1/llm_stub_real_pack.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "1213fadafa9cad0e16596c29ce0b581279ead832",
+   "size": 717
+  },
+  {
+   "path": "outputs/stage1/stage1_summary.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8f43c893833092ab23da708c6f61a707bad5cc58",
+   "size": 49426
+  },
+  {
+   "path": "outputs/stage2",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "5f1441d0c95af4fda7a822584e9fc44d1135cb94"
+  },
+  {
+   "path": "outputs/stage2/blocks_marin_rlc_plus_drug_loci.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8336876e1f48214b88d2797f63d10334beb7a04b",
+   "size": 103
+  },
+  {
+   "path": "outputs/stage2/blocks_marin_rlc_plus_drug_loci.tsv",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8510c815d6a5760dc3c0c12ce74655d45891f912",
+   "size": 564734
+  },
+  {
+   "path": "outputs/stage2/blocks_pe_ppe_repeats_plus_drug_loci.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e2af46215424724f3a24671b910ace1d69bd2e17",
+   "size": 103
+  },
+  {
+   "path": "outputs/stage2/blocks_pe_ppe_repeats_plus_drug_loci.tsv",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "6f75714d387a56bddab0f0e741fbd4e41335670e",
+   "size": 565682
+  },
+  {
+   "path": "outputs/stage2/bootstrap_fold_L4.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0059eccdb587da4ac6f044523587058fa61d918a",
+   "size": 15302
+  },
+  {
+   "path": "outputs/stage2/cohort_accessions.tsv",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "9a321837c4ff985b299494f92fdf7c820b5356bf",
+   "size": 173317
+  },
+  {
+   "path": "outputs/stage2/distance_report.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f2fee4428b3f0232df2b7c36447d4047e15104b4",
+   "size": 28786
+  },
+  {
+   "path": "outputs/stage2/marin_rlc_plus_drug_loci.bed",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7cc1ad57df47a85da9becfc845f488f3132476c5",
+   "size": 21543
+  },
+  {
+   "path": "outputs/stage2/pe_ppe_repeats_plus_drug_loci.bed",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "d6f004fd31d513f4336db6fa509e3304a2824ca9",
+   "size": 12924
+  },
+  {
+   "path": "outputs/stage2/pilot_fold_L4.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f34bac2eabbe635a119b48c608422cb0c9670bc0",
+   "size": 125777
+  },
+  {
+   "path": "outputs/stage2/who_mapping_report.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f4c1edb57c2597412870cda404ba223e407dfb30",
+   "size": 3646816
+  },
+  {
+   "path": "outputs/stage2/who_token_grades.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7ff92b078bfcc1e218931c26eafc1e94e1891c4b",
+   "size": 599995
+  },
+  {
+   "path": "outputs/stage3",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "d0593bc41baa540787ca27d9f11f649bae8ff11a"
+  },
+  {
+   "path": "outputs/stage3/action_space_zero_audit.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "363ee9a39491ef6880653f5d4324679df1d5f22a",
+   "size": 150
+  },
+  {
+   "path": "outputs/stage3/block_counts_fold_L4_INH.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "2b560ab4dfc8b72a03516bed27c7ec068a08d737",
+   "size": 485
+  },
+  {
+   "path": "outputs/stage3/block_counts_fold_L4_RIF.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4b2305321181ff8f4e3a3e886eae641429a07ade",
+   "size": 503
+  },
+  {
+   "path": "outputs/stage3/bootstrap_fold_L4.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "a38029f566e781d130b7a8618f652594abe2241a",
+   "size": 12822
+  },
+  {
+   "path": "outputs/stage3/collision_index.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "294e58a8211ca7825432a766d008e4ba9d71edf3",
+   "size": 1902
+  },
+  {
+   "path": "outputs/stage3/llm_smoke.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "470858c6b0bd73ad66b70e5d9b87aabe50d3b246",
+   "size": 1504
+  },
+  {
+   "path": "outputs/stage3/mapping_fixes.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "09d72ea8f037e709fb8332704fa7f7174dec1778",
+   "size": 28783
+  },
+  {
+   "path": "outputs/stage3/pilot_determinism.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ca653c1de4a6d89fa0cdc6ad065e206ae2d97a1d",
+   "size": 364
+  },
+  {
+   "path": "outputs/stage3/pilot_fold_L2.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7058e09c19f3067d91f53283bb982340f45138fa",
+   "size": 300831
+  },
+  {
+   "path": "outputs/stage3/pilot_fold_L3.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "319272cea195cc44ecc04ecf8a6d3ed6b0d4241f",
+   "size": 300876
+  },
+  {
+   "path": "outputs/stage3/pilot_fold_L4.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "05a06a5de4b8a169d06ca8ef96a984c9b85cabc5",
+   "size": 425181
+  },
+  {
+   "path": "outputs/stage3/prompt_sizes.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "6eb27a91ee3884ce54d2bf1891eee852e6c56e2e",
+   "size": 2180
+  },
+  {
+   "path": "outputs/stage3/variant_positions.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "389645536e11d060f04e99e46a43749af730956e",
+   "size": 4671
+  },
+  {
+   "path": "outputs/stage3/veto.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "26f1eeb3b591b59fc140ded6a5b88f63b4a85945",
+   "size": 25105
+  },
+  {
+   "path": "outputs/stage3/who_token_grades.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0dba9296fae9ef1621f63eacf4f29d36a8b3a19d",
+   "size": 601439
+  },
+  {
+   "path": "pilot",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "6ffe57cabc316ceb109d831b0f5f22d5aaba857c"
+  },
+  {
+   "path": "pilot/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ed5aae8eebf74d8296ce372caa809a2d6d3804b5",
+   "size": 75
+  },
+  {
+   "path": "pilot/diagnostics.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f1a8aacb07c13f20df943defb04c202cbf98bb7c",
+   "size": 10727
+  },
+  {
+   "path": "pilot/headroom.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e2e45bfe02fde47985a3fdc236e3feb570c31a0f",
+   "size": 3624
+  },
+  {
+   "path": "pilot/synthetic.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "3aa79f2f541bee3808c97599150393444dcfa93d",
+   "size": 3982
+  },
+  {
+   "path": "postprocess",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "3719e81de25c43e963083c515eb98a83a8dae1dd"
+  },
+  {
+   "path": "postprocess/__init__.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4944305c495d8a4a02813c796ceec50661ef4216",
+   "size": 82
+  },
+  {
+   "path": "postprocess/apply.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "bbe68b281887d90d66a47545c4e0c4790886e0af",
+   "size": 2519
+  },
+  {
+   "path": "postprocess/intercept.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "d51ce7a69ea43a1a66c9e116380d6c137fee01e4",
+   "size": 1987
+  },
+  {
+   "path": "postprocess/threshold.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8cd89d3e8aa5704c430d0f35f4f3411224fc457d",
+   "size": 2087
+  },
+  {
+   "path": "pyproject.toml",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0e4c0700d8d49e910ad93c9664c9f8630cd8a417",
+   "size": 818
+  },
+  {
+   "path": "requirements.lock",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "08829b1605441bc49985c69e14726f5fabe2fb0c",
+   "size": 395
+  },
+  {
+   "path": "requirements.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8d420d51f398c5f866a0f28b1c341215e5d89198",
+   "size": 141
+  },
+  {
+   "path": "scripts",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "1a9765074113b5f8f40f2d8b2012e1ea33aebe1b"
+  },
+  {
+   "path": "scripts/custodian_canary.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "bcaa81723fe325db7156ad2a914f7af8b56898f3",
+   "size": 492
+  },
+  {
+   "path": "scripts/custodian_reseal.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "636de870f326b431e602034c410da358c0e8e032",
+   "size": 1319
+  },
+  {
+   "path": "scripts/custodian_shred_seal_key.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b13e967a2d1dfec6342f512dacf3b17b438bba71",
+   "size": 362
+  },
+  {
+   "path": "scripts/custodian_transition.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "303b89b97e1531e405a266abbdc73d04b5940d6d",
+   "size": 1510
+  },
+  {
+   "path": "scripts/download_public.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b1feafefdc8d5bf5c3b10618d4aa02bcd491c3c1",
+   "size": 1709
+  },
+  {
+   "path": "scripts/run_stage1.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "eb79d4489e06b97a6efd913f00e09fcb1b504a0a",
+   "size": 14542
+  },
+  {
+   "path": "scripts/stage2_bootstrap.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b1db35a84b46935047c65204df05258b6f94ac06",
+   "size": 11385
+  },
+  {
+   "path": "scripts/stage2_distances.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "53d11cb8757d09730c6f5aedcafc6e3e21599a6f",
+   "size": 13847
+  },
+  {
+   "path": "scripts/stage2_pilot.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e4414257f1d091c33ca077b230181c8b16e36b0e",
+   "size": 19803
+  },
+  {
+   "path": "scripts/stage3_llm_smoke.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "593e94ee91d9e0c05b78718e0f0f3e3ec2870ab8",
+   "size": 4227
+  },
+  {
+   "path": "scripts/stage3_mapping.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4decb650f0da0eaf56998eb777d38b1bc2e69b50",
+   "size": 7565
+  },
+  {
+   "path": "scripts/stage3_pilot.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "1227292c77c1ed44f84240b5da434881c7bc7656",
+   "size": 30434
+  },
+  {
+   "path": "scripts/stage3_positions.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "ce116358cfc2aebe0a810a4e7e63bbc35a47e596",
+   "size": 11220
+  },
+  {
+   "path": "scripts/stage3_prompts.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "5e8476af471268d35d0a2220f79595d69b9e81f1",
+   "size": 5374
+  },
+  {
+   "path": "scripts/stage3_u3.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8602151b2981437c9ff474d3f9968839ce40e05b",
+   "size": 15826
+  },
+  {
+   "path": "scripts/who_mapping.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "2d25f45e8b57c18510b7b52f9e39d86773d6409e",
+   "size": 5527
+  },
+  {
+   "path": "scripts/write_manifest.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0943ea16ffc045f2910c14a464d79eebc3fcbea1",
+   "size": 8364
+  },
+  {
+   "path": "tests",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "797362498735bcfb4fbe150d4653d4e5b3fd485c"
+  },
+  {
+   "path": "tests/test_stage1.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "810516f4d1f0b09bd4e8f5c5c3462e6f59ce2ae5",
+   "size": 19914
+  },
+  {
+   "path": "tests/test_stage2_t1_t2.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7855a1570aff22e860ffa482211c3ebd910540a5",
+   "size": 6180
+  },
+  {
+   "path": "tests/test_stage2_t3.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e86e166ee08d035fbd4a87e8b0cfdaa0b097b58a",
+   "size": 2377
+  },
+  {
+   "path": "tests/test_stage2_t4.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "5263d7c3b1696a4b4832dd2a4df165c1ff957e4a",
+   "size": 1652
+  },
+  {
+   "path": "tests/test_stage2_t6.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "2095ec800d482c43b5930161c35e2d21b3d078c8",
+   "size": 1425
+  },
+  {
+   "path": "tests/test_stage2_t9.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "d3d2b377b8e9d266bde775cc635a08007d5db470",
+   "size": 1884
+  },
+  {
+   "path": "tests/test_stage3_age.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e8e9d90f8db6774fe36c32109d8319e5ae3356fe",
+   "size": 1349
+  },
+  {
+   "path": "tests/test_stage3_headroom.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "548496e82196ded301b3348bf078068d9c7685c6",
+   "size": 1429
+  },
+  {
+   "path": "tests/test_stage3_t1.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7dc735e1a1359ce7cdecc5ca70dddd5705acbe51",
+   "size": 3803
+  },
+  {
+   "path": "tests/test_stage3_t2.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "d0c4618d0b23a9185976e3d09182cced26ccdd68",
+   "size": 767
+  },
+  {
+   "path": "tests/test_stage3_t3.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "6bd9de6e01d8a0c2d786ca94dda2439dc418da6c",
+   "size": 4189
+  },
+  {
+   "path": "tests/test_stage3_t5.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7668bd0987ce8f6ed03a653bd7dcdf890162e038",
+   "size": 845
+  },
+  {
+   "path": "tests/test_stage3_t6.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "cace66158313de29200c70debbaa982677e16eed",
+   "size": 7760
+  }
+ ]
+}

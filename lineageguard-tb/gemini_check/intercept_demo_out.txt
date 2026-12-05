@@ -1,0 +1,8 @@
+source prevalence 0.3972
+unedited      mean logit -0.603  mean prob 0.3965  Brier 0.1241
+shrunk, b0 fixed  mean logit -1.595  mean prob 0.2728  Brier 0.1521
+Gemini mean-logit corr  mean logit -0.603  mean prob 0.3928  Brier 0.1304
+intercept refit (source) mean logit -0.568  mean prob 0.3972  Brier 0.1305
+target b0 fixed prev 0.8088 mean prob 0.6665 Brier 0.1185
+target Gemini   prev 0.8088 mean prob 0.7675 Brier 0.0872
+target refit    prev 0.8088 mean prob 0.7707 Brier 0.0868

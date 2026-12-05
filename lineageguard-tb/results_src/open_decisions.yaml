@@ -1,0 +1,143 @@
+# Section 18 of protocol v2. Values are the v2 default where one is stated.
+# null means the decision is unset. Stage 1 does not resolve these.
+protocol: v2.0
+status: UNSET_UNTIL_FREEZE_1
+
+llm:
+  # AP-12. Replaces AP-8 as the editor. Pending guide sign-off.
+  # The Stage 2/3 ban on hosted LLMs still applies to every hosted LLM except Grok.
+  amendment: AP-12
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC2
+  provider: grok-agent-session
+  snapshot_id: "Grok 4.7"
+  observable_model_strings:
+    - "You are an AI coding assistant, powered by Grok 4.7."
+    - "You are Grok 4.7, a language model trained by SpaceXAI."
+  weight_sha256: null
+  revision: null
+  stated_training_cutoff: UNVERIFIED
+  cutoff_not_guessed: true
+  open_weights_dropped: true
+  replaces: AP-8
+  replaced_pin: microsoft/Phi-4-mini-instruct@cfbefacb99257ffa30c83adab238a50856ac3083
+  replaced_replicate_not_used: meta-llama/Llama-3.2-3B-Instruct@0cb88a4f764b7a12671c53f0838cd831a0843b95
+  hosted_ban: "Every hosted LLM except this Grok session remains banned. No other API. No spending."
+  memorisation_risk: "CRyPTIC, WHO catalogues, and related papers may lie in training data. An edit can reflect memorised associations rather than the pack alone. There is no way to separate those sources from this session."
+  reproducibility: "No temperature, seed, or weight file is exposed. A second response is a fresh reasoning pass, not a bit-exact rerun. Another session can differ. The primary score uses run 0 only."
+  calls: "One call per fold_L4 eligible pseudo-target per arm (L and X1), plus the planted S5 packs, plus one pre-declared repeat of fold_L4/RIF/L2/L. Chunking is not used."
+  note: "config/model_pin.json remains the historical AP-8 record. It is not the editor."
+
+budget:
+  total_usd: 0
+  total_inr: 0
+  token_cap: null
+  cpu_hours_cap: 72
+  cpu_hours_cap_status: PROPOSED
+  max_new_tokens_per_chunk: 1536
+  max_prompt_tokens: 16384
+  chunk_blocks: 20
+  # Section 11.2 drop order is specified; it is not a decision to drop any arm.
+  tier2_drop_order: [X3, X2, X6, X5, E7]
+
+custodian:
+  identity: null
+  proposed: "Dr. A Robert Singh"
+  status: PROPOSED_PENDING_CONSENT_AND_PUBLIC_KEY
+  recipient: null
+  # Recommended in Section 1.1; not appointed here.
+  recommendation: "Dr. A Robert Singh or a nominated lab member who does not develop models or prompts"
+  # Recorded 11 Nov 2026. Not an appointment of an independent custodian.
+  # config/custodian_recipient.txt is not written. The key is not used to re-seal.
+  age_recipient_recorded: age1lmcpuc3afvpr0thk94ly05r0swjzwf730jp2037n9n6tnqyxm56q7w4adl
+  age_recipient_holder: "the user's assistant, acting on the guide's instruction relayed by the user on 11 Nov 2026"
+  independent_of_analysts: false
+  reseal_this_run: false
+
+registry:
+  choice: null
+  allowed: ["osf", "git_tag_plus_zenodo"]
+
+margins:
+  # Defaults stated in Section 3.2. Justification and guide sign-off are still open.
+  m_se: 0.02
+  m_sp: 0.01
+  status: default_pending_freeze_1_signoff
+  delta_rule: "max(0.005, 0.05 * unedited source pseudo-target Brier from the pilot)"
+  delta_absolute_floor: 0.005
+  delta_source_brier_fraction: 0.05
+
+leakage_mitigation:
+  # Section 12.5. A is the pre-registered default. B is the open alternative.
+  choice: A
+  alternative_B_sacrificial_lineage: null
+  note: "Choice A is the v2 default (veto-only global use of the pilot). It is not a team resolution of the open decision."
+
+snp_mask:
+  # Section 4.3. Whether to use a mask list shipped with a pipeline is open.
+  mask_list_path: null
+  mask_list_version: null
+  use_shipped_pipeline_mask: null
+  # The distance code can apply an explicit interval mask when a list is supplied.
+  # With mask_list_path null, distances are not described as masked.
+  run_l1_held_out_fold: true
+
+tier2_tier3:
+  # Section 6. Tier 2 may be dropped before Freeze 2 for time, with a logged deviation.
+  # Stage 1 does not drop them and does not execute them.
+  tier2_enabled: null
+  tier3_enabled: null
+
+# AP-3. PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off.
+# Informed by the fold_L4 dev pilot. Does not change δ, the endpoint, the margins, or H1/H2.
+action_space:
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC
+  amendment: AP-3
+  needs_guide_signoff: true
+  group_4_5_and_silent: [1.0, 0.75, 0.5, 0.0]
+  group_3_unlisted_and_pooled_nonsilent: [1.0, 0.75, 0.5]
+  protected: [1.0]
+  e3_group3_unlisted_branch:
+    same_annotation_points: true
+    threshold_offset: 1
+    multipliers: [0.75, 0.5]
+  zero_forbidden_for: [group_3, unlisted, pooled_nonsilent]
+  oracle_reported_in_both_spaces: true
+
+# AP-4 / U8. Written before any U3 pilot output is computed. Pending guide sign-off.
+u8:
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC
+  amendment: AP-4
+  fixed_before_u3: true
+  needs_guide_signoff: true
+  if_family_a_vetoed:
+    label: insufficient_headroom
+    hypothesis_tested: false
+    still_reported_descriptively: [theta, tost, safety_coprimaries]
+    lead_confirmatory_family: study_B_under_its_own_preregistered_veto
+    secondaries_reported_as_planned: [S3, S4, S5]
+
+# D3. The user delegated the choice. The panel selected approve-with-conditions.
+u3:
+  approved: true
+  basis: "user delegated the choice to the panel on 11 Nov 2026 (message pt26u); panel selected approve-with-conditions"
+  conditions:
+    - after freeze1-rc1
+    - deterministic arms and oracle only
+    - fold-local selection
+    - fold_L1 source not label-used
+    - no sealed reads
+
+# AP-11. Written before any Study B number. Does not change δ.
+study_b:
+  status: PROPOSED_ADOPTED_PROVISIONALLY_FOR_FREEZE1_RC2
+  amendment: AP-11
+  needs_guide_signoff: true
+  n_primary: 50
+  n_descriptive: 20
+  draws: 50
+  fallback_draws: 10
+  fallback_if_projected_cpu_hours_per_drug_exceeds: 24
+  delta: 0.005
+  action_space: common
+  neighbour_rule: "12-SNP blocks that share the support block's 25-SNP block"
+  informed_by_u3_veto: yes

@@ -1,0 +1,113 @@
+[
+ {
+  "run": "ERR5918094",
+  "lineage": "lineage4.3.2.1",
+  "coll": [
+   "lineage4.3",
+   "lineage4.3.2",
+   "lineage4.3.2.1",
+   "lineage4.9**"
+  ],
+  "n_cryptic": 1,
+  "n_ours": 1,
+  "exact": 1,
+  "indel_fuzzy": 0,
+  "ours_only": [],
+  "cryptic_only": [],
+  "cryptic_null_rows": 0,
+  "cryptic_minor_rows": 0,
+  "cryptic_large_del": [],
+  "our_mixed_sites": 0,
+  "pred_cryptic": "R",
+  "pred_ours": "R"
+ },
+ {
+  "run": "ERR4828229",
+  "lineage": "lineage2.2.3",
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage4**",
+   "lineage4.9**"
+  ],
+  "n_cryptic": 1,
+  "n_ours": 1,
+  "exact": 1,
+  "indel_fuzzy": 0,
+  "ours_only": [],
+  "cryptic_only": [],
+  "cryptic_null_rows": 0,
+  "cryptic_minor_rows": 0,
+  "cryptic_large_del": [],
+  "our_mixed_sites": 0,
+  "pred_cryptic": "U",
+  "pred_ours": "U"
+ },
+ {
+  "run": "ERR9029373",
+  "lineage": "lineage4.1.1.3",
+  "coll": [
+   "lineage4.1",
+   "lineage4.1.1",
+   "lineage4.1.1.3",
+   "lineage4.9**"
+  ],
+  "n_cryptic": 1,
+  "n_ours": 1,
+  "exact": 1,
+  "indel_fuzzy": 0,
+  "ours_only": [],
+  "cryptic_only": [],
+  "cryptic_null_rows": 0,
+  "cryptic_minor_rows": 0,
+  "cryptic_large_del": [],
+  "our_mixed_sites": 0,
+  "pred_cryptic": "R",
+  "pred_ours": "R"
+ },
+ {
+  "run": "ERR4797551",
+  "lineage": "lineage2.2.7",
+  "coll": [
+   "lineage2",
+   "lineage2.2",
+   "lineage2.2.1",
+   "lineage4**",
+   "lineage4.9**"
+  ],
+  "n_cryptic": 2,
+  "n_ours": 2,
+  "exact": 2,
+  "indel_fuzzy": 0,
+  "ours_only": [],
+  "cryptic_only": [],
+  "cryptic_null_rows": 0,
+  "cryptic_minor_rows": 0,
+  "cryptic_large_del": [],
+  "our_mixed_sites": 0,
+  "pred_cryptic": "R",
+  "pred_ours": "R"
+ },
+ {
+  "run": "ERR13261679",
+  "lineage": "lineage4.3.3",
+  "coll": [
+   "lineage4.3",
+   "lineage4.3.3",
+   "lineage4.9**"
+  ],
+  "n_cryptic": 0,
+  "n_ours": 0,
+  "exact": 0,
+  "indel_fuzzy": 0,
+  "ours_only": [],
+  "cryptic_only": [],
+  "cryptic_null_rows": 0,
+  "cryptic_minor_rows": 0,
+  "cryptic_large_del": [],
+  "our_mixed_sites": 0,
+  "pred_cryptic": "S",
+  "pred_ours": "S"
+ }
+]

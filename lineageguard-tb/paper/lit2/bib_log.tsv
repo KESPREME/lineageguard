@@ -1,0 +1,57 @@
+walker2022who	10.1016/S2666-5247(21)00301-3	https://api.crossref.org/works/10.1016/S2666-5247%2821%2900301-3	The 2021 WHO catalogue of Mycobacterium tuberculosis complex mutations associated with dru
+cryptic2022compendium	10.1371/journal.pbio.3001721	https://api.crossref.org/works/10.1371/journal.pbio.3001721	A data compendium associating the genomes of 12,289 Mycobacterium tuberculosis isolates wi
+cryptic2022gwas	10.1371/journal.pbio.3001755	https://api.crossref.org/works/10.1371/journal.pbio.3001755	Genome-wide association studies of global Mycobacterium tuberculosis resistance to 13 anti
+cryptic2018nejm	10.1056/NEJMoa1800474	https://api.crossref.org/works/10.1056/NEJMoa1800474	Prediction of Susceptibility to First-Line Tuberculosis Drugs by DNA Sequencing
+cryptic2024kmer	10.1371/journal.pcbi.1012260	https://api.crossref.org/works/10.1371/journal.pcbi.1012260	Quantitative drug susceptibility testing for Mycobacterium tuberculosis using unassembled 
+hall2022who	10.1016/S2666-5247(22)00151-3	https://api.crossref.org/works/10.1016/S2666-5247%2822%2900151-3	Assessment of the 2021 WHO Mycobacterium tuberculosis drug resistance mutation catalogue o
+phelan2019tbprofiler	10.1186/s13073-019-0650-x	https://api.crossref.org/works/10.1186/s13073-019-0650-x	Integrating informatics tools and portable sequencing technology for rapid detection of re
+coll2015tbprofiler	10.1186/s13073-015-0164-0	https://api.crossref.org/works/10.1186/s13073-015-0164-0	Rapid determination of anti-tuberculosis drug resistance from whole-genome sequences
+bradley2015mykrobe	10.1038/ncomms10063	https://api.crossref.org/works/10.1038/ncomms10063	Rapid antibiotic-resistance predictions from genome sequence data for Staphylococcus aureu
+hunt2019mykrobe	10.12688/wellcomeopenres.15603.1	https://api.crossref.org/works/10.12688/wellcomeopenres.15603.1	Antibiotic resistance prediction for Mycobacterium tuberculosis from genome sequence data 
+mahe2019	10.7717/peerj.6857	https://api.crossref.org/works/10.7717/peerj.6857	A large scale evaluation of TBProfiler and Mykrobe for antibiotic resistance prediction in
+groschel2021gentb	10.1186/s13073-021-00953-4	https://api.crossref.org/works/10.1186/s13073-021-00953-4	GenTB: A user-friendly genome-based predictor for tuberculosis resistance powered by machi
+kouchaki2019	10.1093/bioinformatics/bty949	https://api.crossref.org/works/10.1093/bioinformatics/bty949	Application of machine learning techniques to tuberculosis drug resistance analysis
+chen2019wdnn	10.1016/j.ebiom.2019.04.016	https://api.crossref.org/works/10.1016/j.ebiom.2019.04.016	Beyond multidrug resistance: Leveraging rare variants with machine and statistical learnin
+green2022cnn	10.1038/s41467-022-31236-0	https://api.crossref.org/works/10.1038/s41467-022-31236-0	A convolutional neural network highlights mutations relevant to antimicrobial resistance i
+kuang2022	10.1038/s41598-022-06449-4	https://api.crossref.org/works/10.1038/s41598-022-06449-4	Accurate and rapid prediction of tuberculosis drug resistance from genome sequence data us
+kulkarni2025regression	10.1038/s41467-025-57174-1	https://api.crossref.org/works/10.1038/s41467-025-57174-1	Multivariable regression models improve accuracy and sensitive grading of antibiotic resis
+kulkarni2026cnn	10.1038/s41467-026-72225-x	https://api.crossref.org/works/10.1038/s41467-026-72225-x	Convolutional neural networks quantify antibiotic resistance in Mycobacterium tuberculosis
+chen2025ensemble	10.1186/s13073-025-01458-0	https://api.crossref.org/works/10.1186/s13073-025-01458-0	Advantages of updated WHO mutation catalog combined with existing whole-genome sequencing-
+saliba2025gam	10.1038/s41467-025-58214-6	https://api.crossref.org/works/10.1038/s41467-025-58214-6	Enhanced diagnosis of multi-drug-resistant microbes using group association modeling and m
+billows2023	10.1093/bioinformatics/btad428	https://api.crossref.org/works/10.1093/bioinformatics/btad428	Feature weighted models to address lineage dependency in drug-resistance prediction from M
+yu2025	10.1371/journal.pbio.3003539	https://api.crossref.org/works/10.1371/journal.pbio.3003539	Biased sampling driven by bacterial population structure confounds machine learning predic
+tasmin2026bigtb	10.64898/2026.01.30.702134	https://api.crossref.org/works/10.64898/2026.01.30.702134	BIG-TB: A benchmark for evaluating prediction and interpretability of sequence-based machi
+vp2026tbbench	10.64898/2026.04.08.717138	https://api.crossref.org/works/10.64898/2026.04.08.717138	TB-Bench: A Systematic Benchmark of Machine Learning and Deep Learning Methods for Second-
+peng2026meta	10.3390/microorganisms14081824	https://api.crossref.org/works/10.3390/microorganisms14081824	Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Pre
+merker2020phylo	10.1186/s13073-020-00726-5	https://api.crossref.org/works/10.1186/s13073-020-00726-5	Phylogenetically informative mutations in genes implicated in antibiotic resistance in Myc
+maitre2022eth	10.3390/microorganisms10071436	https://api.crossref.org/works/10.3390/microorganisms10071436	How a PCR Sequencing Strategy Can Bring New Data to Improve the Diagnosis of Ethionamide R
+oppong2019	10.1186/s12864-019-5615-3	https://api.crossref.org/works/10.1186/s12864-019-5615-3	Genome-wide analysis of Mycobacterium tuberculosis polymorphisms reveals lineage-specific 
+farhat2013	10.1038/ng.2747	https://api.crossref.org/works/10.1038/ng.2747	Genomic analysis identifies targets of convergent positive selection in drug-resistant Myc
+farhat2016	10.1164/rccm.201510-2091OC	https://api.crossref.org/works/10.1164/rccm.201510-2091OC	Genetic Determinants of Drug Resistance in Mycobacterium tuberculosis and Their Diagnostic
+farhat2019gwas	10.1038/s41467-019-10110-6	https://api.crossref.org/works/10.1038/s41467-019-10110-6	GWAS for quantitative resistance phenotypes in Mycobacterium tuberculosis reveals resistan
+coll2018	10.1038/s41588-017-0029-0	https://api.crossref.org/works/10.1038/s41588-017-0029-0	Genome-wide analysis of multi- and extensively drug-resistant Mycobacterium tuberculosis
+libiseller2020	10.1371/journal.pcbi.1008518	https://api.crossref.org/works/10.1371/journal.pcbi.1008518	Robust detection of point mutations involved in multidrug-resistant Mycobacterium tubercul
+lai2020	10.1177/1176934320944932	https://api.crossref.org/works/10.1177/1176934320944932	Exploiting Homoplasy in Genome-Wide Association Studies to Enhance Identification of Antib
+lees2018pyseer	10.1093/bioinformatics/bty539	https://api.crossref.org/works/10.1093/bioinformatics/bty539	pyseer: a comprehensive tool for microbial pangenome-wide association studies
+earle2016	10.1038/nmicrobiol.2016.41	https://api.crossref.org/works/10.1038/nmicrobiol.2016.41	Identifying lineage effects when controlling for population structure improves power in ba
+firth1993	10.1093/biomet/80.1.27	https://api.crossref.org/works/10.1093/biomet/80.1.27	Bias reduction of maximum likelihood estimates
+price2006	10.1038/ng1847	https://api.crossref.org/works/10.1038/ng1847	Principal components analysis corrects for stratification in genome-wide association studi
+coll2014barcode	10.1038/ncomms5812	https://api.crossref.org/works/10.1038/ncomms5812	A robust SNP barcode for typing Mycobacterium tuberculosis complex strains
+hunt2022minos	10.1186/s13059-022-02714-x	https://api.crossref.org/works/10.1186/s13059-022-02714-x	Minos: variant adjudication and joint genotyping of cohorts of bacterial genomes
+hall2022rasusa	10.21105/joss.03941	https://api.crossref.org/works/10.21105/joss.03941	Rasusa: Randomly subsample sequencing reads to a specified coverage
+collins2024tripodai	10.1136/bmj-2023-078378	https://api.crossref.org/works/10.1136/bmj-2023-078378	TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use re
+moons2025probastai	10.1136/bmj-2024-082505	https://api.crossref.org/works/10.1136/bmj-2024-082505	PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for predic
+kleppe2023protocols	10.1038/s42256-023-00774-7	https://api.crossref.org/works/10.1038/s42256-023-00774-7	Guidelines for study protocols describing predefined validations of prediction models in m
+gallitto2025registered	10.1093/gigascience/giaf036	https://api.crossref.org/works/10.1093/gigascience/giaf036	External validation of machine learning models—registered models and adaptive sample split
+smartt2022	10.1186/s13063-022-06793-w	https://api.crossref.org/works/10.1186/s13063-022-06793-w	Sequencing Mycobacteria and Algorithm-determined Resistant Tuberculosis Treatment (SMARTT)
+danecek2021bcftools	10.1093/gigascience/giab008	https://api.crossref.org/works/10.1093/gigascience/giab008	Twelve years of SAMtools and BCFtools
+price2010fasttree	10.1371/journal.pone.0009490	https://api.crossref.org/works/10.1371/journal.pone.0009490	FastTree 2 – Approximately Maximum-Likelihood Trees for Large Alignments
+fitch1971	10.2307/2412116	https://api.crossref.org/works/10.2307/2412116	Toward Defining the Course of Evolution: Minimum Change for a Specific Tree Topology
+lippert2011fastlmm	10.1038/nmeth.1681	https://api.crossref.org/works/10.1038/nmeth.1681	FaST linear mixed models for genome-wide association studies
+hicks2019	10.1371/journal.pcbi.1007349	https://api.crossref.org/works/10.1371/journal.pcbi.1007349	Evaluation of parameters affecting performance and reliability of machine learning-based a
+moradigaravand2018	10.1371/journal.pcbi.1006258	https://api.crossref.org/works/10.1371/journal.pcbi.1006258	Prediction of antibiotic resistance in Escherichia coli from large-scale pan-genome data
+napier2020	10.1186/s13073-020-00817-3	https://api.crossref.org/works/10.1186/s13073-020-00817-3	Robust barcoding and identification of Mycobacterium tuberculosis lineages for epidemiolog
+manson2017	10.1038/ng.3767	https://api.crossref.org/works/10.1038/ng.3767	Genomic analysis of globally diverse Mycobacterium tuberculosis strains provides insights 
+brossier2011	10.1128/aac.01030-10	https://api.crossref.org/works/10.1128/aac.01030-10	Molecular Investigation of Resistance to the Antituberculous Drug Ethionamide in Multidrug
+laurent2025	10.1128/spectrum.02157-24	https://api.crossref.org/works/10.1128/spectrum.02157-24	All parts of the WHO Mycobacterium tuberculosis mutation catalog need to be applied when e
+hermans2026	10.1128/spectrum.01821-26	https://api.crossref.org/works/10.1128/spectrum.01821-26	Implications of edge cases for antimicrobial susceptibility predictions for rifampin, dela

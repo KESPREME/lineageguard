@@ -1,0 +1,637 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{threeparttable}
+\usepackage{multirow}
+\usepackage[round,authoryear,sort]{natbib}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,chains}
+\usepackage{siunitx}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black,citecolor=blue!50!black]{hyperref}
+\usepackage{placeins}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\@maketitle}{\vskip 2em}{\vskip 0.7em}{}{}
+\patchcmd{\@maketitle}{\vskip 1.5em}{\vskip 0.4em}{}{}
+\makeatother
+
+\setstretch{1.15}
+\emergencystretch=3em
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.25em,topsep=0.35em}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=0.25em,topsep=0.35em}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\sisetup{round-mode=places,detect-all}
+
+\title{Few target labels, not LLM weight edits, drive lineage adaptation in tuberculosis resistance prediction: a pre-registered benchmark}
+\author{%
+  Nipun Gupta\textsuperscript{1}%
+  \and Moksh Maheshwari\textsuperscript{1}%
+  \and A. Robert Singh\textsuperscript{1}\\[0.6em]
+  \textsuperscript{1}SRM Institute of Science and Technology,\\
+  SRM Nagar, Kattankulathur 603 203, Chengalpattu District, Tamil Nadu, India
+}
+\date{12 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\setstretch{1.02}
+\noindent\textbf{Background.}
+Models that predict \textit{Mycobacterium tuberculosis} drug resistance from whole-genome variants can pick up lineage-associated features whose value may not transfer. Leave-one-major-lineage-out evaluation already exists in the BIG-TB benchmark. Bounded, LLM-written edits of biological predictors already exist in WeightLoop. Few-label adaptation of tuberculosis resistance models already exists in MuseAMR. This paper tests a narrower question: whether a frozen, catalogue-protected LLM coefficient editor improves a penalised logistic model under leave-one-lineage-out evaluation when every method is given the same few target-lineage labels.
+
+\noindent\textbf{Methods.}
+The cohort is drawn from CRyPTIC dataset v3.4.1. Outer folds hold out lineages L1 to L4. Lineage L1 is descriptive only. The source model is an elastic-net logistic regression. World Health Organization (WHO) Group 1 and Group 2 variants, and \textit{ahpC}, are protected from editing. The editor is a frozen Grok 4.7 session with an UNVERIFIED training cut-off and a null weight-file hash and revision. Comparators include deterministic editors E1 to E5, the unedited model, and equal-label statistical adapters, including a frozen-head intercept refit (a MuseAMR analogue, not a reproduction). Studies A and B, on rifampicin and isoniazid, were subject to pre-registered headroom gates AP-4 and AP-11. Study D was restricted to ethambutol after a committed Stage 6 screen. The primary metric is the Brier score. The minimum effect of interest is $\delta=\max(0.005,\ 0.05\times{}$ the unedited source Brier$)$. Practical equivalence is a two one-sided test: the 90\% interval must lie inside $(-\delta,+\delta)$.
+
+\noindent\textbf{Results.}
+Every number in this paper comes from development-fold pseudo-targets. The sealed outer evaluation has not been run. It remains pending Freeze 1 sign-off. Studies A and B were not tested, because median oracle headroom for rifampicin and isoniazid fell below $\delta=0.005$. Of ten other screened drugs, only ethambutol passed the Stage 6 inclusion rule. At the pre-registered Study D primary of $k=50$ labels, averaged over four confirmatory pseudo-targets and 20 draws, the mean Brier difference between the strongest baseline (the frozen-head intercept refit) and the editor was $0.0000574$ (95\% interval $-0.0000605$ to $0.000173$). The 90\% interval, $-0.0000456$ to $0.000156$, lies inside $\pm 0.005$. That is practical equivalence, not clearance of the superiority bar. The editor kept the no-edit option on 66 of 80 confirmatory draws. Almost all of the reduction from the unedited mean Brier of $0.102674$ to the editor mean of $0.093069$ is already present in the intercept refit. An exploratory Stage 8 follow-up reused those same development pseudo-targets. Selection on fold L3 chose L2-SP, an anchored few-label retrain. On fold L4 its mean Brier was $0.093620$ against $0.095376$ for the frozen-head intercept refit, a difference of $0.001757$ (95\% interval $0.000678$ to $0.002885$), below $\delta=0.005$.
+
+\noindent\textbf{Conclusions.}
+On these development folds, a few target-lineage labels improve ethambutol predictions mainly by refitting the intercept. LLM weight edits add nothing measurable once that update is allowed. Anchored few-label retraining gives a small further within-development gain below the pre-registered margin. Study D remains a negative result. This is an internal, pre-registered benchmark, not a clinical validation and not a result on sealed outer lineages. The held-out run still requires Freeze 1 sign-off.
+\end{abstract}
+
+\section{Introduction}
+
+Drug-resistant tuberculosis remains a public-health problem, and whole-genome sequencing is now a standard way to infer resistance phenotypes from \textit{M. tuberculosis} isolates. Catalogue-based rules, and statistical models that use catalogue-annotated variants, already recover much of the signal for first-line drugs such as rifampicin and isoniazid \citep{who2023catalogue2,who2026catalogue3,chen2025}. That strength has a counterpart. The organism has a clonal, lineage-structured population, so a model can also pick up variants that travel with lineage or sampling site rather than with the phenotype of interest \citep{billows2023,yu2025}. Some of that lineage-associated variation can be real biology. Genetic background can change the expression of isoniazid resistance \citep{fenner2012}. Compensatory mutations in RNA polymerase genes can arise in rifampicin-resistant strains \citep{comas2012}. A predictor that looks accurate within the lineages it was trained on can then degrade, or can look more accurate than it should, when a new lineage appears.
+
+Leave-one-major-lineage-out evaluation is one way to measure that risk. The BIG-TB benchmark already defines held-out test sets by top-level lineages 1 to 4 and reports high held-out AUCs for rifampicin and isoniazid in its public repository \citep{tasmin2026bigtb}. That split is therefore not a contribution of the present work. What remains open is a more specific modelling question. If a logistic model is already constrained to protect established catalogue determinants, can a language model improve lineage transfer by writing bounded edits to the fitted coefficients? And if a few labels from the target lineage are available, do those edits add anything beyond an ordinary statistical update that sees the same labels?
+
+Both pieces of that question have close prior art. WeightLoop shows that a fixed language model can write a bounded, reusable editor of biological predictors, including ridge coefficients, and that the editor may choose a no-operation when validation does not improve \citep{li2026weightloop}. MuseAMR shows that a deep multimodal tuberculosis resistance model can be adapted with small local or new-drug label sets, including $k=5$ or $k=20$ resistant isolates \citep{liu2026museamr}. The experiment reported here is narrower than either of those papers. It tests a catalogue-protected, post-fit coefficient editor on a penalised logistic model, under sealed leave-one-lineage-out folds, with every method given the same information and the same label budget, and with a pre-registered rule for how small a Brier improvement may be called a success.
+
+The LineageGuard-AMR protocol (draft v2, 10 November 2026) was written to make a null result reportable. Studies A and B asked whether the editor helps for rifampicin and isoniazid with zero, or a few, target labels. Pre-registered headroom gates closed both studies on development data before any sealed evaluation. A later screen of other drugs, Stage 6, found usable headroom only for ethambutol. Study D then gave the editor, and a set of equal-information baselines, $k\in\{10,25,50,100\}$ labels from source-side ethambutol pseudo-targets. The inclusion rule, the label budgets, and the acceptance rule were committed before any Study D fit.
+
+This paper reports that development work as an honest benchmark. The main finding is simple. On the confirmatory ethambutol pseudo-targets, refitting the intercept on $k$ target labels captures almost all of the available Brier gain. The LLM's proposed weight edits add nothing measurable beyond that intercept update. An exploratory Stage 8 round, run on the same development pseudo-targets after Study D, added an anchored retrain and several other equal-label arms. The selected arm produced a small confirmation difference that stayed below $\delta$. Studies A and B remain nulls under their gates. Study D remains a negative result. No result in this manuscript is a sealed outer-fold result. The one-time held-out evaluation has not been run, and Freeze 1 sign-off is still pending. Association is not causation, and the paper makes no clinical-validation claim.
+
+\section{Related work}
+
+\subsection{Lineage shift and leave-one-lineage-out evaluation}
+
+Billows and colleagues compared global, combined, and lineage-specific random forests, and used stratification, feature selection, and feature weighting, including split-selection weights, to reduce lineage dependency in resistance prediction from 18,396 \textit{M. tuberculosis} complex isolates \citep{billows2023}. Lineage-specific models sometimes had greater sensitivity than a global model. That paper is prior art for lineage-aware weighting. It is not a test of post-fit LLM edits of logistic coefficients, and it is not a sealed leave-one-lineage-out editor experiment.
+
+Tasmin and colleagues introduced BIG-TB, a curated set of more than 17,000 genomes with resistance phenotypes and canonical variants, and used it to compare simple machine-learning baselines with DNA and protein foundation models \citep{tasmin2026bigtb}. The current official repository, opened on 11 November 2026, describes a lineage-aware evaluation that holds out top-level lineages 1 to 4. Author-reported mean held-out-lineage AUCs on that living README include approximately 0.960 to 0.963 for rifampicin and 0.903 to 0.922 for isoniazid. Those figures were not reproduced here, and they are not a journal version of record. They already show that, for those two drugs, leave-one-major-lineage-out performance can stay close to in-distribution performance. Leave-one-lineage-out evaluation of a whole-genome tuberculosis resistance predictor is therefore already done. The present study uses that split. It does not introduce it.
+
+Other work documents lineage-associated resistance, or population-structure confounding, without being a substitute for this experiment. Hao and colleagues reported catalogue-based mutation profiling and machine-learning prediction in 160 clinical isolates from Kashi, Xinjiang, with enrichment of multidrug-resistant strains in lineage 2 \citep{hao2026}. The opened abstract does not describe leave-one-lineage-out evaluation. Yu, Wheeler, and Barquist showed, in more than 24,000 genomes from five pathogens other than \textit{M. tuberculosis}, that biased sampling driven by population structure can confound resistance prediction, and that a larger sample size did not remove extreme biases in their designed settings \citep{yu2025}. They also note that some lineage-predictive associations may reflect real biology. Kulkarni and colleagues found that adding lineage barcodes to convolutional models of minimum inhibitory concentrations improved cross-validated accuracy for several drugs, decreased it for a small pyrazinamide set, and did not significantly change rifampicin or isoniazid accuracy \citep{kulkarni2026cnn}. Cross-validation benefit is not the same as unseen-lineage generalisation, and a strict contrast between biology and lineage is not supported by that result.
+
+\subsection{Catalogue-constrained tuberculosis models}
+
+The WHO catalogues of mutations in the \textit{M. tuberculosis} complex are the usual knowledge source for genomic resistance prediction \citep{who2023catalogue2,who2026catalogue3}. The third edition landing page, opened on 11 November 2026, states that the catalogue draws on more than 71,000 isolates from more than 75 countries. The PDF and graded-mutation spreadsheet were not re-parsed for this manuscript, so those totals are quoted as catalogue-facing figures and were not independently reproduced. Chen and colleagues compared an updated WHO catalogue with existing whole-genome tools and ensembles \citep{chen2025}. Pal and Mohanty compared machine-learning markers with the catalogue on an independent CRyPTIC test set \citep{pal2025}. Catalogue-constrained or knowledge-constrained modelling of tuberculosis resistance is therefore already done. The protection rules in this study (Group 1 and Group 2 variants, and \textit{ahpC}, cannot be edited; Group 3 and unlisted variants are not forced to zero) are good practice. They are not a new method class.
+
+A further, practical caveat follows from how the catalogues were built. CRyPTIC broth-microdilution data are a Category 3 source for the second and third editions, and the WHO grading algorithm was adapted from CRyPTIC methods. Absolute performance of any grade-using model on this cohort is therefore optimistic. In the primary contrasts below, every editor sees the same grades, so the circularity cannot by itself create an LLM-specific advantage through the grades. It can still interact with model pretraining.
+
+\subsection{LLM interventions on weights, features, and tuberculosis genomes}
+
+Language models have been used to propose feature priors, to correct outputs, and, more recently, to edit parameters. WeightLoop is the closest biological overlap \citep{li2026weightloop}. A fixed language model writes a bounded editor once. Measured experimental outcomes then select persistent updates, with an explicit no-operation if validation does not improve. The biological setting is offline replay of public cellular functional screens, not tuberculosis and not lineage shift. In the single-round neural experiment the process starts with 25 target labels and uses 75 more support labels. Author-reported ranking utility improved over the unchanged model in seven of eight endpoint and budget settings, and over random edits in all eight. It did not beat a full 100-label refit in most settings. One of eight settings was worse than identity. A claim of first LLM weight editing in biology or genomics is therefore not tenable. WeightLoop is mandatory prior art for Study D, because Study D also gives the editor a small labelled support set.
+
+Related November 2026 notes show that language models can read and write raw network weights in other domains, including a genomic language model, but they are not isolate-level tuberculosis AST studies \citep{takehi2026sparks,wu2026dnabert2}. Language models have also been trained or prompted on tuberculosis genomes or on catalogue text. Testagrose and colleagues trained a transformer, LLMTB, to predict resistance from gene-level tokens on CRyPTIC assemblies \citep{testagrose2025llmtb}. Moreno-Molina and colleagues evaluated generative models as aids for interpreting the WHO tuberculosis mutation catalogue \citep{morenomolina2026}. Neither study edits the coefficients of a catalogue-protected logistic model.
+
+\subsection{Few-label adaptation}
+
+Liu and colleagues presented MuseAMR, a multimodal, multi-label deep-learning framework trained on 10,886 isolates and externally validated on 18,334 isolates from six global regions \citep{liu2026museamr}. The article is a preprint and had not been peer-reviewed when it was opened on 11 November 2026. To address regional distribution shifts, the authors fine-tune with 10\% or 50\% of local samples. For emerging drugs they transfer a pretrained backbone using $k=5$ or $k=20$ resistant isolates, matched with susceptible isolates at a 1:5 ratio. During regional fine-tuning, embedding, residual, and gating layers were frozen, and cross-attention and classifier layers remained trainable. They report F1 and sensitivity-style gains. Brier and expected calibration error were not the primary acceptance metrics in the opened text, and leave-one-lineage-out evaluation was not described. A paper cannot say that few-shot adaptation of tuberculosis whole-genome resistance models has not been done.
+
+Nair and colleagues studied few-shot classification of novel antimicrobial-resistance mechanisms across gene databases, which is a different task from isolate-level tuberculosis phenotype prediction \citep{nair2026fewshot}. The IEEE full text was not opened, so claims beyond the abstract are unverified.
+
+\subsection{What this study may still claim}
+
+No individual ingredient above is new. The remainder is a narrow evaluation claim, and only as a candidate gap, not as a proof of priority. This paper provides a pre-registered, leakage-audited, equal-information test of a catalogue-protected LLM coefficient editor under sealed leave-one-lineage-out evaluation. Every method is given the same knowledge pack or the same $k$ labels. Established determinants are protected. Calibration is part of acceptance. A null under those rules is a valid benchmark finding. The paper does not claim to introduce leave-one-lineage-out tuberculosis evaluation, catalogue-constrained resistance modelling, few-shot tuberculosis resistance adaptation, or LLM weight editing in biology.
+
+\section{Methods}
+
+\subsection{Pre-registration, amendments, and the status of this report}
+
+The analysis follows draft protocol v2 of LineageGuard-AMR, dated 10 November 2026. The protocol becomes binding only after the open decisions in its Section 18 are filled and Freeze 1 is signed. That sign-off has not been given. A dated amendment log records changes after the draft was written. Amendments A1 to A24 cover development pilots that ran before Freeze 1, the addition of an identity (no-edit) point to editor grids, custody tooling, the common action space (AP-3), the Study A and Study B headroom vetoes (AP-4, AP-11), the choice of Grok 4.7 as the only editor (AP-12), and the Stage 5 and Stage 6 gates. Amendments A31 to A33 record the Study D plan, the frozen-head baseline, and the negative Study D development result. Amendment A34, written before any Stage 8 fit, fixes the exploratory Stage 8 design. Amendment A35 records that the Stage 8 confirmation difference did not clear $\delta$. The primary endpoint, the value of $\delta$, the safety margins, and hypotheses H1 and H2 were not changed. Two possible changes, switching the primary drug to isoniazid and changing $\delta$, were considered and rejected.
+
+The Study D inclusion rule, label budgets, and acceptance rule were committed before any Study D fit, as commit \texttt{e74aaae}, tag \texttt{studyd-plan}. The development result was recorded as tag \texttt{studyd-dev-null}. The repository test suite collected 107 tests and passed 107 at that tag. The Stage 8 plan was committed before any Stage 8 fit, as tag \texttt{stage8-plan}. The exploratory result was recorded as tag \texttt{stage8-exploratory}, commit \texttt{32e518ed}. No file under the sealed path was read for any result reported here. No outer prediction file was written.
+
+\subsection{Data and cohort}
+
+The cohort is drawn from the CRyPTIC Consortium Dataset v3.4.1, published on 12 September 2026 under a CC-BY 4.0 licence \citep{cryptic2026zenodo}. Several denominators describe different extracts of that release (53,897 samples with genetics and at least one drug-susceptibility result in v3.4.0; 53,916 VCFs; 54,057 genome rows). This paper therefore reports analysable $N$ per drug, never a single dataset size. Catalogue-derived fields, including \texttt{PREDICTIONS}, \texttt{EFFECTS}, and \texttt{GENOMES.WGS\_PREDICTION\_STRING}, are banned as labels and as editor inputs.
+
+Phenotype labels follow the protocol. Only day-14, high-quality, trusted plates are used. The binary call is resistant or susceptible, checked against a research epidemiological cut-off (ECOFF) on the UKMYC plate \citep{cryptic2022ecoff}. Midpoints are never imputed. An interval that straddles the ECOFF is excluded. Lineage is taken from the barcode field \texttt{GENOMES.LINEAGE}. Only lineages L1 to L4 are retained. Mixed calls, animal clades, and lineages L5 to L7 are excluded. After subject de-duplication, the Stage 1 development-side counts were 11,203 isolates for rifampicin (resistant counts 119, 1,847, 370, and 1,939 in L1 to L4) and 11,517 isolates for isoniazid (163, 2,289, 405, and 2,635). Thirty-six accessions were missing from the 12-SNP block table and were excluded from eligibility counts. The ECOFFs used for the screened drugs include $0.5$~mg/L for rifampicin, $0.1$~mg/L for isoniazid, and $4.0$~mg/L for ethambutol. These thresholds define a research ECOFF endpoint, not clinical resistance.
+
+Near-identity blocking uses single-linkage clusters at 12 SNPs within each lineage. The 12-SNP threshold is a blocking choice, not a transmission rule. Blocks are the resampling and assignment unit. A published SNP mask list was not pinned (the path remains an open decision), so distances are not described here as masked. Site and lineage are partly tangled in this cohort: in earlier protocol counts, 70\% of lineage-3 rifampicin-resistant isolates came from one site, and 57\% of lineage-4 rifampicin-resistant isolates came from another. Holding out a lineage therefore partly holds out sites.
+
+\subsection{Leave-one-lineage-out folds}
+
+Each outer fold holds out one major lineage. The source model is trained on the remaining lineages. Lineage L1 is never a confirmatory outer target, because its resistant counts fall below the protocol's confirmatory threshold. It remains in the training data of the other folds and is scored only descriptively when it is held out. Development work uses fold\_L2, fold\_L3, and fold\_L4. Inside each of those folds, one source lineage at a time is held out as a pseudo-target. Fold\_L1 source labels were never used for model fitting; the loader refuses them.
+
+This design has a built-in limitation. In leave-one-lineage-out evaluation, every lineage is a source lineage in some other fold, so developers see every lineage's data as source data at some point. A later outer run on a sealed lineage is therefore a pre-registered re-estimation with a different training set, not an independent validation on unseen isolates. The protocol records that limitation. It does not remove it.
+
+\subsection{Catalogue-protected penalised logistic regression}
+
+The source model, B0, is an elastic-net logistic regression fitted on the source lineages of a fold. In Study D the regularisation is fixed at $C=1$, an $\ell_1$ ratio of $0.5$, and a maximum of 200 iterations. Features are catalogue-annotated variants at drug-relevant loci, called at allele frequency $\ge 0.75$, together with rule-derived aggregates such as non-silent change in the rifampicin-resistance determining region, \textit{katG} loss of function, \textit{inhA} promoter change, and a pre-registered approximation of the \textit{ahpC}--\textit{katG} compensatory rule. Variants with fewer than five source carriers are pooled. Features whose source-data absolute correlation is at least $0.9$ are grouped into linkage blocks. Edit budgets count blocks, not individual features.
+
+A protected set cannot be edited. It contains WHO third-edition Group 1 and Group 2 variants for the study drug, after the catalogue's additional grading rules; the rule-derived aggregates, including the \textit{ahpC} feature; and missingness indicators. Group 3, unlisted, and pooled non-silent blocks may be attenuated but may not be set to zero, so they are never treated as neutral by force. Group 4, Group 5, and silent blocks may be attenuated, including, in the Study A and Stage 6 action space, a multiplier of zero. Sign reversal is forbidden. The intercept is not edited by the proposal. After the source fit, a shared post-processing step may refit the intercept on source data, with the coefficients held fixed. That source-data step is separate from any later $k$-label intercept update. When $k$ target labels are used to update the intercept, including in the Study D frozen-head adapter and in the editor's no-edit path, the intercept is refit on those $k$ labels only. Source rows are not included in that $k$-label intercept fit.
+
+\subsection{The frozen LLM editor}
+
+The editor under AP-12 is a hosted Grok 4.7 session. The recorded snapshot identifier is ``Grok 4.7''. The recorded provider field is \texttt{grok-agent-session}. The stated training cut-off is UNVERIFIED and was not guessed. The weight-file SHA-256 and the revision are null. No temperature, seed, or weight file is exposed, so a second response is a fresh reasoning pass, not a bit-exact rerun. Another session can differ. CRyPTIC, the WHO catalogues, and related papers may lie in the training data. An edit can therefore reflect memorised associations rather than the knowledge pack alone, and there is no way to separate those sources from this session.
+
+The editor receives a frozen, hashed knowledge pack that is identical, in the zero-label studies, to the pack given to the deterministic editors. The pack contains catalogue grades, annotations, and source-only coefficient summaries. It does not contain target labels, target genotypes, or isolate rows. Source lineages are shown under anonymised stratum codes. The target lineage is not named. That blinding is imperfect, because well-known barcode variants can reveal lineage, and the missing lineage can be inferred by elimination.
+
+Allowed edits are multipliers applied to linkage-block coefficients. In Studies A and B, and in the Stage 6 zero-label editor calls, the common action space uses multipliers in $\{1, 0.75, 0.5, 0\}$ for Group 4, Group 5, and silent blocks, and $\{1, 0.75, 0.5\}$ otherwise, with a budget on the number of blocks and on the change in total source contribution. In Study D the editor may propose at most 10 block multipliers in $\{0.5, 0.75, 1.25, 1.5\}$. WHO Group 1 and Group 2, and \textit{ahpC}, stay at multiplier 1. Grade 4 and Grade 5 blocks may only be attenuated. A negative coefficient stays negative. The proposal is validated. Protected edits, out-of-grid values, and budget violations are rejected per item and counted. They are not silently corrected. An empty proposal is a valid no-edit.
+
+On each Study D reported draw, inner stratified cross-validation on that draw's $k$ labels chooses among no-edit, the full proposal, and each single-block edit. A candidate is accepted only when its mean inner-loop Brier score is strictly better than no-edit and its expected calibration error, using 10 equal-width bins, is not higher. Otherwise the fit stays unedited, which means that the source coefficients are unchanged and only the intercept is refit on the $k$ labels. The proposal itself was frozen from seed 0 and was not refit on seeds 1 to 20.
+
+\subsection{Comparators}
+
+The unedited model (identity, B0) is the source elastic-net model with no use of the $k$ labels, other than any shared source-only intercept step that also applies to B0. Deterministic editors E1 to E5 receive the same knowledge pack as the LLM in the zero-label setting, and in Study D they are selected by the same inner cross-validation on the $k$ labels. E1 is a naive rule that shrinks lineage-associated, unprotected blocks. E2 is grade-aware and never treats unlisted variants as neutral. E3 is the pre-registered grade- and annotation-aware deterministic editor, and is the primary equal-information comparator in Study A. E4 zeros the E3-selected features in place. E5 removes those features and refits the logistic model on source data.
+
+Study D also compares equal-label statistical adapters. The frozen-head adapter, \texttt{museamr\_\allowbreak frozen\_\allowbreak head}, keeps the source coefficients frozen and refits the intercept on the same $k$ labels only. Source rows are not used in that intercept fit. It is the feasible MuseAMR analogue in this logistic setting \citep{liu2026museamr}. It does not reproduce MuseAMR's network, and it does not use MuseAMR's 10\% or 50\% regional draws or the 1:5 resistant-to-susceptible matching protocol. Other adapters are Platt scaling on the $k$ labels, isotonic recalibration on the $k$ labels, phenotype-prevalence importance reweighting, retraining the elastic net on the source data plus the $k$ labels, and a warm start of the elastic net on the $k$ labels for 200 additional saga iterations. The warm start copies the source coefficients and continues fitting on the $k$ rows. It has no penalty that pulls those coefficients back toward the source values, so it is unanchored. All of these methods see the same $k$ labels as the editor. Identity sees none of them.
+
+\subsection{Studies A and B, and the headroom gates}
+
+Study A (hypothesis family H1) asks whether the LLM editor beats E3 on sealed target lineages when no target labels are available. The estimand is the equal-lineage mean of $\mathrm{Brier}_T(P(\mathrm{E3}))-\mathrm{Brier}_T(P(L))$, which is positive when the editor is better. Study B (family H2) asks the same question when both sides receive $n=50$ target labels, with $n=20$ as a secondary budget. The minimum effect of interest is
+\[
+\delta=\max\bigl(0.005,\; 0.05\times \text{unedited source pseudo-target Brier}\bigr).
+\]
+On the development folds the $0.005$ floor binds, so $\delta=0.005$ for rifampicin and isoniazid. Safety co-primaries, sensitivity and specificity at a source-locked threshold, were pre-registered but were not used to overrule a headroom veto.
+
+Amendment AP-4, written before any cross-fold Study A headroom number existed, states the consequence of a veto. If the median greedy-oracle gain over eligible pseudo-targets is below $\delta$, Family A is labelled ``insufficient headroom'' and is not tested. Descriptive quantities may still be computed. Study B then becomes the lead confirmatory family, under its own veto. Amendment AP-11, written before any Study B number was written, applies the same $\delta$ to the median, over pseudo-targets, of the mean oracle gain on $n=50$ support draws. A 90\% interval lying entirely inside $(-\delta,+\delta)$ is practical equivalence by a two one-sided test (TOST). It is not clearance of a superiority bar.
+
+\subsection{Stage 6 screen and Study D}
+
+After Studies A and B, and after a Stage 5 target-trained ceiling gate had failed for both rifampicin and isoniazid, a source-only screen asked whether any other drug had enough headroom to justify a few-label editor study. Eligibility required at least 30 resistant isolates in a source fold among L2, L3, and L4, at least 10 in a pseudo-target, a UKMYC ECOFF under the plate rule, a WHO name, at least one Group 1 or Group 2 row, and coordinates for every Group 1 or Group 2 gene. Ten drugs met that count rule: amikacin, bedaquiline, clofazimine, delamanid, ethambutol, ethionamide, kanamycin, levofloxacin, linezolid, and moxifloxacin. A drug is carried forward only when the median ceiling gain, and the median gain in at least one allowed action space (attenuation or the Stage 5 SSX space), are each at least that drug's $\delta$.
+
+Study D keeps only a drug that the screen carried forward. Inside ethambutol, a development pseudo-target enters the confirmatory mean only when its own ceiling gain is at least $0.005$ and at least one of attenuation headroom or SSX gain is at least $0.005$. Lineage L1 rows that pass are descriptive and stay out of the primary mean. Fold L2 is excluded for ethambutol, because its pseudo-targets failed the ceiling part of that rule. The outer held-out lineage of a fold is never sampled.
+
+Draws of $k\in\{10,25,50,100\}$ isolates are taken uniformly from the target lineage inside the source fold. A draw is kept only if it has at least two resistant and two susceptible isolates. The evaluation rows are the other isolates of that same source-side lineage. Seed 0 builds the editor pack. Seeds 1 to 20 are the reported draws. The primary comparison is $k=50$. For each seed, the study averages $\mathrm{Brier}(\text{strongest baseline})-\mathrm{Brier}(\text{editor})$ over the four confirmatory targets. The strongest baseline is the method with the lowest mean Brier at $k=50$, with ties broken by ascending name. Study D clears the bar only if that mean is at least $0.005$ and the percentile 95\% interval from 2,000 seed resamples, with seed 20261110, has a lower bound above 0. A 90\% interval inside $(-\delta,+\delta)$ is practical equivalence, not clearance. Other values of $k$ are secondary.
+
+\subsection{Exploratory Stage 8}
+
+Stage 8 is exploratory. It is not a registration, it does not change $\delta=0.005$, and it does not open a sealed file. The development pseudo-targets had already been used in Study D. Amendment A34 and the files \texttt{config/stage8.yaml} and \texttt{prereg/Stage8\_Plan.md} fixed the design before any Stage 8 fit.
+
+Selection uses outer fold L3 and confirmatory pseudo-targets L2 and L4, at $k=50$ and seeds 1 to 20. Lineage L1 on that fold is scored only as a descriptive check and is not used to pick an arm. The selection metric is the mean Brier over the two confirmatory targets, then the mean over those 20 seeds. A tie is broken by ascending arm name. Confirmation then scores exactly one arm, the selection winner, once on outer fold L4 and pseudo-targets L2 and L3, with the same $k$ and the same seeds, and with no retuning. Fold L4 is not used to choose the arm. Ethionamide and moxifloxacin were not run.
+
+Nine arms were eligible to win selection. Saerens EM adjusts the source probabilities by a prior fitted with expectation-maximisation on the $k$-set scores only \citep{saerens2002}. The shrunk intercept uses the target prevalence $(r_k + m\pi_{\mathrm{source}})/(k+m)$, where $m$ is the Beta method-of-moments strength of the source-lineage prevalences in that fold. L2-SP minimises log-loss on the $k$ labels plus $\lambda\|w-w_{\mathrm{source}}\|^2$, with the intercept left free \citep{li2018l2sp}. $\lambda$ is chosen from $\{0.01, 0.1, 1, 10, 100\}$ by inner cross-validation Brier on $k$. L2-SP was added beside the existing warm start. It does not replace that unanchored baseline. A Brier-only gate and a log-loss gate reuse the committed Study D editor proposals and drop the 10-bin expected-calibration-error veto, or replace the inner-loop Brier rule with log-loss. The target-informed editor is a new Grok 4.7 proposal from seed 0 of each selection target, packed from the first inner cross-validation training fold of that $k$ draw. Evaluation isolates are excluded from the pack. Seeds 1 to 20 then apply the same Study D acceptance rule, including the expected-calibration-error veto, and do not go back to the editor. An augmented-feature frozen-head arm adds, from source genotypes only, an \textit{embB} $\times$ Rv3806c product, an \textit{embB} $\times$ \textit{embA}-promoter product, a per-gene count of non-protected features, and a per-gene count of calls with allele frequency from 0.10 up to but not including 0.75, then refits the intercept on $k$. Safi and colleagues report that Rv3806c mutations had multiplicative effects with \textit{embB} mutations on ethambutol minimum inhibitory concentrations \citep{safi2013}. The opened abstract does not state an \textit{embB} $\times$ \textit{embA}-promoter interaction. That second product was still fit, and the citation does not cover it. An interval model is an $\ell_2$-penalised Gaussian interval likelihood, with strength 1, on the parsed UKMYC minimum-inhibitory-concentration bounds, mapped to $P(\mathrm{MIC}>4~\mathrm{mg/L})$. It is not the elastic net. LightGBM, version 4.7.0 in this run, is fit on source rows plus the $k$ rows with hyperparameters fixed in the Stage 8 configuration and not tuned on evaluation rows \citep{ke2017lightgbm}.
+
+A Group 1 and Group 2 scaling arm, and a within-lineage site check, were scored only as diagnostics. They could not win selection. The site check, inside a selection-fold target lineage, holds out each site with at least 30 isolates and at least 5 resistant isolates. Identity uses the source model. The comparison refits only the intercept on the other sites of the same lineage, so it uses more labels than a $k$ draw. Sites are not named.
+
+An arm beats the Stage 8 bar on confirmation only if its mean Brier is at least $0.005$ below the strongest of the twelve already scored Study D baselines on that same fold L4 slice. Those twelve baselines are not refit and are not re-ranked on fold L4 as a new race. Group-DRO and a hierarchical mixed model were not in the required arm list and were not fit. No open-weight audit of the editor was run.
+
+\subsection{Sealed-label custody}
+
+For each outer fold the custodian path writes a source directory for development and a sealed directory for the test lineage. Developers receive only the source directory of the fold they are working on. Files of a lineage that is a test lineage in that fold are not placed in that fold's development directory. The sealed directory is encrypted. The tooling uses age encryption to a single X25519 recipient, with a canary file, and a manifest of plaintext, old-ciphertext, and new-ciphertext hashes. The proposed custodian is A. Robert Singh, or a nominated laboratory member who does not develop models or prompts. Appointment and independent custody remain subject to Freeze 1.
+
+A re-seal step was run on 11 November 2026 after the user and Dr Singh approved that step, as recorded in the open-decisions file. The previous symmetric seal key was shredded with \texttt{shred -u -z -n 3} at 18:12:13 IST (Asia/Calcutta; 12:42:13 UTC) on that date. Custodian verification of the re-seal was recorded as passed, as reported by the custodian. An offline private-key backup is UNVERIFIED. Hash values from the re-seal manifest are not copied here, because a complete, checked extract of those hashes was not among the files opened for this manuscript. The outer evaluation script has not been run.
+
+\subsection{Metrics and uncertainty}
+
+The primary metric is the Brier score, $\frac{1}{n}\sum_i(p_i-y_i)^2$, averaged equally across confirmatory lineages or confirmatory pseudo-targets (macro-Brier in the protocol). A positive difference is always reported as the Brier of the comparator minus the Brier of the named method, so that a positive value favours the named method. Percentile 95\% intervals for Study D are taken from 2,000 bootstrap resamples of the 20 seeds. The 90\% interval is used only for the TOST equivalence rule. Stage 8 uses the same seed-resampled 95\% interval, and also reports a second interval that resamples the 20 seeds and, inside each resample, the two confirmatory targets. Stage 8 further reports a 10-bin Murphy decomposition of the Brier score into reliability, resolution, and uncertainty \citep{murphy1973}, together with AUROC and AUPRC. No result in this paper is a sealed-lineage confirmatory test.
+
+\section{Results}
+
+Every result in this section is a development-fold, source-side pseudo-target result. No sealed file was opened. The output records for Study D set \texttt{sealed\_files\_opened} to false. No number below is a confirmatory held-out result, and none is a clinical claim. Figure~\ref{fig:design} summarises the design and marks the sealed path as not taken.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\sffamily\small,
+  box/.style={draw, rounded corners=2.5pt, align=center, inner sep=6pt, text width=3.55cm, minimum height=1.35cm},
+  sealed/.style={box, draw=black!70, densely dashed, fill=gray!8},
+  done/.style={box, fill=blue!6},
+  null/.style={box, fill=red!6},
+  lead/.style={box, fill=green!8},
+  arr/.style={-{Latex[length=2mm]}, thick, black!70},
+  lab/.style={font=\sffamily\scriptsize\itshape, text=black!60}
+]
+\node[done] (data) {CRyPTIC v3.4.1\\cohort, lineages L1 to L4};
+\node[done, right=0.55cm of data] (folds) {Leave-one-lineage-out\\L2, L3, L4 as source folds.\\L1 is descriptive only};
+\node[sealed, right=0.55cm of folds] (seal) {Sealed outer lineage\\Encrypted with age\\(X25519). Not opened};
+\node[null, below=1.05cm of data] (ab) {Studies A and B\\Rifampicin, isoniazid\\Headroom veto fired};
+\node[null, right=0.55cm of ab] (s5) {Stage 5 ceiling (G0)\\failed for both drugs.\\No Study C method run};
+\node[lead, right=0.55cm of s5] (s6) {Stage 6 screen\\Ethambutol carried.\\ETH and MXF failed a gate};
+\node[done, below=1.05cm of ab] (sd) {Study D, ethambutol\\$k\in\{10,25,50,100\}$ labels\\on source-side pseudo-targets};
+\node[done, right=0.55cm of sd] (cmp) {Equal-information methods:\\LLM editor, frozen-head\\intercept refit, E1 to E5, adapters};
+\node[lead, right=0.55cm of cmp] (out) {Dev result at $k=50$:\\practical equivalence.\\Editor adds no measurable gain};
+\draw[arr] (data) -- (folds);
+\draw[arr] (folds) -- (seal);
+\draw[arr] (folds) -- (s5.north);
+\draw[arr] (folds) -- (ab.north);
+\draw[arr] (ab) -- (s5);
+\draw[arr] (s5) -- (s6);
+\draw[arr] (s6) -- (out.north);
+\draw[arr] (ab) -- (sd);
+\draw[arr] (sd) -- (cmp);
+\draw[arr] (cmp) -- (out);
+\node[lab, below=0.12cm of seal] {Pending Freeze 1 and a one-time outer run};
+\end{tikzpicture}%
+}
+\caption{Study design. Development used only source-side data of folds L2, L3, and L4, with one source lineage held out at a time as a pseudo-target. Studies A and B, and the Stage~5 ceiling, closed rifampicin and isoniazid before any editor claim. Stage~6 carried only ethambutol into Study~D. An exploratory Stage~8 follow-up, reported below, reused those same development pseudo-targets and did not open the sealed path. The dashed box is the sealed outer lineage. That path has not been taken.}
+\label{fig:design}
+\end{figure}
+
+\subsection{Studies A and B were not tested}
+
+On six eligible rifampicin pseudo-targets and nine eligible isoniazid pseudo-targets, the median greedy-oracle gain in the common action space was $0.001134$ for rifampicin and $0.002474$ for isoniazid, against $\delta=0.005$ (Table~\ref{tab:ab-veto}). Under AP-4, H1-RIF and H1-INH are labelled ``insufficient headroom; hypothesis not tested.'' Family A is empty for Holm correction. A width-50 beam search moved only three of fifteen rows, by at most $0.000012$, and did not change the call. One non-confirmatory isoniazid point, fold\_L4 held against L1, had an oracle gain of $0.006678$, above $\delta$. The veto uses the median, and L1 is not a confirmatory outer target.
+
+Study B's own veto, AP-11, used 50 pre-registered support draws at $n=50$ isolates on the same pseudo-targets. The median of the per-target mean oracle gains was $0.000896$ for rifampicin and $0.002646$ for isoniazid, again below $\delta$. H2 was therefore also labelled insufficient headroom, and no sealed Study B run is required. On the same draws, an intercept-only recalibration on 50 labels (arm F1) increased the query-set Brier score on average in every fold. A ridge warm-start update changed the Brier score by less than $0.001$ on average. Adding E3 edits to that update contributed nothing further on these draws. The LLM editor given support-set counts ($L_k$) was not run in Study B.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Headroom vetoes for Studies A and B on development pseudo-targets. $\delta=0.005$. Gains are Brier reductions relative to the unedited model. Full-precision medians are $0.0011341762760920318$ and $0.002473586841962201$ (Study A) and $0.0008958454699072931$ and $0.002645683528951527$ (Study B).}
+\label{tab:ab-veto}
+{\footnotesize\setlength{\tabcolsep}{4pt}\begin{tabular}{llrccc}
+\toprule
+Study & Drug & Pseudo-targets & Median oracle gain & $\delta$ & Outcome \\
+\midrule
+A (zero labels) & Rifampicin & 6 & 0.001134 & 0.005 & Insufficient headroom \\
+A (zero labels) & Isoniazid & 9 & 0.002474 & 0.005 & Insufficient headroom \\
+B ($n=50$ labels) & Rifampicin & 6 & 0.000896 & 0.005 & Insufficient headroom \\
+B ($n=50$ labels) & Isoniazid & 9 & 0.002646 & 0.005 & Insufficient headroom \\
+\bottomrule
+\end{tabular}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Sealed files were not opened. The Study A median is the median greedy-oracle gain in the common action space. The Study B median is the median, over pseudo-targets, of the mean oracle gain across 50 support draws.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{The target-trained ceiling failed for rifampicin and isoniazid}
+
+Stage 5 asked whether a model of the same family, trained on the pseudo-target itself by 5-fold 12-SNP-cluster cross-fitting, beat B0 by at least $\delta$ on the median. The median ceiling gain was $0.000682$ for rifampicin and $0.003584$ for isoniazid. Gate G0 therefore failed for both drugs, and no Study C method was run. Three individual isoniazid pseudo-targets exceeded $\delta$ (gains $0.007343$, $0.006847$, and $0.005891$). Those three points have no confidence interval in the frozen plan, one of them is the non-confirmatory L1 target, and none of them changes the median gate. On five of fifteen rows the target-trained cross-fit had a higher Brier score than the source-trained model, so the ceiling is a reference, not a strict upper bound.
+
+\subsection{Stage 6 carried only ethambutol}
+
+Ten drugs met the pre-committed count rule and were scored on the ceiling, attenuation, and SSX gates (Table~\ref{tab:stage6}). Ethambutol was the only drug carried forward. Its median ceiling gain was $0.008505$, its median attenuation headroom was $0.005042$, and its median SSX gain was $0.009788$, all against $\delta=0.005$, on nine pseudo-targets. Ethionamide passed the SSX gate (median $0.006760$) and failed the ceiling gate (median $0.003851$), so it was not carried. Moxifloxacin passed the ceiling gate (median $0.006401$) and failed both headroom gates (attenuation $0.001757$, SSX $0.001256$). Rifampicin and isoniazid were not refit in this screen. They remain the Study A and Study B nulls.
+
+A zero-label editor was still called on the three fold\_L4 ethambutol pseudo-targets after the prompts had been hashed and committed. The median gain versus identity was $-0.002642$, and the median gain versus E3 was $-0.010299$. The realised zero-label edits therefore did not beat identity or E3, even though the ethambutol oracle had cleared the headroom gate. That result is a development check, not a Study D result.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Stage 6 headroom screen, median gains by drug. $\delta=\max(0.005,\ 0.05\times{}$ the median unedited source Brier$)$. A drug is carried only when the median ceiling gain, and the median in at least one action space, are each at least $\delta$.}
+\label{tab:stage6}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrcrcrc}
+\toprule
+Drug & $n$ & $\delta$ & Ceiling & G0 & Attenuation & Att.\ gate & SSX & Carried \\
+\midrule
+Amikacin & 9 & 0.005 & 0.000100 & No & 0.000094 & No & 0.000580 & No \\
+Bedaquiline & 6 & 0.005 & 0.000592 & No & 0.000278 & No & 0.001002 & No \\
+Clofazimine & 9 & 0.005 & 0.003864 & No & 0.001980 & No & 0.002332 & No \\
+Delamanid & 9 & 0.005 & 0.000371 & No & 0.000089 & No & 0.000289 & No \\
+Ethambutol & 9 & 0.005 & 0.008505 & Yes & 0.005042 & Yes & 0.009788 & Yes \\
+Ethionamide & 9 & 0.005317 & 0.003851 & No & 0.004169 & No & 0.006760 & No \\
+Kanamycin & 9 & 0.005 & $-0.002291$ & No & 0.000155 & No & 0.000773 & No \\
+Levofloxacin & 9 & 0.005 & 0.002131 & No & 0.000887 & No & 0.001218 & No \\
+Linezolid & 7 & 0.005 & $-0.000026$ & No & 0.000006 & No & 0.000251 & No \\
+Moxifloxacin & 9 & 0.005 & 0.006401 & Yes & 0.001757 & No & 0.001256 & No \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Medians are rounded to six decimal places from \texttt{outputs/stage6/gates.json} as reported in the Stage 6 report. $n$ is the number of scored pseudo-targets. L1 rows are non-confirmatory and are included in these medians.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Study D confirmatory targets}
+
+The inclusion rule left four confirmatory ethambutol pseudo-targets and two descriptive L1 targets (Table~\ref{tab:targets}). Fold L2 was excluded. The held-out outer lineage was never sampled.
+
+\begin{table}[t]
+\centering
+\begin{threeparttable}
+\caption{Ethambutol pseudo-targets considered for Study D, with ceiling, attenuation, and SSX gains copied from the Stage 6 ethambutol file. Confirmatory rows enter the primary mean. Descriptive L1 rows do not.}
+\label{tab:targets}
+\begin{tabular}{llrrrrr}
+\toprule
+Role & Fold / lineage & $n$ & Resistant & Ceiling & Attenuation & SSX \\
+\midrule
+Confirmatory & L3 / L2 & 3832 & 1035 & 0.009670 & 0.005042 & 0.008788 \\
+Confirmatory & L3 / L4 & 5423 & 762 & 0.019607 & 0.011342 & 0.012939 \\
+Confirmatory & L4 / L2 & 3832 & 1035 & 0.008568 & 0.002570 & 0.005890 \\
+Confirmatory & L4 / L3 & 785 & 162 & 0.014029 & 0.013794 & 0.017928 \\
+Descriptive & L3 / L1 & 538 & 71 & 0.005418 & 0.005271 & 0.010403 \\
+Descriptive & L4 / L1 & 538 & 71 & 0.008505 & 0.007919 & 0.012440 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Excluded ethambutol rows, not shown, are fold L2 against L1 (ceiling gain $0.003189$), L3 (ceiling gain negative), and L4 (ceiling gain negative).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Study D primary result: practical equivalence with the intercept refit}
+
+At the pre-registered primary of $k=50$, the strongest baseline on these draws was the frozen-head intercept refit. The estimand is the Brier score of that baseline minus the Brier score of the editor, averaged over the four confirmatory targets and then over seeds 1 to 20. The mean was $0.000057392070197206936$, reported here as $0.0000574$. The 95\% interval was $[-0.000060455497010789976, 0.00017251326933924284]$, or $[-0.0000605, 0.000173]$ at seven decimal places. The 90\% interval was $[-0.000045577403157294266, 0.00015621486314809695]$, or $[-0.0000456, 0.000156]$. The point is far below $0.005$, and the 95\% interval includes values below 0, so Study D does not clear the superiority bar. The 90\% interval lies inside $(-0.005, 0.005)$. That is practical equivalence with the frozen-head baseline, not clearance.
+
+On the 80 confirmatory $k=50$ draws, the acceptance rule kept no-edit on 66. The other 14 accepted one block. Across all 480 Study D draws, 349 kept no-edit. When no-edit is accepted, the editor \emph{is} the frozen-head fit: source coefficients unchanged, intercept refit on that draw's $k$ labels. The near-zero primary contrast is therefore the expected result of a procedure that usually declines to edit.
+
+\subsection{Brier scores by label budget}
+
+Table~\ref{tab:studyd-brier} reports the confirmatory mean Brier score of every method at $k=10$, $25$, $50$, and $100$, with percentile 95\% intervals over the 20 seeds. Figure~\ref{fig:brier} plots the same means and intervals, except for the warm-start adapter, which lies well above the other methods and would compress the scale.
+
+The editor and the frozen-head intercept refit overlap at every $k$. At $k=50$ their means are $0.093069$ and $0.093126$. At $k=100$ they are $0.092584$ and $0.092587$. The unedited identity model stays near $0.1027$ at every budget, as it must, because it does not use the $k$ labels. Relative to identity, both the editor and the frozen-head fit therefore improve by about $0.0096$ at $k=50$. Almost all of that improvement is already present in the intercept refit.
+
+The strongest baseline by $k$ was retraining on source plus $k$ labels at $k=10$, and the frozen-head intercept refit at $k=25$, $50$, and $100$. At $k=10$ the editor's mean Brier, $0.103281$, was higher than the retrain mean, $0.101643$. At $k=25$, $50$, and $100$ the editor's mean was lower than identity, E1 to E5, retrain, importance weights, Platt scaling, isotonic recalibration, and warm start, and it was not lower than the frozen head by $0.005$. Platt scaling approached the frozen-head fit as $k$ grew. Isotonic recalibration was worse at small $k$ and still slightly worse at $k=100$. Warm start was the worst method at every $k$ (mean $0.168596$ at $k=10$, falling only to $0.116612$ at $k=100$). Deterministic editors E1 to E5 stayed close to identity at every budget.
+
+On the descriptive L1 targets at $k=50$, which are not in the primary mean, the frozen-head mean Brier was $0.049281$ (95\% interval $0.048013$ to $0.050560$) and the editor mean was $0.049535$ ($0.048269$ to $0.050777$). The editor was not better than the intercept refit on those targets either.
+
+A descriptive, non-confirmatory check of the same Grok editor on five fold\_L4 rifampicin and isoniazid pseudo-targets, reported earlier under AP-12, is consistent with this pattern. Differences from identity were all below $0.001$. E3 had a lower Brier score than the editor on both rifampicin targets. Arms L and X1, which differ in whether coefficients are shown, returned identical edits on all five of those packs.
+
+\begin{table}[p]
+\centering
+\begin{threeparttable}
+\caption{Study D confirmatory mean Brier scores, with percentile 95\% intervals over seeds 1 to 20. Each cell is the mean over seeds of the mean over the four confirmatory ethambutol pseudo-targets. The interval is shown on the second line of the cell. The bootstrap uses 2,000 resamples and seed 20261110. Primary $k=50$. Lower is better.}
+\label{tab:studyd-brier}
+\setlength{\tabcolsep}{3.2pt}
+{\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & $k=10$ & $k=25$ & $k=50$ & $k=100$ \\
+\midrule
+LLM editor & 0.103281 & 0.096411 & 0.093069 & 0.092584 \\
+ & {[}0.098575, 0.107798{]} & {[}0.094529, 0.098398{]} & {[}0.091916, 0.094381{]} & {[}0.091776, 0.093518{]} \\
+\addlinespace
+Frozen-head intercept refit & 0.103282 & 0.096418 & 0.093126 & 0.092587 \\
+ & {[}0.098575, 0.107799{]} & {[}0.094535, 0.098406{]} & {[}0.092003, 0.094376{]} & {[}0.091789, 0.093516{]} \\
+\addlinespace
+Platt scaling on $k$ & 0.105600 & 0.098340 & 0.094327 & 0.092588 \\
+ & {[}0.101181, 0.110126{]} & {[}0.096848, 0.099915{]} & {[}0.092951, 0.095696{]} & {[}0.091768, 0.093466{]} \\
+\addlinespace
+Isotonic recalibration on $k$ & 0.119618 & 0.105504 & 0.097576 & 0.093267 \\
+ & {[}0.115066, 0.123802{]} & {[}0.102844, 0.108347{]} & {[}0.095655, 0.099618{]} & {[}0.092184, 0.094419{]} \\
+\addlinespace
+Importance reweighting & 0.104269 & 0.098024 & 0.095061 & 0.095016 \\
+ & {[}0.102153, 0.106566{]} & {[}0.096460, 0.099586{]} & {[}0.094125, 0.096034{]} & {[}0.094150, 0.095885{]} \\
+\addlinespace
+Retrain on source plus $k$ & 0.101643 & 0.097963 & 0.096109 & 0.094359 \\
+ & {[}0.100728, 0.102492{]} & {[}0.097013, 0.098938{]} & {[}0.095483, 0.096752{]} & {[}0.093517, 0.095258{]} \\
+\addlinespace
+E2 & 0.102032 & 0.101747 & 0.102002 & 0.101842 \\
+ & {[}0.101900, 0.102144{]} & {[}0.101459, 0.102006{]} & {[}0.101789, 0.102209{]} & {[}0.101287, 0.102325{]} \\
+\addlinespace
+E1 & 0.102386 & 0.102109 & 0.102358 & 0.102216 \\
+ & {[}0.102254, 0.102497{]} & {[}0.101827, 0.102361{]} & {[}0.102145, 0.102564{]} & {[}0.101679, 0.102687{]} \\
+\addlinespace
+E5 & 0.102704 & 0.102310 & 0.102632 & 0.102172 \\
+ & {[}0.102572, 0.102816{]} & {[}0.101805, 0.102676{]} & {[}0.102421, 0.102835{]} & {[}0.101313, 0.102896{]} \\
+\addlinespace
+E3 & 0.102704 & 0.102417 & 0.102651 & 0.102507 \\
+ & {[}0.102572, 0.102816{]} & {[}0.102124, 0.102678{]} & {[}0.102439, 0.102854{]} & {[}0.101943, 0.102993{]} \\
+\addlinespace
+E4 & 0.102704 & 0.102535 & 0.102651 & 0.102873 \\
+ & {[}0.102572, 0.102816{]} & {[}0.102331, 0.102737{]} & {[}0.102439, 0.102854{]} & {[}0.102457, 0.103291{]} \\
+\addlinespace
+Identity (no $k$ labels) & 0.102704 & 0.102545 & 0.102674 & 0.102907 \\
+ & {[}0.102572, 0.102816{]} & {[}0.102333, 0.102750{]} & {[}0.102460, 0.102881{]} & {[}0.102475, 0.103335{]} \\
+\addlinespace
+Warm start on $k$ & 0.168596 & 0.150418 & 0.132971 & 0.116612 \\
+ & {[}0.162931, 0.175532{]} & {[}0.147965, 0.153094{]} & {[}0.130500, 0.135425{]} & {[}0.115105, 0.118129{]} \\
+\bottomrule
+\end{tabular}
+}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY. Sealed files were not opened. Source: \texttt{outputs/stage7/studyd\_results.json}, time-stamped 23:18:51 IST (Asia/Calcutta) on 11 November 2026. The strongest baseline is retrain at $k=10$ and the frozen-head intercept refit at $k=25$, $50$, and $100$.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/brier_vs_k.pdf}
+\caption{Confirmatory mean Brier score as a function of the number of target-lineage labels, $k$, for Study D ethambutol pseudo-targets. Points are means over seeds 1 to 20 of the mean over the four confirmatory targets. Vertical bars are percentile 95\% intervals from 2,000 seed resamples. Panel A shows the LLM editor and the equal-label statistical adapters, together with the unedited identity model. The editor and the frozen-head intercept refit overlap at every $k$. Panel B shows the same editor against deterministic editors E1 to E5 and identity, on a tighter vertical scale. The warm-start adapter is omitted from both panels because its means (0.168596, 0.150418, 0.132971, and 0.116612) lie well above the other methods; those values are in Table~\ref{tab:studyd-brier}. All values are development-fold results. Sealed files were not opened.}
+\label{fig:brier}
+\end{figure}
+
+\clearpage
+\subsection{Exploratory Stage 8}
+
+This subsection is labelled EXPLORATORY. Every number in it comes from development-fold pseudo-targets that Study D had already used. It is not a registration, it does not change $\delta=0.005$, and it does not reopen the sealed outer labels. The output records set \texttt{sealed\_files\_opened} to false. Ethionamide and moxifloxacin were not run.
+
+\subsubsection{Checks on the Study D development numbers}
+
+Fold L3's lineage 2 evaluation set and fold L4's lineage 2 evaluation set are the same 3,832 isolates. The $k=50$ draws are not the same draws. The mean number of shared isolate identifiers across the 20 paired seeds is 0.4. The four-target Study D macro-average therefore gives lineage 2 two of the four slots. A lineage-deduplicated macro mean, which averages the two lineage-2 Brier scores first and then averages that value with the remaining confirmatory targets, is reported in Table~\ref{tab:studyd-pertarget}. At $k=50$ the deduplicated editor mean is $0.090562$ (95\% interval $0.089391$ to $0.091783$) and the deduplicated frozen-head mean is $0.090558$ (95\% interval $0.089416$ to $0.091702$). The four-target editor mean remains $0.093069$, which matches the committed Study D mean.
+
+An expected-calibration-error-alone veto means that some candidate strictly improved inner cross-validation Brier, every such candidate worsened 10-bin expected calibration error, and the gate kept no-edit. At the Study D primary of $k=50$ that event occurred on 1 of 80 confirmatory draws. For $k$ at most 50 it occurred on 1 of 240 draws. At $k=100$ it occurred on 12 of 80. The Study D count of 66 no-edit decisions out of 80 at $k=50$ is a different event. Most no-edit decisions were not expected-calibration-error-alone vetoes.
+
+\begin{table}[ht]
+\centering
+\begin{threeparttable}
+\caption{Study D confirmatory ethambutol Brier scores at $k=50$, by pseudo-target, with a lineage-deduplicated mean that first averages the two lineage-2 scores. Intervals are percentile 95\% intervals over seeds 1 to 20. Lower is better.}
+\label{tab:studyd-pertarget}
+\setlength{\tabcolsep}{3.5pt}
+{\footnotesize
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Fold / lineage & $n$ & Editor & Frozen-head intercept & Identity \\
+\midrule
+L3 / L2 & 3832 & 0.098560 & 0.098465 & 0.103738 \\
+ &  & {[}0.096787, 0.100586{]} & {[}0.096691, 0.100500{]} & \\
+\addlinespace
+L3 / L4 & 5423 & 0.083287 & 0.083287 & 0.099072 \\
+ &  & {[}0.081724, 0.084923{]} & {[}0.081724, 0.084923{]} & \\
+\addlinespace
+L4 / L2 & 3832 & 0.102617 & 0.103198 & 0.100772 \\
+ &  & {[}0.100106, 0.105775{]} & {[}0.100800, 0.106154{]} & \\
+\addlinespace
+L4 / L3 & 785 & 0.087811 & 0.087554 & 0.107116 \\
+ &  & {[}0.085691, 0.090090{]} & {[}0.085583, 0.089683{]} & \\
+\midrule
+Four-target mean &  & 0.093069 & 0.093126 & 0.102674 \\
+Deduplicated mean &  & 0.090562 & 0.090558 & 0.102814 \\
+ &  & {[}0.089391, 0.091783{]} & {[}0.089416, 0.091702{]} & \\
+\bottomrule
+\end{tabular}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item DEV-ONLY, and a Stage 8 verification of the committed Study D $k=50$ numbers. Sealed files were not opened. Source: \texttt{outputs/stage8/verification.json}, time-stamped 00:42:17 IST (Asia/Calcutta) on 12 November 2026. The four-target editor mean matches the committed Study D file. Identity intervals are omitted for space; they are in that file.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsubsection{Selection on fold L3}
+
+Eligible arms were ranked by mean Brier on fold L3, targets L2 and L4, at $k=50$ and seeds 1 to 20 (Tables~\ref{tab:stage8-select} and~\ref{tab:stage8-murphy}). The winner was L2-SP, with mean Brier $0.089198$ (95\% interval $0.088048$ to $0.090440$). The target-informed Grok editor was eligible and did not win. Its mean Brier was $0.090323$ (95\% interval $0.089188$ to $0.091513$). The Group 1 and Group 2 scaling arm is a departure from the protection rule and was not eligible. The interval model was the worst eligible arm.
+
+On this same slice, the strongest of the twelve already scored Study D baselines was importance reweighting, at mean Brier $0.090605$. The difference Brier(importance reweighting) minus Brier(L2-SP) had mean $0.001408$. The 95\% interval over seeds was $-0.000083$ to $0.002815$. The interval that also resamples the two targets was $-0.000399$ to $0.003268$. The point is below $0.005$, and both intervals include values below 0.
+
+On the confirmatory selection draws, L2-SP chose $\lambda=100$ on 19 draws, $\lambda=0.01$ on 18 draws, and $\lambda=0.1$ on 3 draws. The Brier-only gate kept no-edit on all 20 L4 draws and on 15 of 20 L2 draws. The target editor kept no-edit on all 20 L4 draws. Empirical-Bayes strengths were method-of-moments throughout, with no fallback to $m=10$. LightGBM 4.7.0 ran. Descriptive lineage 1, which was not used to pick the arm, also ranked L2-SP first (mean Brier $0.047395$, 95\% interval $0.045950$ to $0.048805$), ahead of the target-informed editor at $0.048273$.
+
+\begin{table}[ht]
+\centering
+\begin{threeparttable}
+\caption{EXPLORATORY Stage 8 selection on fold L3, confirmatory targets L2 and L4, $k=50$, seeds 1 to 20. Values are mean Brier scores with percentile 95\% intervals over seeds. Lower is better. The Group 1 and Group 2 scaling arm and the augmented-feature identity model could not win selection.}
+\label{tab:stage8-select}
+\setlength{\tabcolsep}{4pt}
+{\footnotesize
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Arm & Role & Mean Brier & 95\% interval \\
+\midrule
+L2-SP & Eligible & 0.089198 & {[}0.088048, 0.090440{]} \\
+Target-informed editor & Eligible & 0.090323 & {[}0.089188, 0.091513{]} \\
+Group 1 and Group 2 scaling & Deviation & 0.090564 & {[}0.089525, 0.091649{]} \\
+Brier-only gate & Eligible & 0.090935 & {[}0.089903, 0.092012{]} \\
+Log-loss gate & Eligible & 0.090963 & {[}0.089934, 0.092043{]} \\
+Augmented-feature frozen head & Eligible & 0.090987 & {[}0.089915, 0.092100{]} \\
+Saerens EM & Eligible & 0.094983 & {[}0.092853, 0.097251{]} \\
+LightGBM on source plus $k$ & Eligible & 0.095582 & {[}0.095052, 0.096116{]} \\
+Shrunk intercept & Eligible & 0.096252 & {[}0.095637, 0.096956{]} \\
+Augmented-feature identity & Not eligible & 0.101081 & {[}0.100964, 0.101214{]} \\
+Interval MIC model & Eligible & 0.169464 & {[}0.169361, 0.169569{]} \\
+\midrule
+\multicolumn{4}{l}{\textit{Study D baselines already scored on this slice, not refit}} \\
+Importance reweighting & Baseline & 0.090605 & {[}0.089821, 0.091463{]} \\
+Frozen-head intercept refit & Baseline & 0.090876 & {[}0.089839, 0.091966{]} \\
+Platt scaling on $k$ & Baseline & 0.092111 & {[}0.090653, 0.093618{]} \\
+Isotonic recalibration on $k$ & Baseline & 0.094930 & {[}0.092489, 0.097614{]} \\
+Retrain on source plus $k$ & Baseline & 0.096084 & {[}0.095371, 0.096802{]} \\
+E2 & Baseline & 0.100531 & {[}0.100409, 0.100666{]} \\
+E1 & Baseline & 0.100956 & {[}0.100834, 0.101091{]} \\
+E5 & Baseline & 0.101320 & {[}0.101189, 0.101451{]} \\
+E3 & Baseline & 0.101359 & {[}0.101244, 0.101479{]} \\
+E4 & Baseline & 0.101359 & {[}0.101244, 0.101479{]} \\
+Identity (no $k$ labels) & Baseline & 0.101405 & {[}0.101283, 0.101539{]} \\
+Warm start on $k$ & Baseline & 0.128687 & {[}0.124756, 0.132927{]} \\
+\bottomrule
+\end{tabular}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item EXPLORATORY and DEV-ONLY. Sealed files were not opened. Source: \texttt{outputs/stage8/selection.json}, time-stamped 00:46:17 IST (Asia/Calcutta) on 12 November 2026. The selection winner is L2-SP.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\begin{threeparttable}
+\caption{EXPLORATORY Stage 8 selection metrics on the same fold L3 slice: a 10-bin Murphy decomposition of the Brier score, AUROC, and AUPRC. Values are means over seeds 1 to 20.}
+\label{tab:stage8-murphy}
+\setlength{\tabcolsep}{3.8pt}
+{\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Arm & Reliability & Resolution & Uncertainty & AUROC & AUPRC \\
+\midrule
+L2-SP & 0.007455 & 0.076980 & 0.158921 & 0.872471 & 0.697036 \\
+Target-informed editor & 0.008836 & 0.077208 & 0.158921 & 0.872031 & 0.693734 \\
+Group 1 and Group 2 scaling & 0.008416 & 0.076541 & 0.158921 & 0.871602 & 0.692371 \\
+Brier-only gate & 0.008906 & 0.076670 & 0.158921 & 0.871637 & 0.692792 \\
+Log-loss gate & 0.008914 & 0.076650 & 0.158921 & 0.871623 & 0.692743 \\
+Augmented-feature frozen head & 0.009246 & 0.076900 & 0.158921 & 0.869843 & 0.698245 \\
+Saerens EM & 0.012303 & 0.075822 & 0.158921 & 0.871681 & 0.692954 \\
+LightGBM on source plus $k$ & 0.010552 & 0.073654 & 0.158921 & 0.868142 & 0.665287 \\
+Shrunk intercept & 0.013767 & 0.076134 & 0.158921 & 0.871681 & 0.692954 \\
+Augmented-feature identity & 0.017006 & 0.073969 & 0.158921 & 0.869843 & 0.698245 \\
+Interval MIC model & 0.061505 & 0.050766 & 0.158921 & 0.788649 & 0.590670 \\
+\bottomrule
+\end{tabular}}
+\begin{tablenotes}[flushleft]\footnotesize
+\item EXPLORATORY and DEV-ONLY. Source: \texttt{outputs/stage8/selection.json}, same stamp as Table~\ref{tab:stage8-select}. Uncertainty is identical across arms because it depends only on the evaluation labels.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+\subsubsection{Confirmation on fold L4}
+
+The selected arm, L2-SP, was scored once on fold L4, targets L2 and L3, and was not retuned. Its mean Brier was $0.09361963581974628$, reported here as $0.093620$. The 95\% interval over seeds was $[0.091340, 0.096155]$. The interval that also resamples the two targets was $[0.090149, 0.097307]$. Reliability was $0.008544$, resolution $0.094980$, uncertainty $0.180630$, AUROC $0.917705$, and AUPRC $0.776189$.
+
+The strongest of the twelve Study D baselines on this confirmation slice was the frozen-head intercept refit, at mean Brier $0.09537617479397312$, reported here as $0.095376$. The difference Brier(frozen head) minus Brier(L2-SP) had mean $0.00175653897422684$, reported here as $0.001757$. The 95\% interval over seeds was $[0.000678, 0.002885]$. The interval that also resamples the two targets was $[0.000497, 0.003146]$. The pre-committed confirmation flag \texttt{beats\_delta} is false.
+
+No arm beats the strongest equal-information baseline by at least $\delta=0.005$. The confirmation difference is positive and its 95\% interval lies above 0, and the whole interval lies below $0.005$. That is a small within-development difference, not clearance of the Study D bar. Stage 8 confirmation outputs do not include a per-target breakdown of L2-SP on fold L4, so that split is not reported here.
+
+\subsubsection{Site check on fold L3}
+
+The site check is not a $k$-label method and was not eligible. Table~\ref{tab:stage8-site} reports $n$-weighted Brier scores. In each lineage the other-sites intercept, which uses more labels than a $k$ draw, had a lower $n$-weighted Brier than identity. Sites are not named.
+
+\begin{table}[ht]
+\centering
+\begin{threeparttable}
+\caption{EXPLORATORY site check on fold L3. A site enters the check if it has at least 30 isolates and at least 5 resistant isolates. Brier scores are weighted by site size $n$. Identity uses the source model. The comparison refits only the intercept on the other sites of the same lineage.}
+\label{tab:stage8-site}
+\begin{tabular}{lrrrr}
+\toprule
+Lineage & Sites & Isolates & Identity Brier & Other-sites intercept Brier \\
+\midrule
+L1 & 3 & 245 & 0.089107 & 0.080858 \\
+L2 & 9 & 3823 & 0.103918 & 0.101134 \\
+L4 & 9 & 5270 & 0.101293 & 0.083547 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}[flushleft]\footnotesize
+\item EXPLORATORY and DEV-ONLY. Sealed files were not opened. Source: \texttt{outputs/stage8/verification.json}, same stamp as Table~\ref{tab:studyd-pertarget}. Isolate counts are the sums of the listed site sizes in that file.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\FloatBarrier
+\section{Discussion}
+
+The development results support a plain conclusion. For rifampicin and isoniazid, a catalogue-protected penalised logistic model already transfers across the major lineages in this cohort with little remaining Brier error in the part of the model an editor is allowed to change. The pre-registered oracles said so, and the gates closed Studies A and B. For ethambutol, where the Stage 6 screen found headroom, a few labels from the target lineage do improve the Brier score. They do so almost entirely by refitting the intercept. A frozen LLM that proposes bounded coefficient multipliers, and that is allowed to decline to edit, adds nothing measurable beyond that intercept update. The 90\% interval at $k=50$ lies inside $\pm 0.005$, which is the pre-registered definition of practical equivalence with the strongest baseline. Study D is a negative result on that bar.
+
+That finding is easier to understand once the acceptance rule is taken seriously. The editor kept no-edit on 66 of 80 confirmatory draws at the primary budget, and on 349 of 480 draws overall. In those cases the scored editor is the frozen-head fit. The comparison is then a comparison of a method with itself, plus a minority of draws in which one block was accepted and did not move the mean by a scientifically interesting amount. This is what a conservative, calibration-preserving acceptance rule is for. It is also why a narrative that ``the editor beat identity'' would be misleading. The editor beats identity at $k\ge 25$ because the intercept is refit, not because the proposed weights do useful work.
+
+An exploratory Stage 8 round then asked whether other equal-label updates could clear the same $\delta$ on a held-back development fold. They could not. L2-SP, which retrains on the $k$ labels while penalising distance from the source coefficients, was the selection winner and beat the frozen-head intercept refit on the confirmation slice by $0.001757$. The 95\% interval lies above 0 and entirely below $0.005$. That is a real but small within-development gain, not clearance of the pre-registered margin. The target-informed Grok editor was given those same $k$ labels at proposal time and still did not win selection. The existing warm start, which has no such anchor, remained the weakest Study D baseline on both the selection slice and the confirmation slice.
+
+The four-target Study D mean also needs a cautious reading. The two lineage-2 evaluation sets are the same 3,832 isolates, so that mean gives lineage 2 twice the weight of each other confirmatory target. The lineage-deduplicated means of the editor and the frozen-head fit agree to five decimal places ($0.090562$ and $0.090558$). The Stage 8 confirmation itself averages fold L4 targets L2 and L3, so it does not repeat that double weighting.
+
+The result sits next to prior art rather than against it. BIG-TB already showed that leave-one-major-lineage-out AUCs for rifampicin and isoniazid can remain high \citep{tasmin2026bigtb}. The WHO catalogues already document strong Group 1 and Group 2 sensitivity by lineage for those drugs \citep{who2026catalogue3}. WeightLoop already showed that an LLM-written editor can improve a biological predictor relative to identity, and that it often does not beat a full refit on the same labels \citep{li2026weightloop}. MuseAMR already showed that tuberculosis resistance models can be adapted with few labelled isolates, by fine-tuning a deep network rather than by editing logistic coefficients \citep{liu2026museamr}. The increment here is the controlled comparison: a catalogue-protected logistic editor, equal information, a Brier and calibration gate, sealed lineage folds, and a pre-registered willingness to report a null. On the development data, that comparison says that the cheap intercept refit is enough, and that an anchored few-label retrain can add only a little more, still less than $\delta$.
+
+The same gates also prevented selective reporting. Several development observations could have been presented, out of context, as support for LLM editing: a lower Brier than identity on three of five rifampicin and isoniazid fold\_L4 packs; an isoniazid L1 oracle gain above $\delta$; three isoniazid ceiling gains above $\delta$; and, in Study D, a small mean advantage of the editor over identity and over E1 to E5. Under the pre-registered rules, each of those observations is either below the median veto, non-confirmatory, smaller than $\delta$, or already explained by the intercept refit. A gated null is the result.
+
+The lower Brier after a $k$-label intercept update is an association on these development draws. It is not evidence that the intercept is a causal parameter of resistance, and it is not evidence that the same update will hold on sealed outer lineages or in a new cohort. Site and lineage are partly confounded, and WHO grades were learned in part from labels that overlap this cohort, so absolute performance is optimistic. The paper does not claim that lineage signal should always be removed, and it does not claim that any variant causes or does not cause resistance.
+
+\section{Limitations}
+
+The sealed outer held-out evaluation has not been run. Freeze 1 has not been signed. Every numerical result in this paper is a development-fold pseudo-target result. A preprint or a registered-report-style manuscript can be written on that basis. A journal reviewer can reasonably ask for the one-time outer run, and that run should be executed only after sign-off, once, with the frozen script.
+
+Stage 8 reused the same development pseudo-targets that Study D had already scored. Its confirmation fold is a second look at isolates that were already used in the Study D primary mean. Those Stage 8 numbers are exploratory. They are not an independent replication, and they are not a sealed outer result.
+
+The four-target Study D mean counts the same 3,832 lineage-2 isolates twice, once in fold L3 and once in fold L4. The lineage-deduplicated mean is a descriptive correction of that weighting. It was not the pre-registered primary estimand.
+
+The outer lineages are not independent of development. Each of L2, L3, and L4 has already served as a pseudo-target in other folds, on the same isolates. Any later outer run is a pre-registered re-estimation with a different training set, not independent validation.
+
+WHO and CRyPTIC circularity cannot be removed inside this cohort. Absolute performance of any grade-using model, including the apparent transfer of B0, is therefore optimistic. BIG-TB is also not independent of CRyPTIC.
+
+The editor is not a pinned artifact. Grok 4.7 has no recorded weight hash, no revision, no exposed temperature or seed, and an UNVERIFIED training cut-off. Another session can behave differently. Amendment AP-12 keeps this hosted session as the only editor. No open-weight audit was run. The temporal regrading audit (protocol outcome S4) was not run, because that audit is valid only if the cut-off precedes 30 October 2026.
+
+The custodian arrangement is only partly in place. A re-seal to an age X25519 recipient was performed, and the old symmetric key was shredded, with verification recorded as passed. An offline private-key backup is UNVERIFIED. The complete re-seal hash manifest was not copied into this manuscript. Independent custody still requires Freeze 1.
+
+Headroom was estimated by a greedy oracle, with a beam check that moved almost no Study A rows. A beam is still not an exhaustive search. In Study B, the regularisation parameter for the ridge update was selected on the same draws that were scored, which is optimistic for those descriptive arms, and the Study B ``room'' quantity was not computed because of a recorded loop-scoping defect. The Grok check on rifampicin and isoniazid covers five packs and has no interval estimates. Several protocol amendments still await guide sign-off. A published SNP-mask version was not pinned. The registry choice (OSF or a Git tag plus a Zenodo DOI) is still open.
+
+There is no external cohort. The endpoint is a research ECOFF-based binary phenotype, not clinical resistance. No clinical evaluation was performed. Residual error, especially among rifampicin-susceptible isolates that carry protected \textit{rpoB} variants, may include reference-standard noise. That possibility was not tested. The MuseAMR network was not reimplemented, so the frozen-head adapter is an analogue, not a reproduction. Leave-one-lineage-out on lineages 1 to 4 is the BIG-TB setup and is not a contribution of this study.
+
+Group-DRO and a hierarchical mixed model were not in the Stage 8 arm list and were not fit. The augmented-feature arm included an \textit{embB} $\times$ \textit{embA}-promoter product. Safi and colleagues support a multiplicative minimum-inhibitory-concentration effect of Rv3806c with \textit{embB}, and the opened abstract does not state that second interaction \citep{safi2013}. The Stage 8 confirmation file does not include a per-target breakdown of L2-SP on fold L4.
+
+\section{Conclusion}
+
+This paper reports a pre-registered, leakage-audited benchmark of a catalogue-protected LLM coefficient editor for \textit{M. tuberculosis} resistance prediction under leave-one-lineage-out folds. On development data, rifampicin and isoniazid had insufficient editorial headroom to test the original hypotheses. Ethambutol had headroom, and a few target-lineage labels reduced the Brier score. The reduction is already achieved by refitting the intercept on those labels. LLM weight edits add nothing measurable on top of that update. An exploratory Stage 8 round then selected L2-SP, an anchored few-label retrain. On a held-back development fold that arm gave a small further Brier gain, below the pre-registered margin of $0.005$. Study D remains a negative result. The sealed outer evaluation remains to be run, subject to Freeze 1 sign-off. Until that run exists, the result should be read as a development-stage, registered-report-style finding, not as a confirmed held-out result, and not as a clinical claim.
+
+\section*{Data and code availability}
+
+Phenotype and genotype source data are the CRyPTIC Consortium Dataset v3.4.1, available from Zenodo under a CC-BY 4.0 licence \citep{cryptic2026zenodo}. Analysis code, protocol text, amendment logs, development outputs, and the Study D and Stage 8 result files live in the project repository \texttt{nipun-gupta/tmp-7983f18cbb93bd4d} on branch \texttt{main}. Relevant tags include \texttt{studyd-plan} (inclusion rule, committed before any Study D fit), \texttt{studyd-dev-null} (Study D development result), \texttt{stage8-plan} (exploratory design, committed before any Stage 8 fit), and \texttt{stage8-exploratory} (commit \texttt{32e518ed}). The Study D numbers in this paper were taken from \texttt{outputs/stage7/studyd\_results.json}, with the Stage 6 gates from the committed Stage 6 report. Stage 8 numbers were taken from \texttt{outputs/stage8/selection.json}, \texttt{outputs/stage8/confirmation.json}, \texttt{outputs/stage8/verification.json}, and \texttt{prereg/Stage8\_Exploratory.md}. Sealed outer labels remain sealed and are not released with this manuscript. A public registry choice (OSF, or a Git tag plus a Zenodo DOI) has not yet been made.
+
+\section*{Author contributions}
+
+Nipun Gupta and Moksh Maheshwari designed the study under the draft protocol, wrote and ran the development analyses, and drafted the manuscript. A. Robert Singh supervised the project, is the proposed test custodian, and is the last author. Freeze 1 sign-off, which would make the protocol binding and would authorise the one-time outer run, has not been given at the time of writing.
+
+\section*{Acknowledgements}
+
+The authors thank A. Robert Singh for supervision of this major project. No message, request, or manuscript was sent to Dr Singh or to any third party in the preparation of this preprint file. The CRyPTIC Consortium produced the public dataset on which the work is based.
+
+\section*{Use of AI tools}
+
+The LLM editor evaluated in this study is a frozen Grok 4.7 session. It is part of the method, not an author. AI tools also assisted with analysis code and with drafting of this manuscript, under author supervision. An external LLM-based review of the Study D development result was used to choose exploratory Stage 8 checks and arms. That review is not a citation and is not a source of numerical results in this paper. Every numerical claim was checked against committed development outputs or against the sources named in the text. No AI system is listed as an author, and none meets the criteria for authorship.
+
+\section*{Competing interests}
+
+The authors declare that they have no competing interests.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

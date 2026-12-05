@@ -1,0 +1,251 @@
+# Amendments
+
+Protocol v2 is still a draft. Nothing here changes the primary endpoint, the value of δ, the margins, or H1/H2. Clarifications are marked as such. Every entry records an effect on sealed data of none.
+
+## A1. Stage 1 dev pilot ran before Freeze 1
+
+- **UTC:** 2026-11-10T17:48:43Z (the Stage 1 summary stamp). This entry was written 2026-11-10T18:24:05Z.
+- **IST:** 2026-11-10T23:18:43+05:30 (Stage 1 summary). Entry written 2026-11-10T23:54:05+05:30.
+- **What changed:** Nothing in the protocol text. This entry records that a development pilot was run before Freeze 1.
+- **Reason:** Protocol §1.2 places Freeze 1 before the pilot. Stage 1 ran the pilot while the protocol was still a draft and the Section 18 decisions were unset.
+- **Informed by dev pilot (fold_L4 source):** yes. The pilot is the event being recorded.
+- **Effect on sealed data:** none. The pilot read only `data/derived/folds/fold_L4/source/` (lineages L1–L3). No sealed file was decrypted. `unseal` was not called.
+
+What was seen, from `outputs/stage1/stage1_summary.json` and `STAGE1_REPORT.md` (DEV-ONLY, not a sealed-lineage result):
+
+- Role 1 pre-dedup counts matched the attached table for RIF and INH on L1–L4.
+- After subject de-duplication: RIF 11,203 isolates (R by lineage L1 119, L2 1,847, L3 370, L4 1,939); INH 11,517 (L1 163, L2 2,289, L3 405, L4 2,635).
+- On the fold_L4 source, RIF E3 macro-Brier was 0.039132 against B0 0.039509. INH E3 macro-Brier was 0.052232 against B0 0.046431. The E3 grid had no identity (no-edit) point.
+- Oracle ΔBrier on that source (L1, L2, L3): RIF 0.001009, 0.000929, 0.000997; INH 0.007306, 0.000377, 0.002326.
+- The stub language-model backend made no edits. No external model was called.
+- Genomic 12-SNP blocks were not computed. Confirmatory block counts were left UNKNOWN.
+
+## A2. The editor grid includes the identity edit
+
+- **UTC:** 2026-11-10T18:48:47Z
+- **IST:** 2026-11-11T00:18:47+05:30
+- **What changed:** E1, E2, E3, E4, E5, and the R2 scaffold now include an identity (no-edit) point. That point is eligible for the same inner-fold argmin as the other points. The grid uses protocol budgets B ∈ {5, 10, 20} and κ ∈ {0.1, 0.25, 0.5}. Thresholds stay {2, 3} and multipliers stay {0.5, 0}, the levels named in the Stage 1 configuration. R1 is drawn for 200 seeds at the budget of the selected E3 point. The S1 output includes L minus B0. The R2 scaffold has no distilled rubric, so its only point is the identity edit.
+- **Reason:** A grid with no no-edit point cannot select the unedited model when every edit is worse. Stage 1 ran only B = 10 and κ = 0.25. Adding the identity point is a parity correction. The numeric value of δ is unchanged, and so are the endpoint, the margins, and H1/H2.
+- **Informed by dev pilot (fold_L4 source):** yes. On that pilot every INH E3 point that was run had a higher macro-Brier than B0.
+- **Effect on sealed data:** none. The argmin reads fold_L4 source pseudo-targets only.
+
+## A3. Recipient sealing is added as tooling and is not applied to the real folds
+
+- **UTC:** 2026-11-10T19:10:53Z
+- **IST:** 2026-11-11T00:40:53+05:30
+- **What changed:** A second sealing path can encrypt to an X25519 public key. The outer runner now refuses to proceed unless a private-key path is supplied and the registered salted commitment matches. The symmetric seal of the real folds is unchanged.
+- **Reason:** The development side should be able to seal without holding a decryption key. The custodian who would hold the private key has not been named (open decision U1), so the real folds were not re-sealed and `data/custodian/seal.key` was not deleted. A retirement record with `deleted: false` was appended to `logs/key_retirement.jsonl`.
+- **Informed by dev pilot (fold_L4 source):** no. This is tooling, not a result of the pilot.
+- **Effect on sealed data:** none. No sealed file was read, rewritten, or deleted. Tests use throwaway keys.
+
+## A4. AP-1. WHO join semantics (clarification)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** clarification. Not a change to the endpoint, δ, the margins, or H1/H2.
+- **What changed:** Protein-coding rows in protein-level genes are matched at amino-acid level when the reference codon translates to the named amino acid and at least one listed genomic position lies in that codon. The match class is `amino_acid_level_match_codon_verified`. Position identity is required for nucleotide-level genes (the fabG1 coding region, furA, aftA), promoters, intergenic rows, indels, and rRNA. A collision that is resolvable by genome position and alternate base keeps the position-specific grade. An unresolved collision takes the most severe grade and is logged per isolate.
+- **Reason:** The workbook defines `variant` as an amino-acid name for protein-level genes, and it defines genomic position as the join key for indels, intergenic, and ribosomal rows. fabG1, furA, and aftA are the nucleotide-level exceptions.
+- **Informed by dev pilot (fold_L4 source / U3):** no. This is a label-free mapping audit.
+- **Effect on sealed data:** none.
+
+## A5. AP-2. What the veto statistic is (clarification)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off. The median rule is unchanged. δ is unchanged.
+- **What changed:** A pseudo-target is eligible when it has at least 100 resistant 12-SNP blocks. The two masks are both reported; they agree that RIF L1 fails that count. The veto statistic is H_oracle at the maximum over the (B, κ) grid, then the median over eligible pseudo-targets in folds L2, L3, and L4. L1-inclusive selection and 5-SNP blocks are labelled sensitivities. They are not the veto.
+- **Reason:** The protocol says "best achievable within the allowed grid" and does not drop L1 pseudo-targets that meet the count rule. The count rule itself was already pre-registered.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. Fold_L4 source counts showed RIF L1 at 87 resistant 12-SNP blocks.
+- **Effect on sealed data:** none.
+
+## A6. AP-3. One action space for every editor (comparator definition)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off.
+- **What changed:** The validator, E1–E5, R1, R2, the oracle, and the LLM backend share one action space. Group 4/5 and silent blocks may use {1, 0.75, 0.5, 0}. Group 3, unlisted, and pooled non-silent blocks may use {1, 0.75, 0.5} and may not use 0. Protected blocks may use {1} only. E3 gains a pre-specified Group 3/unlisted branch that uses the same annotation points at threshold + 1 and multipliers {0.75, 0.5}. That branch is added to the existing grid. Identity stays first. The grid's budgets, κ values, and Group 4/5 thresholds are not extended. The oracle is reported in this space and in the Stage 2 space (E3-style Group 4/5 only, including scale 0).
+- **Reason:** Equal-action comparison. An editor that can zero a Group 3 block is not the same comparator as one that cannot. Scale 0 on Group 3 or unlisted variants would treat them as neutral, which the protocol forbids.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The asymmetry was visible in the Stage 2 code, and the fold_L4 pilot showed an INH E3 null beside leftover oracle headroom. The justification recorded here is the parity rule. The INH number is the reason the change is marked as pilot-informed.
+- **Effect on sealed data:** none.
+
+## A7. AP-4. What happens if Family A is vetoed (U8)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc, pending guide sign-off. Written and committed before any U3 pilot output is computed or viewed.
+- **What changed:** If the pre-registered veto fires, Family A is labelled "insufficient headroom" and is not tested. θ, the TOST interval, and the safety co-primaries are still computed and reported as descriptive results. Study B (H2) becomes the lead confirmatory family, under its own pre-registered veto. Secondaries S3, S4, and S5 are reported as planned.
+- **Reason:** The consequence of a veto has to be fixed before the cross-fold headroom numbers exist. Deciding it afterwards would be a forking path.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The fold_L4 headroom figures were already below δ on most pseudo-targets. This entry does not use fold_L2 or fold_L3 labels.
+- **Effect on sealed data:** none.
+
+## A8. AP-5. Expectation statement for RIF (no rule change)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** expectation statement. No rule change.
+- **What changed:** Nothing in the decision rule. The pre-registered expectation is: RIF headroom is expected to fall short of δ. If RIF is tested anyway, a TOST equivalence result is uninformative about benefit. The informative RIF outputs are safety (no harm) and the S3 edit audit.
+- **Reason:** The greedy oracle on the fold_L4 source reaches about a fifth of δ. Equivalence inside ±δ would then be almost guaranteed unless an editor harms by a large amount, so it must not be written up as evidence that an editor helped.
+- **Informed by dev pilot (fold_L4 source / U3):** yes.
+- **Effect on sealed data:** none.
+
+## A9. AP-6. Relabel INH as the primary drug (considered and rejected)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** considered and rejected.
+- **What changed:** Nothing. RIF and INH stay symmetric under Holm. "Primary" is not reassigned.
+- **Reason:** The swap would not change a test, an α, or a decision. The only above-δ headroom seen so far is on INH L1, which is not a confirmatory outer target. Making the swap after seeing that number would be results-driven.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The rejection is informed by those figures.
+- **Effect on sealed data:** none.
+
+## A10. AP-7. Change δ or its floor (considered and rejected)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** considered and rejected.
+- **What changed:** Nothing. δ stays max(0.005, 0.05 × the unedited source pseudo-target Brier). The floor stays 0.005. The margins stay 0.02 and 0.01, still pending guide sign-off.
+- **Reason:** Changing δ after seeing the headroom would move the veto bar to fit the pilot.
+- **Informed by dev pilot (fold_L4 source / U3):** yes. The rejection is informed by those figures.
+- **Effect on sealed data:** none.
+
+## A11. AP-8. The editor model is a pinned local open-weights model
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** PROPOSED. Protocol §8.1 change, pending team and guide sign-off.
+- **What changed:** The primary editor model is `microsoft/Phi-4-mini-instruct` at revision `cfbefacb99257ffa30c83adab238a50856ac3083`. There is no hosted API arm. The optional replicate is `meta-llama/Llama-3.2-3B-Instruct` at `0cb88a4f764b7a12671c53f0838cd831a0843b95`. It is gated and is not downloaded here. R stays 5. Identical greedy runs are reported as a determinism check (Fleiss κ expected to be 1), not hidden. Budget is 0 USD and 0 INR. The CPU-hour cap of 72 is PROPOSED and is not derived from a benchmark.
+- **Reason:** The published training cutoff is June 2024 for public data, with training in November–December 2024, which is before the WHO 3rd-edition cutoff. The weights are MIT-licensed and small enough for CPU. A hosted free tier was rejected because its data-use terms and cutoff were not acceptable under the protocol.
+- **Informed by dev pilot (fold_L4 source / U3):** no. The choice is about cost, reproducibility, and the cutoff.
+- **Effect on sealed data:** none. Stage 3 calls the model only on synthetic packs.
+
+## A12. AP-9. The custodian scores frozen vectors (clarification of §5.2)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** clarification. Pending custodian consent. Not executed.
+- **What changed:** Nothing is re-sealed. The recorded plan is that every Study A edited coefficient vector, including an LLM edit, is produced on `source_k` and hashed at Freeze 2. The custodian's single run scores those frozen vectors on `sealed_k`. The custodian does not run an LLM.
+- **Reason:** Study A never shows target data to an arm. Scoring frozen vectors keeps held-out rows out of every prompt.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none. `seal.key` is not deleted. No fold is re-sealed.
+
+## A13. AP-10. Standard age replaces the custom recipient format (tooling)
+
+- **UTC:** 2026-11-10T19:52:21Z
+- **IST:** 2026-11-11T01:22:21+05:30
+- **Status:** tooling. Not applied to the real folds.
+- **What changed:** The recipient format to be used once a public key exists is standard `age`, not the custom LGAGE1 framing. The commitment salt will sit inside the encrypted payload. Transition steps are scripts that refuse to run until a custodian `age1` recipient is on file and a confirmation flag is passed. Those scripts are not run in Stage 3.
+- **Reason:** A custodian's `age-keygen` recipient is an `age1…` string. The custom framing cannot open it, and the custodian should be able to decrypt with an independent tool.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none.
+
+## A14. Prompt text states the per-block multipliers (clarification of AP-3)
+
+- **UTC:** 2026-11-10T20:23:30Z
+- **IST:** 2026-11-11T01:53:30+05:30
+- **Status:** clarification of AP-3. Not a new grid.
+- **What changed:** The system prompt and the task template now say that each block lists its own allowed multipliers, and that 0 is not offered for Group 3, unlisted, or pooled non-silent blocks. The task template no longer uses the word "lineage". An annotation-only template and a synthetic exemplar file were added. No CRyPTIC pack is sent to a model.
+- **Reason:** The shared action space is not the single set {1, 0.75, 0.5, 0}. The prompt has to say so, or a model will propose a multiplier the validator must reject.
+- **Informed by dev pilot (fold_L4 source / U3):** no.
+- **Effect on sealed data:** none.
+
+## A15. Study A outcome under AP-4, copied from the committed veto
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** record of the outcome already fixed by A7. AP-4 is not rewritten.
+- **What changed:** Nothing in the rule. The outcome is recorded: H1-RIF and H1-INH: insufficient headroom (median H_oracle 0.0011341762760920318 / 0.002473586841962201 < δ 0.005); not tested; θ, TOST and the safety co-primaries are to be reported descriptively from the deferred custodian run; Study B leads under its own veto; S3–S5 as planned.
+- **Reason:** A7 already stated the consequence. This entry copies the numbers from `outputs/stage3/veto.json` so the outcome sits next to the rule. The relayed medians 0.001134 and 0.002474 match that file once rounded.
+- **Informed by dev pilot / U3 / veto:** yes. The numbers are the veto. The rule is the one written before U3.
+- **Effect on sealed data:** none.
+
+## A16. AP-11. Study B veto quantity (clarification)
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** PROPOSED clarification, adopted provisionally for Freeze-1-rc2, pending guide sign-off. Written before any Study B number.
+- **What changed:** For each fold in {L2, L3, L4}, each drug, and each eligible pseudo-target (≥100 resistant 12-SNP blocks), take the pre-registered n = 50 support draws. The query is the pseudo-target minus the support blocks and their 12-SNP neighbours (other 12-SNP blocks that share the support block's 25-SNP block). H_oracle,B(draw) = Brier_Q(P_50(B0)) − Brier_Q(P_50(greedy oracle edit)), in the common action space, at the maximum over B ∈ {5, 10, 20} and κ ∈ {0.1, 0.25, 0.5}, with the greedy selection scored on query labels. H_oracle,B(P) is the mean over draws. The veto is the median of those means over eligible pseudo-targets, compared with δ = 0.005. n = 20 is descriptive. Room_B = H_oracle,B − H_F4, with the same 5th-percentile pooled lower-bound procedure as Stage 3. Pre-declared compute fallback, fixed before the timed dry run: the first 10 pre-registered seeds if that dry run projects more than 24 CPU-hours per drug.
+- **Reason:** Protocol §12.4 applies the headroom veto to each study, and §12.3 defined H_oracle for the zero-label setting. Study B needs the same rule stated for a support/query design before any Study B number exists.
+- **Informed by dev pilot / U3 / veto:** yes; clarification. No change to the endpoint, δ, the margins, or H1/H2.
+- **Effect on sealed data:** none.
+
+## A17. Beam-oracle results cannot change AP-4
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** pre-commitment. Written before the Stage 4 beam run.
+- **What changed:** Nothing in AP-4. Beam-oracle results are reliability diagnostics. They cannot alter AP-4's outcome.
+- **Reason:** A wider beam can only raise a lower bound on the in-grid oracle. Using that rise to reopen a veto that has already fired would be a forking path.
+- **Informed by dev pilot / U3 / veto:** yes. The commitment is about the veto that has already been recorded.
+- **Effect on sealed data:** none.
+
+## A18. Dev LLM and Study B work before Freeze 1 final
+
+- **UTC:** 2026-11-11T03:20:30Z
+- **IST:** 2026-11-11T08:50:30+05:30
+- **Status:** deviation, at the user's instruction of 11 Nov 2026.
+- **What changed:** Nothing in the protocol's custodian sequence. Development LLM runs and the Study B dev pilot proceed before Freeze 1 final. Custodian steps stay deferred. No sealed file is opened.
+- **Reason:** The user said not to wait for the custodian key, and to keep the held-out folds sealed.
+- **Informed by dev pilot / U3 / veto:** yes. The deviation is the decision to continue after the veto, not a change to the veto.
+- **Effect on sealed data:** none. `seal.key` stays in place.
+
+## A19. AP-12. Grok is the only editor; the open-weights model is dropped
+
+- **UTC:** 2026-11-11T03:41:23.050853+00:00
+- **IST:** 2026-11-11T09:11:23.050853+05:30
+- **Status:** PROPOSED, adopted provisionally for Freeze-1-rc2, pending guide sign-off. Written before any editor response.
+- **What changed:** The editor is Grok, the model running this agent. The observable strings are "You are an AI coding assistant, powered by Grok 4.7." and "You are Grok 4.7, a language model trained by SpaceXAI." No weight revision or file hash is available. The training cut-off is UNVERIFIED and is not guessed. AP-8 (local microsoft/Phi-4-mini-instruct @ cfbefacb99257ffa30c83adab238a50856ac3083, and the gated Llama-3.2-3B-Instruct replicate) is not the editor. No open-weights model is downloaded or run for a pack. The Stage 2/3 ban on hosted LLMs now applies to every hosted LLM except this Grok session. No other API is called and nothing is spent. Memorisation risk: CRyPTIC, WHO catalogues, and related papers may be in the training data, so an edit may not come from the pack alone. Reproducibility: there is no exposed temperature or seed, a second pass is fresh reasoning rather than a bit-exact rerun, and another session can differ.
+- **Procedure fixed here, before any editor output:** System and task templates in `config/prompts/` are unchanged. Exemplars are not added to the call. The pack is the Stage 3 whitelist (`features/llm_pack.py` `LLM_PACK_KEYS`) and nothing else. The output schema is the JSON object in the task template. Budget B = 10 and kappa = 0.25, the pre-specified `common_pair`. Validation is `parse_edit_json` plus `validate_and_apply` (grid, protected block, per-block multipliers, B, kappa). One schema repair is allowed and must be logged; a kappa or budget rejection is recorded and is not a reason to rewrite the prompt. Calls are one whole pack per eligible fold_L4 pseudo-target, for arms L and X1, not 20-block chunks. `chunk_blocks: 20` stays in the config as the dropped local-model setting and is not used. The primary score uses run 0 only. The repeat, fixed now, is `fold_L4/RIF/L2/L` run 1, and it is a determinism check, not a second chance at the score. The editor uses only the rendered pack text. Labels, Brier scores, oracle paths, and outcome files are not consulted while the edits are written. The validator and the scorer run only after those responses are logged.
+- **Reason:** The user said, verbatim, "Make Grok the only editor and drop the open model".
+- **Informed by dev pilot / U3 / veto:** no. No editor output existed when this entry was written. The endpoint, δ, the margins, and H1/H2 are unchanged.
+- **Effect on sealed data:** none.
+
+## A20. Study B runner passed the wrong config into E3 (bug fix)
+
+- **UTC:** 2026-11-11T03:49:31.167251+00:00
+- **IST:** 2026-11-11T09:19:31.167251+05:30
+- **Status:** bug fix. The AP-11 rule is unchanged.
+- **What changed:** `scripts/stage4_studyb.py` now passes `study["editor"]["e3"]` into the existing E3 proposer. The first execution, after freeze1-rc2, raised `KeyError: 'grade_points'` on the first draw and wrote no Brier.
+- **Reason:** The proposer expects the E3 point table. The runner was handing it the whole study file.
+- **Informed by dev pilot / U3 / veto:** no. No Study B number was produced.
+- **Effect on sealed data:** none.
+
+## A21. Study B eligibility is recomputed from the block table (bug fix)
+
+- **UTC:** 2026-11-11T03:52:00.289266+00:00
+- **IST:** 2026-11-11T09:22:00.289266+05:30
+- **Status:** bug fix. The ≥100 resistant 12-SNP-block rule is unchanged.
+- **What changed:** The runner looked for `block_counts_fold_L2` and `block_counts_fold_L3` files that were never written. It now calls the Stage 3 counter on the source labels and the Marin block table. The first post-tag execution wrote no Study B file.
+- **Reason:** Only the fold_L4 count files are on disk.
+- **Informed by dev pilot / U3 / veto:** no. No Study B number was produced.
+- **Effect on sealed data:** none.
+
+## A22. The Study B dev file is kept; Room in that file is not computed
+
+- **UTC:** 2026-11-11T06:16:44.782846+00:00
+- **IST:** 2026-11-11T11:46:44.782846+05:30
+- **Status:** record of the written file. The runner is not edited. The file is not regenerated.
+- **What changed:** Nothing in the protocol, the endpoint, δ, the margins, or H1/H2. `outputs/stage4/studyB_veto.json` has `room.status` equal to `not_computed` on every fold. `room_draws` is created inside the support-size loop, so the n=20 pass replaces the n=50 draws with an empty list before `room_for_targets` runs. `pooled_room_bound` returns `not_computed` on an empty list. The squared-error vectors are not stored, so the bound cannot be recovered from the file. AP-11 compares the median of the per-pseudo-target mean H_oracle values with δ and does not read Room. Both drugs have outcome `insufficient_headroom`, `hypothesis_tested` false, and the label "H2-d: insufficient headroom".
+- **Reason:** The veto file exists. Recomputing it would replace a finished dev call. The missing Room bound is not an input to that call.
+- **Informed by dev pilot / U3 / veto:** yes. This entry is informed by the Study B dev file. The AP-11 rule was committed before that file.
+- **Effect on sealed data:** none. No sealed Study B run is started.
+
+## A23. Study C exploration plan pre-committed
+
+- **UTC:** 2026-11-11T07:47:24.100303+00:00
+- **IST:** 2026-11-11T13:17:24.100303+05:30
+- **What changed:** `prereg/StudyC_Exploration_Plan.md` and `config/studyC_exploration.yaml` freeze the order SSX, then KEB, then HTM, with LFR as the add-on "selected + LFR" and E8 as a comparator. Gates G0–G3, the grids, the budget, and the rule that the first method passing G0–G3 per drug is carried forward are in those files. Pooled dev results are vetoes only (§12.5 option A). Studies A and B stay nulls. An age recipient is recorded in `config/open_decisions.yaml` and in the Study C yaml. The holder is the user's assistant, acting on the guide's instruction relayed by the user on 11 Nov 2026, and is not independent of the analysts. `config/custodian_recipient.txt` is not written. The recipient is not used to re-seal. `data/custodian/seal.key` is not moved or deleted.
+- **Reason:** Study C exploration plan pre-committed; informed by dev pilot: yes (Stage 4 descriptives); sealed: none.
+- **Informed by dev pilot / U3 / veto:** yes. The Stage 4 descriptives and the Stage 4 gap panel motivated the order. No Stage 5 fit has been run.
+- **Effect on sealed data:** none.
+
+## A24. G0 failed for both drugs; no Study C method is registered
+
+- **UTC:** 2026-11-11T07:59:33.731574+00:00
+- **IST:** 2026-11-11T13:29:33.731574+05:30
+- **What changed:** The ceiling diagnostic was run on the dev pseudo-targets and written to `outputs/stage5/ceiling.json`. RIF median gain 0.0006823120147411311. INH median gain 0.003583794022500579. Both are below δ = 0.005, so G0 fails. T2, T3, T4, LFR, and E8 were not started. The Study C draft records the null plan and stays unregistered. Studies A and B are unchanged.
+- **Reason:** The pre-committed rule stops method work for a drug when G0 fails.
+- **Informed by dev pilot / U3 / veto:** yes. The ceiling uses dev pseudo-target labels as a diagnostic. It does not choose a method.
+- **Effect on sealed data:** none. No sealed file was opened. The age recipient was not used.
+
+
+
