@@ -30,7 +30,7 @@ Prompts and responses from the Gemini (Neon and Argon) critique rounds, and a no
 
 ### Cloud repository (`cloud/`)
 
-`cloud/lineageguard-amr-stage1/` is a placeholder. Its history is coming and is imported separately.
+`cloud/lineageguard-amr-stage1/` holds the imported history of the LineageGuard-AMR stage 1 cloud agent work (77 commits, filtered: sealed and custodian ciphertexts removed, authors rewritten).
 
 ## Repository map
 
@@ -63,7 +63,7 @@ GitHub renders the mermaid diagrams in these files.
 |---|---|---|
 | LineageGuard TB | Development only. Freeze 1 not tagged. Study H exploratory. | No gate passed |
 | AMR active learning | Plan v7 locked and run. Claims A and B not tested. v8 exploratory. | None |
-| Cloud import (stage 1) | Pending | Not applicable |
+| Cloud import (stage 1) | Complete | Not applicable |
 
 ## How to reproduce
 
