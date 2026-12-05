@@ -59,5 +59,5 @@ The history is in this repository through `git subtree add` at `amr-active-learn
 - One accidental `head` print exposed the clade value of one genome. It was logged and not used. See `amr-active-learning/v7/v8_dev/DATA_ACCESS_LOG.md`.
 - No sealed outer label, `clade_k` column or T' label was read in the AMR work. No sealed file was opened in the TB work.
 - The v5.1, v6.0 and v7 genomes were seen in earlier screens. v7 is a pre-registered internal development study, never confirmatory.
-- Per-genome phenotype tables and held-out prediction files were left out. Regenerate them with `amr-active-learning/v7/loco/prep_loco.py` and `run_loco.py`.
+- Per-genome phenotype tables and per-genome prediction files (including `v7/dev_sanity/results/oof_*.csv`) were left out. Regenerate them with `amr-active-learning/v7/loco/prep_loco.py` and `run_loco.py`.
 - Study E and E2 numbers come from secondary summaries. Re-check them against the cloud repository.
