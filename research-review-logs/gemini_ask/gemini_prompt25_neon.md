@@ -1,0 +1,8 @@
+Role: senior biostatistician + AMR genomics reviewer (pre-registration, non-inferiority designs). Be blunt; cite only checkable work.
+
+Round 5 on PLAN r4 (draft, not locked; pre-registered internal development study). Your round 4, our checks:
+ACCEPTED: (3) AUROC/Brier cluster sets differed -> ONE rule for A1,A2,B: >=10 pos and >=10 neg decidable held-out rows, run-time, counts reported first; (4) BS_ref now pihat(1-pihat) from training rows only; (5) inner grouped CV: 4 folds x 2 clusters, fixed grid, rounds by inner loss, nothing from dev; (6) (b): P=1-Phi((log2 r-0.5-yhat)/sigma_b), sigma_b = inner OOF residual SD; (10) C1 width (2/N)sum|p1-p2| (checked); (1) t df=G-1 now labelled approximate, plus corrected-t (1+G/(G-1)=2.125), jackknife, bootstrap, pooled OOF; claims say robust/not robust.
+DISPUTED: (2) r3 already gave alpha .0125 power 0.61/0.29/0.11; we added Brier leg (margin .03: .93/.61/.24 at SD .02/.03/.05), IUT, corrected-t. Your "<.22" is .24. (7) r3 already had P(rep>=r)=P(Y>log2 r-1); synthetic dilution test: Brier = oracle, misaligned cut-off ~2x worse; now unit test. (8) one global sigma, T averaged, a1 averages log-odds, mean-p sensitivity, M1-E exploratory only. (9) vector list is now a table. We did not count class labels per cluster (held-out); your 4-clade and BSS levels are unsourced.
+OPEN: G~9, tobramycin prevalence 77% may drop small clusters; Brier leg of A is fragile; fair (b) shrinks claim B where censoring is light (synthetic only).
+
+BLOCKING FLAWS ONLY. Say explicitly whether r4 is lockable as an internal development protocol, and which flaw would change a claim's p-value or wording. End with VERDICT: OK or VERDICT: REVISE + numbered fixes.

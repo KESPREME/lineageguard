@@ -1,0 +1,22 @@
+Follow-up on LineageGuard-AMR (TB drug-resistance prediction from WGS, CRyPTIC v3.4.1, leave-one-lineage-out; dev folds only, sealed outer lineages untouched). Please critique hard as a senior ML + TB-genomics reviewer: novelty, flaws, confounds, missing baselines, power, and what would make a convincing, publishable POSITIVE result. Cite only real, checkable work; say when unsure.
+
+WHERE WE ARE
+Studies A-E2 (LLM weight edits, L2-SP, ordinal MIC, prior shift) on EMB/MXF/LEV: a 2-parameter calibration-slope refit (intercept + slope) recovers most cross-lineage gain (EMB 53%, LEV 89% of full L2-SP). E2 candidate vs that baseline: EMB ratio 0.11, CI lower bound 0.049 (< pre-set 0.05); failed on L3 (-6.6% to -10.7%). Lesson: recalibration fixes intercept/scale, not ranking. A real win must come from DISCRIMINATION where the catalogue has headroom.
+
+NEW TARGET (from two literature reviews)
+WHO catalogue v2 (Group 1+2, majority AF): ETO sens 74.8%, spec 85.9%, PPV 63.9% (ethA-LoF expert rule supplies 258/281 Group 2 entries; "numerous mechanisms", "presumably additive"). BDQ sens 49.4% (minor alleles +10.2 pts; mmpL5 LoF epistasis kills PPV). CFZ sens 17.0%. DLM 14.7%, LZD 34.0% (WHO: mostly not recoverable from known genes).
+CRyPTIC R counts (HIGH quality, day 14): ETH 2101 R (L1 127, L2 627, L3 52, L4 779); CFZ 602 (15/208/35/156); BDQ 191 (4/60/26/39); DLM 305; LZD 281.
+
+PROPOSED STUDY F (pre-registered before any fit; dev folds first)
+F1 (primary, ETH): isolate-level gene LoF burden (ethA, plus ethR/mshA/inhA promoter/fabG1 catalogued features) + zero-shot protein-language-model variant-effect scores (small ESM checkpoint, CPU) for ethA missense variants not in the catalogue, + continuous allele frequency. Model: regularized LR and GBDT. Closest prior work: Kulkarni et al. 2025 Nat Commun (doi:10.1038/s41467-025-57174-1; multivariable LR with per-gene LoF pooling, +9.4 pp ETH sensitivity, but evaluated on the catalogue's own data, not LOLO); FARM 2026 and AMRscope 2025 preprints (variant-level ESM scores, not isolate-level LOLO); BIG-TB 2026 preprint (LOLO benchmark; foundation models did not beat simple baselines).
+F2: same features as an interval-censored/ordinal MIC model mapped to a pre-registered binary cut; binary metrics co-primary.
+F3: joint BDQ+CFZ (Rv0678/pepQ LoF burden, mmpL5 epistasis, AF dosage, PLM scores); CFZ powered, BDQ descriptive.
+Baselines: WHO v2 Group 1+2 rules (+ expert LoF rule), and a strong GBDT on catalogue-variant one-hots. Primary metrics: AUROC/AUPRC, sensitivity at the WHO-rule specificity, performance in the "uncatalogued-R" stratum, under leave-one-lineage-out with lineage/site-cluster bootstrap CIs. Margins fixed in advance.
+
+QUESTIONS
+1. Is F1 genuinely novel vs Kulkarni 2025, FARM, AMRscope, BIG-TB? What exact claim would be defensible?
+2. Biggest confounds: catalogue-derivation leakage (WHO built on overlapping data incl. CRyPTIC), lineage-linked ethA alleles, inhA/INH co-resistance (ETH-R correlated with INH-R; should we stratify or adjust?), pDST noise for ETH.
+3. Is L3 (52 R) usable? How to handle power; leave-one-lineage-out vs variant-held-out (hold out unseen ethA alleles) as the primary split?
+4. Will zero-shot ESM scores add anything over a simple "any non-synonymous ethA variant" burden feature? What ablations isolate their contribution?
+5. Better alternatives we are missing (e.g. gene-level hierarchical Bayesian priors, rare-variant burden tests like SKAT-style aggregation, structure-based ddG, multi-task across ETH/INH via inhA)?
+6. What margin/effect size would a reviewer accept as a positive discrimination result here?

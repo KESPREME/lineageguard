@@ -1,0 +1,27 @@
+You are Neon. If High or XHigh is offered, use the highest available reasoning setting. Critique only. Do not implement. Do not invent a paper, DOI, dataset size, runtime, or result. If you are unsure a paper exists, say so and do not fabricate a DOI.
+
+Setting: LineageGuard-AMR (two students, ~16 weeks). Phylogeny- and mechanism-aware batch active learning for genome-based AMR phenotype prediction under lineage shift. Hard rules: never treat unlisted catalogue variants as susceptible/neutral; never tune on held-out target test labels; no causal or clinical-validation claims; no “first” wording unless a search actually rules competitors out.
+
+PLAN_v3 method (LICA):
+- Committee: 5 bootstrap LightGBM + 1 L2-logit, source labels plus acquired target labels.
+- Locked target-label weight W, chosen only on source-side pseudo-target simulations (grid {1, 5, 10, n_source/n_target}).
+- Batch b=10. Cap B_max = min(100, floor(0.35 N_pool)).
+- Score a_j = BALD(x_j) + γ · 1(K_j ≠ U?) · |p̄ − π_K|. Catalogue: version-frozen AMRFinderPlus (R+ / N / U?). Unlisted variants stay U?, never N.
+- Batch objective: tree facility-location coverage (pangenome distance only if no reliable tree) plus residualised D-optimal log-det on catalogue-uncertain/unlisted columns (identical patterns collapsed; √carrier scaling). Greedy.
+- Primary endpoint: area under the nAUPRC-versus-budget curve, nAUPRC=(AUPRC−π)/(1−π). Inference at the organism–drug pair. 6–8 pairs, 9 arms (random, uncertainty, committee, diversity, uncertainty+diversity, EPIG, CLUE, CDmean, LICA), 3 ablations, 10 seeds.
+- Closest prior work we already read: Helekal et al. 2026 BASS-GWAS (adaptive phenotyping for locus mapping, not phenotype prediction in a new lineage); active domain-adaptation (CLUE and related, mostly vision); genomic-selection CDmean. Sen, Johannes, Broman 2009 (Genetics, DOI 10.1534/genetics.108.094607) is the D-optimality wording source, not an AMR method. Google Scholar and IEEE Xplore remain blocked to us, so novelty is “not found in the sources we could search,” never “first.”
+
+Proposed improvements (from papers we read; tell us if you know closer work):
+1. Cold-start first batch: drop or down-weight BALD and mechanism disagreement on round 0; use coverage and/or TypiClust typicality on genomic/tree geometry (Hacohen et al., ICML 2022, arXiv:2202.02794; Yehuda et al. ProbCover, NeurIPS 2022, arXiv:2205.11320). Optional extra baseline. Image-domain evidence only.
+2. Conformal risk control for the false-susceptible rate (resistant=positive, FNR-type loss), calibrated only on acquired target labels or a pre-declared target calibration split, never the test set (Angelopoulos et al., arXiv:2208.02814). Secondary abstention layer, not the acquisition objective. Source-only calibration may break under lineage shift.
+3. Tree-aware covariates or residualisation (phylogenetic PCs / kinship), following pyseer (Lees et al., Bioinformatics 2018, DOI 10.1093/bioinformatics/bty539), as a pre-declared feature-block ablation, not a silent swap of the classifier for an LMM.
+4. Secondary random-effects summary of pair-level nAUPRC-AULC contrasts; primary inference stays per pair.
+5. We reject BBSE/label-shift prior correction (Lipton et al., ICML 2018, arXiv:1802.03916) as the primary refit, because lineage shift likely changes p(x|y). Sensitivity check only.
+
+Measured (do not replace with invented numbers): AMRFinderPlus 4.2.7 / DB 2026-10-29.1, mean 22.43 s (1 thread) and 7.28 s (8 threads) on three ~5.4 Mb E. coli assemblies; mid-size synthetic AL round 9.34 s on this 8-core CPU box; six-pair union ≈14,508 BV-BRC assemblies; BIBM 2026 main deadline (5 July 2026) has passed.
+
+Please provide:
+A. Gaps, underspecified math, and evaluation leaks in PLAN_v3 plus improvements 1–4.
+B. Enhancements worth making before pre-registration, with a reason and a drop-if-costly priority.
+C. Missing research or methods we should compare to, each with title, year, venue, and a DOI we can verify. If no DOI is known, say so.
+D. A strict novelty assessment of PLAN_v3 plus improvements 1–4: novel / partly novel / not novel, component by component, against the closest prior work you know, with DOIs. Flag any paper we missed that combines mechanism-disagreement acquisition with phylogenetic coverage for AMR phenotype labels under lineage shift.

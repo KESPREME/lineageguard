@@ -1,0 +1,24 @@
+LineageGuard-AMR (TB ethionamide resistance; catalogue rule + burden-model rescue). Study H = frozen external test (tag studyH-plan 2fe85db9, A45; locked model sha f8509247, tau -0.2252). Pipeline amendment A46 (tag studyH-pipeline ad6c5456): streamed, byte-capped FASTQ genotyping (bwa-mem + bcftools, full H37Rv, 65 target regions), because we have one 4-core box and ~243 GB disk. External labels remain sealed. Be a hostile senior reviewer. Do not invent citations or numbers; mark anything unverifiable as unverified.
+
+PRE-SPECIFIED BRIDGE GATE (written before run, prod/BRIDGE_GATE_PRESPEC.md): 100 CRyPTIC isolates chosen by genotype only (seed 20261114: 8 large ethA deletions, 12 small ethA indels, 60 carriers, 20 random). Pass needs ALL of: per-variant agreement >=99% over >=300 variants (5 scored genes + 23 other AMR genes, because only 169 variants in the 5 genes); >=99/100 ETH prediction matches vs CRyPTIC; all large deletions detected.
+
+RESULT: FAIL.
+- Per-variant: 1593/1608 = 99.07% PASS (0 false-positive calls, 15 misses). 5-gene-only: 152/157 = 96.8% (no floor).
+- ETH predictions: 98/100 FAIL.
+- Large deletions: 9/9 PASS.
+Root causes (checked in BAM/VCF):
+1. Three ENA runs (ERR2184288, ERR2184543, ERR2510676) have coordinate-sorted reads; the byte cap took only the first reads -> 47-77% genome breadth. Caused 11/15 misses and 1 ETH mismatch (ERR2184288: ethA uncovered -> our deletion heuristic called whole-gene deletion -> R vs CRyPTIC U). Our pre-planned QC (>=95% genome at 5x) would have excluded all three, but the gate counted them.
+2. Our FRS>=0.9 post-filter dropped 4 true indels at homopolymers (FRS 0.86-0.89): 3 ethA, 1 pncA. bcftools called them.
+3. ERR4797044: deletion detected; CRyPTIC encodes it as promoter del + ethR del and predicts U; our quick gate rule "any large ethA deletion = R" said R. A rule difference, not a calling error. (The locked scorer, not the quick rule, would be used for real scoring.)
+Also two crash fixes made after A46 commit (unpaired fallback when ENA mate files desync; div-by-zero when whole gene inside a deletion); neither changes any call.
+
+PROPOSED A47 (not applied): (a) if <95% genome >=5x after cap, fetch full file and redo; (b) accept indels at FRS>=0.75 (or report 0.75-0.9 as minor); (c) large-deletion predictions via locked scorer. Then a FRESH 100-isolate bridge with a new seed (~16 GB, 1.5 h), same gate. External run only if it passes: 1,046 isolates (1,041 reads, 5 assemblies; FIND XDR 506, Seq&Treat 378, Mexico 21, Israel 8, BV-BRC 133), ~170 GB transfer, ~14-16 h at 4 streams. Note locked model uses frs>=0.75 for features.
+
+QUESTIONS (answer each, numbered, concise):
+Q1. Is fixing on the failed bridge then re-validating on a fresh, disjoint, genotype-selected bridge methodologically sound? What exactly must A47 state to avoid "tuning to the bridge" criticism? Should the failed bridge be reported?
+Q2. Is fix (a) right, or should coordinate-sorted runs be detected up front (e.g., first-read positions) and fully downloaded / or simply excluded by QC? Any bias risk (e.g., excluded runs correlated with cohort/phenotype)?
+Q3. FRS threshold for indels: 0.75 vs 0.9 vs matching CRyPTIC's own convention. Which aligns best with the locked model's training features? Risk of false positives?
+Q4. Should the gate rule for ETH predictions use the locked scorer (so it validates exactly what Study H uses)? Is 99/100 a sensible bar, or should it be on QC-passing isolates only? Do not suggest loosening after seeing data unless you justify it as pre-spec for the NEW bridge.
+Q5. Anything else that would make a reviewer reject the external result (e.g., reads vs assembly mixing, platform/read-length differences, depth caps, contamination, lineage mix in external cohorts)? Give the single cheapest additional check for each.
+Q6. Given limited compute (~170 GB, 15 h), is there a smaller external subset that still answers H1 (rule-negative AUROC lower bound >0.55) with adequate power, without cherry-picking? Or is the full set needed?
+Q7. Final verdict: best plan, step by step.

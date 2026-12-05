@@ -1,0 +1,15 @@
+I'm attaching our research paper draft (LineageGuard-AMR). It describes our full approach and results. Summary:
+
+APPROACH: We predict M. tuberculosis drug resistance (RIF, INH, EMB and 10 other drugs) from WGS variants (CRyPTIC v3.4.1) with an elastic-net logistic regression. Evaluation is leave-one-lineage-out over L1-L4 (L1 descriptive only); outer held-out labels are sealed with age encryption and stay unopened until Freeze 1. A frozen LLM editor (Grok 4.7) proposes bounded multipliers on the coefficients, with WHO catalogue Group 1/2 variants and ahpC protected. Comparators: deterministic editors E1-E5, identity, and equal-label adapters (frozen-head intercept refit, a MuseAMR analogue; Platt; isotonic; importance reweighting; retrain source+k; warm start). Primary metric is macro-Brier with delta = max(0.005, 5% of source Brier), using TOST for equivalence. Pre-registered headroom gates (AP-4, AP-11).
+
+RESULTS (development folds only, pseudo-targets):
+- Study A/B (RIF, INH, no target labels): not tested; oracle headroom is below delta, so these are nulls.
+- Stage 6 screen: only ethambutol has headroom (median ceiling gain 0.0085, attenuation headroom 0.0050, SSX gain 0.0098).
+- Study D (EMB, k=10/25/50/100 target-lineage labels, 4 confirmatory pseudo-targets, 20 seeds): at k=50, Brier(strongest baseline) - Brier(editor) = 0.0000574, 95% CI [-0.0000605, 0.000173]. Editor mean 0.093069 vs frozen-head 0.093126 vs unedited 0.102674. The editor chose no-edit on 66/80 draws. Almost all of the gain comes from the intercept refit; the LLM edits add nothing measurable. At k=10, retraining on source+k wins (0.101643).
+
+QUESTIONS. Please be rigorous and honest, and don't promise gains:
+1. In your own words, what did we do and what did we find? Flag anything in the approach you think is wrong.
+2. What are we missing? List the methodological gaps, baselines, features, data and analyses.
+3. Why couldn't the LLM editor improve on the baselines? Give the most likely causes, ranked.
+4. What concrete changes could legitimately improve results on development data WITHOUT touching held-out labels or tuning on the test set (for example features, model class, editor inputs, search space, label budget, other drugs, calibration)? For each, give the expected effect size and how to test it.
+5. Cite only sources you are confident exist (with URLs), and mark anything uncertain.

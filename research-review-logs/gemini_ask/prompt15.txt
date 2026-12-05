@@ -1,0 +1,62 @@
+ROLE. You are a senior experimental reviewer and microbial-genomics / active-learning methods lead, of the kind who reviews for Bioinformatics and IEEE/ACM TCBB. You are reviewing an IN-PROGRESS source-LOCO pilot, not inventing a new project. Be brutally honest. Cite only papers you can support with a DOI or arXiv id; mark anything else UNVERIFIED. Do not invent numbers. Do not recommend tuning on a confirmatory test set, treating unlisted variants as neutral, suppressing every lineage-associated feature, causal language, or clinical-validation claims. Do not recommend post-hoc pair pruning, metric/budget shopping, or hiding nulls.
+
+CONTEXT. Undergraduate major project (LineageGuard-AL, SRM IST). Supervisor wants positive results. Plan is PLAN_v5 (locked 25 Nov 2026) after a Neon (High) review of PLAN_v4 that we cross-checked. We accepted cutting the residualised D-optimal contrast term from the core, switching to a single facility-location objective with rank-normalised EPIG + three-state catalogue disagreement, small-leaf LightGBM, W = n_S/m_0, source-LOCO pair screens, and a 1-2 week source-LOCO pilot. We rejected several Neon readings: PLAN_v4 did NOT treat unlisted (U?) variants as neutral; the 11.7 GiB figure is 10.92 GiB; the 4-hypothesis Holm family was not mathematically impossible under v4's mixed-model test. Hard rules: no confirmatory target-clade labels in this pilot; U? never mapped to neutral; report every arm and clade including nulls.
+
+WHAT WE ARE DOING RIGHT NOW (as of 26 Nov 2026, 00:11 IST, Asia/Calcutta), on an 8-core 15.6 GiB box with no GPU.
+
+1. Days 1-2 checks are done (logged in MILESTONE_1/2). AMRFinderPlus 4.2.7 (db 2026-10-29.1, 1 thread) on 5 genomes × 3 species, public BV-BRC assemblies, correct --organism flag: Escherichia warm-mean 25.0 s/genome (cold 71.3 dropped), Klebsiella_pneumoniae 31.9 s, Staphylococcus_aureus 11.8 s; peak RSS ~185 MB. Projected 8-way-parallel annotation of the ~14,508-genome six-pair union ≈ 11-12 h, so the 35 h 6-vs-8-pair gate is met.
+
+2. BioProject audit (194 E. coli–ciprofloxacin genomes via the public BV-BRC API, no login): bioproject_accession 78.4% populated (under the plan's 80% rule), sequencing_center 0%. Confirmatory splits therefore go by genetic clusters, with BioProject overlap reported.
+
+3. Pipeline code is written and unit-tested (6/6 pass), including a mandatory test-clade disjointness test with a positive-control leak, and a facility-location monotonicity/submodularity test. A CELF lazy-greedy infinite-loop bug (inverted staleness test) was caught by the test and fixed. Substitutions, all logged: the catalogue/AMR block in this pilot is a pangenome-annotation PROXY (full-pair AMRFinderPlus was not run; only the 15-genome timing benchmark used the real tool); Mash is not installed, so distances are pool-only core-SNP Hamming (PLAN_v5 §2.1 permits this). Feature selector is fit on L0 once per pseudo-target (acquired labels ≤50 are not used to refit the filter — a deviation; plan said L0 ∪ A_r).
+
+4. HEADROOM SCREEN (E. coli only; K. pneumoniae and S. aureus Yu/Mendeley feature matrices are not on the box). Gates: zero-shot AUROC ∈ [0.58, 0.88], nAUPRC ∈ [0.15, 0.85], within-clade-CV minus zero-shot nAUPRC ≥ 0.10. The within-clade oracle was data-starved and often worse than zero-shot; an "augmented" (source + full target-pool labels) gap was also computed, but is NOT the pre-registered gate.
+
+Pair | zs AUROC | zs nAUPRC | within-clade gap | aug gap | passes pre-reg gate?
+E. coli–ciprofloxacin | 0.875 | 0.674 | 0.081 | 0.172 | NO (gap 0.081 < 0.10)
+E. coli–trimethoprim | 0.907 | 0.822 | −0.215 | 0.017 | NO
+E. coli–tobramycin | 0.863 | 0.723 | −0.039 | 0.039 | NO
+E. coli–ceftazidime | 0.894 | 0.827 | −0.145 | 0.019 | NO
+E. coli–ampicillin | 0.952 | 0.936 | −0.100 | 0.006 | NO
+E. coli–amoxicillin_clavulanic_acid | 0.786 | 0.481 | −0.121 | 0.004 | NO
+E. coli–cefotaxime | 0.921 | 0.869 | −0.041 | −0.002 | NO
+
+No E. coli pair cleared the pre-registered oracle-gap gate. Cipro was chosen as a DEMONSTRATION / pipeline-shakedown pair (highest aug gap among pairs inside the AUROC/nAUPRC windows). The AL-signal verdict is advisory, not a qualified go/no-go. A qualified verdict needs a pair with real transfer headroom, most likely K. pneumoniae–gentamicin or S. aureus–erythromycin (public Yu Mendeley features; the student has a standing "no new outside data without OK" rule, and has been asked but has not yet answered). Under the pangenome-annotation catalogue proxy, cipro's catalogue term is near-inert (resistance is mostly chromosomal gyrA/parC, not accessory genes).
+
+5. MINI-AL RUN — PARTIAL. 5 arms (source-only, random, margin, TypiClust-Phylo, LICA v5), 5 seeds {11,23,37,53,71}, batch 10, rounds 0-5, primary nAUPRC-AULC over B ∈ {0,10,20,30,40,50}. Locked m0=100 after a random-arm grid on 2 seeds/clade (mean B50−B0 nAUPRC gain: m0=25 → 0.0978; 50 → 0.1165; 100 → 0.1324). Pseudo-target clades were auto-picked as the 3 largest eligible splits from Yu's extend_E_coli train_test_split TSV: ['clade_2', 'training', 'clade_3'] (all eligible also included 'val'). IMPORTANT POSSIBLE BUG: the label "training" is a Yu split name, not necessarily a phylogenetic clade. When it is the held-out set, sources are clade_2+clade_3, which inverts the usual LOCO direction. Distance-scale σ (median pool Hamming) is 0.26–0.30 on clade_2 but only 0.003–0.058 on "training", suggesting "training" may be nearly homogeneous in the selected SNPs, or the scale collapsed. clade_2 (5/5 seeds) and "training" (5/5 seeds) are finished; clade_3 is STILL RUNNING. Do not treat the numbers below as a final confirmatory result.
+
+Normalised nAUPRC-AULC (trapezoid over B=0..50, then ÷50) and B50−B0 nAUPRC, mean ± sample SD:
+
+clade_2 (n_source=1535; n_pool≈521–579, n_test≈251–309):
+  random       AULC 0.439 ± 0.115   B0 0.430 ± 0.163   B50 0.499 ± 0.111   gain +0.069 ± 0.220
+  margin       AULC 0.398 ± 0.187   B50 0.465 ± 0.242   gain +0.035 ± 0.166
+  TypiClust    AULC 0.482 ± 0.258   B50 0.518 ± 0.238   gain +0.088 ± 0.110
+  LICA v5      AULC 0.527 ± 0.176   B50 0.668 ± 0.115   gain +0.237 ± 0.063
+  LICA−random AULC by seed: −0.006, +0.445, +0.090, +0.034, −0.122; mean +0.088
+  Random B50−B0 by seed: +0.339, −0.211, −0.073, +0.215, +0.071 (two seeds NEGATIVE).
+
+"training" (n_source=1557; σ tiny):
+  random       AULC 0.893 ± 0.037   B0 0.611 ± 0.118   B50 0.954 ± 0.022   gain +0.343 ± 0.100
+  margin       AULC 0.855 ± 0.095   B50 0.921 ± 0.114   gain +0.310 ± 0.122
+  TypiClust    AULC 0.852 ± 0.051   B50 0.966 ± 0.027   gain +0.355 ± 0.105
+  LICA v5      AULC 0.860 ± 0.055   B50 0.955 ± 0.052   gain +0.344 ± 0.101
+  LICA−random AULC by seed: −0.031, −0.021, −0.089, −0.040, +0.015; mean −0.033
+  Random always gains a lot; LICA is slightly worse than random. Looks near-ceiling / near-i.i.d.
+
+Other symptoms: some curves are non-monotone and jump sharply (e.g. clade_2 seed 11 margin nAUPRC = −0.100 at B=10; TypiClust 0.695 at B=10 then 0.239 at B=20). Wall ~78–195 s per seed (one outlier 340 s). Engineering looks comfortable vs the 2.5 GiB / 10 s-per-round / 40 h gates, but peak RSS of the full run is not yet written (it is recorded only at process end).
+
+QUESTIONS. Answer in numbered sections. Cite as you go.
+
+(a) Validity. Is using Yu's split label "training" as a pseudo-target a design error? Should val replace it? How should we treat the two finished clades in the go/no-go arithmetic?
+
+(b) Headroom failure. Every local E. coli pair failed the pre-registered within-clade-gap ≥ 0.10 gate. Is the gate too strict given a data-starved within-clade oracle? Is the augmented gap a legitimate pre-registrable alternative if we freeze it now, before clade_3 and before any confirmatory T? Or must we move to non-E. coli pairs (K. pneumoniae–gentamicin, S. aureus–erythromycin, or others) before any qualified go? What exactly should we fetch?
+
+(c) Catalogue proxy and cipro. How much does the pangenome-annotation proxy plus a gyrA/parC-driven drug gut the catalogue term? Must a qualified pilot use real AMRFinderPlus (including point mutations) and preferably a gene-mediated drug?
+
+(d) Unstable learning curves. Random gains on clade_2 have SD 0.220 and two negative seeds; several arms are non-monotone. Diagnose likely causes (small test n, target-weight still wrong, feature-filter not refit on A_r, prevalence shift, a bug) and give a pre-registrable repair list that does not peek at confirmatory T.
+
+(e) Advisory reading of the PARTIAL numbers, clearly labelled as such. On clade_2, LICA's mean AULC beats random by +0.088 and its B50 gain (+0.237) is more stable than random, but two seeds lose and the typiclust comparison is mixed. On "training", LICA loses to random by −0.033 at a near ceiling. What should we conclude, and what must wait for clade_3?
+
+(f) Next actions, ranked, with expected effect on (i) a real pre-registrable positive result and (ii) novelty. Include whether to keep running / finish clade_3, whether to allow the plan's one logged design iteration, and what to tell a supervisor who wants only positive numbers (honest options only).
+
+(g) Output a short "do this next" checklist for the implementers, and a list of bugs or protocol deviations to fix or disclose.

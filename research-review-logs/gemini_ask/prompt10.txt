@@ -1,0 +1,37 @@
+Act as a senior reviewer (active learning + bacterial genomics/AMR). Bluntly critique a 16-week plan by two undergraduates (Colab/Kaggle/8-core box). Do not invent citations: for any paper you name, give authors, year, venue, and your confidence.
+
+QUESTION: a WGS->AMR model trained on source lineages meets a new lineage with budget B phenotypes. Which isolates to phenotype? Simulation only; no clinical claim.
+
+DATA (verified counts)
+- Yu, Wheeler, Barquist 2025 PLOS Biol benchmark (released: Roary core SNPs, presence/absence, IQ-TREE trees, clade splits, MIC/SIR; NO assemblies or AMR determinant calls).
+- E. coli-ciprofloxacin: 4,576 genomes (R 1,369 / S 3,184 / I 23). gyrA is absent from the released core alignment. 1,680 ENA-read genomes have no released assembly, so we restrict to 2,896 BV-BRC genomes (R 1,003 / S 1,893) and run AMRFinderPlus on public assemblies.
+- E. coli target clades (>=40 R and >=40 S): clade_2 179/325, clade_3 220/352, val 227/279. Clade_1 (28 R / 783 S) is source-only. P(R) ranges 2.5% to 65% across clades, a strong label shift.
+- Confirmatory pairs: E. coli-cipro (3 target clades), K. pneumoniae-gentamicin (5), S. enterica-cipro (3) = 11 units; separate dev pair for tuning only.
+- TB arm (secondary, post hoc): CRyPTIC ethionamide L1 598/127 R, L2 4,112/627, L3 836/52, L4 5,768/779. Our pre-specified catalogue+ML "rescue" failed across lineages (L2 held 366 of 413 false rescues; ethA S266R/N345K/A381P/P334A are clade markers, graded "uncertain significance" in WHO 3rd ed).
+
+METHOD (LICA). Committee = 5 bootstrap LightGBM + L2-logit, refit each round on source + acquired labels (frozen source-tuned hyperparameters). Per round, greedy-maximise
+F(S) = FL(S)/FL* + beta*D(S)/D*
+- FL = phylogenetic facility location on the pool, weights a_j = BALD(x_j)*(1+gamma*|p_model - p_rule|).
+- D = log det(I + sum w_i z_i z_i^T), with w = p(1-p), and z_i = variant indicators for catalogue-UNCERTAIN or UNLISTED alleles, residualised on the top-10 principal coordinates of pool phylogenetic distances. Intent: buy within-lineage contrasts (sister isolates discordant for an uncertain allele) to break lineage-allele confounding, cf. Maddison pairwise comparisons, Ds-optimality, Causal-BALD.
+- Both terms are monotone submodular, giving a per-round (1-1/e) guarantee.
+- Rule prior is three-state (graded R / graded neutral / uncertain-or-unlisted; unlisted is never neutral). The primary catalogue is derived from SOURCE labels only (SOLO-like thresholds), to avoid WHO-CRyPTIC circularity.
+
+EVALUATION
+- Within a target clade: grouped 70/30 pool/test split, 20 seeds, b=10, 10 rounds.
+- Primary endpoint: normalised AULC of target-test AUROC.
+- Baselines: random, phylo-stratified random, margin, BALD, power-BALD, EPIG, Coreset, BADGE, TypiClust, PARNAS, Cluster-Margin, "phenotype all VUS carriers".
+- Ablation A4: no residualisation, which tests the confounding claim.
+- H1-H4 (vs random, margin, EPIG, ablation) tested by exact sign-flip test on 11 unit means, Holm. MID 0.01.
+- Kill rules: drop a pair if source-only is within 0.02 AUROC of the oracle ceiling; if LICA <= random on the dev pair, report a negative result (no tuning on confirmatory data).
+
+CLOSEST PRIOR WE FOUND: CLUE (Prabhu 2021), Cluster-Margin (Citovsky 2021), BADGE, EPIG (Bickford Smith 2023), PARNAS (Markin 2023), KAL (Ciravegna 2023), Active WeaSuL (2021), Causal-BALD (Jesson 2021), Tamkin 2022, FARM (Tasmin 2026 preprint), Wu/Walsh/Rosenfeld 2010 BIBE (viral genotype AL; unread). We found no AL study for isolate-level WGS-AMR phenotyping.
+
+ANSWER, numbered, concisely:
+1. Novelty: is the residualised-D contrast term genuinely new versus specific prior work (name it)? Is "first AL for WGS-AMR" defensible?
+2. Flaws: are the submodularity claims right? Is residualising on 10 PCoAs a sound Ds-optimal approximation? BALD from a bootstrap committee? Refit weight 1 under label shift?
+3. Leakage: any route from test labels or test genomes into acquisition, tuning, the catalogue, or the clade definitions that we missed?
+4. Evaluation: is AULC-AUROC right under label shift? Are 11 units enough? Missing or unfair baselines?
+5. Biology: is the pair choice sensible? Does AMRFinderPlus cover the point mutations for these drugs? Confounders (lab/standard mix, MICs near breakpoint)?
+6. Feasibility (16 weeks, 2 students).
+7. The single best improvement you would make.
+8. Your probability (0-1) that LICA beats margin and EPIG by >= MID, and your reasoning.

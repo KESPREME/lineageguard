@@ -1,0 +1,26 @@
+Act as a senior IEEE bioinformatics/ML reviewer. Bluntly critique the novelty claims and framing of a planned 5-page IEEE paper by two SRM IST undergraduates. Do not invent citations; for any paper you name give authors, year, venue and your confidence.
+
+PROJECT FACTS (all CRyPTIC ETH results are dev-only or post-hoc; no clinical claim; plans were hash-locked git files in a private repo, NOT a public registry)
+- Studies A-F (LLM coefficient editing, few-label adaptation, ETH discrimination): all primaries vetoed or failed. Study F post-audit: ETH dAUROC +0.046, dSens -0.024 at rule specificity; primary failed.
+- Study G (pre-specified): WHO-catalogue Stage 1 + ML "rescue" of catalogue-negative isolates, leave-one-lineage-out (L2,L3,L4), IUT gate dSens LB>+0.01 AND dSpec LB>-0.03. FAIL: dSens +0.070 [0.038,0.130]; dSpec -0.045 [-0.085,-0.031]; 102/1451 R and 413/9241 S rescued. L2 fold alone: 366 of 413 false rescues; S266R carriers 163 of L2's 366. Clade-marker ethA alleles (S266R, N345K, A381P, P334A) absent from source lineages.
+- Study H (designed after seeing G): Fitch-parsimony split of uncatalogued ethA missense into convergent vs clade-restricted terms; worst-lineage tau (max lineage 0.99 quantile). Frozen Fitch mask flagged only N345K (S266R has 9 origins, stays "convergent"). FC4 gate on 9,281 rule-negatives (300 R): pyseer LMM beta 0.167 (SE 0.007), Firth logit + PC1-20 + site beta 2.50 (SE 0.14), positive in L2 and L4: PASS.
+- Genotyping for the external test (streamed, 60x-capped bwa-mem+bcftools on 65 target regions). Bridge 1 FAIL (genome-ordered ENA FASTQs: capped breadth 47-77%; FRS 0.9 dropped true indels). Amendment A47 fixes, committed ~1 min before bridge 2. Bridge 2 (one-shot, 105 runs): G1 variant agreement 1633/1640, G2 five ETH genes 144/145, G3 locked Stage-1 calls 98/98, G4 large deletions 15/15, G5 QC pass 98/105 (bar 98%) FAIL -> Study H exploratory; external test (~1,046 isolates) never run. Gate script crashed on a quoting bug before any comparison; rerun with input/code hashes unchanged (disclosed).
+
+OUR VERDICTS (targeted Europe PMC/web search)
+a) Pre-specified locked-model one-shot protocol for TB AMR ML: PARTLY novel. Prior: Gallitto 2025 GigaScience "registered models"; Hofman 2023 arXiv pre-registration for predictive modeling; Kleppe 2023 Nat Mach Intell; TRIPOD+AI 2024; PROBAST+AI 2025. TB evals without pre-registration: Hall & Coin 2022 Lancet Microbe; CRyPTIC 2024 PLoS Comput Biol; TB-Bench 2026 and BIG-TB 2026 preprints. Europe PMC: 0 abstracts with TB+resistance+ML+preregistered.
+b) Lineage-aware ETH split: partly novel as method combo, NOT novel biology: Merker 2020 Genome Med (ethA S266R MIC-tested, not resistant), Maitre 2022 Microorganisms (S266R, G124D, 768_del_g phylogenetic SNPs); Billows 2023 Bioinformatics (lineage-weighted RF); Kulkarni 2026 Nat Commun (lineage as CNN input); Farhat 2013 Nat Genet.
+c) Catalogue+ML rescue: architecture not novel (Mahe 2019 PeerJ; Kulkarni 2025 Nat Commun ETH +9.4pp sens/-3.7pp spec in-sample; Chen 2025 Genome Med; Saliba 2025 Nat Commun); the pre-specified LOLO negative result with failure decomposition: partly novel.
+d) pyseer LMM + Firth/PCs: NOT novel (Lees 2018; Libiseller-Egger 2020 PLoS Comput Biol; CRyPTIC 2022 GWAS; Farhat 2019).
+e) Streamed capped genotyping: NOT novel (clockwork/Minos Hunt 2022; TB-Profiler; Mykrobe; rasusa). Kulma 2026 Zenodo preprint already shows first reads of aligned-submission FASTQs are not random.
+Note: WHO catalogue 3rd ed. (30 Oct 2026) exists; we used the 2nd ed.
+
+FRAMING: "a pre-specified, gated evaluation that reports its failures"; Study G main finding; H + bridges exploratory; A-F one summary table.
+
+QUESTIONS
+1. Which claims above are still overstated? Is anything we call "not novel" actually citable as a contribution?
+2. What important prior work are we missing for a-e (especially pre-registered/locked external validation in microbial genomics, rule-negative rescue for ETH, lineage-marker filtering in ML)?
+3. Is "pre-specified" defensible given private git tags, a draft protocol, and a recorded deviation (dev runs before Freeze 1)? Exact wording you would accept.
+4. Best 5-page IEEE structure (sections, 2-3 figures/tables, what to cut), and how to present A-F without padding.
+5. Propose 3 titles; pick one.
+6. Top 5 reviewer attacks and the honest answer to each (G5 bar too strict? no external result? post-hoc H? clockwork unused?).
+Numbered answers, under 900 words.

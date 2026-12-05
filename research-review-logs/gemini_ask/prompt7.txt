@@ -1,0 +1,85 @@
+CRITIQUE REQUEST 7: LineageGuard-AMR after Study G (ethionamide resistance from WGS, CRyPTIC v3.4.1, leave-one-lineage-out). Please act as a hostile senior TB-genomics ML reviewer and biostatistician. This continues our earlier conversation about the Study G plan.
+
+RULES FOR YOUR ANSWER
+- Do NOT invent numbers. Use only numbers in this document, or label a number clearly as your assumption or as illustrative.
+- Cite only work you are confident exists. For every citation give authors, year, venue and DOI if you know it, and state "confident this exists" or "unsure". If unsure, say so rather than guess. I will check every DOI on Crossref.
+- Do not recommend tuning on any evaluation fold or on external labels, treating unlisted variants as neutral, suppressing every lineage-associated feature, or reading predictive association as causation. No clinical claims.
+- Every CRyPTIC ETH label has now been viewed (Studies A-G). Nothing on CRyPTIC ETH can be confirmatory. Say so if any suggestion of yours would be post-hoc.
+- This is a student research project (SRM IST). We want an honest, positive, novel result. If you think that is not achievable, say so plainly.
+
+1. STUDY G DESIGN (locked and tagged before fitting; dev data only)
+- Cohort: CRyPTIC v3.4.1 ETH, HIGH quality, read day 14, binary R/S, lineages L1-L4. LOLO targets L2, L3, L4 (L1 descriptive). Catalogue-F isolates excluded. Pooled L2-L4: 1,451 R, 9,241 S.
+- Stage 1: de-leaked WHO v2 Group 1+2 rule rebuilt per fold (plus ethA expert LoF rule). Rule-positives keep their R call.
+- Stage 2 (rescue): logistic models on rule-negatives with a ladder B1 truncating LoF (position-weighted), B2 naive rare missense count, B3 BLOSUM62, B5 allele frequency, B6 EthA structure (AlphaFold RSA, distance to FAD/NADP residues) + uncatalogued inhA/fabG1 non-synonymous count. Rung chosen by leave-one-source-lineage-out McClish pAUC over specificity [0.859, 1], simplest rung within 1 SE.
+- Threshold: tau = (1 - q) quantile of the outer model's scores on SOURCE rule-negative S isolates, so that the source specificity spend is s = 0.015; ties split by a seeded random call.
+- G1 primary: rule+rescue vs rule. Pass if lower 95% bound of delta-sensitivity > +0.01 AND lower bound of delta-specificity > -0.03 (intersection-union). Site-cluster bootstrap B = 5000, refitting features, model and threshold.
+- Fixed sequence G1 -> G2a (pAUC vs B0 graded-catalogue ROC) -> G2b.
+- Falsification: FC1 rare synonymous ethA control; FC2 RIF-R-only; FC3 singleton alleles; FC4 lineage-adjusted association (pyseer/LMM or fixed-effects logit).
+
+2. STUDY G RESULT
+- Gate 0 passed: 99.7% agreement with CRyPTIC PREDICTIONS on 54,041 isolates; rule sensitivity 0.802, specificity 0.927; all 78 official catalogue entries explained.
+- Rungs: L2 B2 (best B2), L3 B3 (best B6, 0.706 vs 0.692, within 1 SE), L4 B3 (best B6, 0.640 vs 0.635).
+- G1 FAILED. Pooled delta-sens +0.0703 [0.0378, 0.1304] (= 102 rescued R / 1,451 R). Pooled delta-spec -0.0447 [-0.0850, -0.0308] (= 413 rescued S / 9,241 S). IUT p = 0.978. G2a/G2b not tested.
+- Per fold:
+  L2: rescued 92 R of 622 and 366 S of 3,481; delta-sens +0.148, delta-spec -0.105; tie fraction 0.573.
+  L3: 5 R of 52, 10 S of 783; +0.096, -0.013; tie fraction 0.603.
+  L4: 5 R of 777, 37 S of 4,977; +0.006, -0.007; tie fraction 0.394.
+- FC1 pass (synonymous AUROC 0.495 [0.489, 0.500]). FC2 pass (RIF-R-only AUROC [0.510, 0.796]). FC3 pass (singletons AUROC [0.553, 0.815]). FC4 FAILED TO RUN: no pyseer, and no genome-wide PCs were in the agent's handoff; the fixed-effects logit with lineage, sublineage, site and plate did not converge. Lineage-specific burden coefficients were positive (L2 1.40, L3 1.58, L4 2.95).
+- Pre-registered sensitivity analyses (G1 at s = 0.01 and 0.02; a label-free target-quantile threshold; expected-value tie credit) were NOT reported by the agent. The wild cluster bootstrap was reported but unstable (274 of 500 draws unusable).
+
+3. OUR GAP ANALYSIS (descriptive counts only; no model fitted to choose a design)
+3.1 The failure is one fold. L2 gave 366 of 413 false rescues (89%). L3 and L4 stayed inside -0.03.
+3.2 Uncatalogued ethA missense carriage among rule-negative isolates:
+  L1: S 104/457 (0.228), R 16/30, unlabelled carrier rate 0.246
+  L2: S 558/3,110 (0.179), R 77/146, unlabelled 0.195
+  L3: S 35/733 (0.048), R 6/22, unlabelled 0.054
+  L4: S 301/4,681 (0.064), R 41/102, unlabelled 0.072
+  For target L2 the source (L3+L4) S carrier rate is 0.062, a 2.9-fold jump, and it is visible WITHOUT labels in the unlabelled carrier rate.
+3.3 Four clade-marker alleles: label-free definition = carried by >= 50% of some sublineage with >= 20 isolates.
+  S266R: 292 rule-neg carriers (280 S, 12 R), 97.2% of lineage2.2.3
+  N345K: 105 (93 S, 12 R), 100% of lineage1.2.2
+  A381P: 49 (42 S, 7 R), 76.1% of lineage2.2.1
+  P334A: 36 (35 S, 1 R), 79.6% of lineage2.2.2
+  In L2, 357 of 558 S carriers (64%) carry one of them, against 20 of 77 R carriers. Without them the L2 S carrier rate is 0.065, about the source rate. None occurs in L3/L4. A label-blind clade-marker filter had been proposed earlier (including by you in round 4) but was not built into Study G. That was our mistake.
+3.4 But 92 R were rescued in L2 while only 77 L2 rule-negative R carry an ethA missense allele. So B2's other terms (truncating LoF etc.) also fired. Per-isolate scores were not saved, so we cannot yet split the 366 false rescues by feature. The realised L2 spend was 0.105, seven times the 0.015 source spend, which is more than the 2.9-fold carrier ratio alone explains.
+3.5 Sites: the L2 rule-negative S carrier rate ranges from 0.008 (site 20, 119 S) to 0.280 (site 02, 511 S). Sublineage mix differs by site, so site and clade cannot be separated from these counts.
+3.6 FC4 IS feasible. CRyPTIC's MUTATIONS table is genome-wide (3,909 genes, 53,984 isolates). Label-free PCs on the 11,289 L1-L4 cohort isolates: 396,949 non-indel variant keys, 10,337 at 0.5-99.5% frequency; PC1-20 explain 0.817 of variance (PC1 0.343); 98.6% of PC1-10 variance lies between sublineages.
+3.7 A crude homoplasy proxy (number of sublineages carrying an allele) is NOT protective: isolates whose allele is in 1 sublineage: 652 S / 75 R; 2: 231 / 58; 3-4: 69 / 6; 5+: 53 / 2. We looked at labels to see this, so any homoplasy feature is now post-hoc on CRyPTIC.
+3.8 Fraction S among rule-negatives by lineage: L1 0.938, L2 0.955, L3 0.971, L4 0.979.
+
+4. TECHNIQUES WE REVIEWED (verified on Crossref unless marked)
+- NP umbrella (Tong, Feng & Li 2018 Sci Adv, 10.1126/sciadv.aao1659): the guarantee is for the class-0 distribution sampled, i.e. the source. Needs n >= log(delta)/log(1-alpha) = 199 at alpha 0.015, delta 0.05; our source S counts are >= 3,843. Under lineage shift, NP alone repeats Study G's failure. Also found: Qiu, Zhao & Zheng 2026 Biometrics 10.1093/biomtc/ujag138, "Shift-adjusted Neyman-Pearson classifiers via single index modeling (SACSIM)" (abstract not read).
+- Mondrian conformal needs target-lineage S labels (LOLO forbids). Weighted conformal under covariate shift (Tibshirani et al. 2019, unverified, no DOI; Barber et al. 2023 Ann Stat 10.1214/23-AOS2276) needs bounded likelihood ratios. The L2 clade alleles have zero source support, so the weights are unbounded exactly where the failure is.
+- Prior-shift EM (Saerens 2002) does not fit: our shift is in S-class covariates.
+- OUR LABEL-FREE BOUND (elementary; please attack it): rescued S <= flags. If the share of R among target rule-negatives is <= pi_max, then S_target >= (1 - pi_max) * N_ruleneg(target). Capping flags at s * (1 - pi_max) * N_ruleneg gives delta-spec >= -s deterministically, with no target labels. Only the pi_max bound is assumed. Illustration from already-viewed counts (post-hoc): s = 0.015, pi_max = 0.10 gives caps of 43 (L2), 10 (L3) and 64 (L4), 117 flags in total, so delta-spec >= -0.013. Using G1's CI shape (its lower bound was about 54% of the point), delta-sens LB > 0.01 needs a point of about 0.02, i.e. about 29 R among 117 flags (precision about 25%). The R share among L2 rule-negative carriers is 12% overall and 22% among non-marker carriers (57 R, 201 S). Our guess: the specificity leg passes by construction and the sensitivity leg is uncertain to unlikely.
+- Genome-wide adjustment: Price 2006 PCA (10.1038/ng1847), FaST-LMM (10.1038/nmeth.1681), GEMMA (10.1038/ng.2310), pyseer (10.1093/bioinformatics/bty539), Earle 2016 (10.1038/nmicrobiol.2016.41), phyC Farhat 2013 (10.1038/ng.2747).
+- Structure/PLM: AlphaMissense (10.1126/science.adg7492) released predictions for the human proteome; we found no EthA scores (treat as unavailable unless you know otherwise, with a source). ESM-2, ESM-1v, EVE exist. Prior art: Green, Tasmin, Vargas & Farhat 2026 eLife 10.7554/elife.109450 (structural context predicts resistance effect); Fernandes-Machado et al. 2026 bioRxiv 10.64898/2026.04.16.718980 (EthA substitution hotspots on a structural model, five scoring criteria, D58G tested). In our data B4 (ESM-2) lost to B2 in Study F, and B6 was within 1 SE in Study G.
+- Biology: EthA activation (Baulard 2000; DeBarber 2000 PNAS 10.1073/pnas.97.17.9677; Vannelli 2002), EthR (Willand 2009 Nat Med 10.1038/nm.1950; Blondiaux 2017 Science), mshA (Vilcheze 2008 Mol Microbiol). Prothionamide LJ DST underestimation: Chen 2025 BMC Microbiol 10.1186/s12866-025-04388-4.
+- Recent ETH prediction: Kulkarni 2026 Nat Commun 10.1038/s41467-026-72225-x (CNN MIC); Westhead 2025 Microb Genom 10.1099/mgen.0.001592 (gnomonicus); Pruthi 2024 Sci Rep; BIG-TB 2026 bioRxiv. Europe PMC searches found no ETH paper that uses LOLO or a lineage-shift-guarded specificity bound (a search, not proof of absence).
+
+5. EXTERNAL ETH DATA (public metadata only; nothing downloaded; no accounts)
+- BV-BRC genome_amr, M. tuberculosis + ethionamide: 100,238 records, of which 88,600 are computational predictions and 11,638 are laboratory-method records (one per genome). 10,795 of these (92.8%) match CRyPTIC by SRA run or BioSample. Not in CRyPTIC: 843 = 35 R / 93 S / 12 I binary with SRA, plus 697 MIC-only (559 Farhat 2019 Peru, agar dilution, BioProject PRJNA343736 with 1,118 SRA records; 138 Eldholm 2015 Argentina outbreak).
+- NCBI BioSample antibiograms (M. tuberculosis AND ethionamide): 1,018 BioSamples, 1,016 SRA-linked; ETH 553 R / 435 S / 16 I; 1 overlaps CRyPTIC, 0 overlap the BV-BRC non-CRyPTIC set. Mainly FIND XDR clinical trial PRJNA1087582 (290 R / 216 S) and Seq&Treat Phase II PRJNA1160005 (231 R / 147 S). The test standard is mostly recorded as "missing".
+- Unchecked: overlap with WHO catalogue v2 training isolates; duplicate isolates under different accessions; test method and critical concentration.
+- Rough clean external set: about 1,116 binary isolates (about 588 R) plus up to 559 MIC-only. Rule-negative R count unknown until genotyping. If catalogue sensitivity were about 0.80, roughly 100-120 rule-negative R (our assumption).
+
+6. RANKED OPTIONS (ours)
+O0 Housekeeping: report the pre-registered sensitivity analyses; dump per-isolate L2 scores; re-run FC4 with genome-wide PCs + pyseer LMM. Low post-hoc risk.
+O1 External confirmation: freeze on all CRyPTIC L1-L4 the model, clade-marker routing (O3) and label-free cap (O2) with pi_max fixed in advance. Evaluate ONCE on FIND XDR + Seq&Treat + BV-BRC non-CRyPTIC. Genotype first, open labels last. The only route to a confirmatory positive. Needs the user's OK to download public reads.
+O2 Label-free specificity cap (Section 4) as the threshold rule.
+O3 Clade-marker routing: alleles at >= 50% frequency in a sublineage (label-free, including unlabelled target genotypes) go to "indeterminate", neither rescued nor called neutral, with coverage reported.
+O4 MIC-aware association arm (interval-censored log2 MIC, PC/LMM-adjusted, inhA/fabG1-wt subset). Association claim only.
+O5 Mondrian/weighted conformal: not recommended as primary.
+O6 More structure/PLM features: small expected gain; prior art exists.
+
+7. QUESTIONS (answer each, numbered; be hostile)
+Q1. Is our diagnosis right that G1 failed mainly from covariate shift in S-class carriage of clade alleles in L2? What else could explain a realised spend of 0.105 against 0.015 (e.g. truncating-LoF terms, tie handling, the score shift of an outer model refit on L3+L4)? What exact per-isolate table should we ask the coding agent for, to settle it without new tuning?
+Q2. Attack the label-free cap. Is it valid? Where does it break (pi_max mis-specified, rule-negative definition differing externally, catalogue-positive S)? How should pi_max be fixed honestly in advance, and from what source? Is there a sharper label-free bound (e.g. using the unlabelled score distribution) that still needs no target labels? Is it related to Blanchard, Lee & Scott 2010 or SACSIM 2026, and is it novel at all?
+Q3. Attack clade-marker routing. Is ">= 50% of a sublineage with >= 20 isolates" defensible, or circular given we found it by looking at L2? Does routing to "indeterminate" violate our "no treating unlisted variants as neutral" rule? What label-free alternatives exist (tree-based homoplasy, within-clade frequency, ancestral-state reconstruction), with citations and confidence?
+Q4. FC4 with genome-wide PCs/kinship: specify the exact model (PCs vs LMM, number of PCs, burden coding) and pass criterion. Should it be a gate before any external evaluation?
+Q5. External confirmation (O1): is the FIND XDR + Seq&Treat set suitable? List the specific threats (WHO catalogue training overlap, MDR enrichment changing the rule-negative pool, phenotype method and critical concentration, duplicates) and how to check each WITHOUT reading labels first. Is the expected power acceptable? Give a power calculation with your assumptions labelled.
+Q6. Which techniques have we missed for keeping a specificity guarantee under lineage/group shift, or for rescuing uncatalogued variants (2019-2026)? Give citations with your confidence for each.
+Q7. Give the SINGLE best design for an honest, positive, novel result from here: primary endpoint, margins with their external justification, frozen elements, the order of operations (genotype, freeze, tag, then labels), the falsification checks, and what we may claim if it passes or fails. If you think a positive is unlikely, say what the most publishable honest outcome is.
+Q8. What claims in this document are wrong, overstated, or arithmetic errors? Recompute anything you doubt from the counts given.
+
+Please number your answers Q1-Q8. Be concise but complete. Mark each recommendation as pre-registrable (fixed before any new label is viewed) or post-hoc.

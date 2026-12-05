@@ -1,0 +1,27 @@
+Follow-up on LineageGuard-AMR (TB resistance from WGS, CRyPTIC v3.4.1, leave-one-lineage-out). Last time you recommended ordinal MIC prediction with few-label anchored adaptation. We pre-registered it (amendment A36, before any fit) and ran it on dev folds only (sealed outer lineages untouched). Please critique hard: gaps, flaws, confounds, missing baselines, approach changes, and what would make this a convincing, publishable positive result. Cite only real, checkable work; say when unsure.
+
+STUDY E DESIGN
+- Proportional-odds cumulative-link model on B0 genotype features trained on source lineages.
+- Arms: (i) unadapted source ordinal; (ii) ordinal intercept/threshold shift refit on k target MICs; (iii) ordinal L2-SP (lambda||w-w_src||^2, lambda by 3-fold inner CV on k only), on k target MICs. Non-winning comparators: mode-MIC-per-genetic-signature, interval-censored Gaussian (+shift), binary frozen head (intercept refit, elastic-net LR).
+- k in {10,25,50,100}, 20 seeds. Selection on targets L2, L4 at k=50; confirmation once on L3. L1 descriptive. Each isolate a target once.
+- Primary: censoring-masked ordinal RPS, success = relative reduction >=5% vs (i) at k=50 with 95% site-cluster bootstrap lower bound >0.05 (7-8 sites). Secondary: essential agreement (+/-1 dilution), binary Brier at ECOFF (EMB 4, MXF 1, LEV 1 mg/L), 3-zone triage (S / borderline-abstain / R) with VME rate and abstention.
+- Side arm: zero-label prior shift (MLLS with BCTS, BBSE) on binary endpoint, using unlabelled target genotypes.
+- Cohort after QC/dedup: EMB 10578 isolates (10014 exact, 30 left-cens, 534 right-cens); MXF 10243 (9022/599/622); LEV 10755 (10115/288/352). EMB by lineage: L1 538, L2 3832, L3 785, L4 5423. UKMYC5 vs UKMYC6 EMB wells differ.
+
+RESULTS (confirmation, L3, k=50 unless stated)
+- EMB: L2-SP selected for every drug (intercept shift lost). Relative RPS reduction 15.0% (seed-bootstrap 95% CI 12.1-17.8%; site-cluster 95% CI 8.1-25.5%). Absolute: source RPS 0.09268 -> L2-SP 0.07877. Clears margin. Shift arm 0.09352 (worse than source). Mode 0.152, Gaussian 0.098.
+- EMB by k: L2-SP RPS 0.0950 (k=10, worse than source), 0.0845 (25), 0.0788 (50), 0.0729 (100). EA 0.68, 0.74, 0.78, 0.82.
+- BUT at the ECOFF, binary Brier of ordinal L2-SP is 0.128 vs binary frozen head 0.081 (k=50). Same pattern MXF (0.092 vs 0.052) and LEV (0.126 vs 0.041).
+- Triage: abstention 0 at every k (tau 0.5; tau 0.2-0.4 failed source VME cap); VME among called resistant 0.65 (EMB k=50). Unadapted and shift VME = 1.
+- MXF (secondary): ratio 43.0%, site-cluster CI 27.1-72.6%, but L4 ratio -1.1%. Source RPS 0.163 -> 0.093.
+- LEV: ratio 18.1%, site-cluster CI -0.8% to 21.8% -> fails.
+- Side arm: EMB L3 true prev 0.206, source 0.191; MLLS est 0.122, BBSE 0.146; Brier 0.0792 unadapted -> 0.0909 MLLS, 0.0859 BBSE (worse). On L4 (selection) MLLS 0.141 vs true 0.1405 and Brier 0.0854 -> 0.0787.
+- Earlier binary studies: LLM weight-editor = intercept refit (null); L2-SP binary gain 0.0018 Brier < delta 0.005.
+
+QUESTIONS
+1. Is "unadapted source ordinal" a fair comparator? Which equal-information ordinal baselines must we add (e.g. ordinal retrain on source+k, importance reweighting, threshold-specific shifts, k-only ordinal model, partial proportional odds)?
+2. Why would the ordinal model's ECOFF Brier be so much worse than the binary model's, and VME 0.65? Proportional-odds violation, threshold misplacement near ECOFF, plate/censoring, borderline EMB MICs (embB M306)? How to diagnose and fix without test tuning?
+3. Why did the intercept shift lose so badly while L2-SP won, i.e. is the shift really in slopes (lineage-specific mutation effects) or in dispersion/scale? What analysis shows it?
+4. Is a 15% RPS gain with a source model whose RPS is constant across k mostly a calibration-of-dispersion fix? Would a scale/location-scale ordinal model or isotonic recalibration on k match it?
+5. Why did MLLS underestimate L3 prevalence (0.122 vs 0.206)? Conditional shift? Is the side arm worth keeping?
+6. What specific additions (biology, methods, metrics, data) would make this convincingly novel and publishable, and how should the confirmation on sealed lineages be designed (Freeze 1 pending supervisor sign-off)? Name the top 3 actions, ranked.

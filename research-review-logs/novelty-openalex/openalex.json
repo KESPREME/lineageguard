@@ -1,0 +1,738 @@
+{
+ "active learning antimicrobial resistance whole genome sequencing prediction": [
+  [
+   "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+   2021,
+   "https://doi.org/10.1093/bioinformatics/btab681",
+   275
+  ],
+  [
+   "Whole genome sequencing and prediction of antimicrobial susceptibilities in non-tuberculous mycobacteria",
+   2022,
+   "https://doi.org/10.3389/fmicb.2022.1044515",
+   22
+  ],
+  [
+   "Strategies for integrating whole-genome sequencing into antimicrobial resistance surveillance",
+   2026,
+   "https://doi.org/10.1186/s12864-026-13004-2",
+   3
+  ],
+  [
+   "Antimicrobial Resistance Prediction in PATRIC and RAST",
+   2016,
+   "https://doi.org/10.1038/srep27930",
+   266
+  ],
+  [
+   "Genome-Based Prediction of Bacterial Antibiotic Resistance",
+   2018,
+   "https://doi.org/10.1128/jcm.01405-18",
+   428
+  ],
+  [
+   "Integrating artificial intelligence with genome sequencing against antimicrobial resistance: a narrative review",
+   2026,
+   "https://doi.org/10.3389/fpubh.2026.1757161",
+   16
+  ],
+  [
+   "Using Genomics to Track Global Antimicrobial Resistance",
+   2019,
+   "https://doi.org/10.3389/fpubh.2019.00242",
+   501
+  ],
+  [
+   "Typing methods based on whole genome sequencing data",
+   2020,
+   "https://doi.org/10.1186/s42522-020-0010-1",
+   283
+  ],
+  [
+   "From Theory to Practice: Translating Whole-Genome Sequencing (WGS) into the Clinic",
+   2018,
+   "https://doi.org/10.1016/j.tim.2018.08.004",
+   194
+  ],
+  [
+   "Exploring multidrug-resistant Klebsiella pneumoniae antimicrobial resistance mechanisms through whole genome sequencing analysis",
+   2023,
+   "https://doi.org/10.1186/s12866-023-02974-y",
+   61
+  ],
+  [
+   "Antibiogram Prediction from Whole-Genome Sequences: A Comparative Survey of Machine Learning Approaches for Clinical Antimicrobial Resistance Prediction",
+   2026,
+   "https://doi.org/10.5281/zenodo.20096593",
+   0
+  ],
+  [
+   "Identification of antibiotic resistance genes from whole genome and metagenome sequencing datasets",
+   2025,
+   "https://doi.org/10.1186/s44280-025-00079-x",
+   22
+  ],
+  [
+   "Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues",
+   2019,
+   "https://doi.org/10.1038/s41579-019-0214-5",
+   489
+  ],
+  [
+   "Evaluation of Machine Learning and Rules-Based Approaches for Predicting Antimicrobial Resistance Profiles in Gram-negative Bacilli from Whole Genome Sequence Data",
+   2016,
+   "https://doi.org/10.3389/fmicb.2016.01887",
+   132
+  ],
+  [
+   "Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting",
+   2026,
+   "https://doi.org/10.3389/fmicb.2026.1849165",
+   0
+  ]
+ ],
+ "active learning antimicrobial susceptibility genome": [
+  [
+   "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+   2021,
+   "https://doi.org/10.1093/bioinformatics/btab681",
+   275
+  ],
+  [
+   "Innovative and rapid antimicrobial susceptibility testing systems",
+   2020,
+   "https://doi.org/10.1038/s41579-020-0327-x",
+   401
+  ],
+  [
+   "Developmental roadmap for antimicrobial susceptibility testing systems",
+   2018,
+   "https://doi.org/10.1038/s41579-018-0098-9",
+   382
+  ],
+  [
+   "A fast impedance-based antimicrobial susceptibility test",
+   2020,
+   "https://doi.org/10.1038/s41467-020-18902-x",
+   202
+  ],
+  [
+   "Antimicrobial Susceptibility Testing: A Comprehensive Review of Currently Used Methods",
+   2022,
+   "https://doi.org/10.3390/antibiotics11040427",
+   757
+  ],
+  [
+   "Deep learning and single-cell phenotyping for rapid antimicrobial susceptibility detection in Escherichia coli",
+   2023,
+   "https://doi.org/10.1038/s42003-023-05524-4",
+   76
+  ],
+  [
+   "Prediction of antimicrobial susceptibility of pneumococci based on whole-genome sequencing data: a direct comparison of two genomic tools to conventional antimicrobial susceptibility testing",
+   2024,
+   "https://doi.org/10.1128/jcm.01079-24",
+   5
+  ],
+  [
+   "Whole genome sequencing and prediction of antimicrobial susceptibilities in non-tuberculous mycobacteria",
+   2022,
+   "https://doi.org/10.3389/fmicb.2022.1044515",
+   22
+  ],
+  [
+   "Next-generation rapid phenotypic antimicrobial susceptibility testing",
+   2024,
+   "https://doi.org/10.1038/s41467-024-53930-x",
+   102
+  ],
+  [
+   "A genomic data resource for predicting antimicrobial resistance from laboratory-derived antimicrobial susceptibility phenotypes",
+   2021,
+   "https://doi.org/10.1093/bib/bbab313",
+   37
+  ],
+  [
+   "Machine learning with random subspace ensembles identifies antimicrobial resistance determinants from pan-genomes of three pathogens",
+   2020,
+   "https://doi.org/10.1371/journal.pcbi.1007608",
+   94
+  ],
+  [
+   "Single-Cell Identification, Drug Susceptibility Test, and Whole-genome Sequencing of Helicobacter pylori Directly from Gastric Biopsy by Clinical Antimicrobial Susceptibility Test Ramanometry",
+   2022,
+   "https://doi.org/10.1093/clinchem/hvac082",
+   41
+  ],
+  [
+   "Evaluation of Machine Learning and Rules-Based Approaches for Predicting Antimicrobial Resistance Profiles in Gram-negative Bacilli from Whole Genome Sequence Data",
+   2016,
+   "https://doi.org/10.3389/fmicb.2016.01887",
+   132
+  ],
+  [
+   "From Genome to Drugs: New Approaches in Antimicrobial Discovery",
+   2021,
+   "https://doi.org/10.3389/fphar.2021.647060",
+   60
+  ],
+  [
+   "Innovative Methodology for Antimicrobial Susceptibility Determination in Mycoplasma Biofilms",
+   2024,
+   "https://doi.org/10.3390/microorganisms12122650",
+   4
+  ]
+ ],
+ "active learning tuberculosis drug resistance": [
+  [
+   "Prediction of Pyrazinamide Resistance in Mycobacterium Tuberculosis Using Structure-Based Machine Learning Approaches",
+   2019,
+   "https://doi.org/10.1093/jacamr/dlae037",
+   42
+  ],
+  [
+   "Pattern Identification of Drug Resistance for Tuberculosis using Machine Learning Techniques",
+   2025,
+   null,
+   0
+  ],
+  [
+   "Predicting Drug Resistance in Mycobacterium tuberculosis: A Machine Learning Approach to Genomic Mutation Analysis",
+   2025,
+   "https://doi.org/10.3390/diagnostics15030279",
+   12
+  ],
+  [
+   "Rapid, antibiotic incubation-free determination of tuberculosis drug resistance using machine learning and Raman spectroscopy",
+   2024,
+   "https://doi.org/10.1073/pnas.2315670121",
+   43
+  ],
+  [
+   "Drug Discovery for Mycobacterium tuberculosis Using Structure-Based Computer-Aided Drug Design Approach",
+   2021,
+   "https://doi.org/10.3390/ijms222413259",
+   122
+  ],
+  [
+   "Machine learning analysis of SERS fingerprinting for the rapid determination of Mycobacterium tuberculosis infection and drug resistance",
+   2022,
+   "https://doi.org/10.1016/j.csbj.2022.09.031",
+   81
+  ],
+  [
+   "Artificial intelligence for screening drug resistance in tuberculosis",
+   2026,
+   "https://doi.org/10.25259/ijmr_1546_2025",
+   2
+  ],
+  [
+   "Acquired Drug Resistance in Mycobacterium tuberculosis and Poor Outcomes among Patients with Multidrug-Resistant Tuberculosis",
+   2015,
+   "https://doi.org/10.3201/eid2106.141873",
+   79
+  ],
+  [
+   "The Application of Artificial Intelligence in the Diagnosis and Drug Resistance Prediction of Pulmonary Tuberculosis",
+   2022,
+   "https://doi.org/10.3389/fmed.2022.935080",
+   74
+  ],
+  [
+   "Machine Learning in Tuberculosis: Advancements in Diagnostics, Drug Resistance Prediction, and Prognosis",
+   2026,
+   "https://doi.org/10.64229/0x7z9373",
+   1
+  ],
+  [
+   "Deep learning aided quantitative analysis of anti-tuberculosis fixed-dose combinatorial formulation by terahertz spectroscopy",
+   2021,
+   "https://doi.org/10.1016/j.saa.2021.120746",
+   20
+  ],
+  [
+   "Rapid, antibiotic incubation-free determination of tuberculosis drug resistance using machine learning and Raman spectroscopy.",
+   2024,
+   null,
+   1
+  ],
+  [
+   "Infectious Diseases (ID) Learning Unit: How Rapidly to Evaluate for Active Tuberculosis Disease in Low-Prevalence Settings",
+   2016,
+   "https://doi.org/10.1093/ofid/ofw058",
+   3
+  ],
+  [
+   "Tools to Alleviate the Drug Resistance in Mycobacterium tuberculosis",
+   2022,
+   "https://doi.org/10.3390/molecules27206985",
+   15
+  ],
+  [
+   "Envisioning a learning surveillance system for tuberculosis",
+   2020,
+   "https://doi.org/10.1371/journal.pone.0243610",
+   11
+  ]
+ ],
+ "active learning bacterial phylogeny lineage batch selection": [
+  [
+   "Host Phylogeny, Geographic Overlap, and Roost Sharing Shape Parasite Communities in European Bats",
+   2019,
+   "https://doi.org/10.3389/fevo.2019.00069",
+   68
+  ],
+  [
+   "Recent Progress on Methods for Estimating and Updating Large Phylogenies",
+   2021,
+   "https://doi.org/10.20944/preprints202110.0258.v1",
+   1
+  ],
+  [
+   "Recent Progress on Methods for Estimating and Updating Large Phylogenies",
+   2022,
+   "https://doi.org/10.20944/preprints202110.0258.v2",
+   0
+  ],
+  [
+   "Novel bacterial lineages assembled from wastewater-impacted river metagenomes unveil ecosystem functions and risk of antibiotic resistance spread in the community",
+   2025,
+   "https://doi.org/10.21203/rs.3.rs-6408497/v1",
+   0
+  ],
+  [
+   "A comprehensive phage-bacteria interaction atlas links phage lineage and capsule serotype to genome-guided machine learning prediction in Klebsiella pneumoniae",
+   2026,
+   "https://doi.org/10.64898/2026.08.12.744533",
+   1
+  ],
+  [
+   "Introducing the Bacterial and Viral Bioinformatics Resource Center (BV-BRC): a resource combining PATRIC, IRD and ViPR",
+   2022,
+   "https://doi.org/10.1093/nar/gkac1003",
+   1431
+  ],
+  [
+   "Escherichia coli phylogeny drives co-amoxiclav resistance through variable expression of TEM-1 beta-lactamase",
+   2025,
+   "https://doi.org/10.1038/s41467-025-63714-6",
+   15
+  ],
+  [
+   "Studies in Bacterial Genome Dynamics",
+   2026,
+   null,
+   0
+  ],
+  [
+   "Genomic diversity affects the accuracy of bacterial single-nucleotide polymorphism\u2013calling pipelines",
+   2020,
+   "https://doi.org/10.1093/gigascience/giaa007",
+   144
+  ],
+  [
+   "Genomic phylogeny, taxonomic classification, genetic landscape, and antibiotic resistance of clinical Stenotrophomonas isolates",
+   2026,
+   "https://doi.org/10.3389/fmicb.2026.1854839",
+   0
+  ],
+  [
+   "Phylogeny-metabolism dual-directed single-cell genomics for dissecting and mining ecosystem function by FISH-scRACS-seq",
+   2025,
+   "https://doi.org/10.1016/j.xinn.2024.100759",
+   17
+  ],
+  [
+   "AI-Assisted Prediction of Antimicrobial Resistance Evolution in Emerging Bacterial Pathogens",
+   2026,
+   "https://doi.org/10.54219/fni.04.01.2026.569",
+   0
+  ],
+  [
+   "Lineage-specific expansions of polinton-like viruses in photosynthetic cryptophytes",
+   2025,
+   "https://doi.org/10.1186/s40168-025-02148-0",
+   6
+  ],
+  [
+   "Experimental mapping of bacterial fitness landscapes reveals eco-evolutionary fingerprints",
+   2025,
+   "https://doi.org/10.1038/s41598-025-17103-0",
+   9
+  ],
+  [
+   "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+   2021,
+   "https://doi.org/10.1093/bioinformatics/btab681",
+   275
+  ]
+ ],
+ "adaptive design selecting isolates phenotyping bacterial GWAS": [
+  [
+   "Bayesian adaptive experimental design for efficient microbial genome-wide association studies",
+   2026,
+   "https://doi.org/10.64898/2026.08.26.747358",
+   0
+  ],
+  [
+   "Bayesian bacterial GWAS model reveals threshold-dependent genetic changes in antimicrobial resistance phenotypes",
+   2026,
+   "https://doi.org/10.64898/2026.09.24.754083",
+   0
+  ],
+  [
+   "Genetic-based dissection of resistance to bacterial leaf streak in rice by GWAS",
+   2023,
+   "https://doi.org/10.1186/s12870-023-04412-7",
+   14
+  ],
+  [
+   "Representing Genetic Determinants in Bacterial GWAS with Compacted De Bruijn Graphs",
+   2017,
+   "https://doi.org/10.1101/113563",
+   9
+  ],
+  [
+   "GWAS of resistance to three bacterial diseases in the Andean common bean diversity panel",
+   2024,
+   "https://doi.org/10.3389/fpls.2024.1469381",
+   10
+  ],
+  [
+   "Bacterial Genetic Architecture of Ecological Interactions in Co-culture by GWAS-Taking Escherichia coli and Staphylococcus aureus as an Example",
+   2017,
+   "https://doi.org/10.3389/fmicb.2017.02332",
+   20
+  ],
+  [
+   "Advancements in QTL Mapping and GWAS Application in Plant Improvement",
+   2024,
+   "https://doi.org/10.55730/1300-008x.2824",
+   50
+  ],
+  [
+   "Structural color in the bacterial domain: The ecogenomics of a 2-dimensional optical phenotype",
+   2024,
+   "https://doi.org/10.1073/pnas.2309757121",
+   20
+  ],
+  [
+   "Meta-GWAS for quantitative trait loci identification in soybean",
+   2021,
+   "https://doi.org/10.1093/g3journal/jkab117",
+   80
+  ],
+  [
+   "Whole-genome phenotype prediction with machine learning: open problems in bacterial genomics",
+   2025,
+   "https://doi.org/10.1093/bioinformatics/btaf206",
+   26
+  ],
+  [
+   "Global-scale GWAS associates a subset of SNPs with animal-adapted variants in M. tuberculosis complex",
+   2023,
+   "https://doi.org/10.1186/s12920-023-01695-5",
+   5
+  ],
+  [
+   "Genome-Wide Association Studies (GWAS) Approaches for the Detection of Genetic Variants Associated with Antibiotic Resistance: A Systematic Review",
+   2023,
+   "https://doi.org/10.3390/microorganisms11122866",
+   27
+  ],
+  [
+   "Biogeographic Variation in Host Range Phenotypes and Taxonomic Composition of Marine Cyanophage Isolates",
+   2016,
+   "https://doi.org/10.3389/fmicb.2016.00983",
+   26
+  ],
+  [
+   "High-throughput cytological profiling uncovers genotype-phenotype associations in Mycobacterium tuberculosis clinical isolates",
+   2025,
+   "https://doi.org/10.1128/msystems.00972-25",
+   3
+  ],
+  [
+   "Bacterial persistence in Legionella pneumophila clinical isolates from patients with recurring legionellosis",
+   2023,
+   "https://doi.org/10.3389/fcimb.2023.1219233",
+   4
+  ]
+ ],
+ "active learning distribution shift genomic prediction bacteria": [
+  [
+   "Genomic Prediction of (Mal)Adaptation Across Current and Future Climatic Landscapes",
+   2020,
+   "https://doi.org/10.1146/annurev-ecolsys-020720-042553",
+   418
+  ],
+  [
+   "Prediction of sgRNA on-target activity in bacteria by deep learning",
+   2019,
+   "https://doi.org/10.1186/s12859-019-3151-4",
+   41
+  ],
+  [
+   "Learning the distribution of single-cell chromosome conformations in bacteria reveals emergent order across genomic scales",
+   2021,
+   "https://doi.org/10.1038/s41467-021-22189-x",
+   33
+  ],
+  [
+   "iPHoP: An integrated machine learning framework to maximize host prediction for metagenome-derived viruses of archaea and bacteria",
+   2023,
+   "https://doi.org/10.1371/journal.pbio.3002083",
+   529
+  ],
+  [
+   "Causal machine learning for single-cell genomics",
+   2025,
+   "https://doi.org/10.1038/s41588-025-02124-2",
+   103
+  ],
+  [
+   "Genomics enters the deep learning era",
+   2022,
+   "https://doi.org/10.7717/peerj.13613",
+   51
+  ],
+  [
+   "Repeatability of evolution and genomic predictions of temperature adaptation in seed beetles",
+   2025,
+   "https://doi.org/10.1038/s41559-025-02716-5",
+   22
+  ],
+  [
+   "Harnessing model organism genomics to underpin the machine learning-based prediction of essential genes in eukaryotes \u2013 Biotechnological implications",
+   2021,
+   "https://doi.org/10.1016/j.biotechadv.2021.107822",
+   34
+  ],
+  [
+   "Comparative Genomic Analysis of 130 Bacteriophages Infecting Bacteria in the Genus Pseudomonas",
+   2018,
+   "https://doi.org/10.3389/fmicb.2018.01456",
+   35
+  ],
+  [
+   "CRISPRi functional genomics in bacteria and its application to medical and industrial research",
+   2024,
+   "https://doi.org/10.1128/mmbr.00170-22",
+   35
+  ],
+  [
+   "Ecological insights into soil health according to the genomic traits and environment-wide associations of bacteria in agricultural soils",
+   2023,
+   "https://doi.org/10.1038/s43705-022-00209-1",
+   108
+  ],
+  [
+   "Statistical and Machine-Learning Analyses in Nutritional Genomics Studies",
+   2020,
+   "https://doi.org/10.3390/nu12103140",
+   46
+  ],
+  [
+   "Proteome-wide 3D structure prediction provides insights into the ancestral metabolism of ancient archaea and bacteria",
+   2022,
+   "https://doi.org/10.1038/s41467-022-35523-8",
+   25
+  ],
+  [
+   "Convergent genomic evolution of human gut bacteria along an industrialization gradient",
+   2026,
+   "https://doi.org/10.1016/j.cell.2026.10.014",
+   5
+  ],
+  [
+   "Integrating bacterial and viral genomic information enhances and extends the machine learning predictions of bacteriophage activity against pathogenic Escherichia coli",
+   2026,
+   "https://doi.org/10.64898/2026.09.23.753777",
+   0
+  ]
+ ],
+ "active learning antimicrobial resistance catalogue knowledge-guided": [
+  [
+   "The importance of antimicrobial resistance in medical mycology",
+   2022,
+   "https://doi.org/10.1038/s41467-022-32249-5",
+   248
+  ],
+  [
+   "Antimicrobial resistance in long-term care facilities",
+   2022,
+   "https://doi.org/10.1787/e450a835-en",
+   172
+  ],
+  [
+   "Strengthening the science of addressing antimicrobial resistance: a framework for planning, conducting and disseminating antimicrobial resistance intervention research",
+   2020,
+   "https://doi.org/10.1186/s12961-020-00549-1",
+   72
+  ],
+  [
+   "Discovery of antimicrobial peptides in the global microbiome with machine learning",
+   2024,
+   "https://doi.org/10.1016/j.cell.2024.05.013",
+   515
+  ],
+  [
+   "Tackling the Antimicrobial Resistance \u201cPandemic\u201d with Machine Learning Tools: A Summary of Available Evidence",
+   2024,
+   "https://doi.org/10.3390/microorganisms12050842",
+   27
+  ],
+  [
+   "Combating antimicrobial resistance in malaria, HIV and tuberculosis",
+   2024,
+   "https://doi.org/10.1038/s41573-024-00933-4",
+   46
+  ],
+  [
+   "Biochar filtration of drug-resistant bacteria and active pharmaceutical ingredients to combat antimicrobial resistance",
+   2025,
+   "https://doi.org/10.1038/s41598-024-83825-2",
+   31
+  ],
+  [
+   "A Sensitive and Robust Machine Learning-Based Framework for Deciphering Antimicrobial Resistance",
+   2022,
+   "https://doi.org/10.12794/metadc1985530",
+   0
+  ],
+  [
+   "Active gut microbiota resistome identified by metatranscriptomics and its contribution to antimicrobial resistance",
+   2026,
+   "https://doi.org/10.1007/s44351-026-00057-7",
+   0
+  ],
+  [
+   "Antimicrobial Resistance in European Companion Animals Practice: A One Health Approach",
+   2025,
+   "https://doi.org/10.3390/ani15121708",
+   56
+  ],
+  [
+   "Antimicrobial resistance databases: opportunities and challenges for public health",
+   2026,
+   "https://doi.org/10.1038/s44259-025-00169-1",
+   15
+  ],
+  [
+   "Technical specifications on harmonised monitoring of antimicrobial resistance in zoonotic and indicator bacteria from food\u2010producing animals and food",
+   2019,
+   "https://doi.org/10.2903/j.efsa.2019.5709",
+   208
+  ],
+  [
+   "Bacteriocin diversity, function, discovery and application as antimicrobials",
+   2024,
+   "https://doi.org/10.1038/s41579-024-01045-x",
+   313
+  ],
+  [
+   "Molecular Mechanisms Underlying Antimicrobial Resistance in Mycobacteria",
+   2026,
+   "https://doi.org/10.3390/ijms27156893",
+   0
+  ],
+  [
+   "Linking genomes to metabolites in antimicrobial discovery: integrative metagenomic and metabolomic approaches to combat antimicrobial resistance",
+   2026,
+   "https://doi.org/10.3389/fchbi.2026.1840907",
+   0
+  ]
+ ],
+ "training set selection population structure antimicrobial resistance prediction": [
+  [
+   "Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance",
+   2025,
+   "https://doi.org/10.1371/journal.pbio.3003539",
+   33
+  ],
+  [
+   "Dimensionality reduction and ensemble of LSTMs for antimicrobial resistance prediction",
+   2023,
+   "https://doi.org/10.1016/j.artmed.2023.102508",
+   17
+  ],
+  [
+   "PathoFact: a pipeline for the prediction of virulence factors and antimicrobial resistance genes in metagenomic data",
+   2021,
+   "https://doi.org/10.1186/s40168-020-00993-9",
+   217
+  ],
+  [
+   "Artificial Intelligence for Antimicrobial Resistance Prediction: Challenges and Opportunities towards Practical Implementation",
+   2023,
+   "https://doi.org/10.3390/antibiotics12030523",
+   215
+  ],
+  [
+   "Antimicrobial Stewardship: Fighting Antimicrobial Resistance and Protecting Global Public Health",
+   2020,
+   "https://doi.org/10.2147/idr.s290835",
+   806
+  ],
+  [
+   "Assessing computational predictions of antimicrobial resistance phenotypes from microbial genomes",
+   2024,
+   "https://doi.org/10.1093/bib/bbae206",
+   73
+  ],
+  [
+   "Interpretable clinical time-series modeling with intelligent feature selection for early prediction of antimicrobial multidrug resistance",
+   2022,
+   "https://doi.org/10.1016/j.future.2022.02.021",
+   53
+  ],
+  [
+   "Artificial Intelligence and Bioengineering Approaches for Antimicrobial Resistance Prediction",
+   2026,
+   "https://doi.org/10.3390/medicina62091651",
+   0
+  ],
+  [
+   "An Overview of the Recent Advances in Antimicrobial Resistance",
+   2024,
+   "https://doi.org/10.3390/microorganisms12091920",
+   417
+  ],
+  [
+   "Using Genomics to Track Global Antimicrobial Resistance",
+   2019,
+   "https://doi.org/10.3389/fpubh.2019.00242",
+   501
+  ],
+  [
+   "Predicting antimicrobial resistance using conserved genes",
+   2020,
+   "https://doi.org/10.1371/journal.pcbi.1008319",
+   65
+  ],
+  [
+   "Antimicrobial resistance and COVID-19: Intersections and implications",
+   2021,
+   "https://doi.org/10.7554/elife.64139",
+   409
+  ],
+  [
+   "Challenges in Forecasting Antimicrobial Resistance",
+   2023,
+   "https://doi.org/10.3201/eid2904.221552",
+   51
+  ],
+  [
+   "Combining structure and genomics to understand antimicrobial resistance",
+   2020,
+   "https://doi.org/10.1016/j.csbj.2020.10.017",
+   35
+  ],
+  [
+   "A systematic analysis of machine learning pipelines for robust antimicrobial resistance prediction",
+   2026,
+   "https://doi.org/10.64898/2026.06.28.734076",
+   0
+  ]
+ ]
+}

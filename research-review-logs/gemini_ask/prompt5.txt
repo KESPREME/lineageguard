@@ -1,0 +1,30 @@
+Post-mortem request on LineageGuard-AMR (TB resistance from WGS, CRyPTIC v3.4.1, leave-one-lineage-out, dev folds only). Please act as a hostile senior reviewer: check our failure diagnosis, tell us what we got wrong, and which next design is most likely to give an honest, publishable positive result. Cite only real, checkable work; say when unsure. Do not invent effect sizes.
+
+STUDY F RESULT (pre-registered A39; after your last critique)
+ETH pooled L2+L3+L4 (n=10444, R=1426), logistic full model (source-inner-CV chose B4 = +ESM-2 LLR) vs B0 de-leaked catalogue one-hots:
+- dAUROC +0.042 [0.017, 0.089] (passes margin 0.02); dAUPRC +0.018 [-0.018, 0.080] (fails); dSensitivity at de-leaked rule specificity 0.931: -0.079 (fails). Pass rule was all three -> FAIL.
+- Ladder AUROC: B0 0.842, B1 (+trunc LoF) 0.842, B2 (+naive rare missense count) 0.901, B3 (+BLOSUM) 0.899, B4 (+ESM) 0.884, B5 (+AF) 0.884.
+- inhA/fabG1-wt stratum dAUROC +0.129 [0.069, 0.230]. Uncatalogued non-truncating stratum: B5 vs B1 +0.183 [0.104, 0.315] PASS; B4 vs B2 -0.031 -> PLM claim dropped.
+- Binary training beat MIC-supervised for the full model (ordinal AUROC 0.788 vs 0.884).
+- CFZ: B0 AUROC 0.449 (below chance); leaky WHO v2 string-match ETH sensitivity 0.03 vs ~0.75 published -> we suspect a mutation-key mapping bug; audit running. All F numbers provisional.
+- Also found: sealed hold-out labels only exist for INH and RIF; all ETH lineages already seen in earlier screens, so no ETH result can be confirmatory on CRyPTIC.
+
+OUR DIAGNOSIS ACROSS STUDIES A-F
+1. Recalibration absorbed gains in A-E2 (2-param refit recovered 53-89% of L2-SP gain).
+2. Wrong gate/pass rule: Brier headroom gate dropped ETH in Stage 6; F conjunction rule too strict.
+3. Operating point: judged at 0.931 specificity (stricter than WHO 85.9%); ROC curves cross.
+4. Rung selection: inner-CV picked B4 over B2.
+5. Probable pipeline bug (CFZ, WHO match).
+6. Small counts (L3 52 ETH-R), 7-8 sites, reused targets.
+
+CANDIDATE NEXT DESIGNS
+G1 catalogue-anchored rescue: keep all rule-positive calls; burden model ranks only rule-negatives; primary = sensitivity gain with specificity loss <= 0.03.
+G2 partial AUC (spec 0.859-1) primary, rung choice by leave-one-source-lineage-out + simplest-rung tie-break.
+G3 association study: ethA burden vs MIC with lineage/tree terms (SKAT-O, treeWAS/pyseer), inhA-wt only.
+
+QUESTIONS
+1. Is our diagnosis right? What failure did we miss?
+2. Given no untouched ETH labels in CRyPTIC, what is an honest confirmation path (external public datasets with ETH pDST? temporal split? variant-held-out within CRyPTIC)? Name real datasets only if you are confident they exist.
+3. Which of G1-G3 (or another) would you accept as a positive result, with what primary metric and margin, and how to avoid post-hoc p-hacking given we've seen F?
+4. Is the B2 naive missense count gain plausibly real or an artefact (e.g. lineage-linked rare variants, MDR co-selection, site effects)? What checks would convince you?
+5. Is the ETH uncatalogued-stratum +0.183 AUROC meaningful when the rule calls nobody resistant there?

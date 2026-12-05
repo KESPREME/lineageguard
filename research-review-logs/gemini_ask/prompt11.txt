@@ -1,0 +1,29 @@
+Act as a hostile senior reviewer (ML active learning + bacterial genomics/AMR) for IEEE BIBM. Find fatal flaws. No praise. Do not invent citations; if you cite a paper, give authors, year, venue/DOI, and say if you are unsure it exists.
+
+STUDY (plan only, no results yet): LineageGuard-AL. A genotype->AMR phenotype model trained on source lineages is deployed on a new lineage; we can buy B phenotypes there. Which isolates to phenotype?
+
+DATA: Yu, Wheeler & Barquist 2025 (PLOS Biol) released clade splits, Roary core SNPs/pangenome, IQ-TREE trees; 23,948 genomes. Units = pair x target clade: E. coli-cipro (BV-BRC subset, 3 clades), K. pneumoniae-gentamicin (5), S. enterica-cipro (3) = 11 units. Target prevalence 0.043-0.653. Eligibility >=40 R and >=40 S per clade. Within each target clade: grouped 70/30 pool/test, 20 seeds.
+
+METHOD LICA: committee (5 bootstrap LightGBM + L2-logit). Batch b=10, greedy on F(S)=FL(S)/FL* + beta*D(S)/D*.
+- FL = phylogenetic facility location over S plus already acquired set, weights a_j = BALD(x_j)*(1+gamma*|p_mean - pi_K|), similarity exp(-patristic/sigma).
+- K = three-state catalogue call (R+/N/U?) derived from SOURCE labels only; unlisted variants are U?, never neutral.
+- D = log det(I + sum w_i z_i z_i^T) gain, z = indicators of catalogue-uncertain/unlisted variants residualised on 10 phylogenetic PCoAs, w = p(1-p). Intended to buy within-lineage contrasts.
+- beta=gamma=lambda=1 fixed a priori; signals min-max to [0,1]; per-round (1-1/e) guarantee only.
+Baselines: random, phylo-stratified random, margin, BALD, power-BALD, EPIG, Coreset, BADGE, TypiClust, PARNAS, VUS-carrier heuristic, Cluster-Margin, BAIT, B14 D-only design arm, B15 one-shot CDmean; reference R0 rule-only predictor. Ablations incl. A4 no residualisation, A12 adds genomic-novelty term.
+Endpoints: primary = normalised AULC of target-test AUROC over budgets 0-100, paired LICA - comparator; one-sided exact sign-flip test on 11 unit means, Holm over H1-H4 (vs random, margin, EPIG, LICA without D and catalogue weighting); MID 0.01. Secondary: AUPRC-AULC and lift over prevalence, 0-200 window, Brier, ECE, MCC, balanced accuracy, false-susceptible rate at a source-fixed threshold, labels-to-target, clade A->B transfer. Tuning only by source-clade pseudo-target simulations and a development pair. Freeze tag before confirmatory runs. Kill: K6 A4>=LICA drops confounding claim; K7 B14>=LICA drops AL-wrapper claim.
+
+NOVELTY VERDICTS (from PubMed, Europe PMC, bioRxiv, arXiv, Crossref, OpenAlex; Google Scholar and IEEE Xplore NOT searched):
+C1 AL benchmark for AMR phenotype prediction under lineage shift: PARTLY novel. Closest: BASS-GWAS (Helekal et al. 2026 bioRxiv) Bayesian adaptive design with lineage-adjusted regression picks gonococcal isolates to map resistance loci, not to predict new lineages.
+C2 uncertainty+mechanism+diversity combo: NOT novel (CLUE, Cluster-Margin, KAL).
+C3 residualised D-optimal term: PARTLY novel; principle in BASS-GWAS, CDmean (Rincent 2012), Isidro 2015, Ds-optimal design, Maddison 2000 pairwise comparisons, Causal-BALD.
+C4 source-derived three-state catalogue prior as acquisition signal: PARTLY novel.
+C5 predictor-catalogue disagreement selection: NOT novel.
+
+ANSWER IN THIS FORMAT:
+1. Top 5 fatal or major flaws, ranked, each with a concrete fix that does not tune on test data.
+2. Is AUROC-AULC the right primary given prevalence spread and 11 units? Is sign-flip on 11 units adequately powered for MID 0.01? Better alternative?
+3. Leakage or circularity risks (pool genotypes used unsupervised, catalogue, PCoA, thresholds, ceiling).
+4. Does D actually target lineage-allele confounding, or just rare-variant carriers? Failure modes (collinearity, k=10 PCoAs, tiny V).
+5. Is any novelty verdict too generous or too harsh? Name specific prior work I may have missed (with confidence level), especially AL or adaptive design for genotype-phenotype or AMR prediction, and genomic-selection training-set optimisation.
+6. Is a 16-week, 2-student, ~400 core-h plan realistic? What to cut first?
+7. One-paragraph verdict: accept/reject as a BIBM study plan and why.
