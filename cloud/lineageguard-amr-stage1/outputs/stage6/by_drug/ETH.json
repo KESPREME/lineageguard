@@ -1,0 +1,796 @@
+{
+  "drug": "ETH",
+  "status": "scored",
+  "who_name": "Ethionamide",
+  "ecoff_mg_l": 4.0,
+  "genes": [
+    "Rv0077c",
+    "Rv0078",
+    "Rv0565c",
+    "Rv3083",
+    "ethA",
+    "ethR",
+    "inhA",
+    "mshA",
+    "mshC"
+  ],
+  "labelled_rows": 11314,
+  "rows_after_dedup": 11014,
+  "grade_conflicts": 0,
+  "catalogue_rows": 4183,
+  "mapped_tokens": 1282,
+  "delta": {
+    "median_unedited_brier": 0.10633319147852487,
+    "fraction": 0.05,
+    "scaled": 0.005316659573926244,
+    "floor": 0.005,
+    "floor_binds": false,
+    "delta": 0.005316659573926244
+  },
+  "n_targets": 9,
+  "median_ceiling_gain": 0.0038508437001524287,
+  "median_attenuation_h": 0.004168568504102507,
+  "median_ssx_gain": 0.006759668499914329,
+  "G0_pass": false,
+  "attenuation_pass": false,
+  "ssx_pass": true,
+  "targets": [
+    {
+      "drug": "ETH",
+      "fold": "fold_L2",
+      "lineage": "L1",
+      "l1_non_confirmatory": true,
+      "n": 570,
+      "n_resistant": 122,
+      "n_features": 140,
+      "b0_brier": 0.10856222244824808,
+      "ceiling_gain": -0.003122383539345297,
+      "ceiling_brier": 0.11168460598759337,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.004497253775865684,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0023213225620689615,
+              "brier": 0.10624089988617912
+            },
+            "10": {
+              "edits_used": 5,
+              "delta_brier": 0.0023213225620689615,
+              "brier": 0.10624089988617912
+            },
+            "20": {
+              "edits_used": 5,
+              "delta_brier": 0.0023213225620689615,
+              "brier": 0.10624089988617912
+            }
+          },
+          "n_steps": 5
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0030463916286937037,
+              "brier": 0.10551583081955437
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0039366951953212215,
+              "brier": 0.10462552725292686
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.004497253775865684,
+              "brier": 0.1040649686723824
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0030463916286937037,
+              "brier": 0.10551583081955437
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0039366951953212215,
+              "brier": 0.10462552725292686
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.004497253775865684,
+              "brier": 0.1040649686723824
+            }
+          },
+          "n_steps": 20
+        }
+      ],
+      "ssx_gain": 0.009306134448549025,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.029978887163016076,
+      "ssx_eligible_blocks": 87,
+      "process_seconds": 19.538079849999917
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "l1_non_confirmatory": false,
+      "n": 829,
+      "n_resistant": 49,
+      "n_features": 141,
+      "b0_brier": 0.05684491724969694,
+      "ceiling_gain": 0.0021683751039830723,
+      "ceiling_brier": 0.054676542145713866,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.0023621111054861407,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0018265287178432996,
+              "brier": 0.05501838853185364
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.002231547921867659,
+              "brier": 0.05461336932782928
+            },
+            "20": {
+              "edits_used": 16,
+              "delta_brier": 0.002308891750473538,
+              "brier": 0.0545360254992234
+            }
+          },
+          "n_steps": 16
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0018265287178432996,
+              "brier": 0.05501838853185364
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.002231547921867659,
+              "brier": 0.05461336932782928
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.0023621111054861407,
+              "brier": 0.0544828061442108
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0018265287178432996,
+              "brier": 0.05501838853185364
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.002231547921867659,
+              "brier": 0.05461336932782928
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.0023621111054861407,
+              "brier": 0.0544828061442108
+            }
+          },
+          "n_steps": 20
+        }
+      ],
+      "ssx_gain": 0.006637330312891751,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.4950703300560591,
+      "ssx_eligible_blocks": 86,
+      "process_seconds": 22.579673770999875
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "l1_non_confirmatory": false,
+      "n": 5716,
+      "n_resistant": 767,
+      "n_features": 53,
+      "b0_brier": 0.10409124085791861,
+      "ceiling_gain": 0.0042971970961185185,
+      "ceiling_brier": 0.0997940437618001,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.0008357801098211048,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0007535626539350998,
+              "brier": 0.10333767820398351
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0008350051226466565,
+              "brier": 0.10325623573527196
+            },
+            "20": {
+              "edits_used": 13,
+              "delta_brier": 0.0008357801098211048,
+              "brier": 0.10325546074809751
+            }
+          },
+          "n_steps": 13
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0007535626539350998,
+              "brier": 0.10333767820398351
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0008350051226466565,
+              "brier": 0.10325623573527196
+            },
+            "20": {
+              "edits_used": 13,
+              "delta_brier": 0.0008357801098211048,
+              "brier": 0.10325546074809751
+            }
+          },
+          "n_steps": 13
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0007535626539350998,
+              "brier": 0.10333767820398351
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0008350051226466565,
+              "brier": 0.10325623573527196
+            },
+            "20": {
+              "edits_used": 13,
+              "delta_brier": 0.0008357801098211048,
+              "brier": 0.10325546074809751
+            }
+          },
+          "n_steps": 13
+        }
+      ],
+      "ssx_gain": 0.0024487572461092955,
+      "ssx_n_edits": 17,
+      "ssx_kappa": 0.16436787628146132,
+      "ssx_eligible_blocks": 27,
+      "process_seconds": 3.4555284250000113
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L3",
+      "lineage": "L1",
+      "l1_non_confirmatory": true,
+      "n": 570,
+      "n_resistant": 122,
+      "n_features": 186,
+      "b0_brier": 0.10569122919836688,
+      "ceiling_gain": -0.005923802252377444,
+      "ceiling_brier": 0.11161503145074432,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.004168568504102507,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0023448015790870913,
+              "brier": 0.10334642761927978
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0025795564104667545,
+              "brier": 0.10311167278790012
+            },
+            "20": {
+              "edits_used": 11,
+              "delta_brier": 0.0025796144061345366,
+              "brier": 0.10311161479223234
+            }
+          },
+          "n_steps": 11
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0024265637436668847,
+              "brier": 0.10326466545469999
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0034464574732059466,
+              "brier": 0.10224477172516093
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.004168568504102507,
+              "brier": 0.10152266069426437
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0024265637436668847,
+              "brier": 0.10326466545469999
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0034464574732059466,
+              "brier": 0.10224477172516093
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.004168568504102507,
+              "brier": 0.10152266069426437
+            }
+          },
+          "n_steps": 20
+        }
+      ],
+      "ssx_gain": 0.006759668499914329,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.09773989309650959,
+      "ssx_eligible_blocks": 115,
+      "process_seconds": 46.891233087000046
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "l1_non_confirmatory": false,
+      "n": 3899,
+      "n_resistant": 610,
+      "n_features": 141,
+      "b0_brier": 0.12838244944321342,
+      "ceiling_gain": 0.0038508437001524287,
+      "ceiling_brier": 0.12453160574306099,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.0020287577591436845,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0011741334424181793,
+              "brier": 0.12720831600079524
+            },
+            "10": {
+              "edits_used": 8,
+              "delta_brier": 0.0012559105979429719,
+              "brier": 0.12712653884527045
+            },
+            "20": {
+              "edits_used": 8,
+              "delta_brier": 0.0012559105979429719,
+              "brier": 0.12712653884527045
+            }
+          },
+          "n_steps": 8
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0012552057869459066,
+              "brier": 0.1271272436562675
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0017509829818954659,
+              "brier": 0.12663146646131795
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.0020287577591436845,
+              "brier": 0.12635369168406974
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0012552057869459066,
+              "brier": 0.1271272436562675
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0017509829818954659,
+              "brier": 0.12663146646131795
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.0020287577591436845,
+              "brier": 0.12635369168406974
+            }
+          },
+          "n_steps": 20
+        }
+      ],
+      "ssx_gain": 0.0024525146738495207,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.11957620666645943,
+      "ssx_eligible_blocks": 86,
+      "process_seconds": 26.664655237000034
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "l1_non_confirmatory": false,
+      "n": 5716,
+      "n_resistant": 767,
+      "n_features": 106,
+      "b0_brier": 0.10633319147852487,
+      "ceiling_gain": 0.008095445103608628,
+      "ceiling_brier": 0.09823774637491624,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.006500857946390187,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.001798606424231089,
+              "brier": 0.10453458505429378
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0023703226248913134,
+              "brier": 0.10396286885363355
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.002584258229160169,
+              "brier": 0.1037489332493647
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.004542159194233689,
+              "brier": 0.10179103228429118
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.004961929069509957,
+              "brier": 0.10137126240901491
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.0051792295054437915,
+              "brier": 0.10115396197308107
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0059181136873911605,
+              "brier": 0.1004150777911337
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.006299144487221658,
+              "brier": 0.10003404699130321
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.006500857946390187,
+              "brier": 0.09983233353213468
+            }
+          },
+          "n_steps": 20
+        }
+      ],
+      "ssx_gain": 0.008113347790169728,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.4977621946944655,
+      "ssx_eligible_blocks": 62,
+      "process_seconds": 17.129124049999973
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L4",
+      "lineage": "L1",
+      "l1_non_confirmatory": true,
+      "n": 570,
+      "n_resistant": 122,
+      "n_features": 101,
+      "b0_brier": 0.12047041091074041,
+      "ceiling_gain": 0.001520076920306923,
+      "ceiling_brier": 0.11895033399043349,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.004290527700763061,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0038522356300628724,
+              "brier": 0.11661817528067754
+            },
+            "10": {
+              "edits_used": 9,
+              "delta_brier": 0.004235816290755409,
+              "brier": 0.116234594619985
+            },
+            "20": {
+              "edits_used": 9,
+              "delta_brier": 0.004235816290755409,
+              "brier": 0.116234594619985
+            }
+          },
+          "n_steps": 9
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.003838748082428234,
+              "brier": 0.11663166282831218
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.004100398790522167,
+              "brier": 0.11637001212021825
+            },
+            "20": {
+              "edits_used": 19,
+              "delta_brier": 0.00410242416101643,
+              "brier": 0.11636798674972398
+            }
+          },
+          "n_steps": 19
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.004023320856396062,
+              "brier": 0.11644709005434435
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0042892419130697995,
+              "brier": 0.11618116899767061
+            },
+            "20": {
+              "edits_used": 19,
+              "delta_brier": 0.004290527700763061,
+              "brier": 0.11617988320997735
+            }
+          },
+          "n_steps": 19
+        }
+      ],
+      "ssx_gain": 0.007486338691041275,
+      "ssx_n_edits": 16,
+      "ssx_kappa": 0.07405879989102143,
+      "ssx_eligible_blocks": 61,
+      "process_seconds": 8.496270171000106
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "l1_non_confirmatory": false,
+      "n": 3899,
+      "n_resistant": 610,
+      "n_features": 53,
+      "b0_brier": 0.1343019282359881,
+      "ceiling_gain": 0.008530159708565993,
+      "ceiling_brier": 0.1257717685274221,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.004732325201639187,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.0013742996061415491,
+              "brier": 0.13292762862984656
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.0015888702230211493,
+              "brier": 0.13271305801296696
+            },
+            "20": {
+              "edits_used": 13,
+              "delta_brier": 0.0016001451702296332,
+              "brier": 0.13270178306575847
+            }
+          },
+          "n_steps": 13
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.002885399450686277,
+              "brier": 0.13141652878530183
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.003188161863178607,
+              "brier": 0.1311137663728095
+            },
+            "20": {
+              "edits_used": 15,
+              "delta_brier": 0.0032319471131838085,
+              "brier": 0.1310699811228043
+            }
+          },
+          "n_steps": 15
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.00434986417934935,
+              "brier": 0.12995206405663876
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.004655729432053418,
+              "brier": 0.1296461988039347
+            },
+            "20": {
+              "edits_used": 16,
+              "delta_brier": 0.004732325201639187,
+              "brier": 0.12956960303434892
+            }
+          },
+          "n_steps": 16
+        }
+      ],
+      "ssx_gain": 0.0053834791327910525,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.29526369178819817,
+      "ssx_eligible_blocks": 26,
+      "process_seconds": 2.860510887000146
+    },
+    {
+      "drug": "ETH",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "l1_non_confirmatory": false,
+      "n": 829,
+      "n_resistant": 49,
+      "n_features": 107,
+      "b0_brier": 0.059859036065761845,
+      "ceiling_gain": 0.0060144000049347085,
+      "ceiling_brier": 0.053844636060827136,
+      "unscored_rows": 0,
+      "attenuation_h_oracle": 0.003543139579707727,
+      "attenuation_paths": [
+        {
+          "kappa": 0.1,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.002612971699505459,
+              "brier": 0.057246064366256386
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.003214868048215365,
+              "brier": 0.05664416801754648
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.003461395348504488,
+              "brier": 0.05639764071725736
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.25,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.002612971699505459,
+              "brier": 0.057246064366256386
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.003261336493550468,
+              "brier": 0.05659769957221138
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.003543139579707727,
+              "brier": 0.05631589648605412
+            }
+          },
+          "n_steps": 20
+        },
+        {
+          "kappa": 0.5,
+          "at_budget": {
+            "5": {
+              "edits_used": 5,
+              "delta_brier": 0.002612971699505459,
+              "brier": 0.057246064366256386
+            },
+            "10": {
+              "edits_used": 10,
+              "delta_brier": 0.003261336493550468,
+              "brier": 0.05659769957221138
+            },
+            "20": {
+              "edits_used": 20,
+              "delta_brier": 0.003543139579707727,
+              "brier": 0.05631589648605412
+            }
+          },
+          "n_steps": 20
+        }
+      ],
+      "ssx_gain": 0.008136222595647426,
+      "ssx_n_edits": 20,
+      "ssx_kappa": 0.4148092439000649,
+      "ssx_eligible_blocks": 63,
+      "process_seconds": 11.126766675999988
+    }
+  ],
+  "carried_forward": false
+}

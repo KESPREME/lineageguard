@@ -1,0 +1,9 @@
+{
+  "editor": "Grok 4.7",
+  "snapshot_id": "Grok 4.7",
+  "weight_sha256": null,
+  "revision": null,
+  "training_cutoff": "UNVERIFIED",
+  "prompt_commit": "e394d418e936f78ef8fe496014d3deb5686322af",
+  "edits": []
+}

@@ -1,0 +1,12 @@
+# Packages imported by this repository, pinned to the versions used for Stage 3.
+# torch and transformers are absent until the local-model smoke test installs them.
+# They will be appended with the versions that were actually installed, not guessed.
+numpy==2.5.4
+pandas==3.1.1
+pyarrow==26.0.1
+PyYAML==6.0.1
+scikit-learn==1.9.1
+scipy==1.18.1
+cryptography==41.0.7
+pytest==9.2.0
+tokenizers==0.23.3

@@ -1,0 +1,5 @@
+These exemplars are invented. They are not CRyPTIC isolates and they are not a catalogue grade.
+
+Example. A block whose only member is a synonymous Group 4 change, with allowed multipliers 1, 0.75, 0.5 and 0, may be attenuated. A protected block stays at 1. A Group 3 missense block is not set to 0.
+
+{"edits":[{"block_id":"SYN-1","scale":0.5,"evidence_ids":["grade:4"],"rationale":"Synthetic synonymous Group 4 block. Scale 0.5 is in its allowed set."}]}

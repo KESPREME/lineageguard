@@ -1,0 +1,12 @@
+Drug: {drug}
+Budget B (maximum linkage blocks with a multiplier other than 1): {budget_b}
+Kappa (maximum mean absolute change in the source linear predictor, logits): {kappa}
+Allowed multipliers: 1, 0.75, 0.5, 0
+
+Schema:
+{{"edits": [{{"block_id": "<id>", "scale": 0.5, "evidence_ids": ["<pack id>"], "rationale": "<at most 40 words>"}}]}}
+A block may instead be {{"block_id": "<id>", "abstain": true}}.
+{{"edits": []}} is a valid no-op.
+
+Knowledge pack (JSON). Stratum codes are anonymised source groups. The held-out group is not named. Use only a multiplier listed in that row's allowed_multipliers.
+{pack_json}

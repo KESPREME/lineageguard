@@ -1,0 +1,112 @@
+{
+  "INH|fabG1|L203L": [
+    {
+      "variant": "inhA_c.-156C>T",
+      "grade": "3",
+      "allele_key": [
+        1674046,
+        "C",
+        "T"
+      ],
+      "feature_mutation": "c.607C>T"
+    },
+    {
+      "variant": "inhA_c.-154G>A",
+      "grade": "1",
+      "allele_key": [
+        1674048,
+        "G",
+        "A"
+      ],
+      "feature_mutation": "c.609G>A"
+    }
+  ],
+  "INH|katG|P241P": [
+    {
+      "variant": "katG_c.723C>G",
+      "grade": "5",
+      "allele_key": [
+        2155389,
+        "G",
+        "C"
+      ],
+      "feature_mutation": "c.723C>G"
+    },
+    {
+      "variant": "katG_c.723C>A",
+      "grade": "4",
+      "allele_key": [
+        2155389,
+        "G",
+        "T"
+      ],
+      "feature_mutation": "c.723C>A"
+    }
+  ],
+  "INH|katG|P29P": [
+    {
+      "variant": "katG_c.87C>T",
+      "grade": "4",
+      "allele_key": [
+        2156025,
+        "G",
+        "A"
+      ],
+      "feature_mutation": "c.87C>T"
+    },
+    {
+      "variant": "katG_c.87C>A",
+      "grade": "5",
+      "allele_key": [
+        2156025,
+        "G",
+        "T"
+      ],
+      "feature_mutation": "c.87C>A"
+    }
+  ],
+  "RIF|rpoB|T229T": [
+    {
+      "variant": "rpoB_c.687C>G",
+      "grade": "4",
+      "allele_key": [
+        760493,
+        "C",
+        "G"
+      ],
+      "feature_mutation": "c.687C>G"
+    },
+    {
+      "variant": "rpoB_c.687C>A",
+      "grade": "5",
+      "allele_key": [
+        760493,
+        "C",
+        "A"
+      ],
+      "feature_mutation": "c.687C>A"
+    }
+  ],
+  "RIF|rpoC|G1071G": [
+    {
+      "variant": "rpoC_c.3213C>T",
+      "grade": "4",
+      "allele_key": [
+        766582,
+        "C",
+        "T"
+      ],
+      "feature_mutation": "c.3213C>T"
+    },
+    {
+      "variant": "rpoC_c.3213C>A",
+      "grade": "5",
+      "allele_key": [
+        766582,
+        "C",
+        "A"
+      ],
+      "feature_mutation": "c.3213C>A"
+    }
+  ]
+}

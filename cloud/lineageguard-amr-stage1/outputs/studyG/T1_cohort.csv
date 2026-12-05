@@ -1,0 +1,11 @@
+cohort,lineage,n,R,S,rule_pos_R,rule_pos_S,rule_neg_R,rule_neg_S,sites,catalogue_F
+F_included,L1,598,127,471,98,12,29,459,9,1
+F_included,L2,4112,627,3485,473,357,154,3128,11,9
+F_included,L3,836,52,784,30,50,22,734,7,1
+F_included,L4,5768,779,4989,670,288,109,4701,11,14
+F_included,L2-L4,10716,1458,9258,1173,695,285,8563,11,24
+catalogue_F_excluded,L1,597,127,470,98,12,29,458,9,0
+catalogue_F_excluded,L2,4103,622,3481,473,357,149,3124,11,0
+catalogue_F_excluded,L3,835,52,783,30,50,22,733,7,0
+catalogue_F_excluded,L4,5754,777,4977,670,288,107,4689,11,0
+catalogue_F_excluded,L2-L4,10692,1451,9241,1173,695,278,8546,11,0

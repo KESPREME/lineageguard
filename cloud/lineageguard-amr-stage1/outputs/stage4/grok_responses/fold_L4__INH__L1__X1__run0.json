@@ -1,0 +1,9 @@
+{
+  "prompt_id": "fold_L4/INH/L1/X1",
+  "run_index": 0,
+  "prompt_sha256": "a656f59757bb099384ef8f8303f07e637e547e9176fa05522566d135efa6e7d9",
+  "response": "{\n  \"edits\": [\n    {\n      \"block_id\": \"B0005\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B0005\"\n      ],\n      \"rationale\": \"grade_after_rules is 4, consequence is synonymous, allowed_multipliers includes 0.5, and protected is false.\"\n    },\n    {\n      \"block_id\": \"B0013\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B0013\"\n      ],\n      \"rationale\": \"grade_after_rules is 5, consequence is promoter, allowed_multipliers includes 0.5, and protected is false.\"\n    },\n    {\n      \"block_id\": \"B0028\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B0028\"\n      ],\n      \"rationale\": \"grade_after_rules is 5, consequence is synonymous, allowed_multipliers includes 0.5, and protected is false.\"\n    },\n    {\n      \"block_id\": \"B0036\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B0036\"\n      ],\n      \"rationale\": \"grade_after_rules is 4, consequence is synonymous, allowed_multipliers includes 0.5, and protected is false.\"\n    },\n    {\n      \"block_id\": \"B0037\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B0037\"\n      ],\n      \"rationale\": \"grade_after_rules is 4, consequence is synonymous, allowed_multipliers includes 0.5, and protected is false.\"\n    },\n    {\n      \"block_id\": \"B0040\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B0040\"\n      ],\n      \"rationale\": \"grade_after_rules is 4, consequence is synonymous, allowed_multipliers includes 0.5, and protected is false.\"\n    }\n  ]\n}\n",
+  "response_sha256": "732b1a71017707c235700dca351c1ce090e991ed88bb9c4e6c7c31d82f073c89",
+  "editor": "Grok 4.7",
+  "training_cutoff": "UNVERIFIED"
+}

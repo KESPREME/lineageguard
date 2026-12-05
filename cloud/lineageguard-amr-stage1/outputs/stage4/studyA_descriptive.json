@@ -1,0 +1,2687 @@
+{
+  "stamps": {
+    "utc": "2026-11-11T03:53:47.822175+00:00",
+    "ist": "2026-11-11T09:23:47.822175+05:30"
+  },
+  "label": "DEV-ONLY, descriptive",
+  "sealed_files_opened": false,
+  "low_room_sub_rule": "not applicable: hypothesis vetoed",
+  "source_sha256": {
+    "fold_L2": "9f186443cffd8539281a9f9c875bc09554ec4f0251a32f734acbe5203d64abca",
+    "fold_L3": "0ce8338436cab39cb597237d8bb8b648e46e91d2cc48076dcceb553cbf3d7f29",
+    "fold_L4": "ff030484dbd53c8fad6acc01cedf669b4fcc69893706a335f3247087a97136a4",
+    "veto": "728e5e47de608ace38a98bdfb8b1a940d07140a7d6244c8ccc69e3d2ddb67c3c"
+  },
+  "veto_rows_common_eligible": [
+    {
+      "drug": "RIF",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 310,
+      "h_oracle": 0.00021117711780446052,
+      "b0_brier": 0.03674444064549634,
+      "h_e3": -0.00019958215483457248,
+      "room": 0.000410759272639033,
+      "n": 843
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 864,
+      "h_oracle": 0.0015025547259418723,
+      "b0_brier": 0.03949621339653631,
+      "h_e3": 0.0010259351335401568,
+      "room": 0.00047661959240171553,
+      "n": 5729
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 850,
+      "h_oracle": 0.00011331657728630429,
+      "b0_brier": 0.03017608788120599,
+      "h_e3": -4.4724999556829126e-05,
+      "room": 0.0001580415768431334,
+      "n": 4069
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 864,
+      "h_oracle": 0.0013818930486267575,
+      "b0_brier": 0.03628328630502187,
+      "h_e3": 0.0013414497738881564,
+      "room": 4.044327473860104e-05,
+      "n": 5729
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 850,
+      "h_oracle": 0.0012889623804714298,
+      "b0_brier": 0.03330923938352329,
+      "h_e3": 0.0009484443432642639,
+      "room": 0.0003405180372071659,
+      "n": 4069
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 310,
+      "h_oracle": 0.0009793901717126338,
+      "b0_brier": 0.040077543318471145,
+      "h_e3": 0.0005858134534474507,
+      "room": 0.0003935767182651831,
+      "n": 843
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L1",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 131,
+      "h_oracle": 0.0032935845702830313,
+      "b0_brier": 0.050256515005668856,
+      "h_e3": -1.4134011627357779e-05,
+      "room": 0.003307718581910389,
+      "n": 572
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 349,
+      "h_oracle": 0.000424218898658367,
+      "b0_brier": 0.03745252668181209,
+      "h_e3": -0.0001720045006583168,
+      "room": 0.0005962233993166838,
+      "n": 868
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 1196,
+      "h_oracle": 0.002473586841962201,
+      "b0_brier": 0.03623013974877331,
+      "h_e3": 0.0007165184033274402,
+      "room": 0.001757068438634761,
+      "n": 5974
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L1",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 131,
+      "h_oracle": 0.0037144047898539576,
+      "b0_brier": 0.04572054515733301,
+      "h_e3": 1.7191370390946814e-05,
+      "room": 0.0036972134194630107,
+      "n": 572
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 1049,
+      "h_oracle": 0.0004643523469639553,
+      "b0_brier": 0.028296239983746672,
+      "h_e3": -0.00013458231270037369,
+      "room": 0.000598934659664329,
+      "n": 4103
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 1196,
+      "h_oracle": 0.00383421031837574,
+      "b0_brier": 0.03572344453845015,
+      "h_e3": 0.0005777050904327632,
+      "room": 0.003256505227942977,
+      "n": 5974
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L1",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 131,
+      "h_oracle": 0.006678214004192398,
+      "b0_brier": 0.05351125878262608,
+      "h_e3": 0.0,
+      "room": 0.006678214004192398,
+      "n": 572
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 1049,
+      "h_oracle": 0.0003994415862622405,
+      "b0_brier": 0.02977307501020309,
+      "h_e3": 0.0,
+      "room": 0.0003994415862622405,
+      "n": 4103
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "space": "common",
+      "eligible": true,
+      "resistant_12snp_blocks": 349,
+      "h_oracle": 0.00020865066503282514,
+      "b0_brier": 0.034400997902864876,
+      "h_e3": 0.0,
+      "room": 0.00020865066503282514,
+      "n": 868
+    }
+  ],
+  "ap4": {
+    "RIF": {
+      "applied": true,
+      "label": "insufficient_headroom",
+      "hypothesis_tested": false,
+      "still_reported_descriptively": [
+        "theta",
+        "tost",
+        "safety_coprimaries"
+      ],
+      "lead": "Study B under its own veto",
+      "secondaries": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    },
+    "INH": {
+      "applied": true,
+      "label": "insufficient_headroom",
+      "hypothesis_tested": false,
+      "still_reported_descriptively": [
+        "theta",
+        "tost",
+        "safety_coprimaries"
+      ],
+      "lead": "Study B under its own veto",
+      "secondaries": [
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  },
+  "room_pooled_bootstrap": {
+    "RIF": {
+      "status": "computed",
+      "procedure": "sample-size-weighted mean of per-target Room draws; 5th percentile",
+      "point": 0.0002670829179033981,
+      "lower_5th_percentile": 0.00017586380572784459,
+      "low_expected_llm_room": false,
+      "hypothesis_still_tested": true
+    },
+    "INH": {
+      "status": "computed",
+      "procedure": "sample-size-weighted mean of per-target Room draws; 5th percentile",
+      "point": 0.0018122495939729606,
+      "lower_5th_percentile": 0.0012086601184943871,
+      "low_expected_llm_room": false,
+      "hypothesis_still_tested": true
+    }
+  },
+  "room_note": "The room field hypothesis_still_tested true is the low-room sub-rule. It does not override AP-4. Both drugs remain not tested.",
+  "diagnostics_from_committed_pilots": {
+    "fold_L2": {
+      "RIF": {
+        "e3_selected": {
+          "name": "B20_k0.25_t2_m0.0",
+          "identity": false,
+          "B": 20,
+          "kappa": 0.25,
+          "threshold": 2,
+          "multiplier": 0.0,
+          "group3_threshold": null,
+          "group3_multiplier": null
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.037707150531663534,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 14,
+          "rank_1_is_best": 15
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L3"
+            ],
+            "selected_point": "B5_k0.25_t2_m0.0",
+            "selection_mean_brier": 0.038470278262996156,
+            "b0_brier": 0.03674444064549634,
+            "e3_brier": 0.037086942247725706,
+            "e3_minus_b0": 0.0003425016022293656
+          },
+          {
+            "scored_on": [
+              "L4"
+            ],
+            "selected_point": "B20_k0.1_t2_m0.0",
+            "selection_mean_brier": 0.036641294173355106,
+            "b0_brier": 0.03949621339653631,
+            "e3_brier": 0.03959634493076909,
+            "e3_minus_b0": 0.00010013153423277937
+          }
+        ],
+        "identity_mean_brier": 0.03812032702101632,
+        "jaccard": {
+          "n_pairs": 2628,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "sensitivity_l1_inclusive_median_note": null,
+        "sensitivity_5snp": null,
+        "pseudo_targets": [
+          {
+            "lineage": "L3",
+            "n": 843,
+            "b0_brier": 0.03674444064549634,
+            "e3_brier": 0.03694402280033091,
+            "e3_minus_b0": 0.00019958215483457248,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 102,
+                "brier": 0.0374342963045083,
+                "b0_brier": 0.03674444064549634,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 102,
+                "brier": 0.038249527256123086,
+                "b0_brier": 0.03674444064549634,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00016670626657207255,
+                "delta_brier_B10": 0.0002031471218097436,
+                "delta_brier_B20": 0.00021117711780446052
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.00016670626657207255,
+                "delta_brier_B10": 0.0002031471218097436,
+                "delta_brier_B20": 0.00021117711780446052
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.00016670626657207255,
+                "delta_brier_B10": 0.0002031471218097436,
+                "delta_brier_B20": 0.00021117711780446052
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.00016670626657207255,
+            "beam_B_at_most_5_kappa_0.5": 0.00016670626657207255,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 359,
+                  "mean_brier": 0.021491433376466855,
+                  "sum_brier": 7.7154245821516,
+                  "share_of_sum": 0.24908100835938962
+                },
+                "R_not_protected": {
+                  "n": 11,
+                  "mean_brier": 0.9439186044266528,
+                  "sum_brier": 10.38310464869318,
+                  "share_of_sum": 0.3352030919698706
+                },
+                "S_protected": {
+                  "n": 28,
+                  "mean_brier": 0.4497920687427562,
+                  "sum_brier": 12.594177924797172,
+                  "share_of_sum": 0.40658430441053417
+                },
+                "S_not_protected": {
+                  "n": 445,
+                  "mean_brier": 0.0006356321539583347,
+                  "sum_brier": 0.28285630851145893,
+                  "share_of_sum": 0.009131595260205532
+                }
+              },
+              "sum_brier": 30.975563464153414,
+              "n": 843
+            },
+            "murphy": {
+              "B0": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.0020427678310190865,
+                "resolution": 0.21198247908038556,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.03674444064549634,
+                "calibration_in_the_large": -0.008753624807288196
+              },
+              "E3": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.004233284777714342,
+                "resolution": 0.21355334791104086,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.03694402280033091,
+                "calibration_in_the_large": -0.010723746162791481
+              },
+              "E4": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.004233284777714342,
+                "resolution": 0.21355334791104086,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.03694402280033091,
+                "calibration_in_the_large": -0.010723746162791481
+              },
+              "E5": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.000922949173290995,
+                "resolution": 0.21116667920109064,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.03649572964101879,
+                "calibration_in_the_large": -0.007613911953014418
+              },
+              "C1": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.0020419219190475225,
+                "resolution": 0.21198247908038556,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.036746278779267234,
+                "calibration_in_the_large": -0.009165620284532827
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L4",
+            "n": 5729,
+            "b0_brier": 0.03949621339653631,
+            "e3_brier": 0.038470278262996156,
+            "e3_minus_b0": -0.0010259351335401568,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 33,
+                "brier": 0.03897085548164595,
+                "b0_brier": 0.03949621339653631,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 33,
+                "brier": 0.038593039035995286,
+                "b0_brier": 0.03949621339653631,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00036701681387477786,
+                "delta_brier_B10": 0.00036701681387477786,
+                "delta_brier_B20": 0.00036701681387477786
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0011329073232445586,
+                "delta_brier_B10": 0.0011329073232445586,
+                "delta_brier_B20": 0.0011329073232445586
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0015014692612495273,
+                "delta_brier_B10": 0.0015025547259418723,
+                "delta_brier_B20": 0.0015025547259418723
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0015014692612495273,
+            "beam_B_at_most_5_kappa_0.5": 0.0015014692612495273,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 1870,
+                  "mean_brier": 0.01023181139227882,
+                  "sum_brier": 19.13348730356139,
+                  "share_of_sum": 0.08455900219028925
+                },
+                "R_not_protected": {
+                  "n": 69,
+                  "mean_brier": 0.8476373864679738,
+                  "sum_brier": 58.486979666290196,
+                  "share_of_sum": 0.25847878973869504
+                },
+                "S_protected": {
+                  "n": 291,
+                  "mean_brier": 0.45842841038167775,
+                  "sum_brier": 133.40266742106823,
+                  "share_of_sum": 0.5895630141897276
+                },
+                "S_not_protected": {
+                  "n": 3499,
+                  "mean_brier": 0.0043585802108707305,
+                  "sum_brier": 15.250672157836686,
+                  "share_of_sum": 0.06739919388128796
+                }
+              },
+              "sum_brier": 226.27380654875654,
+              "n": 5729
+            },
+            "murphy": {
+              "B0": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.003562782368032416,
+                "resolution": 0.1877170790201244,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03949621339653631,
+                "calibration_in_the_large": 0.041899330306573834
+              },
+              "E3": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0022443192218744444,
+                "resolution": 0.187294779198952,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.038470278262996156,
+                "calibration_in_the_large": 0.02970656627942786
+              },
+              "E4": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0022443192218744444,
+                "resolution": 0.187294779198952,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.038470278262996156,
+                "calibration_in_the_large": 0.02970656627942786
+              },
+              "E5": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.002033174048158815,
+                "resolution": 0.1872970663685086,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03824548008649929,
+                "calibration_in_the_large": 0.026497544306613274
+              },
+              "C1": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0029991901481891898,
+                "resolution": 0.1872680862979171,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03943246371184638,
+                "calibration_in_the_large": 0.03939598503804553
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          }
+        ]
+      },
+      "INH": {
+        "e3_selected": {
+          "name": "B5_k0.25_t2_m0.0",
+          "identity": false,
+          "B": 5,
+          "kappa": 0.25,
+          "threshold": 2,
+          "multiplier": 0.0,
+          "group3_threshold": null,
+          "group3_multiplier": null
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.0411362671817375,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 58,
+          "rank_1_is_best": 59
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L1"
+            ],
+            "selected_point": "B10_k0.25_t2_m0.0",
+            "selection_mean_brier": 0.03656790416438929,
+            "b0_brier": 0.050256515005668856,
+            "e3_brier": 0.0502734742654591,
+            "e3_minus_b0": 1.695925979024182e-05
+          },
+          {
+            "scored_on": [
+              "L3"
+            ],
+            "selected_point": "B5_k0.25_t2_m0.0",
+            "selection_mean_brier": 0.04289213518137104,
+            "b0_brier": 0.03745252668181209,
+            "e3_brier": 0.03762453118247041,
+            "e3_minus_b0": 0.0001720045006583168
+          },
+          {
+            "scored_on": [
+              "L4"
+            ],
+            "selected_point": "B5_k0.1_g3t3_m0.5",
+            "selection_mean_brier": 0.04384791280055328,
+            "b0_brier": 0.03623013974877331,
+            "e3_brier": 0.03623013974877331,
+            "e3_minus_b0": 0.0
+          }
+        ],
+        "identity_mean_brier": 0.04131306047875142,
+        "jaccard": {
+          "n_pairs": 2628,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "sensitivity_l1_inclusive_median_note": null,
+        "sensitivity_5snp": null,
+        "pseudo_targets": [
+          {
+            "lineage": "L1",
+            "n": 572,
+            "b0_brier": 0.050256515005668856,
+            "e3_brier": 0.050270649017296214,
+            "e3_minus_b0": 1.4134011627357779e-05,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 65,
+                "brier": 0.04835957863314213,
+                "b0_brier": 0.050256515005668856,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 65,
+                "brier": 0.04786786717337192,
+                "b0_brier": 0.050256515005668856,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00320635645150609,
+                "delta_brier_B10": 0.003285923233648,
+                "delta_brier_B20": 0.0032935845702830313
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.00320635645150609,
+                "delta_brier_B10": 0.003285923233648,
+                "delta_brier_B20": 0.0032935845702830313
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.00320635645150609,
+                "delta_brier_B10": 0.003285923233648,
+                "delta_brier_B20": 0.0032935845702830313
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.00320635645150609,
+            "beam_B_at_most_5_kappa_0.5": 0.00320635645150609,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 150,
+                  "mean_brier": 0.035693459955163466,
+                  "sum_brier": 5.35401899327452,
+                  "share_of_sum": 0.18624795340682562
+                },
+                "R_not_protected": {
+                  "n": 13,
+                  "mean_brier": 0.9250037935169512,
+                  "sum_brier": 12.025049315720365,
+                  "share_of_sum": 0.41831021284803127
+                },
+                "S_protected": {
+                  "n": 49,
+                  "mean_brier": 0.1810813676229949,
+                  "sum_brier": 8.87298701352675,
+                  "share_of_sum": 0.30866077874407816
+                },
+                "S_not_protected": {
+                  "n": 360,
+                  "mean_brier": 0.006929642390891537,
+                  "sum_brier": 2.494671260720953,
+                  "share_of_sum": 0.08678105500106503
+                }
+              },
+              "sum_brier": 28.746726583242584,
+              "n": 572
+            },
+            "murphy": {
+              "B0": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.008225634301086263,
+                "resolution": 0.16140053227724716,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.050256515005668856,
+                "calibration_in_the_large": 0.013526000098184221
+              },
+              "E3": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.008239620807768818,
+                "resolution": 0.16140053227724716,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.050270649017296214,
+                "calibration_in_the_large": 0.013658867435383526
+              },
+              "E4": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.008239620807768818,
+                "resolution": 0.16140053227724716,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.050270649017296214,
+                "calibration_in_the_large": 0.013658867435383526
+              },
+              "E5": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.008227311246402358,
+                "resolution": 0.16140053227724716,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.05025167256443701,
+                "calibration_in_the_large": 0.01360632425999736
+              },
+              "C1": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.008181675539777979,
+                "resolution": 0.1616854777026028,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.050373301207842246,
+                "calibration_in_the_large": 0.01418968064792897
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L3",
+            "n": 868,
+            "b0_brier": 0.03745252668181209,
+            "e3_brier": 0.03762453118247041,
+            "e3_minus_b0": 0.0001720045006583168,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 67,
+                "brier": 0.03895318595675734,
+                "b0_brier": 0.03745252668181209,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 67,
+                "brier": 0.04152430107324566,
+                "b0_brier": 0.03745252668181209,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.0003839211263803738,
+                "delta_brier_B10": 0.000415408768430478,
+                "delta_brier_B20": 0.000424218898658367
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0003839211263803738,
+                "delta_brier_B10": 0.000415408768430478,
+                "delta_brier_B20": 0.000424218898658367
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0003839211263803738,
+                "delta_brier_B10": 0.000415408768430478,
+                "delta_brier_B20": 0.000424218898658367
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0003839211263803738,
+            "beam_B_at_most_5_kappa_0.5": 0.0003839211263803738,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 383,
+                  "mean_brier": 0.011495675366150359,
+                  "sum_brier": 4.402843665235587,
+                  "share_of_sum": 0.1354354695233149
+                },
+                "R_not_protected": {
+                  "n": 22,
+                  "mean_brier": 0.8115619172541045,
+                  "sum_brier": 17.8543621795903,
+                  "share_of_sum": 0.5492163948325746
+                },
+                "S_protected": {
+                  "n": 26,
+                  "mean_brier": 0.3736322925027221,
+                  "sum_brier": 9.714439605070774,
+                  "share_of_sum": 0.2988249842839348
+                },
+                "S_not_protected": {
+                  "n": 437,
+                  "mean_brier": 0.0012291709609067191,
+                  "sum_brier": 0.5371477099162363,
+                  "share_of_sum": 0.016523151360175802
+                }
+              },
+              "sum_brier": 32.508793159812896,
+              "n": 868
+            },
+            "murphy": {
+              "B0": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.004189218079624797,
+                "resolution": 0.215575344189627,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.03745252668181209,
+                "calibration_in_the_large": -0.008305126254152917
+              },
+              "E3": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.0043563304190020755,
+                "resolution": 0.215575344189627,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.03762453118247041,
+                "calibration_in_the_large": -0.009522703567489244
+              },
+              "E4": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.0043563304190020755,
+                "resolution": 0.215575344189627,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.03762453118247041,
+                "calibration_in_the_large": -0.009522703567489244
+              },
+              "E5": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.005563672467612799,
+                "resolution": 0.21582277475487038,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.038926602674557324,
+                "calibration_in_the_large": -0.01791311674640267
+              },
+              "C1": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.0046185825466104145,
+                "resolution": 0.21663646473292072,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.03689109841735977,
+                "calibration_in_the_large": -0.007703284220816731
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L4",
+            "n": 5974,
+            "b0_brier": 0.03623013974877331,
+            "e3_brier": 0.03551362134544587,
+            "e3_minus_b0": -0.0007165184033274402,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 29,
+                "brier": 0.03509736563901073,
+                "b0_brier": 0.03623013974877331,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 29,
+                "brier": 0.035315228182633926,
+                "b0_brier": 0.03623013974877331,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.0009289179515686308,
+                "delta_brier_B10": 0.0009483271550219316,
+                "delta_brier_B20": 0.0009483271550219316
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0018872196179197734,
+                "delta_brier_B10": 0.0019147161755461856,
+                "delta_brier_B20": 0.0019147161755461856
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0024658650359303674,
+                "delta_brier_B10": 0.002473586841962201,
+                "delta_brier_B20": 0.002473586841962201
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0024658650359303674,
+            "beam_B_at_most_5_kappa_0.5": 0.0024658650359303674,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 2508,
+                  "mean_brier": 0.013150601378943114,
+                  "sum_brier": 32.98170825838933,
+                  "share_of_sum": 0.15238349084709968
+                },
+                "R_not_protected": {
+                  "n": 127,
+                  "mean_brier": 0.6105982684507082,
+                  "sum_brier": 77.54598009323995,
+                  "share_of_sum": 0.35828123441004195
+                },
+                "S_protected": {
+                  "n": 110,
+                  "mean_brier": 0.3777052334630004,
+                  "sum_brier": 41.547575680930045,
+                  "share_of_sum": 0.19195987572547185
+                },
+                "S_not_protected": {
+                  "n": 3229,
+                  "mean_brier": 0.019932979506538377,
+                  "sum_brier": 64.36359082661242,
+                  "share_of_sum": 0.29737539901738663
+                }
+              },
+              "sum_brier": 216.43885485917173,
+              "n": 5974
+            },
+            "murphy": {
+              "B0": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.0060015098701179945,
+                "resolution": 0.21624736756966675,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03623013974877331,
+                "calibration_in_the_large": 0.04715846080540492
+              },
+              "E3": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.005072887478486058,
+                "resolution": 0.21598220921780237,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03551362134544587,
+                "calibration_in_the_large": 0.04134270399622281
+              },
+              "E4": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.005072887478486058,
+                "resolution": 0.21598220921780237,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03551362134544587,
+                "calibration_in_the_large": 0.04134270399622281
+              },
+              "E5": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.0058810474096516125,
+                "resolution": 0.21585914266237774,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03636669920348776,
+                "calibration_in_the_large": 0.04488096906789257
+              },
+              "C1": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.004321638833674368,
+                "resolution": 0.2159455676745657,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03466249868460579,
+                "calibration_in_the_large": 0.04577188947779465
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          }
+        ]
+      }
+    },
+    "fold_L3": {
+      "RIF": {
+        "e3_selected": {
+          "name": "B5_k0.5_t2_m0.5",
+          "identity": false,
+          "B": 5,
+          "kappa": 0.5,
+          "threshold": 2,
+          "multiplier": 0.5,
+          "group3_threshold": null,
+          "group3_multiplier": null
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.03258132470594827,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 16,
+          "rank_1_is_best": 17
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L2"
+            ],
+            "selected_point": "B5_k0.5_t2_m0.5",
+            "selection_mean_brier": 0.03494183653113371,
+            "b0_brier": 0.03017608788120599,
+            "e3_brier": 0.03022081288076282,
+            "e3_minus_b0": 4.4724999556829126e-05
+          },
+          {
+            "scored_on": [
+              "L4"
+            ],
+            "selected_point": "B20_k0.1_t2_m0.0",
+            "selection_mean_brier": 0.030152559648698778,
+            "b0_brier": 0.03628328630502187,
+            "e3_brier": 0.036313925867129095,
+            "e3_minus_b0": 3.063956210722779e-05
+          }
+        ],
+        "identity_mean_brier": 0.03322968709311393,
+        "jaccard": {
+          "n_pairs": 2628,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "sensitivity_l1_inclusive_median_note": null,
+        "sensitivity_5snp": null,
+        "pseudo_targets": [
+          {
+            "lineage": "L2",
+            "n": 4069,
+            "b0_brier": 0.03017608788120599,
+            "e3_brier": 0.03022081288076282,
+            "e3_minus_b0": 4.4724999556829126e-05,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 102,
+                "brier": 0.03037384935346234,
+                "b0_brier": 0.03017608788120599,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 102,
+                "brier": 0.030647502290148277,
+                "b0_brier": 0.03017608788120599,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00010295577768756198,
+                "delta_brier_B10": 0.00011063602987703564,
+                "delta_brier_B20": 0.00011331657728630429
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.00010295577768756198,
+                "delta_brier_B10": 0.00011063602987703564,
+                "delta_brier_B20": 0.00011331657728630429
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.00010295577768756198,
+                "delta_brier_B10": 0.00011063602987703564,
+                "delta_brier_B20": 0.00011331657728630429
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.00010295577768756198,
+            "beam_B_at_most_5_kappa_0.5": 0.00010295577768756198,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 1827,
+                  "mean_brier": 0.013941871995999233,
+                  "sum_brier": 25.471800136690597,
+                  "share_of_sum": 0.20744788561554608
+                },
+                "R_not_protected": {
+                  "n": 20,
+                  "mean_brier": 0.9451844459412341,
+                  "sum_brier": 18.90368891882468,
+                  "share_of_sum": 0.15395575795585328
+                },
+                "S_protected": {
+                  "n": 161,
+                  "mean_brier": 0.47925940392024385,
+                  "sum_brier": 77.16076403115926,
+                  "share_of_sum": 0.6284140604451108
+                },
+                "S_not_protected": {
+                  "n": 2061,
+                  "mean_brier": 0.0006066222716897903,
+                  "sum_brier": 1.2502485019526577,
+                  "share_of_sum": 0.010182295983489924
+                }
+              },
+              "sum_brier": 122.78650158862717,
+              "n": 4069
+            },
+            "murphy": {
+              "B0": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0009112823547971372,
+                "resolution": 0.2185687923506985,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03017608788120599,
+                "calibration_in_the_large": 0.008586104739898626
+              },
+              "E3": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0014048411845696636,
+                "resolution": 0.21891218639326085,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03022081288076282,
+                "calibration_in_the_large": 0.007123200031012522
+              },
+              "E4": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0013806098332463839,
+                "resolution": 0.21881843359934308,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.030276568977574705,
+                "calibration_in_the_large": 0.005660966278827617
+              },
+              "E5": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0009090567484105444,
+                "resolution": 0.21854174500537046,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03017944175134421,
+                "calibration_in_the_large": 0.007252824183542339
+              },
+              "C1": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0008750259666884694,
+                "resolution": 0.21855878084897037,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03017120696976893,
+                "calibration_in_the_large": 0.008330328574075674
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L4",
+            "n": 5729,
+            "b0_brier": 0.03628328630502187,
+            "e3_brier": 0.03494183653113371,
+            "e3_minus_b0": -0.0013414497738881564,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 87,
+                "brier": 0.035526512517886896,
+                "b0_brier": 0.03628328630502187,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 87,
+                "brier": 0.035149741383006416,
+                "b0_brier": 0.03628328630502187,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00033113919915780943,
+                "delta_brier_B10": 0.00035289544719539073,
+                "delta_brier_B20": 0.00035745468929591906
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0008717184935820924,
+                "delta_brier_B10": 0.000872225927752851,
+                "delta_brier_B20": 0.000872225927752851
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0013752031426860767,
+                "delta_brier_B10": 0.0013818930486267575,
+                "delta_brier_B20": 0.0013818930486267575
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0013752031426860767,
+            "beam_B_at_most_5_kappa_0.5": 0.0013752031426860767,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 1905,
+                  "mean_brier": 0.012133086377964876,
+                  "sum_brier": 23.113529550023088,
+                  "share_of_sum": 0.11119386634938681
+                },
+                "R_not_protected": {
+                  "n": 34,
+                  "mean_brier": 0.9123298491901755,
+                  "sum_brier": 31.019214872465966,
+                  "share_of_sum": 0.14922629732197035
+                },
+                "S_protected": {
+                  "n": 301,
+                  "mean_brier": 0.48654868330134265,
+                  "sum_brier": 146.45115367370414,
+                  "share_of_sum": 0.7045427645770831
+                },
+                "S_not_protected": {
+                  "n": 3489,
+                  "mean_brier": 0.002087431683942986,
+                  "sum_brier": 7.283049145277078,
+                  "share_of_sum": 0.03503707175155974
+                }
+              },
+              "sum_brier": 207.86694724147029,
+              "n": 5729
+            },
+            "murphy": {
+              "B0": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0035354732815033314,
+                "resolution": 0.19089808873029723,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03628328630502187,
+                "calibration_in_the_large": 0.03884787481951152
+              },
+              "E3": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0028358398516583326,
+                "resolution": 0.19170511628273154,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03494183653113371,
+                "calibration_in_the_large": 0.020724709288292675
+              },
+              "E4": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0035354732815033314,
+                "resolution": 0.19089808873029723,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03628328630502187,
+                "calibration_in_the_large": 0.03884787481951152
+              },
+              "E5": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.0028087840713341525,
+                "resolution": 0.19171094931777152,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03489769527348879,
+                "calibration_in_the_large": 0.004680804630475155
+              },
+              "C1": {
+                "n": 5729,
+                "n_bins": 10,
+                "reliability": 0.004000720713838756,
+                "resolution": 0.19174633398408075,
+                "uncertainty": 0.2239027226135501,
+                "brier": 0.03618773371469434,
+                "calibration_in_the_large": 0.0352972905975657
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          }
+        ]
+      },
+      "INH": {
+        "e3_selected": {
+          "name": "B5_k0.1_t2_m0.0",
+          "identity": false,
+          "B": 5,
+          "kappa": 0.1,
+          "threshold": 2,
+          "multiplier": 0.0,
+          "group3_threshold": null,
+          "group3_multiplier": null
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.03642663851046884,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 78,
+          "rank_1_is_best": 79
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L1"
+            ],
+            "selected_point": "B5_k0.1_t2_m0.0",
+            "selection_mean_brier": 0.03178828087223222,
+            "b0_brier": 0.04572054515733301,
+            "e3_brier": 0.04570335378694206,
+            "e3_minus_b0": -1.7191370390946814e-05
+          },
+          {
+            "scored_on": [
+              "L2"
+            ],
+            "selected_point": "B5_k0.1_t2_m0.0",
+            "selection_mean_brier": 0.040424546617479726,
+            "b0_brier": 0.028296239983746672,
+            "e3_brier": 0.028430822296447045,
+            "e3_minus_b0": 0.00013458231270037369
+          },
+          {
+            "scored_on": [
+              "L4"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.03700839257053984,
+            "b0_brier": 0.03572344453845015,
+            "e3_brier": 0.03572344453845015,
+            "e3_minus_b0": 0.0
+          }
+        ],
+        "identity_mean_brier": 0.03658007655984328,
+        "jaccard": {
+          "n_pairs": 2628,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "sensitivity_l1_inclusive_median_note": null,
+        "sensitivity_5snp": null,
+        "pseudo_targets": [
+          {
+            "lineage": "L1",
+            "n": 572,
+            "b0_brier": 0.04572054515733301,
+            "e3_brier": 0.04570335378694206,
+            "e3_minus_b0": -1.7191370390946814e-05,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 74,
+                "brier": 0.04389314436910702,
+                "b0_brier": 0.04572054515733301,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 74,
+                "brier": 0.043612750254348506,
+                "b0_brier": 0.04572054515733301,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.0036711823486274345,
+                "delta_brier_B10": 0.0037119081600050993,
+                "delta_brier_B20": 0.0037144047898539576
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0036711823486274345,
+                "delta_brier_B10": 0.0037119081600050993,
+                "delta_brier_B20": 0.0037144047898539576
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0036711823486274345,
+                "delta_brier_B10": 0.0037119081600050993,
+                "delta_brier_B20": 0.0037144047898539576
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0036711823486274345,
+            "beam_B_at_most_5_kappa_0.5": 0.0036711823486274345,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 150,
+                  "mean_brier": 0.019089286048955347,
+                  "sum_brier": 2.863392907343302,
+                  "share_of_sum": 0.10948976305877872
+                },
+                "R_not_protected": {
+                  "n": 13,
+                  "mean_brier": 0.9329772130822656,
+                  "sum_brier": 12.128703770069452,
+                  "share_of_sum": 0.46377460061082904
+                },
+                "S_protected": {
+                  "n": 49,
+                  "mean_brier": 0.17205764926494077,
+                  "sum_brier": 8.430824813982097,
+                  "share_of_sum": 0.32237595088877535
+                },
+                "S_not_protected": {
+                  "n": 360,
+                  "mean_brier": 0.007581195384998983,
+                  "sum_brier": 2.729230338599634,
+                  "share_of_sum": 0.10435968544161706
+                }
+              },
+              "sum_brier": 26.15215182999448,
+              "n": 572
+            },
+            "murphy": {
+              "B0": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.005662487661306319,
+                "resolution": 0.16371661732129997,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.04572054515733301,
+                "calibration_in_the_large": 0.018989976035052147
+              },
+              "E3": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.005644562877789516,
+                "resolution": 0.16371661732129997,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.04570335378694206,
+                "calibration_in_the_large": 0.018885726593736774
+              },
+              "E4": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.005644562877789516,
+                "resolution": 0.16371661732129997,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.04570335378694206,
+                "calibration_in_the_large": 0.018885726593736774
+              },
+              "E5": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.004816038712874779,
+                "resolution": 0.16271761632229897,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.045672520902465576,
+                "calibration_in_the_large": 0.018683561064935017
+              },
+              "C1": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.005472010252636979,
+                "resolution": 0.1633697419744246,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.045879938080557306,
+                "calibration_in_the_large": 0.018179353776034135
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L2",
+            "n": 4103,
+            "b0_brier": 0.028296239983746672,
+            "e3_brier": 0.028430822296447045,
+            "e3_minus_b0": 0.00013458231270037369,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 67,
+                "brier": 0.029489090742254167,
+                "b0_brier": 0.028296239983746672,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 67,
+                "brier": 0.03097889194502151,
+                "b0_brier": 0.028296239983746672,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.0004537996531630388,
+                "delta_brier_B10": 0.0004638959859764695,
+                "delta_brier_B20": 0.0004643523469639553
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0004537996531630388,
+                "delta_brier_B10": 0.0004638959859764695,
+                "delta_brier_B20": 0.0004643523469639553
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0004537996531630388,
+                "delta_brier_B10": 0.0004638959859764695,
+                "delta_brier_B20": 0.0004643523469639553
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0004537996531630388,
+            "beam_B_at_most_5_kappa_0.5": 0.0004537996531630388,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 2209,
+                  "mean_brier": 0.006462139280172959,
+                  "sum_brier": 14.274865669902066,
+                  "share_of_sum": 0.12295375115551631
+                },
+                "R_not_protected": {
+                  "n": 80,
+                  "mean_brier": 0.7232891688151286,
+                  "sum_brier": 57.863133505210286,
+                  "share_of_sum": 0.4983927332555314
+                },
+                "S_protected": {
+                  "n": 60,
+                  "mean_brier": 0.6582224558383742,
+                  "sum_brier": 39.49334735030246,
+                  "share_of_sum": 0.34016818894806256
+                },
+                "S_not_protected": {
+                  "n": 1754,
+                  "mean_brier": 0.002547392319211955,
+                  "sum_brier": 4.468126127897769,
+                  "share_of_sum": 0.03848532664088963
+                }
+              },
+              "sum_brier": 116.09947265331259,
+              "n": 4103
+            },
+            "murphy": {
+              "B0": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.0020302031928537984,
+                "resolution": 0.2203384954001061,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.028296239983746672,
+                "calibration_in_the_large": -0.0022879662461644523
+              },
+              "E3": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.0021895527567316678,
+                "resolution": 0.22031720540769148,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.028430822296447045,
+                "calibration_in_the_large": -0.003262444924463037
+              },
+              "E4": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.0021895527567316678,
+                "resolution": 0.22031720540769148,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.028430822296447045,
+                "calibration_in_the_large": -0.003262444924463037
+              },
+              "E5": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.003285702548483266,
+                "resolution": 0.22053000287739766,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.029467156460467426,
+                "calibration_in_the_large": -0.010119600658594852
+              },
+              "C1": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.0016103003845739116,
+                "resolution": 0.22033254148725478,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.027863082838685136,
+                "calibration_in_the_large": -0.0016775163655058378
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L4",
+            "n": 5974,
+            "b0_brier": 0.03572344453845015,
+            "e3_brier": 0.03514573944801739,
+            "e3_minus_b0": -0.0005777050904327632,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 44,
+                "brier": 0.03307474408025515,
+                "b0_brier": 0.03572344453845015,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 44,
+                "brier": 0.032793862421968335,
+                "b0_brier": 0.03572344453845015,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.0013431053388329658,
+                "delta_brier_B10": 0.0014558515556388901,
+                "delta_brier_B20": 0.0014562920479790492
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0021395503325129794,
+                "delta_brier_B10": 0.0021463446156154906,
+                "delta_brier_B20": 0.0021463446156154906
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.003769154527771372,
+                "delta_brier_B10": 0.0038330972408005745,
+                "delta_brier_B20": 0.00383421031837574
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.003769154527771372,
+            "beam_B_at_most_5_kappa_0.5": 0.003769154527771372,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 2509,
+                  "mean_brier": 0.008951947388214613,
+                  "sum_brier": 22.460435997030466,
+                  "share_of_sum": 0.10524455502129071
+                },
+                "R_not_protected": {
+                  "n": 126,
+                  "mean_brier": 0.5765399433523407,
+                  "sum_brier": 72.64403286239492,
+                  "share_of_sum": 0.34039361099515536
+                },
+                "S_protected": {
+                  "n": 111,
+                  "mean_brier": 0.462303747958609,
+                  "sum_brier": 51.3157160234056,
+                  "share_of_sum": 0.24045391190074297
+                },
+                "S_not_protected": {
+                  "n": 3228,
+                  "mean_brier": 0.020753306316564524,
+                  "sum_brier": 66.99167278987028,
+                  "share_of_sum": 0.31390792208281115
+                }
+              },
+              "sum_brier": 213.41185767270122,
+              "n": 5974
+            },
+            "murphy": {
+              "B0": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.00534378209913238,
+                "resolution": 0.21596036177550992,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03572344453845015,
+                "calibration_in_the_large": 0.04735209708279964
+              },
+              "E3": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.004854621328090211,
+                "resolution": 0.2160608216283145,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03514573944801739,
+                "calibration_in_the_large": 0.043427374885789016
+              },
+              "E4": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.004854621328090211,
+                "resolution": 0.2160608216283145,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03514573944801739,
+                "calibration_in_the_large": 0.043427374885789016
+              },
+              "E5": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.005850839263584894,
+                "resolution": 0.21635493815386878,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.03587953060818249,
+                "calibration_in_the_large": 0.04567054516829416
+              },
+              "C1": {
+                "n": 5974,
+                "n_bins": 10,
+                "reliability": 0.005057197994087591,
+                "resolution": 0.21625086103432506,
+                "uncertainty": 0.24652819846833207,
+                "brier": 0.035187545436652694,
+                "calibration_in_the_large": 0.043541340312174714
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          }
+        ]
+      }
+    },
+    "fold_L4": {
+      "RIF": {
+        "e3_selected": {
+          "name": "B20_k0.25_t2_m0.0",
+          "identity": false,
+          "B": 20,
+          "kappa": 0.25,
+          "threshold": 2,
+          "multiplier": 0.0,
+          "group3_threshold": null,
+          "group3_multiplier": null
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.035926262452641355,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 0,
+          "rank_1_is_best": 1
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L2"
+            ],
+            "selected_point": "B20_k0.25_t2_m0.0",
+            "selection_mean_brier": 0.039491729865023695,
+            "b0_brier": 0.03330923938352329,
+            "e3_brier": 0.03236079504025902,
+            "e3_minus_b0": -0.0009484443432642639
+          },
+          {
+            "scored_on": [
+              "L3"
+            ],
+            "selected_point": "B5_k0.25_t2_m0.0",
+            "selection_mean_brier": 0.03236079504025902,
+            "b0_brier": 0.040077543318471145,
+            "e3_brier": 0.04005113440635718,
+            "e3_minus_b0": -2.6408912113966287e-05
+          }
+        ],
+        "identity_mean_brier": 0.036693391350997216,
+        "jaccard": {
+          "n_pairs": 2628,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "sensitivity_l1_inclusive_median_note": "sensitivity_l1_inclusive",
+        "sensitivity_5snp": "On this source the lineages with at least 100 resistant 5-SNP blocks are L1, L2 and L3, the same set as the L1-inclusive sensitivity. The grid was not scored a second time.",
+        "pseudo_targets": [
+          {
+            "lineage": "L2",
+            "n": 4069,
+            "b0_brier": 0.03330923938352329,
+            "e3_brier": 0.03236079504025902,
+            "e3_minus_b0": -0.0009484443432642639,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 33,
+                "brier": 0.03290641619360735,
+                "b0_brier": 0.03330923938352329,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 33,
+                "brier": 0.032642003939800414,
+                "b0_brier": 0.03330923938352329,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.000485587887030528,
+                "delta_brier_B10": 0.000485587887030528,
+                "delta_brier_B20": 0.000485587887030528
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0009657834801848966,
+                "delta_brier_B10": 0.0009657834801848966,
+                "delta_brier_B20": 0.0009657834801848966
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0012873670805154738,
+                "delta_brier_B10": 0.0012889623804714298,
+                "delta_brier_B20": 0.0012889623804714298
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0012873670805154738,
+            "beam_B_at_most_5_kappa_0.5": 0.001299129767384763,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 1820,
+                  "mean_brier": 0.007908442163914661,
+                  "sum_brier": 14.393364738324683,
+                  "share_of_sum": 0.10619643195412377
+                },
+                "R_not_protected": {
+                  "n": 27,
+                  "mean_brier": 0.8320608249091426,
+                  "sum_brier": 22.465642272546848,
+                  "share_of_sum": 0.16575492209613107
+                },
+                "S_protected": {
+                  "n": 158,
+                  "mean_brier": 0.5686965960895967,
+                  "sum_brier": 89.85406218215627,
+                  "share_of_sum": 0.6629569231245388
+                },
+                "S_not_protected": {
+                  "n": 2064,
+                  "mean_brier": 0.0042743342337831745,
+                  "sum_brier": 8.822225858528473,
+                  "share_of_sum": 0.06509172282520644
+                }
+              },
+              "sum_brier": 135.53529505155626,
+              "n": 4069
+            },
+            "murphy": {
+              "B0": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0037270800309918473,
+                "resolution": 0.21831859318989177,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03330923938352329,
+                "calibration_in_the_large": 0.03747967138093272
+              },
+              "E3": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0033640713295940037,
+                "resolution": 0.21885698659278674,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03236079504025902,
+                "calibration_in_the_large": 0.02504244933075217
+              },
+              "E4": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0033640713295940037,
+                "resolution": 0.21885698659278674,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03236079504025902,
+                "calibration_in_the_large": 0.02504244933075217
+              },
+              "E5": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.0032050593594839596,
+                "resolution": 0.21883372431466175,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03218720127679356,
+                "calibration_in_the_large": 0.0227848570251184
+              },
+              "C1": {
+                "n": 4069,
+                "n_bins": 10,
+                "reliability": 0.004299349993331864,
+                "resolution": 0.2186743436329365,
+                "uncertainty": 0.2478766227283223,
+                "brier": 0.03322584703849036,
+                "calibration_in_the_large": 0.03641764404264608
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L3",
+            "n": 843,
+            "b0_brier": 0.040077543318471145,
+            "e3_brier": 0.039491729865023695,
+            "e3_minus_b0": -0.0005858134534474507,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 86,
+                "brier": 0.04021932418429262,
+                "b0_brier": 0.040077543318471145,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 86,
+                "brier": 0.04042448128792904,
+                "b0_brier": 0.040077543318471145,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00043858259917059494,
+                "delta_brier_B10": 0.0004767818173005908,
+                "delta_brier_B20": 0.0004985364521992233
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0006909275422618891,
+                "delta_brier_B10": 0.0007255957239138272,
+                "delta_brier_B20": 0.0007462430095991485
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0009118995436742106,
+                "delta_brier_B10": 0.0009537667751103387,
+                "delta_brier_B20": 0.0009793901717126338
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0009118995436742106,
+            "beam_B_at_most_5_kappa_0.5": 0.0009118995436742106,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 359,
+                  "mean_brier": 0.02903593326358553,
+                  "sum_brier": 10.423900041627205,
+                  "share_of_sum": 0.30853296396546004
+                },
+                "R_not_protected": {
+                  "n": 11,
+                  "mean_brier": 0.9517365089609074,
+                  "sum_brier": 10.469101598569981,
+                  "share_of_sum": 0.3098708672726402
+                },
+                "S_protected": {
+                  "n": 28,
+                  "mean_brier": 0.45507459478133344,
+                  "sum_brier": 12.742088653877337,
+                  "share_of_sum": 0.37714812726444147
+                },
+                "S_not_protected": {
+                  "n": 445,
+                  "mean_brier": 0.0003377049963969816,
+                  "sum_brier": 0.15027872339665682,
+                  "share_of_sum": 0.004448041497458391
+                }
+              },
+              "sum_brier": 33.785369017471176,
+              "n": 843
+            },
+            "murphy": {
+              "B0": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.008144979923771764,
+                "resolution": 0.2142095848835698,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.040077543318471145,
+                "calibration_in_the_large": -0.02152087482329401
+              },
+              "E3": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.007278533920072903,
+                "resolution": 0.21402779482615325,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.039491729865023695,
+                "calibration_in_the_large": -0.017354407445111075
+              },
+              "E4": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.007278533920072903,
+                "resolution": 0.21402779482615325,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.039491729865023695,
+                "calibration_in_the_large": -0.017354407445111075
+              },
+              "E5": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.00787556329323008,
+                "resolution": 0.21421385145295868,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.03985513717570198,
+                "calibration_in_the_large": -0.01901146354144556
+              },
+              "C1": {
+                "n": 843,
+                "n_bins": 10,
+                "reliability": 0.0066800365929777245,
+                "resolution": 0.21213823311733698,
+                "uncertainty": 0.246267848121928,
+                "brier": 0.040158082554080994,
+                "calibration_in_the_large": -0.021400120695628966
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          }
+        ]
+      },
+      "INH": {
+        "e3_selected": {
+          "name": "identity",
+          "identity": true,
+          "B": null,
+          "kappa": null,
+          "threshold": null,
+          "multiplier": 1.0,
+          "group3_threshold": null,
+          "group3_multiplier": null
+        },
+        "e3_rank_among_r1": {
+          "e3_mean_brier": 0.03922844389856469,
+          "r1_seeds": 200,
+          "seeds_with_lower_brier_than_e3": 0,
+          "rank_1_is_best": 1
+        },
+        "nested_e3": [
+          {
+            "scored_on": [
+              "L1"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.032087036456533984,
+            "b0_brier": 0.05351125878262608,
+            "e3_brier": 0.05351125878262608,
+            "e3_minus_b0": 0.0
+          },
+          {
+            "scored_on": [
+              "L2"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.04395612834274548,
+            "b0_brier": 0.02977307501020309,
+            "e3_brier": 0.02977307501020309,
+            "e3_minus_b0": 0.0
+          },
+          {
+            "scored_on": [
+              "L3"
+            ],
+            "selected_point": "identity",
+            "selection_mean_brier": 0.04164216689641459,
+            "b0_brier": 0.034400997902864876,
+            "e3_brier": 0.034400997902864876,
+            "e3_minus_b0": 0.0
+          }
+        ],
+        "identity_mean_brier": 0.03922844389856469,
+        "jaccard": {
+          "n_pairs": 2628,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "sensitivity_l1_inclusive_median_note": null,
+        "sensitivity_5snp": null,
+        "pseudo_targets": [
+          {
+            "lineage": "L1",
+            "n": 572,
+            "b0_brier": 0.05351125878262608,
+            "e3_brier": 0.05351125878262608,
+            "e3_minus_b0": 0.0,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 43,
+                "brier": 0.050083383505969144,
+                "b0_brier": 0.05351125878262608,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 43,
+                "brier": 0.048671222092210184,
+                "b0_brier": 0.05351125878262608,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.006623532346800312,
+                "delta_brier_B10": 0.006626779710303322,
+                "delta_brier_B20": 0.006626779710303322
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.006623532346800312,
+                "delta_brier_B10": 0.006626779710303322,
+                "delta_brier_B20": 0.006626779710303322
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.006662334315532585,
+                "delta_brier_B10": 0.006678214004192398,
+                "delta_brier_B20": 0.006678214004192398
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.006662334315532585,
+            "beam_B_at_most_5_kappa_0.5": 0.006662334315532585,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 150,
+                  "mean_brier": 0.038732299272454265,
+                  "sum_brier": 5.80984489086814,
+                  "share_of_sum": 0.18981185863692462
+                },
+                "R_not_protected": {
+                  "n": 13,
+                  "mean_brier": 0.9107678128224372,
+                  "sum_brier": 11.839981566691684,
+                  "share_of_sum": 0.3868208101274904
+                },
+                "S_protected": {
+                  "n": 49,
+                  "mean_brier": 0.1688965523267992,
+                  "sum_brier": 8.275931064013161,
+                  "share_of_sum": 0.270380687732383
+                },
+                "S_not_protected": {
+                  "n": 360,
+                  "mean_brier": 0.01300745139469206,
+                  "sum_brier": 4.682682502089142,
+                  "share_of_sum": 0.15298664350320218
+                }
+              },
+              "sum_brier": 30.60844002366212,
+              "n": 572
+            },
+            "murphy": {
+              "B0": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.009250646244600872,
+                "resolution": 0.15949675057575588,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.05351125878262608,
+                "calibration_in_the_large": 0.018918433486152908
+              },
+              "E3": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.009250646244600872,
+                "resolution": 0.15949675057575588,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.05351125878262608,
+                "calibration_in_the_large": 0.018918433486152908
+              },
+              "E4": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.009250646244600872,
+                "resolution": 0.15949675057575588,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.05351125878262608,
+                "calibration_in_the_large": 0.018918433486152908
+              },
+              "E5": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.009250646244600872,
+                "resolution": 0.15949675057575588,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.05351125878262608,
+                "calibration_in_the_large": 0.018918433486152908
+              },
+              "C1": {
+                "n": 572,
+                "n_bins": 10,
+                "reliability": 0.00992315793303872,
+                "resolution": 0.15969820403342444,
+                "uncertainty": 0.20375996381241135,
+                "brier": 0.05365622778935677,
+                "calibration_in_the_large": 0.01641461621201551
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L2",
+            "n": 4103,
+            "b0_brier": 0.02977307501020309,
+            "e3_brier": 0.02977307501020309,
+            "e3_minus_b0": 0.0,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 29,
+                "brier": 0.030854908653353396,
+                "b0_brier": 0.02977307501020309,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 29,
+                "brier": 0.03206643550739325,
+                "b0_brier": 0.02977307501020309,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.0003620283516897402,
+                "delta_brier_B10": 0.0003994415862622405,
+                "delta_brier_B20": 0.0003994415862622405
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.0003620283516897402,
+                "delta_brier_B10": 0.0003994415862622405,
+                "delta_brier_B20": 0.0003994415862622405
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.0003620283516897402,
+                "delta_brier_B10": 0.0003994415862622405,
+                "delta_brier_B20": 0.0003994415862622405
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.0003620283516897402,
+            "beam_B_at_most_5_kappa_0.5": 0.0003620283516897402,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 2208,
+                  "mean_brier": 0.009399448328583849,
+                  "sum_brier": 20.753981909513136,
+                  "share_of_sum": 0.16989328949427904
+                },
+                "R_not_protected": {
+                  "n": 81,
+                  "mean_brier": 0.6951286107217215,
+                  "sum_brier": 56.30541746845944,
+                  "share_of_sum": 0.4609193855797102
+                },
+                "S_protected": {
+                  "n": 59,
+                  "mean_brier": 0.6243541771812033,
+                  "sum_brier": 36.836896453691,
+                  "share_of_sum": 0.30154895289799927
+                },
+                "S_not_protected": {
+                  "n": 1755,
+                  "mean_brier": 0.0047080518149285894,
+                  "sum_brier": 8.262630935199674,
+                  "share_of_sum": 0.06763837202801119
+                }
+              },
+              "sum_brier": 122.15892676686329,
+              "n": 4103
+            },
+            "murphy": {
+              "B0": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.003464941075007763,
+                "resolution": 0.22034646723791199,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.02977307501020309,
+                "calibration_in_the_large": -0.0040968082158877595
+              },
+              "E3": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.003464941075007763,
+                "resolution": 0.22034646723791199,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.02977307501020309,
+                "calibration_in_the_large": -0.0040968082158877595
+              },
+              "E4": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.003464941075007763,
+                "resolution": 0.22034646723791199,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.02977307501020309,
+                "calibration_in_the_large": -0.0040968082158877595
+              },
+              "E5": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.003464941075007763,
+                "resolution": 0.22034646723791199,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.02977307501020309,
+                "calibration_in_the_large": -0.0040968082158877595
+              },
+              "C1": {
+                "n": 4103,
+                "n_bins": 10,
+                "reliability": 0.0019470946736720824,
+                "resolution": 0.22043921433822314,
+                "uncertainty": 0.24664938758007388,
+                "brier": 0.028211581401580733,
+                "calibration_in_the_large": 0.0003416415579563514
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          },
+          {
+            "lineage": "L3",
+            "n": 868,
+            "b0_brier": 0.034400997902864876,
+            "e3_brier": 0.034400997902864876,
+            "e3_minus_b0": 0.0,
+            "uniform_shrink": [
+              {
+                "scale": 0.75,
+                "blocks_edited": 45,
+                "brier": 0.03641190101532722,
+                "b0_brier": 0.034400997902864876,
+                "budget_and_kappa_not_applied": true
+              },
+              {
+                "scale": 0.5,
+                "blocks_edited": 45,
+                "brier": 0.039778559385313994,
+                "b0_brier": 0.034400997902864876,
+                "budget_and_kappa_not_applied": true
+              }
+            ],
+            "kappa_grid_common": [
+              {
+                "kappa": 0.1,
+                "delta_brier_B5": 0.00017960039268433842,
+                "delta_brier_B10": 0.0001991990441675348,
+                "delta_brier_B20": 0.00020865066503282514
+              },
+              {
+                "kappa": 0.25,
+                "delta_brier_B5": 0.00017960039268433842,
+                "delta_brier_B10": 0.0001991990441675348,
+                "delta_brier_B20": 0.00020865066503282514
+              },
+              {
+                "kappa": 0.5,
+                "delta_brier_B5": 0.00017960039268433842,
+                "delta_brier_B10": 0.0001991990441675348,
+                "delta_brier_B20": 0.00020865066503282514
+              }
+            ],
+            "greedy_B5_kappa_0.5": 0.00017960039268433842,
+            "beam_B_at_most_5_kappa_0.5": 0.00017960039268433842,
+            "editable_stratum_brier_b0": {
+              "cells": {
+                "R_protected": {
+                  "n": 383,
+                  "mean_brier": 0.008315613727652226,
+                  "sum_brier": 3.1848800576908025,
+                  "share_of_sum": 0.10666018080888988
+                },
+                "R_not_protected": {
+                  "n": 22,
+                  "mean_brier": 0.745012446115516,
+                  "sum_brier": 16.390273814541352,
+                  "share_of_sum": 0.5489027959921727
+                },
+                "S_protected": {
+                  "n": 26,
+                  "mean_brier": 0.35844888375287226,
+                  "sum_brier": 9.31967097757468,
+                  "share_of_sum": 0.31211153121672214
+                },
+                "S_not_protected": {
+                  "n": 437,
+                  "mean_brier": 0.0022087902285580756,
+                  "sum_brier": 0.965241329879879,
+                  "share_of_sum": 0.03232549198221523
+                }
+              },
+              "sum_brier": 29.860066179686715,
+              "n": 868
+            },
+            "murphy": {
+              "B0": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.002751795259475766,
+                "resolution": 0.21753044046883596,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.034400997902864876,
+                "calibration_in_the_large": -0.004146751779846469
+              },
+              "E3": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.002751795259475766,
+                "resolution": 0.21753044046883596,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.034400997902864876,
+                "calibration_in_the_large": -0.004146751779846469
+              },
+              "E4": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.002751795259475766,
+                "resolution": 0.21753044046883596,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.034400997902864876,
+                "calibration_in_the_large": -0.004146751779846469
+              },
+              "E5": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.002751795259475766,
+                "resolution": 0.21753044046883596,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.034400997902864876,
+                "calibration_in_the_large": -0.004146751779846469
+              },
+              "C1": {
+                "n": 868,
+                "n_bins": 10,
+                "reliability": 0.002694814235729647,
+                "resolution": 0.21747621070307574,
+                "uncertainty": 0.24888376266219284,
+                "brier": 0.03398945113002955,
+                "calibration_in_the_large": -0.00476266035980627
+              }
+            },
+            "citl_field": "calibration_in_the_large in the murphy block; a calibration slope was not stored and is not recomputed"
+          }
+        ]
+      }
+    }
+  },
+  "inh_l1_fold_L4_greedy_path": {
+    "kappa": 0.5,
+    "steps": [
+      {
+        "step": 1,
+        "block": "B0072",
+        "grade_class": "group3_unlisted_or_pooled",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "missense"
+        ],
+        "beta_sign": "positive",
+        "beta_sum": 3.3839517867903486,
+        "scale": 0.5,
+        "delta_brier": 0.005178544173076408,
+        "incremental_delta_brier": 0.005178544173076408,
+        "carriers": 188
+      },
+      {
+        "step": 2,
+        "block": "B0074",
+        "grade_class": "group3_unlisted_or_pooled",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "synonymous"
+        ],
+        "beta_sign": "positive",
+        "beta_sum": 1.1154849426336024,
+        "scale": 0.0,
+        "delta_brier": 0.006514251368646709,
+        "incremental_delta_brier": 0.0013357071955703015,
+        "carriers": 36
+      },
+      {
+        "step": 3,
+        "block": "B0063",
+        "grade_class": "group3_unlisted_or_pooled",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "missense"
+        ],
+        "beta_sign": "negative",
+        "beta_sum": -1.871136414616903,
+        "scale": 0.5,
+        "delta_brier": 0.006582947232592583,
+        "incremental_delta_brier": 6.869586394587374e-05,
+        "carriers": 16
+      },
+      {
+        "step": 4,
+        "block": "B0041",
+        "grade_class": "group45_or_silent",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "missense"
+        ],
+        "beta_sign": "negative",
+        "beta_sum": -1.516475045655708,
+        "scale": 0.75,
+        "delta_brier": 0.00663357781740722,
+        "incremental_delta_brier": 5.0630584814637114e-05,
+        "carriers": 4926
+      },
+      {
+        "step": 5,
+        "block": "B0028",
+        "grade_class": "group45_or_silent",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "synonymous"
+        ],
+        "beta_sign": "negative",
+        "beta_sum": -0.17542061319708557,
+        "scale": 0.0,
+        "delta_brier": 0.006662334315532585,
+        "incremental_delta_brier": 2.8756498125365182e-05,
+        "carriers": 102
+      },
+      {
+        "step": 6,
+        "block": "B0054",
+        "grade_class": "group3_unlisted_or_pooled",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "missense"
+        ],
+        "beta_sign": "negative",
+        "beta_sum": -0.3514156965855487,
+        "scale": 0.5,
+        "delta_brier": 0.006674796687025537,
+        "incremental_delta_brier": 1.2462371492952262e-05,
+        "carriers": 6
+      },
+      {
+        "step": 7,
+        "block": "B0073",
+        "grade_class": "group3_unlisted_or_pooled",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "promoter"
+        ],
+        "beta_sign": "positive",
+        "beta_sum": 0.8436857975505485,
+        "scale": 0.75,
+        "delta_brier": 0.006677632576765971,
+        "incremental_delta_brier": 2.83588974043375e-06,
+        "carriers": 12
+      },
+      {
+        "step": 8,
+        "block": "B0044",
+        "grade_class": "group3_unlisted_or_pooled",
+        "grade_class_field": "pilot JSON grade_class, which is grade-based and can label an all-synonymous block group3_unlisted_or_pooled",
+        "consequence": [
+          "missense"
+        ],
+        "beta_sign": "negative",
+        "beta_sum": -0.08249345121698035,
+        "scale": 0.5,
+        "delta_brier": 0.006678214004192398,
+        "incremental_delta_brier": 5.814274264270836e-07,
+        "carriers": 5
+      }
+    ],
+    "fraction_of_gain_from_negative_beta": 0.024127221095955366,
+    "note": "non-confirmatory pseudo-target. If the gain is mainly from negative-beta steps, describe it as calibration-like, not as knowledge-driven editing."
+  },
+  "missing_run_drop": {
+    "fold_L4": {
+      "RIF": [
+        {
+          "pseudo_target": [
+            "L2"
+          ],
+          "snp_12_drop_absent": {
+            "rows": 4061,
+            "blocks": 2098,
+            "delta_e3": {
+              "point": 0.0009475365827276358,
+              "se": 0.00023282903240112837,
+              "replicates": 2000
+            },
+            "h_oracle": {
+              "point": 0.0012877061228158335,
+              "se": 0.0003832508481188956,
+              "replicates": 2000
+            }
+          }
+        },
+        {
+          "pseudo_target": [
+            "L3"
+          ],
+          "snp_12_drop_absent": {
+            "rows": 843,
+            "blocks": 744,
+            "delta_e3": {
+              "point": 0.0005858134534474507,
+              "se": 0.00023256453319642637,
+              "replicates": 2000
+            },
+            "h_oracle": {
+              "point": 0.0009793901717126338,
+              "se": 0.00035700226754467346,
+              "replicates": 2000
+            }
+          }
+        }
+      ],
+      "INH": [
+        {
+          "pseudo_target": [
+            "L1"
+          ],
+          "snp_12_drop_absent": {
+            "rows": 572,
+            "blocks": 525,
+            "delta_e3": {
+              "point": 0.0,
+              "se": 0.0,
+              "replicates": 2000
+            },
+            "h_oracle": {
+              "point": 0.006678214004192398,
+              "se": 0.002018044499163921,
+              "replicates": 2000
+            }
+          }
+        },
+        {
+          "pseudo_target": [
+            "L2"
+          ],
+          "snp_12_drop_absent": {
+            "rows": 4095,
+            "blocks": 2103,
+            "delta_e3": {
+              "point": 0.0,
+              "se": 0.0,
+              "replicates": 2000
+            },
+            "h_oracle": {
+              "point": 0.00040144768224120025,
+              "se": 0.00018605480984789114,
+              "replicates": 2000
+            }
+          }
+        },
+        {
+          "pseudo_target": [
+            "L3"
+          ],
+          "snp_12_drop_absent": {
+            "rows": 868,
+            "blocks": 772,
+            "delta_e3": {
+              "point": 0.0,
+              "se": 0.0,
+              "replicates": 2000
+            },
+            "h_oracle": {
+              "point": 0.00020865066503282514,
+              "se": 0.0001663540558020026,
+              "replicates": 2000
+            }
+          }
+        }
+      ]
+    },
+    "fold_L2": null,
+    "fold_L3": null
+  },
+  "beam_b_at_most_20": "not in this file; scripts/stage4_beam.py writes it after freeze1-rc2"
+}

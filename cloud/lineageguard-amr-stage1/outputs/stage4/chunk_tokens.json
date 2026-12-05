@@ -1,0 +1,116 @@
+{
+  "stamps": {
+    "utc": "2026-11-11T03:23:44.418908+00:00",
+    "ist": "2026-11-11T08:53:44.418908+05:30"
+  },
+  "sealed_files_opened": false,
+  "model_called": false,
+  "tokenizer_sha256": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea",
+  "chat_template": "<|system|>...<|end|><|user|>...<|end|><|assistant|>",
+  "chunk_blocks": 20,
+  "max_prompt_tokens": 16384,
+  "folds": {
+    "L4": {
+      "RIF": {
+        "blocks": 127,
+        "n_chunks": 7,
+        "per_chunk_tokens": [
+          5328,
+          5521,
+          5555,
+          5606,
+          5437,
+          5408,
+          2283
+        ],
+        "max_per_chunk_tokens": 5606,
+        "within_cap": true,
+        "pack_sha256": "b8ee49d1d03e8fd9c2ad118515826fd155c5f87bf717a33023cb18028ede712a"
+      },
+      "INH": {
+        "blocks": 74,
+        "n_chunks": 4,
+        "per_chunk_tokens": [
+          5373,
+          5376,
+          5276,
+          3888
+        ],
+        "max_per_chunk_tokens": 5376,
+        "within_cap": true,
+        "pack_sha256": "ef9a9d45e370a2fae28a4227f04d0dd692bee728344b635ae67b0c84628983b1"
+      }
+    },
+    "L2": {
+      "RIF": {
+        "blocks": 146,
+        "n_chunks": 8,
+        "per_chunk_tokens": [
+          5378,
+          5483,
+          5579,
+          5512,
+          5553,
+          5435,
+          5431,
+          2031
+        ],
+        "max_per_chunk_tokens": 5579,
+        "within_cap": true,
+        "pack_sha256": "000de47fd578d3bd79aec1bb3f2f7b26882599d8d4084f642d1e9a2fece13e0b"
+      },
+      "INH": {
+        "blocks": 94,
+        "n_chunks": 5,
+        "per_chunk_tokens": [
+          5429,
+          5396,
+          5409,
+          5246,
+          3898
+        ],
+        "max_per_chunk_tokens": 5429,
+        "within_cap": true,
+        "pack_sha256": "8e2958acad5fa0de1bc70f4fe3f77d28d5fea05caac3f32769bfbe9898a58969"
+      }
+    },
+    "L3": {
+      "RIF": {
+        "blocks": 196,
+        "n_chunks": 10,
+        "per_chunk_tokens": [
+          5328,
+          5459,
+          5516,
+          5551,
+          5570,
+          5542,
+          5445,
+          5437,
+          5436,
+          4485
+        ],
+        "max_per_chunk_tokens": 5570,
+        "within_cap": true,
+        "pack_sha256": "814d39c0ea6fe48454b1f1a3d3672290148acce3e1dacd196311ea44f0430c5f"
+      },
+      "INH": {
+        "blocks": 104,
+        "n_chunks": 6,
+        "per_chunk_tokens": [
+          5478,
+          5422,
+          5391,
+          5316,
+          5303,
+          1525
+        ],
+        "max_per_chunk_tokens": 5478,
+        "within_cap": true,
+        "pack_sha256": "ad9bc7a2c5931629411c6ff753885b28761eaf427ea1abc77ad8ed4d07d9f083"
+      }
+    }
+  },
+  "maximum_per_chunk_tokens": 5606,
+  "within_cap": true
+}

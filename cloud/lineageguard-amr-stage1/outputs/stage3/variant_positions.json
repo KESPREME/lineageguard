@@ -1,0 +1,172 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T20:20:44.589735+00:00",
+    "ist": "2026-11-11T01:50:44.589735+05:30"
+  },
+  "sealed_files_opened": false,
+  "phenotype_columns_read": false,
+  "decoded_fasta_written": false,
+  "feature_table_genes": 2027,
+  "study_gene_snv_check": {
+    "rows_checked": 131610,
+    "rows_skipped_not_snv": 5912,
+    "mismatches": []
+  },
+  "fasta_crosscheck": {
+    "seed": 20261111,
+    "pairs_compared": 1000,
+    "agreed": 994,
+    "mismatches": [
+      {
+        "uniqueid": "site.10.subj.YA00027022.lab.YA00027022.iso.1",
+        "accession": "ERR13286075",
+        "gene": "PE24",
+        "variant": "2706663g>t",
+        "pos": 2706663,
+        "ref": "G",
+        "alt": "T",
+        "gene_position": 301.0,
+        "codon_index": 1.0,
+        "sample_base": "T",
+        "derived": 2706918,
+        "substitution_recorded": true
+      },
+      {
+        "uniqueid": "site.04.subj.00808.lab.708445.iso.1",
+        "accession": "ERR4796906",
+        "gene": "ponA1",
+        "variant": "55549g>t",
+        "pos": 55549,
+        "ref": "G",
+        "alt": "T",
+        "gene_position": 629.0,
+        "codon_index": 2.0,
+        "sample_base": "G",
+        "derived": 55549,
+        "substitution_recorded": false
+      },
+      {
+        "uniqueid": "site.07.subj.E3E37083-5E4D-4FF3-967C-117900D6A1E6.lab.E3E37083-5E4D-4FF3-967C-117900D6A1E6.iso.1",
+        "accession": "ERR4821362",
+        "gene": "vapB17",
+        "variant": "2851162a>c",
+        "pos": 2851162,
+        "ref": "A",
+        "alt": "C",
+        "gene_position": 24.0,
+        "codon_index": 2.0,
+        "sample_base": "A",
+        "derived": 2851162,
+        "substitution_recorded": false
+      },
+      {
+        "uniqueid": "site.24.subj.PT-764.lab.2019-213.iso.1",
+        "accession": "ERR9125569",
+        "gene": "ponA1",
+        "variant": "55549g>t",
+        "pos": 55549,
+        "ref": "G",
+        "alt": "T",
+        "gene_position": 629.0,
+        "codon_index": 2.0,
+        "sample_base": "G",
+        "derived": 55549,
+        "substitution_recorded": false
+      },
+      {
+        "uniqueid": "site.03.subj.8563-06_LIB8765.lab.8563-06_LIB8765.iso.1",
+        "accession": "ERR13284477",
+        "gene": "PE24",
+        "variant": "2706663g>t",
+        "pos": 2706663,
+        "ref": "G",
+        "alt": "T",
+        "gene_position": 301.0,
+        "codon_index": 1.0,
+        "sample_base": "T",
+        "derived": 2706918,
+        "substitution_recorded": true
+      },
+      {
+        "uniqueid": "site.ENA.subj.SAMEA104394525.lab.1.iso.1",
+        "accession": "ERR2199923",
+        "gene": "eccD1",
+        "variant": "4355544c>g",
+        "pos": 4355544,
+        "ref": "C",
+        "alt": "G",
+        "gene_position": 180.0,
+        "codon_index": 0.0,
+        "sample_base": "C",
+        "derived": 4355544,
+        "substitution_recorded": false
+      }
+    ],
+    "queries_whose_run_was_absent": 5,
+    "agreement": 0.994
+  },
+  "runs_absent_from_archive": {
+    "n": 36,
+    "accessions": [
+      "ERR4812650",
+      "ERR4812651",
+      "ERR4812652",
+      "ERR4812653",
+      "ERR4812654",
+      "ERR4812655",
+      "ERR4812656",
+      "ERR4812657",
+      "ERR4812658",
+      "ERR4812659",
+      "ERR4812661",
+      "ERR4812662",
+      "ERR4812663",
+      "ERR4812664",
+      "ERR4812665",
+      "ERR4812666",
+      "ERR4812667",
+      "ERR4812668",
+      "ERR4812669",
+      "ERR4812670",
+      "ERR4812672",
+      "ERR4812674",
+      "ERR4812675",
+      "ERR4812676",
+      "ERR4812677",
+      "ERR4812678",
+      "ERR4812680",
+      "ERR4812681",
+      "ERR4812682",
+      "ERR4812683",
+      "ERR4812684",
+      "ERR4812685",
+      "ERR4812686",
+      "ERR4812687",
+      "ERR4812688",
+      "ERR4812689"
+    ],
+    "eligibility": "excluded from resistant-block counts",
+    "bootstrap": "each absent run is its own block",
+    "sensitivity": "a second bootstrap drops the absent runs"
+  },
+  "marin_bed": {
+    "local_sha256": "bf6005f9c7798c489414e676fa1f0bec869cd711bf473a2034c09324e25cb4b6",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/farhat-lab/genomics_scripts/master/masks/marin-rlc.bed",
+        "error": "HTTPError",
+        "detail": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://gitlab.com/farhat-lab/genomics_scripts/-/raw/master/masks/marin-rlc.bed",
+        "error": "HTTPError",
+        "detail": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.biorxiv.org/content/biorxiv/early/2021/10/29/2021.10.27.466159/DC13/embed/media-13.gz",
+        "error": "HTTPError",
+        "detail": "HTTP Error 429: Too Many Requests"
+      }
+    ]
+  }
+}

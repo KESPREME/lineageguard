@@ -1,0 +1,1815 @@
+{
+  "label": "DEV-ONLY",
+  "stage": 1,
+  "not_a_study_result": true,
+  "stamps": {
+    "utc": "2026-11-10T17:48:43.472277+00:00",
+    "ist": "2026-11-10T23:18:43.472277+05:30"
+  },
+  "config_hashes": {
+    "study": "d75a6f12877222d20600452a5972ac76b8e252403fa5266c42d3c6e1be40afde",
+    "open_decisions": "8b82e00a609582348a454a9dc921d01787396ed78bf167f4d2daf0cbe1ad5bbe",
+    "gene_classes": "79c3d805bb2363f5f407ad26664eca2acd68e19e283bd74b80f768dc4d25da8f",
+    "prompt_system": "654232efa08472f5731102d91f15570c59b3eb32e3cf55108090d1a75d7ed1ff",
+    "prompt_task": "a8ad5af51000be6d837e66a2a56a7a824234a1e8b779cea9a32db25299ab925a",
+    "prompt_exemplars": "c968175a34546441b9768babc4899bf2e8ed032af30956cffd07a1e2d3610c68"
+  },
+  "config_bundle_hash": "24ed55ffce6ae3ff4688e07b5aa52e37402eb7f84a1e268ee68ae17a85f896b2",
+  "banned_columns_dropped_on_read": {
+    "phenotypes": [],
+    "plates": [],
+    "genomes": [
+      "ANTIBIOGRAM"
+    ],
+    "wgs": []
+  },
+  "role1_pre_dedup_check": {
+    "RIF": {
+      "match": true,
+      "lineages": [
+        {
+          "lineage": "L1",
+          "expected_R": 121,
+          "expected_S": 471,
+          "observed_R": 121,
+          "observed_S": 471,
+          "match": true
+        },
+        {
+          "lineage": "L2",
+          "expected_R": 1939,
+          "expected_S": 2353,
+          "observed_R": 1939,
+          "observed_S": 2353,
+          "match": true
+        },
+        {
+          "lineage": "L3",
+          "expected_R": 379,
+          "expected_S": 473,
+          "observed_R": 379,
+          "observed_S": 473,
+          "match": true
+        },
+        {
+          "lineage": "L4",
+          "expected_R": 1956,
+          "expected_S": 3825,
+          "observed_R": 1956,
+          "observed_S": 3825,
+          "match": true
+        }
+      ]
+    },
+    "INH": {
+      "match": true,
+      "lineages": [
+        {
+          "lineage": "L1",
+          "expected_R": 175,
+          "expected_S": 430,
+          "observed_R": 175,
+          "observed_S": 430,
+          "match": true
+        },
+        {
+          "lineage": "L2",
+          "expected_R": 2473,
+          "expected_S": 1869,
+          "observed_R": 2473,
+          "observed_S": 1869,
+          "match": true
+        },
+        {
+          "lineage": "L3",
+          "expected_R": 411,
+          "expected_S": 464,
+          "observed_R": 411,
+          "observed_S": 464,
+          "match": true
+        },
+        {
+          "lineage": "L4",
+          "expected_R": 2664,
+          "expected_S": 3361,
+          "observed_R": 2664,
+          "observed_S": 3361,
+          "match": true
+        }
+      ]
+    }
+  },
+  "cohort": {
+    "RIF": {
+      "exclusions": {
+        "phenotype_rows": 21681,
+        "excluded_not_day14": 1548,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3321,
+        "excluded_binary_not_R_or_S": 121,
+        "excluded_no_matching_day14_plate": 0,
+        "phenotype_rows_before_plate_join": 16691,
+        "excluded_untrusted": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_no_genome": 4975,
+        "excluded_not_m_tuberculosis": 23,
+        "excluded_n_lineages_ge_2": 176,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "excluded_discordant_plates": 0,
+        "labelled_rows": 11517
+      },
+      "dedup": {
+        "rows_before_dedup": 11517,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "subject_pairs": 11203,
+        "subject_pairs_with_discordant_phenotype": 27,
+        "removed_duplicate_subject": 314,
+        "rows_after_subject_dedup": 11203
+      },
+      "after_dedup_by_lineage_phenotype": [
+        {
+          "lineage": "L1",
+          "phenotype": "R",
+          "isolates": 119,
+          "sites": 7
+        },
+        {
+          "lineage": "L1",
+          "phenotype": "S",
+          "isolates": 443,
+          "sites": 7
+        },
+        {
+          "lineage": "L2",
+          "phenotype": "R",
+          "isolates": 1847,
+          "sites": 11
+        },
+        {
+          "lineage": "L2",
+          "phenotype": "S",
+          "isolates": 2222,
+          "sites": 9
+        },
+        {
+          "lineage": "L3",
+          "phenotype": "R",
+          "isolates": 370,
+          "sites": 6
+        },
+        {
+          "lineage": "L3",
+          "phenotype": "S",
+          "isolates": 473,
+          "sites": 6
+        },
+        {
+          "lineage": "L4",
+          "phenotype": "R",
+          "isolates": 1939,
+          "sites": 11
+        },
+        {
+          "lineage": "L4",
+          "phenotype": "S",
+          "isolates": 3790,
+          "sites": 10
+        }
+      ],
+      "resistant_isolates_after_dedup": {
+        "L1": 119,
+        "L2": 1847,
+        "L3": 370,
+        "L4": 1939
+      },
+      "confirmatory_block_count": "UNKNOWN",
+      "confirmatory_block_reason": "Near-clone blocks were not computed. Per-isolate VCFs are not in data/raw, and MUTATIONS is not a whole-genome call set. Resistant-isolate counts are an upper bound on the number of resistant blocks only if every isolate is its own block.",
+      "site_counts_after_dedup": [
+        {
+          "lineage": "L1",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 23
+        },
+        {
+          "lineage": "L1",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 4
+        },
+        {
+          "lineage": "L1",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 28
+        },
+        {
+          "lineage": "L1",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 31
+        },
+        {
+          "lineage": "L1",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 146
+        },
+        {
+          "lineage": "L1",
+          "site": "05",
+          "phenotype": "R",
+          "isolates": 1
+        },
+        {
+          "lineage": "L1",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 20
+        },
+        {
+          "lineage": "L1",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 21
+        },
+        {
+          "lineage": "L1",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 5
+        },
+        {
+          "lineage": "L1",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 229
+        },
+        {
+          "lineage": "L1",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 35
+        },
+        {
+          "lineage": "L1",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 17
+        },
+        {
+          "lineage": "L1",
+          "site": "14",
+          "phenotype": "S",
+          "isolates": 1
+        },
+        {
+          "lineage": "L1",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 1
+        },
+        {
+          "lineage": "L2",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 45
+        },
+        {
+          "lineage": "L2",
+          "site": "02",
+          "phenotype": "R",
+          "isolates": 209
+        },
+        {
+          "lineage": "L2",
+          "site": "02",
+          "phenotype": "S",
+          "isolates": 376
+        },
+        {
+          "lineage": "L2",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 335
+        },
+        {
+          "lineage": "L2",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 131
+        },
+        {
+          "lineage": "L2",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 448
+        },
+        {
+          "lineage": "L2",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 42
+        },
+        {
+          "lineage": "L2",
+          "site": "05",
+          "phenotype": "R",
+          "isolates": 130
+        },
+        {
+          "lineage": "L2",
+          "site": "05",
+          "phenotype": "S",
+          "isolates": 309
+        },
+        {
+          "lineage": "L2",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 109
+        },
+        {
+          "lineage": "L2",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 36
+        },
+        {
+          "lineage": "L2",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 194
+        },
+        {
+          "lineage": "L2",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 844
+        },
+        {
+          "lineage": "L2",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 348
+        },
+        {
+          "lineage": "L2",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 353
+        },
+        {
+          "lineage": "L2",
+          "site": "11",
+          "phenotype": "R",
+          "isolates": 4
+        },
+        {
+          "lineage": "L2",
+          "site": "14",
+          "phenotype": "R",
+          "isolates": 1
+        },
+        {
+          "lineage": "L2",
+          "site": "14",
+          "phenotype": "S",
+          "isolates": 5
+        },
+        {
+          "lineage": "L2",
+          "site": "20",
+          "phenotype": "R",
+          "isolates": 24
+        },
+        {
+          "lineage": "L2",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 126
+        },
+        {
+          "lineage": "L3",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 8
+        },
+        {
+          "lineage": "L3",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 13
+        },
+        {
+          "lineage": "L3",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 84
+        },
+        {
+          "lineage": "L3",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 83
+        },
+        {
+          "lineage": "L3",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 221
+        },
+        {
+          "lineage": "L3",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 256
+        },
+        {
+          "lineage": "L3",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 57
+        },
+        {
+          "lineage": "L3",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 75
+        },
+        {
+          "lineage": "L3",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 8
+        },
+        {
+          "lineage": "L3",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 26
+        },
+        {
+          "lineage": "L3",
+          "site": "20",
+          "phenotype": "R",
+          "isolates": 2
+        },
+        {
+          "lineage": "L3",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 10
+        },
+        {
+          "lineage": "L4",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 44
+        },
+        {
+          "lineage": "L4",
+          "site": "01",
+          "phenotype": "S",
+          "isolates": 2
+        },
+        {
+          "lineage": "L4",
+          "site": "02",
+          "phenotype": "R",
+          "isolates": 44
+        },
+        {
+          "lineage": "L4",
+          "site": "02",
+          "phenotype": "S",
+          "isolates": 232
+        },
+        {
+          "lineage": "L4",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 54
+        },
+        {
+          "lineage": "L4",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 433
+        },
+        {
+          "lineage": "L4",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 63
+        },
+        {
+          "lineage": "L4",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 90
+        },
+        {
+          "lineage": "L4",
+          "site": "05",
+          "phenotype": "R",
+          "isolates": 1101
+        },
+        {
+          "lineage": "L4",
+          "site": "05",
+          "phenotype": "S",
+          "isolates": 1535
+        },
+        {
+          "lineage": "L4",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 281
+        },
+        {
+          "lineage": "L4",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 323
+        },
+        {
+          "lineage": "L4",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 7
+        },
+        {
+          "lineage": "L4",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 168
+        },
+        {
+          "lineage": "L4",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 260
+        },
+        {
+          "lineage": "L4",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 640
+        },
+        {
+          "lineage": "L4",
+          "site": "11",
+          "phenotype": "R",
+          "isolates": 2
+        },
+        {
+          "lineage": "L4",
+          "site": "14",
+          "phenotype": "R",
+          "isolates": 69
+        },
+        {
+          "lineage": "L4",
+          "site": "14",
+          "phenotype": "S",
+          "isolates": 194
+        },
+        {
+          "lineage": "L4",
+          "site": "20",
+          "phenotype": "R",
+          "isolates": 14
+        },
+        {
+          "lineage": "L4",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 173
+        }
+      ]
+    },
+    "INH": {
+      "exclusions": {
+        "phenotype_rows": 21682,
+        "excluded_not_day14": 1548,
+        "excluded_not_ukmyc": 0,
+        "excluded_quality_not_high": 3000,
+        "excluded_binary_not_R_or_S": 187,
+        "excluded_no_matching_day14_plate": 0,
+        "phenotype_rows_before_plate_join": 16947,
+        "excluded_untrusted": 0,
+        "excluded_duplicated_image": 0,
+        "excluded_no_genome": 4890,
+        "excluded_not_m_tuberculosis": 27,
+        "excluded_n_lineages_ge_2": 183,
+        "excluded_mixed_lineage_call": 0,
+        "excluded_not_L1_L4": 0,
+        "excluded_mic_straddle": 0,
+        "excluded_mic_unparsed": 0,
+        "excluded_binary_disagrees_with_ecoff": 0,
+        "isolates_with_multiple_qualifying_plates": 0,
+        "excluded_discordant_plates": 0,
+        "labelled_rows": 11847
+      },
+      "dedup": {
+        "rows_before_dedup": 11847,
+        "removed_duplicate_run_accession": 0,
+        "removed_duplicate_sample_accession": 0,
+        "removed_duplicate_biosample_in_uniqueid": 0,
+        "subject_pairs": 11517,
+        "subject_pairs_with_discordant_phenotype": 13,
+        "removed_duplicate_subject": 330,
+        "rows_after_subject_dedup": 11517
+      },
+      "after_dedup_by_lineage_phenotype": [
+        {
+          "lineage": "L1",
+          "phenotype": "R",
+          "isolates": 163,
+          "sites": 8
+        },
+        {
+          "lineage": "L1",
+          "phenotype": "S",
+          "isolates": 409,
+          "sites": 7
+        },
+        {
+          "lineage": "L2",
+          "phenotype": "R",
+          "isolates": 2289,
+          "sites": 11
+        },
+        {
+          "lineage": "L2",
+          "phenotype": "S",
+          "isolates": 1814,
+          "sites": 9
+        },
+        {
+          "lineage": "L3",
+          "phenotype": "R",
+          "isolates": 405,
+          "sites": 7
+        },
+        {
+          "lineage": "L3",
+          "phenotype": "S",
+          "isolates": 463,
+          "sites": 8
+        },
+        {
+          "lineage": "L4",
+          "phenotype": "R",
+          "isolates": 2635,
+          "sites": 11
+        },
+        {
+          "lineage": "L4",
+          "phenotype": "S",
+          "isolates": 3339,
+          "sites": 10
+        }
+      ],
+      "resistant_isolates_after_dedup": {
+        "L1": 163,
+        "L2": 2289,
+        "L3": 405,
+        "L4": 2635
+      },
+      "confirmatory_block_count": "UNKNOWN",
+      "confirmatory_block_reason": "Near-clone blocks were not computed. Per-isolate VCFs are not in data/raw, and MUTATIONS is not a whole-genome call set. Resistant-isolate counts are an upper bound on the number of resistant blocks only if every isolate is its own block.",
+      "site_counts_after_dedup": [
+        {
+          "lineage": "L1",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 24
+        },
+        {
+          "lineage": "L1",
+          "site": "01",
+          "phenotype": "S",
+          "isolates": 2
+        },
+        {
+          "lineage": "L1",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 8
+        },
+        {
+          "lineage": "L1",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 27
+        },
+        {
+          "lineage": "L1",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 43
+        },
+        {
+          "lineage": "L1",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 132
+        },
+        {
+          "lineage": "L1",
+          "site": "05",
+          "phenotype": "R",
+          "isolates": 1
+        },
+        {
+          "lineage": "L1",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 20
+        },
+        {
+          "lineage": "L1",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 20
+        },
+        {
+          "lineage": "L1",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 36
+        },
+        {
+          "lineage": "L1",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 207
+        },
+        {
+          "lineage": "L1",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 30
+        },
+        {
+          "lineage": "L1",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 20
+        },
+        {
+          "lineage": "L1",
+          "site": "14",
+          "phenotype": "R",
+          "isolates": 1
+        },
+        {
+          "lineage": "L1",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 1
+        },
+        {
+          "lineage": "L2",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 43
+        },
+        {
+          "lineage": "L2",
+          "site": "02",
+          "phenotype": "R",
+          "isolates": 238
+        },
+        {
+          "lineage": "L2",
+          "site": "02",
+          "phenotype": "S",
+          "isolates": 342
+        },
+        {
+          "lineage": "L2",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 376
+        },
+        {
+          "lineage": "L2",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 93
+        },
+        {
+          "lineage": "L2",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 449
+        },
+        {
+          "lineage": "L2",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 37
+        },
+        {
+          "lineage": "L2",
+          "site": "05",
+          "phenotype": "R",
+          "isolates": 251
+        },
+        {
+          "lineage": "L2",
+          "site": "05",
+          "phenotype": "S",
+          "isolates": 245
+        },
+        {
+          "lineage": "L2",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 113
+        },
+        {
+          "lineage": "L2",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 26
+        },
+        {
+          "lineage": "L2",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 397
+        },
+        {
+          "lineage": "L2",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 632
+        },
+        {
+          "lineage": "L2",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 386
+        },
+        {
+          "lineage": "L2",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 303
+        },
+        {
+          "lineage": "L2",
+          "site": "11",
+          "phenotype": "R",
+          "isolates": 4
+        },
+        {
+          "lineage": "L2",
+          "site": "14",
+          "phenotype": "R",
+          "isolates": 5
+        },
+        {
+          "lineage": "L2",
+          "site": "14",
+          "phenotype": "S",
+          "isolates": 1
+        },
+        {
+          "lineage": "L2",
+          "site": "20",
+          "phenotype": "R",
+          "isolates": 27
+        },
+        {
+          "lineage": "L2",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 135
+        },
+        {
+          "lineage": "L3",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 6
+        },
+        {
+          "lineage": "L3",
+          "site": "01",
+          "phenotype": "S",
+          "isolates": 1
+        },
+        {
+          "lineage": "L3",
+          "site": "02",
+          "phenotype": "S",
+          "isolates": 1
+        },
+        {
+          "lineage": "L3",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 18
+        },
+        {
+          "lineage": "L3",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 80
+        },
+        {
+          "lineage": "L3",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 101
+        },
+        {
+          "lineage": "L3",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 215
+        },
+        {
+          "lineage": "L3",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 271
+        },
+        {
+          "lineage": "L3",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 52
+        },
+        {
+          "lineage": "L3",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 2
+        },
+        {
+          "lineage": "L3",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 77
+        },
+        {
+          "lineage": "L3",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 6
+        },
+        {
+          "lineage": "L3",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 27
+        },
+        {
+          "lineage": "L3",
+          "site": "20",
+          "phenotype": "R",
+          "isolates": 1
+        },
+        {
+          "lineage": "L3",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 10
+        },
+        {
+          "lineage": "L4",
+          "site": "01",
+          "phenotype": "R",
+          "isolates": 36
+        },
+        {
+          "lineage": "L4",
+          "site": "01",
+          "phenotype": "S",
+          "isolates": 5
+        },
+        {
+          "lineage": "L4",
+          "site": "02",
+          "phenotype": "R",
+          "isolates": 55
+        },
+        {
+          "lineage": "L4",
+          "site": "02",
+          "phenotype": "S",
+          "isolates": 220
+        },
+        {
+          "lineage": "L4",
+          "site": "03",
+          "phenotype": "R",
+          "isolates": 81
+        },
+        {
+          "lineage": "L4",
+          "site": "03",
+          "phenotype": "S",
+          "isolates": 436
+        },
+        {
+          "lineage": "L4",
+          "site": "04",
+          "phenotype": "R",
+          "isolates": 72
+        },
+        {
+          "lineage": "L4",
+          "site": "04",
+          "phenotype": "S",
+          "isolates": 81
+        },
+        {
+          "lineage": "L4",
+          "site": "05",
+          "phenotype": "R",
+          "isolates": 1540
+        },
+        {
+          "lineage": "L4",
+          "site": "05",
+          "phenotype": "S",
+          "isolates": 1252
+        },
+        {
+          "lineage": "L4",
+          "site": "06",
+          "phenotype": "R",
+          "isolates": 321
+        },
+        {
+          "lineage": "L4",
+          "site": "06",
+          "phenotype": "S",
+          "isolates": 307
+        },
+        {
+          "lineage": "L4",
+          "site": "08",
+          "phenotype": "R",
+          "isolates": 40
+        },
+        {
+          "lineage": "L4",
+          "site": "08",
+          "phenotype": "S",
+          "isolates": 151
+        },
+        {
+          "lineage": "L4",
+          "site": "10",
+          "phenotype": "R",
+          "isolates": 383
+        },
+        {
+          "lineage": "L4",
+          "site": "10",
+          "phenotype": "S",
+          "isolates": 518
+        },
+        {
+          "lineage": "L4",
+          "site": "11",
+          "phenotype": "R",
+          "isolates": 2
+        },
+        {
+          "lineage": "L4",
+          "site": "14",
+          "phenotype": "R",
+          "isolates": 98
+        },
+        {
+          "lineage": "L4",
+          "site": "14",
+          "phenotype": "S",
+          "isolates": 154
+        },
+        {
+          "lineage": "L4",
+          "site": "20",
+          "phenotype": "R",
+          "isolates": 7
+        },
+        {
+          "lineage": "L4",
+          "site": "20",
+          "phenotype": "S",
+          "isolates": 215
+        }
+      ]
+    }
+  },
+  "sealing": {
+    "folds": {
+      "RIF": {
+        "drug": "RIF",
+        "folds": [
+          {
+            "drug": "RIF",
+            "held_out_lineage": "L1",
+            "source_rows": 10641,
+            "sealed_rows": 562,
+            "source_sha256": "215fea7ce87f190ae12677a0bae012d7c39379f706c1dbfa4632495ee62c5444",
+            "sealed_sha256": "05db192ab337cd5ad6986db3a597769c77fc143ed112d4cb60e0bb4b935449dd",
+            "sealed_path": "/workspace/data/sealed/fold_L1/RIF_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L1/source/RIF_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          },
+          {
+            "drug": "RIF",
+            "held_out_lineage": "L2",
+            "source_rows": 7134,
+            "sealed_rows": 4069,
+            "source_sha256": "9be518a8a154d4aa8bbf8fef0c202922d4fa49f71ef0b6c7ade6c56eedd1ef51",
+            "sealed_sha256": "5c0e65b834bbd6455730310d85b954f7607a6a4438b81791f3c9a004676f8d77",
+            "sealed_path": "/workspace/data/sealed/fold_L2/RIF_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L2/source/RIF_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          },
+          {
+            "drug": "RIF",
+            "held_out_lineage": "L3",
+            "source_rows": 10360,
+            "sealed_rows": 843,
+            "source_sha256": "e1974dd462b891f4285c56fa429c3f511471baf8459d45b6521fe7b7708e206c",
+            "sealed_sha256": "6e84530f61c7c1fa27d358382cddab3e361491bf22fd3b8f3dc2db3c07a35256",
+            "sealed_path": "/workspace/data/sealed/fold_L3/RIF_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L3/source/RIF_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          },
+          {
+            "drug": "RIF",
+            "held_out_lineage": "L4",
+            "source_rows": 5474,
+            "sealed_rows": 5729,
+            "source_sha256": "ede9c30ca246b2fcdf688c1de7656c24f86dce5fc87d8ef9344e31082ac6e40e",
+            "sealed_sha256": "d1c3b003bfd3cd053a3ddd0d4de1919ae3ca4e61b972389ee6c179c09179213a",
+            "sealed_path": "/workspace/data/sealed/fold_L4/RIF_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L4/source/RIF_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          }
+        ]
+      },
+      "INH": {
+        "drug": "INH",
+        "folds": [
+          {
+            "drug": "INH",
+            "held_out_lineage": "L1",
+            "source_rows": 10945,
+            "sealed_rows": 572,
+            "source_sha256": "f3ac0cbf56b1ef070f910126bc7710640e9b3d6644257b344a026264958663c6",
+            "sealed_sha256": "e654ff8a5ae0efa72a1fdceb6187b4074620b523020068e75745fb3a73afca9f",
+            "sealed_path": "/workspace/data/sealed/fold_L1/INH_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L1/source/INH_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          },
+          {
+            "drug": "INH",
+            "held_out_lineage": "L2",
+            "source_rows": 7414,
+            "sealed_rows": 4103,
+            "source_sha256": "3586ec9beb7b7ff6e733867532922556f0e9d6432228c1c69c08bb6fb70de905",
+            "sealed_sha256": "f17e557a03b7b06a409d47ab00b8384dcd388bcaaf7788e170943a725b82d28c",
+            "sealed_path": "/workspace/data/sealed/fold_L2/INH_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L2/source/INH_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          },
+          {
+            "drug": "INH",
+            "held_out_lineage": "L3",
+            "source_rows": 10649,
+            "sealed_rows": 868,
+            "source_sha256": "6cf4dce7a412e4c28d6387b78e488c7c177612f0396b23fca20bef5eed797412",
+            "sealed_sha256": "1b49b6dde920d8570303f817ce2c78ee87b4129c61e68e09ffe4473f8eeeaa45",
+            "sealed_path": "/workspace/data/sealed/fold_L3/INH_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L3/source/INH_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          },
+          {
+            "drug": "INH",
+            "held_out_lineage": "L4",
+            "source_rows": 5543,
+            "sealed_rows": 5974,
+            "source_sha256": "467cdd3ca2bf031023a8911e3cc86043852eae82a6ed5e12b752b86a57170aae",
+            "sealed_sha256": "6b6a75cfe2e877608bf76e914240d7b59078f33138e55c76e06180e93ef85108",
+            "sealed_path": "/workspace/data/sealed/fold_L4/INH_labels.lgseal",
+            "source_path": "/workspace/data/derived/folds/fold_L4/source/INH_labels.parquet",
+            "block_method": "singleton_pending_vcf_distance"
+          }
+        ]
+      }
+    },
+    "unseal_not_called": true,
+    "read_without_unseal": {
+      "RIF": {
+        "path": "/workspace/data/sealed/fold_L4/RIF_labels.lgseal",
+        "refused": true,
+        "exception": "UnsealRequired"
+      },
+      "INH": {
+        "path": "/workspace/data/sealed/fold_L4/INH_labels.lgseal",
+        "refused": true,
+        "exception": "UnsealRequired"
+      }
+    }
+  },
+  "pilot": {
+    "RIF": {
+      "label": "DEV-ONLY",
+      "not_a_study_result": true,
+      "held_out_lineage_not_loaded": "L4",
+      "source_rows": 5474,
+      "source_lineages": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "stratum_codes": {
+        "L1": "S1",
+        "L2": "S2",
+        "L3": "S3"
+      },
+      "n_features": 125,
+      "n_protected_features": 26,
+      "n_blocks": 120,
+      "pack_hash": "ca0603d7a149604bcf7296e38f1eb29338d5e4b9742c61a799f9b9cbd90bf74c",
+      "pack_rows": 120,
+      "catalogue_keys": 9240,
+      "rpoB_pocket_codons": 1126,
+      "rpoB_alignment_offset": 7,
+      "rpoB_distance_error": null,
+      "inner": {
+        "label": "DEV-ONLY",
+        "not_a_study_result": true,
+        "splits": [
+          {
+            "train_rows": 4912,
+            "val_rows": 562,
+            "val_lineages": [
+              "L1"
+            ],
+            "val_brier_b0": 0.043178153953560124
+          },
+          {
+            "train_rows": 1405,
+            "val_rows": 4069,
+            "val_lineages": [
+              "L2"
+            ],
+            "val_brier_b0": 0.03312442307511464
+          },
+          {
+            "train_rows": 4631,
+            "val_rows": 843,
+            "val_lineages": [
+              "L3"
+            ],
+            "val_brier_b0": 0.04222475046883035
+          }
+        ],
+        "e3_grid_mean_brier": [
+          0.03928951686770526,
+          0.03913183715197214,
+          0.03928951686770526,
+          0.03913183715197214
+        ],
+        "e3_selected": {
+          "threshold": 2,
+          "multiplier": 0.0
+        },
+        "scores": {
+          "B0": {
+            "brier": 0.03555806807814509,
+            "macro_brier": 0.039509109165835034,
+            "per_lineage_brier": {
+              "L1": 0.043178153953560124,
+              "L2": 0.03312442307511464,
+              "L3": 0.04222475046883035
+            },
+            "log_loss": 0.15501179168317483,
+            "auroc": 0.9763225393322683,
+            "pr_auc": 0.9594706000409912,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "E3": {
+            "brier": 0.03491041291516332,
+            "macro_brier": 0.03913183715197214,
+            "per_lineage_brier": {
+              "L1": 0.043476587077850196,
+              "L2": 0.03234721175112908,
+              "L3": 0.04157171262693715
+            },
+            "log_loss": 0.14938911682731393,
+            "auroc": 0.9773953367689043,
+            "pr_auc": 0.9600826902551114,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "E1": {
+            "brier": 0.03520628439645486,
+            "macro_brier": 0.03937813133008828,
+            "per_lineage_brier": {
+              "L1": 0.04331524585769429,
+              "L2": 0.03264212360149185,
+              "L3": 0.0421770245310787
+            },
+            "log_loss": 0.15190817523365968,
+            "auroc": 0.9765907386914275,
+            "pr_auc": 0.9595398603974348,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "E2": {
+            "brier": 0.035182559929264653,
+            "macro_brier": 0.03928951686770526,
+            "per_lineage_brier": {
+              "L1": 0.04331786140984056,
+              "L2": 0.032671563530853466,
+              "L3": 0.041879125662421746
+            },
+            "log_loss": 0.15197409920432323,
+            "auroc": 0.9766193866392522,
+            "pr_auc": 0.9596522881057654,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "E4": {
+            "brier": 0.03491041291516332,
+            "macro_brier": 0.03913183715197214,
+            "per_lineage_brier": {
+              "L1": 0.043476587077850196,
+              "L2": 0.03234721175112908,
+              "L3": 0.04157171262693715
+            },
+            "log_loss": 0.14938911682731393,
+            "auroc": 0.9773953367689043,
+            "pr_auc": 0.9600826902551114,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "E5": {
+            "brier": 0.0348306862028775,
+            "macro_brier": 0.03920301105334797,
+            "per_lineage_brier": {
+              "L1": 0.04339811640497137,
+              "L2": 0.032149296971615414,
+              "L3": 0.04206161978345713
+            },
+            "log_loss": 0.14809286516211911,
+            "auroc": 0.9772667620506911,
+            "pr_auc": 0.9598167457179878,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "R1": {
+            "brier": 0.038498253275795945,
+            "macro_brier": 0.043455819579296846,
+            "per_lineage_brier": {
+              "L1": 0.04662748165151914,
+              "L2": 0.035319898654600786,
+              "L3": 0.04842007843177063
+            },
+            "log_loss": 0.1672353559474051,
+            "auroc": 0.9722007817342869,
+            "pr_auc": 0.9565250446513822,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "L": {
+            "brier": 0.03555806807814509,
+            "macro_brier": 0.039509109165835034,
+            "per_lineage_brier": {
+              "L1": 0.043178153953560124,
+              "L2": 0.03312442307511464,
+              "L3": 0.04222475046883035
+            },
+            "log_loss": 0.15501179168317483,
+            "auroc": 0.9763225393322683,
+            "pr_auc": 0.9594706000409912,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "B1": {
+            "brier": 0.25357458735429644,
+            "macro_brier": 0.2432925437897936,
+            "per_lineage_brier": {
+              "L1": 0.22431644772187473,
+              "L2": 0.2590865994243267,
+              "L3": 0.24647458422317933
+            },
+            "log_loss": 0.7012900473355237,
+            "auroc": 0.45137235947772336,
+            "pr_auc": 0.4033264580130005,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "B2": {
+            "brier": 0.04283948996479283,
+            "macro_brier": 0.04846030626670273,
+            "per_lineage_brier": {
+              "L1": 0.05536787442892038,
+              "L2": 0.039524372669966314,
+              "L3": 0.0504886717012215
+            },
+            "log_loss": 0.17649442479013536,
+            "auroc": 0.9589987842356619,
+            "pr_auc": 0.921568531174179,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          },
+          "C1": {
+            "brier": 0.03536871037361306,
+            "macro_brier": 0.04061122612030659,
+            "per_lineage_brier": {
+              "L1": 0.042867413970483915,
+              "L2": 0.03191204992331324,
+              "L3": 0.04705421446712261
+            },
+            "log_loss": 0.14743288082495118,
+            "auroc": 0.9767083999057072,
+            "pr_auc": 0.9596441869973908,
+            "prevalence": 0.4267446108878334,
+            "rows": 5474
+          }
+        },
+        "e3_blocks_edited_in_any_split": [
+          "B0018",
+          "B0024",
+          "B0032",
+          "B0034",
+          "B0035",
+          "B0043",
+          "B0066",
+          "B0069",
+          "B0072",
+          "B0075",
+          "B0085",
+          "B0088"
+        ],
+        "headroom": [
+          {
+            "val_lineages": [
+              "L1"
+            ],
+            "h_oracle_delta_brier": 0.0010093731282955001,
+            "h_e3_delta_brier": -0.000298433124290072,
+            "unexplained_resistance_fraction": 0.11764705882352944,
+            "oracle_candidates": 30,
+            "oracle_candidates_available": 30,
+            "oracle_capped": false
+          },
+          {
+            "val_lineages": [
+              "L2"
+            ],
+            "h_oracle_delta_brier": 0.0009294824484163827,
+            "h_e3_delta_brier": 0.0007772113239855535,
+            "unexplained_resistance_fraction": 0.01461829994585817,
+            "oracle_candidates": 17,
+            "oracle_candidates_available": 17,
+            "oracle_capped": false
+          },
+          {
+            "val_lineages": [
+              "L3"
+            ],
+            "h_oracle_delta_brier": 0.000997207154481261,
+            "h_e3_delta_brier": 0.0006530378418931962,
+            "unexplained_resistance_fraction": 0.043243243243243246,
+            "oracle_candidates": 35,
+            "oracle_candidates_available": 35,
+            "oracle_capped": false
+          }
+        ],
+        "llm_stub": {
+          "backend": "stub",
+          "prompt_hash": "7b712352eb5b23bb54137cd97123ebc79297e823bbc51d2284a8745a3b964c27",
+          "n_runs": 5,
+          "n_aggregated_edits": 0,
+          "repairs": 0
+        },
+        "o1_noop_offset_is_zero": true,
+        "platt_slope": 1.0705075144846325,
+        "platt_intercept": -3.462884176169874,
+        "r1_seeds_run": 1,
+        "r1_seeds_protocol": 200
+      }
+    },
+    "INH": {
+      "label": "DEV-ONLY",
+      "not_a_study_result": true,
+      "held_out_lineage_not_loaded": "L4",
+      "source_rows": 5543,
+      "source_lineages": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "stratum_codes": {
+        "L1": "S1",
+        "L2": "S2",
+        "L3": "S3"
+      },
+      "n_features": 63,
+      "n_protected_features": 11,
+      "n_blocks": 63,
+      "pack_hash": "360717728c13d25fd83383d36ff06775780f805c74b27126da1eafa4b5c021e9",
+      "pack_rows": 63,
+      "catalogue_keys": 8633,
+      "rpoB_pocket_codons": null,
+      "rpoB_alignment_offset": null,
+      "rpoB_distance_error": null,
+      "inner": {
+        "label": "DEV-ONLY",
+        "not_a_study_result": true,
+        "splits": [
+          {
+            "train_rows": 4971,
+            "val_rows": 572,
+            "val_lineages": [
+              "L1"
+            ],
+            "val_brier_b0": 0.05226789274527511
+          },
+          {
+            "train_rows": 1440,
+            "val_rows": 4103,
+            "val_lineages": [
+              "L2"
+            ],
+            "val_brier_b0": 0.029866963232946304
+          },
+          {
+            "train_rows": 4675,
+            "val_rows": 868,
+            "val_lineages": [
+              "L3"
+            ],
+            "val_brier_b0": 0.05715803432639317
+          }
+        ],
+        "e3_grid_mean_brier": [
+          0.05223171470047641,
+          0.06276918209310817,
+          0.05223171470047641,
+          0.06276918209310817
+        ],
+        "e3_selected": {
+          "threshold": 2,
+          "multiplier": 0.5
+        },
+        "scores": {
+          "B0": {
+            "brier": 0.03645220252397354,
+            "macro_brier": 0.046430963434871526,
+            "per_lineage_brier": {
+              "L1": 0.05226789274527511,
+              "L2": 0.029866963232946304,
+              "L3": 0.05715803432639317
+            },
+            "log_loss": 0.1602481752949033,
+            "auroc": 0.976208257546161,
+            "pr_auc": 0.9712967813301294,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "E3": {
+            "brier": 0.038688366501053645,
+            "macro_brier": 0.05223171470047641,
+            "per_lineage_brier": {
+              "L1": 0.06616440450153689,
+              "L2": 0.030300740082768066,
+              "L3": 0.06022999951712427
+            },
+            "log_loss": 0.16613299199375173,
+            "auroc": 0.9756932653036227,
+            "pr_auc": 0.9705904850662451,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "E1": {
+            "brier": 0.03647117977614524,
+            "macro_brier": 0.04629991127221683,
+            "per_lineage_brier": {
+              "L1": 0.05226789274527511,
+              "L2": 0.030004969644179858,
+              "L3": 0.05662687142719554
+            },
+            "log_loss": 0.16015635600903042,
+            "auroc": 0.9762079969225566,
+            "pr_auc": 0.9712963297696476,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "E2": {
+            "brier": 0.038688366501053645,
+            "macro_brier": 0.05223171470047641,
+            "per_lineage_brier": {
+              "L1": 0.06616440450153689,
+              "L2": 0.030300740082768066,
+              "L3": 0.06022999951712427
+            },
+            "log_loss": 0.16613299199375173,
+            "auroc": 0.9756932653036227,
+            "pr_auc": 0.9705904850662451,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "E4": {
+            "brier": 0.04279809185354246,
+            "macro_brier": 0.06276918209310817,
+            "per_lineage_brier": {
+              "L1": 0.09097344258880047,
+              "L2": 0.031130451925816743,
+              "L3": 0.06620365176470727
+            },
+            "log_loss": 0.17968677071754918,
+            "auroc": 0.9715651177197728,
+            "pr_auc": 0.9675944617125819,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "E5": {
+            "brier": 0.04227634031565634,
+            "macro_brier": 0.06118120649689374,
+            "per_lineage_brier": {
+              "L1": 0.09161633987649913,
+              "L2": 0.03157351754411609,
+              "L3": 0.060353762070066014
+            },
+            "log_loss": 0.17784665913746223,
+            "auroc": 0.9713082080016137,
+            "pr_auc": 0.9673597488000399,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "R1": {
+            "brier": 0.0424351218367339,
+            "macro_brier": 0.053922139654305055,
+            "per_lineage_brier": {
+              "L1": 0.057805477317741875,
+              "L2": 0.034595069541656004,
+              "L3": 0.06936587210351729
+            },
+            "log_loss": 0.17723087680470348,
+            "auroc": 0.9734280552449066,
+            "pr_auc": 0.9694305360459212,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "L": {
+            "brier": 0.03645220252397354,
+            "macro_brier": 0.046430963434871526,
+            "per_lineage_brier": {
+              "L1": 0.05226789274527511,
+              "L2": 0.029866963232946304,
+              "L3": 0.05715803432639317
+            },
+            "log_loss": 0.1602481752949033,
+            "auroc": 0.976208257546161,
+            "pr_auc": 0.9712967813301294,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "B1": {
+            "brier": 0.2696860820878852,
+            "macro_brier": 0.26513207549558065,
+            "per_lineage_brier": {
+              "L1": 0.26979777759347545,
+              "L2": 0.27336203109438145,
+              "L3": 0.2522364177988852
+            },
+            "log_loss": 0.7331850862553587,
+            "auroc": 0.43120631459718933,
+            "pr_auc": 0.48512663831309527,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "B2": {
+            "brier": 0.06404104007885211,
+            "macro_brier": 0.09853236913640757,
+            "per_lineage_brier": {
+              "L1": 0.08920943404173483,
+              "L2": 0.03858027462201714,
+              "L3": 0.16780739874547076
+            },
+            "log_loss": 0.2290099200459657,
+            "auroc": 0.9522765602166928,
+            "pr_auc": 0.9516642877532772,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          },
+          "C1": {
+            "brier": 0.03696345154204903,
+            "macro_brier": 0.0455052713358633,
+            "per_lineage_brier": {
+              "L1": 0.051645929875464555,
+              "L2": 0.031431184105758035,
+              "L3": 0.05343870002636734
+            },
+            "log_loss": 0.16137773100639322,
+            "auroc": 0.9759321919930694,
+            "pr_auc": 0.9710632164713082,
+            "prevalence": 0.5154248601840159,
+            "rows": 5543
+          }
+        },
+        "e3_blocks_edited_in_any_split": [
+          "B0001",
+          "B0004",
+          "B0012",
+          "B0013",
+          "B0014",
+          "B0021",
+          "B0029",
+          "B0030",
+          "B0033"
+        ],
+        "headroom": [
+          {
+            "val_lineages": [
+              "L1"
+            ],
+            "h_oracle_delta_brier": 0.007305926551827782,
+            "h_e3_delta_brier": -0.013896511756261783,
+            "unexplained_resistance_fraction": 0.2638036809815951,
+            "oracle_candidates": 24,
+            "oracle_candidates_available": 24,
+            "oracle_capped": false
+          },
+          {
+            "val_lineages": [
+              "L2"
+            ],
+            "h_oracle_delta_brier": 0.0003774133100067356,
+            "h_e3_delta_brier": -0.00043377684982176187,
+            "unexplained_resistance_fraction": 0.04193971166448229,
+            "oracle_candidates": 15,
+            "oracle_candidates_available": 15,
+            "oracle_capped": false
+          },
+          {
+            "val_lineages": [
+              "L3"
+            ],
+            "h_oracle_delta_brier": 0.002326409042355461,
+            "h_e3_delta_brier": -0.0030719651907311005,
+            "unexplained_resistance_fraction": 0.004938271604938316,
+            "oracle_candidates": 27,
+            "oracle_candidates_available": 27,
+            "oracle_capped": false
+          }
+        ],
+        "llm_stub": {
+          "backend": "stub",
+          "prompt_hash": "af1cfa8b42e401120b8fef68d413682f0ecf4ba6c62a3c3edc0fcd617d204009",
+          "n_runs": 5,
+          "n_aggregated_edits": 0,
+          "repairs": 0
+        },
+        "o1_noop_offset_is_zero": true,
+        "platt_slope": 1.1648480781541037,
+        "platt_intercept": -2.326909147204526,
+        "r1_seeds_run": 1,
+        "r1_seeds_protocol": 200
+      }
+    }
+  },
+  "genomic_blocking": {
+    "status": "NOT_RUN_ON_COHORT",
+    "reason": "distance.py implements single-linkage SNP blocks and is unit-tested on synthetic VCFs. The cohort run did not compute them: per-isolate VCFs are absent, and an 80-million-row gene-limited mutation table is not a masked whole-genome distance.",
+    "primary_threshold_snps": 12,
+    "mask_list": "UNSET"
+  },
+  "llm": {
+    "backend_used": "stub",
+    "external_api_called": false,
+    "needed_to_run_a_real_backend": [
+      "Section 18 provider and dated snapshot id (currently null)",
+      "API credential outside the repository",
+      "token cap and budget (currently null)",
+      "stated training cut-off",
+      "no network call is implemented in editors/llm_backend"
+    ]
+  }
+}

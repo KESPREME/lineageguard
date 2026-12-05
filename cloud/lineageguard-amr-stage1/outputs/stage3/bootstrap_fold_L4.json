@@ -1,0 +1,444 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T20:31:46.226759+00:00",
+    "ist": "2026-11-11T02:01:46.226759+05:30"
+  },
+  "sealed_files_opened": false,
+  "drugs": {
+    "RIF": {
+      "bootstrap": [
+        {
+          "pseudo_target": [
+            "L2"
+          ],
+          "oracle_kappa": 0.5,
+          "oracle_budget": "10",
+          "bootstrap": {
+            "singleton": {
+              "rows": 4069,
+              "blocks": 4069,
+              "delta_e3": {
+                "point": 0.0009484443432642639,
+                "se": 0.00019960439025425332,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0012889623804714298,
+                "se": 0.0003118853454445938,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 4069,
+              "blocks": 13,
+              "delta_e3": {
+                "point": 0.0009484443432642639,
+                "se": 0.0003475236602591642,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0012889623804714298,
+                "se": 0.000535607661782443,
+                "replicates": 2000
+              }
+            },
+            "snp_12": {
+              "rows": 4069,
+              "blocks": 2106,
+              "delta_e3": {
+                "point": 0.0009484443432642639,
+                "se": 0.00023650712364347383,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0012889623804714298,
+                "se": 0.00037599917061394204,
+                "replicates": 2000
+              }
+            },
+            "snp_12_drop_absent": {
+              "rows": 4061,
+              "blocks": 2098,
+              "delta_e3": {
+                "point": 0.0009475365827276358,
+                "se": 0.00023282903240112837,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0012877061228158335,
+                "se": 0.0003832508481188956,
+                "replicates": 2000
+              }
+            }
+          },
+          "room_snp12_draws_summary": {
+            "point": 0.0003447416361079336,
+            "n": 4069
+          },
+          "dominant_site_excluded": {
+            "site": "04",
+            "resistant_at_site": 448,
+            "resistant": 1847,
+            "rows_remaining": 3579,
+            "h_e3": 0.0012283953670257988,
+            "h_oracle": 0.0017085814441246197
+          }
+        },
+        {
+          "pseudo_target": [
+            "L3"
+          ],
+          "oracle_kappa": 0.5,
+          "oracle_budget": "20",
+          "bootstrap": {
+            "singleton": {
+              "rows": 843,
+              "blocks": 843,
+              "delta_e3": {
+                "point": 0.0005858134534474507,
+                "se": 0.0002087657728476059,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009793901717126338,
+                "se": 0.00034463080449445343,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 843,
+              "blocks": 4,
+              "delta_e3": {
+                "point": 0.0005858134534474507,
+                "se": 0.00034312215385257013,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009793901717126338,
+                "se": 0.0009075284011993072,
+                "replicates": 2000
+              }
+            },
+            "snp_12": {
+              "rows": 843,
+              "blocks": 744,
+              "delta_e3": {
+                "point": 0.0005858134534474507,
+                "se": 0.00023256453319642637,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009793901717126338,
+                "se": 0.00035700226754467346,
+                "replicates": 2000
+              }
+            },
+            "snp_12_drop_absent": {
+              "rows": 843,
+              "blocks": 744,
+              "delta_e3": {
+                "point": 0.0005858134534474507,
+                "se": 0.00023256453319642637,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0009793901717126338,
+                "se": 0.00035700226754467346,
+                "replicates": 2000
+              }
+            }
+          },
+          "room_snp12_draws_summary": {
+            "point": 0.0003959193665683407,
+            "n": 843
+          },
+          "dominant_site_excluded": {
+            "site": "06",
+            "resistant_at_site": 256,
+            "resistant": 370,
+            "rows_remaining": 530,
+            "h_e3": 0.00020855197984578563,
+            "h_oracle": 0.0006111824564923075
+          }
+        }
+      ],
+      "resistant_block_counts": {
+        "by_lineage": {
+          "L1": {
+            "resistant_isolates_with_a_block": 119,
+            "resistant_12snp_blocks": 87,
+            "resistant_5snp_blocks": 100
+          },
+          "L2": {
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_12snp_blocks": 850,
+            "resistant_5snp_blocks": 1326
+          },
+          "L3": {
+            "resistant_isolates_with_a_block": 370,
+            "resistant_12snp_blocks": 310,
+            "resistant_5snp_blocks": 333
+          }
+        },
+        "resistant_accessions_without_a_block": [
+          "ERR4812663"
+        ]
+      }
+    },
+    "INH": {
+      "bootstrap": [
+        {
+          "pseudo_target": [
+            "L1"
+          ],
+          "oracle_kappa": 0.5,
+          "oracle_budget": "10",
+          "bootstrap": {
+            "singleton": {
+              "rows": 572,
+              "blocks": 572,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006678214004192398,
+                "se": 0.001924350961714833,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 572,
+              "blocks": 7,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006678214004192398,
+                "se": 0.0026049844575058716,
+                "replicates": 2000
+              }
+            },
+            "snp_12": {
+              "rows": 572,
+              "blocks": 525,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006678214004192398,
+                "se": 0.002018044499163921,
+                "replicates": 2000
+              }
+            },
+            "snp_12_drop_absent": {
+              "rows": 572,
+              "blocks": 525,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.006678214004192398,
+                "se": 0.002018044499163921,
+                "replicates": 2000
+              }
+            }
+          },
+          "room_snp12_draws_summary": {
+            "point": 0.006622783936295568,
+            "n": 572
+          },
+          "dominant_site_excluded": {
+            "site": "04",
+            "resistant_at_site": 43,
+            "resistant": 163,
+            "rows_remaining": 397,
+            "h_e3": 0.0,
+            "h_oracle": 0.0078048360492523824
+          }
+        },
+        {
+          "pseudo_target": [
+            "L2"
+          ],
+          "oracle_kappa": 0.1,
+          "oracle_budget": "10",
+          "bootstrap": {
+            "singleton": {
+              "rows": 4103,
+              "blocks": 4103,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0003994415862622405,
+                "se": 0.0001415277110739378,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 4103,
+              "blocks": 13,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0003994415862622405,
+                "se": 9.938094208009036e-05,
+                "replicates": 2000
+              }
+            },
+            "snp_12": {
+              "rows": 4103,
+              "blocks": 2111,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.0003994415862622405,
+                "se": 0.0001914824091250975,
+                "replicates": 2000
+              }
+            },
+            "snp_12_drop_absent": {
+              "rows": 4095,
+              "blocks": 2103,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.00040144768224120025,
+                "se": 0.00018605480984789114,
+                "replicates": 2000
+              }
+            }
+          },
+          "room_snp12_draws_summary": {
+            "point": 0.0004050446593620993,
+            "n": 4103
+          },
+          "dominant_site_excluded": {
+            "site": "04",
+            "resistant_at_site": 449,
+            "resistant": 2289,
+            "rows_remaining": 3617,
+            "h_e3": 0.0,
+            "h_oracle": 0.00044589142989440167
+          }
+        },
+        {
+          "pseudo_target": [
+            "L3"
+          ],
+          "oracle_kappa": 0.1,
+          "oracle_budget": "20",
+          "bootstrap": {
+            "singleton": {
+              "rows": 868,
+              "blocks": 868,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.00020865066503282514,
+                "se": 0.00016714326679188548,
+                "replicates": 2000
+              }
+            },
+            "sublineage": {
+              "rows": 868,
+              "blocks": 4,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.00020865066503282514,
+                "se": 0.00011612478971014072,
+                "replicates": 2000
+              }
+            },
+            "snp_12": {
+              "rows": 868,
+              "blocks": 772,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.00020865066503282514,
+                "se": 0.0001663540558020026,
+                "replicates": 2000
+              }
+            },
+            "snp_12_drop_absent": {
+              "rows": 868,
+              "blocks": 772,
+              "delta_e3": {
+                "point": 0.0,
+                "se": 0.0,
+                "replicates": 2000
+              },
+              "h_oracle": {
+                "point": 0.00020865066503282514,
+                "se": 0.0001663540558020026,
+                "replicates": 2000
+              }
+            }
+          },
+          "room_snp12_draws_summary": {
+            "point": 0.00021239579485984915,
+            "n": 868
+          },
+          "dominant_site_excluded": {
+            "site": "06",
+            "resistant_at_site": 271,
+            "resistant": 405,
+            "rows_remaining": 545,
+            "h_e3": 0.0,
+            "h_oracle": 0.00010619569982723079
+          }
+        }
+      ],
+      "resistant_block_counts": {
+        "by_lineage": {
+          "L1": {
+            "resistant_isolates_with_a_block": 163,
+            "resistant_12snp_blocks": 131,
+            "resistant_5snp_blocks": 146
+          },
+          "L2": {
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_12snp_blocks": 1049,
+            "resistant_5snp_blocks": 1618
+          },
+          "L3": {
+            "resistant_isolates_with_a_block": 405,
+            "resistant_12snp_blocks": 349,
+            "resistant_5snp_blocks": 371
+          }
+        },
+        "resistant_accessions_without_a_block": []
+      }
+    }
+  }
+}

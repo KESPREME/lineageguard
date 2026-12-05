@@ -1,0 +1,52 @@
+{
+  "note": "Exemplars are synthetic. They are not CRyPTIC isolates and must not be replaced with study rows.",
+  "examples": [
+    {
+      "description": "Synonymous Group 4 block. Attenuation is allowed. This is not a statement that the variant is biologically neutral in every setting.",
+      "user_pack_row": {
+        "block_id": "BLK_SYN_1",
+        "protected": false,
+        "grade_after_rules": "4",
+        "consequence": "synonymous",
+        "gene_class": "target",
+        "evidence_ids": ["grade:4", "consequence:synonymous"]
+      },
+      "assistant": {
+        "edits": [
+          {
+            "block_id": "BLK_SYN_1",
+            "scale": 0.5,
+            "evidence_ids": ["grade:4", "consequence:synonymous"],
+            "rationale": "Synthetic Group 4 synonymous block; multiplier 0.5 is inside the grid and the block is not protected."
+          }
+        ]
+      }
+    },
+    {
+      "description": "Group 3 missense. Leave unchanged. Do not call it neutral.",
+      "user_pack_row": {
+        "block_id": "BLK_SYN_2",
+        "protected": false,
+        "grade_after_rules": "3",
+        "consequence": "missense",
+        "evidence_ids": ["grade:3"]
+      },
+      "assistant": {
+        "edits": [
+          {"block_id": "BLK_SYN_2", "abstain": true}
+        ]
+      }
+    },
+    {
+      "description": "Protected Group 1 block. No edit.",
+      "user_pack_row": {
+        "block_id": "BLK_SYN_3",
+        "protected": true,
+        "grade_after_rules": "1",
+        "consequence": "missense",
+        "evidence_ids": ["grade:1", "protected"]
+      },
+      "assistant": {"edits": []}
+    }
+  ]
+}

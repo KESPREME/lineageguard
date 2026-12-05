@@ -1,0 +1,1151 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T19:08:10.383166+00:00",
+    "ist": "2026-11-11T00:38:10.383166+05:30"
+  },
+  "sealed_files_opened": false,
+  "primary_mask": null,
+  "primary_mask_note": "Unset. Open decision U5. Both masks below were computed. Neither is the study mask.",
+  "fasta_archive_md5": "98a05d93a0aa1e7cd855e5de27c79613",
+  "reference_sha256": "72cab373ca5626cda25fae724432fd4da863ebeac9462f18b151c7a889be8284",
+  "validation_20": {
+    "archive_samples": 53975,
+    "reference_length": 4411532,
+    "reference_digest_matches_fasta": true,
+    "samples_checked": 20,
+    "all_matched": true,
+    "names": [
+      "51/ERR025833.fasta",
+      "06/ERR025834.fasta",
+      "17/ERR025835.fasta",
+      "84/ERR025836.fasta",
+      "95/ERR025837.fasta",
+      "50/ERR025838.fasta",
+      "61/ERR025839.fasta",
+      "15/ERR025842.fasta",
+      "04/ERR025843.fasta",
+      "81/ERR025844.fasta",
+      "59/ERR025846.fasta",
+      "48/ERR025847.fasta",
+      "25/ERR025848.fasta",
+      "36/ERR036186.fasta",
+      "47/ERR036187.fasta",
+      "90/ERR036188.fasta",
+      "01/ERR036189.fasta",
+      "99/ERR036190.fasta",
+      "10/ERR036193.fasta",
+      "32/ERR036195.fasta"
+    ]
+  },
+  "official_cryptic_verify_first_5": {
+    "ran": true,
+    "samples_accepted_before_stop": 5,
+    "decoder_reported_an_error": false,
+    "note": "Stopped after five samples so the rest of the archive was not decoded."
+  },
+  "masks": {
+    "marin_rlc_plus_drug_loci": {
+      "intervals": 780
+    },
+    "pe_ppe_repeats_plus_drug_loci": {
+      "intervals": 466
+    }
+  },
+  "marin_rlc_source": {
+    "file": "masks/marin-rlc.bed",
+    "sha256": "bf6005f9c7798c489414e676fa1f0bec869cd711bf473a2034c09324e25cb4b6",
+    "obtained_from": "https://github.com/mbhall88/MTB_masks marin-rlc.bed",
+    "cited_by_that_repository": "https://doi.org/10.1093/bioinformatics/btac023 additional file 13",
+    "journal_supplement_downloaded_directly": false
+  },
+  "tool": {
+    "marin_rlc_plus_drug_loci": {
+      "tool": {
+        "matched": 12204,
+        "cohort": 12240,
+        "archive_samples": 53975,
+        "seconds_cpu": 45.9,
+        "hwm_kb": "873836"
+      },
+      "tsv": "/workspace/outputs/stage2/blocks_marin_rlc_plus_drug_loci.tsv",
+      "reused": true
+    },
+    "pe_ppe_repeats_plus_drug_loci": {
+      "tool": {
+        "matched": 12204,
+        "cohort": 12240,
+        "archive_samples": 53975,
+        "seconds_cpu": 50.1,
+        "hwm_kb": "877804"
+      },
+      "tsv": "/workspace/outputs/stage2/blocks_pe_ppe_repeats_plus_drug_loci.tsv",
+      "reused": true
+    }
+  },
+  "block_sizes_genotype_only": {
+    "marin_rlc_plus_drug_loci": {
+      "L1": {
+        "threshold_5": {
+          "blocks": 577,
+          "isolates": 609,
+          "singletons": 554,
+          "max": 6,
+          "median": 1.0,
+          "size_counts": {
+            "1": 554,
+            "2": 18,
+            "3": 3,
+            "4": 1,
+            "6": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 558,
+          "isolates": 609,
+          "singletons": 533,
+          "max": 24,
+          "median": 1.0,
+          "size_counts": {
+            "1": 533,
+            "2": 22,
+            "3": 1,
+            "5": 1,
+            "24": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 544,
+          "isolates": 609,
+          "singletons": 512,
+          "max": 26,
+          "median": 1.0,
+          "size_counts": {
+            "1": 512,
+            "2": 24,
+            "3": 6,
+            "5": 1,
+            "26": 1
+          }
+        }
+      },
+      "L2": {
+        "threshold_5": {
+          "blocks": 3043,
+          "isolates": 4349,
+          "singletons": 2646,
+          "max": 316,
+          "median": 1.0,
+          "size_counts": {
+            "1": 2646,
+            "2": 253,
+            "3": 72,
+            "4": 28,
+            "5": 13,
+            "6": 9,
+            "8": 5,
+            "9": 1,
+            "10": 2,
+            "11": 4,
+            "15": 2,
+            "16": 1,
+            "18": 1,
+            "21": 1,
+            "22": 1,
+            "29": 1,
+            "91": 1,
+            "94": 1,
+            "316": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 2203,
+          "isolates": 4349,
+          "singletons": 1856,
+          "max": 771,
+          "median": 1.0,
+          "size_counts": {
+            "1": 1856,
+            "2": 190,
+            "3": 69,
+            "4": 28,
+            "5": 13,
+            "6": 5,
+            "7": 9,
+            "8": 7,
+            "9": 3,
+            "10": 3,
+            "11": 2,
+            "12": 2,
+            "13": 1,
+            "14": 1,
+            "16": 1,
+            "18": 1,
+            "23": 1,
+            "24": 2,
+            "28": 1,
+            "30": 1,
+            "36": 1,
+            "51": 1,
+            "71": 1,
+            "79": 1,
+            "130": 1,
+            "149": 1,
+            "771": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 1369,
+          "isolates": 4349,
+          "singletons": 1076,
+          "max": 1474,
+          "median": 1.0,
+          "size_counts": {
+            "1": 1076,
+            "2": 148,
+            "3": 58,
+            "4": 22,
+            "5": 15,
+            "6": 7,
+            "7": 5,
+            "8": 5,
+            "9": 8,
+            "10": 5,
+            "11": 2,
+            "13": 1,
+            "14": 1,
+            "15": 3,
+            "16": 1,
+            "19": 1,
+            "25": 1,
+            "28": 2,
+            "32": 1,
+            "36": 1,
+            "39": 1,
+            "68": 1,
+            "96": 1,
+            "222": 1,
+            "224": 1,
+            "1474": 1
+          }
+        }
+      },
+      "L3": {
+        "threshold_5": {
+          "blocks": 866,
+          "isolates": 937,
+          "singletons": 813,
+          "max": 7,
+          "median": 1.0,
+          "size_counts": {
+            "1": 813,
+            "2": 44,
+            "3": 6,
+            "4": 1,
+            "7": 2
+          }
+        },
+        "threshold_12": {
+          "blocks": 826,
+          "isolates": 937,
+          "singletons": 761,
+          "max": 11,
+          "median": 1.0,
+          "size_counts": {
+            "1": 761,
+            "2": 46,
+            "3": 11,
+            "4": 4,
+            "7": 1,
+            "8": 1,
+            "9": 1,
+            "11": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 787,
+          "isolates": 937,
+          "singletons": 717,
+          "max": 24,
+          "median": 1.0,
+          "size_counts": {
+            "1": 717,
+            "2": 48,
+            "3": 9,
+            "4": 6,
+            "5": 3,
+            "7": 1,
+            "13": 1,
+            "14": 1,
+            "24": 1
+          }
+        }
+      },
+      "L4": {
+        "threshold_5": {
+          "blocks": 4515,
+          "isolates": 6309,
+          "singletons": 3960,
+          "max": 385,
+          "median": 1.0,
+          "size_counts": {
+            "1": 3960,
+            "2": 360,
+            "3": 73,
+            "4": 35,
+            "5": 26,
+            "6": 17,
+            "7": 9,
+            "8": 6,
+            "9": 3,
+            "10": 2,
+            "11": 2,
+            "12": 2,
+            "14": 2,
+            "15": 4,
+            "16": 1,
+            "17": 3,
+            "19": 1,
+            "20": 3,
+            "21": 1,
+            "37": 1,
+            "40": 1,
+            "54": 1,
+            "63": 1,
+            "385": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 3818,
+          "isolates": 6309,
+          "singletons": 3202,
+          "max": 563,
+          "median": 1.0,
+          "size_counts": {
+            "1": 3202,
+            "2": 371,
+            "3": 100,
+            "4": 40,
+            "5": 23,
+            "6": 17,
+            "7": 9,
+            "8": 8,
+            "9": 9,
+            "10": 4,
+            "11": 2,
+            "12": 4,
+            "14": 1,
+            "15": 5,
+            "17": 3,
+            "18": 1,
+            "19": 1,
+            "21": 1,
+            "22": 2,
+            "24": 1,
+            "25": 1,
+            "26": 2,
+            "27": 1,
+            "28": 2,
+            "38": 1,
+            "39": 1,
+            "42": 2,
+            "49": 1,
+            "58": 1,
+            "113": 1,
+            "563": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 3217,
+          "isolates": 6309,
+          "singletons": 2573,
+          "max": 821,
+          "median": 1.0,
+          "size_counts": {
+            "1": 2573,
+            "2": 351,
+            "3": 104,
+            "4": 55,
+            "5": 34,
+            "6": 20,
+            "7": 13,
+            "8": 6,
+            "9": 8,
+            "10": 4,
+            "11": 6,
+            "12": 5,
+            "13": 2,
+            "14": 3,
+            "15": 6,
+            "16": 2,
+            "17": 4,
+            "18": 1,
+            "20": 2,
+            "21": 1,
+            "22": 1,
+            "25": 1,
+            "26": 1,
+            "27": 1,
+            "29": 1,
+            "30": 3,
+            "31": 1,
+            "37": 2,
+            "42": 1,
+            "44": 1,
+            "61": 1,
+            "90": 1,
+            "116": 1,
+            "821": 1
+          }
+        }
+      }
+    },
+    "pe_ppe_repeats_plus_drug_loci": {
+      "L1": {
+        "threshold_5": {
+          "blocks": 585,
+          "isolates": 609,
+          "singletons": 564,
+          "max": 4,
+          "median": 1.0,
+          "size_counts": {
+            "1": 564,
+            "2": 19,
+            "3": 1,
+            "4": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 559,
+          "isolates": 609,
+          "singletons": 533,
+          "max": 22,
+          "median": 1.0,
+          "size_counts": {
+            "1": 533,
+            "2": 22,
+            "3": 2,
+            "4": 1,
+            "22": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 546,
+          "isolates": 609,
+          "singletons": 515,
+          "max": 26,
+          "median": 1.0,
+          "size_counts": {
+            "1": 515,
+            "2": 24,
+            "3": 5,
+            "5": 1,
+            "26": 1
+          }
+        }
+      },
+      "L2": {
+        "threshold_5": {
+          "blocks": 3140,
+          "isolates": 4349,
+          "singletons": 2771,
+          "max": 366,
+          "median": 1.0,
+          "size_counts": {
+            "1": 2771,
+            "2": 240,
+            "3": 60,
+            "4": 27,
+            "5": 12,
+            "6": 8,
+            "7": 1,
+            "8": 4,
+            "9": 2,
+            "10": 2,
+            "11": 2,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1,
+            "18": 2,
+            "19": 1,
+            "20": 1,
+            "29": 1,
+            "79": 1,
+            "366": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 2312,
+          "isolates": 4349,
+          "singletons": 1952,
+          "max": 702,
+          "median": 1.0,
+          "size_counts": {
+            "1": 1952,
+            "2": 201,
+            "3": 70,
+            "4": 26,
+            "5": 15,
+            "6": 11,
+            "7": 5,
+            "8": 5,
+            "9": 3,
+            "10": 3,
+            "11": 3,
+            "12": 1,
+            "13": 1,
+            "14": 2,
+            "15": 1,
+            "16": 1,
+            "20": 1,
+            "21": 1,
+            "22": 1,
+            "23": 1,
+            "30": 1,
+            "33": 1,
+            "36": 1,
+            "58": 1,
+            "80": 1,
+            "120": 1,
+            "146": 1,
+            "702": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 1410,
+          "isolates": 4349,
+          "singletons": 1118,
+          "max": 1365,
+          "median": 1.0,
+          "size_counts": {
+            "1": 1118,
+            "2": 145,
+            "3": 57,
+            "4": 23,
+            "5": 13,
+            "6": 8,
+            "7": 7,
+            "8": 3,
+            "9": 8,
+            "10": 5,
+            "11": 2,
+            "13": 1,
+            "15": 4,
+            "16": 1,
+            "19": 2,
+            "24": 1,
+            "25": 1,
+            "28": 2,
+            "29": 1,
+            "32": 1,
+            "36": 1,
+            "40": 1,
+            "68": 1,
+            "96": 1,
+            "223": 1,
+            "227": 1,
+            "1365": 1
+          }
+        }
+      },
+      "L3": {
+        "threshold_5": {
+          "blocks": 868,
+          "isolates": 937,
+          "singletons": 815,
+          "max": 7,
+          "median": 1.0,
+          "size_counts": {
+            "1": 815,
+            "2": 45,
+            "3": 5,
+            "4": 1,
+            "6": 1,
+            "7": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 834,
+          "isolates": 937,
+          "singletons": 771,
+          "max": 11,
+          "median": 1.0,
+          "size_counts": {
+            "1": 771,
+            "2": 47,
+            "3": 9,
+            "4": 3,
+            "6": 1,
+            "7": 1,
+            "9": 1,
+            "11": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 791,
+          "isolates": 937,
+          "singletons": 719,
+          "max": 20,
+          "median": 1.0,
+          "size_counts": {
+            "1": 719,
+            "2": 49,
+            "3": 12,
+            "4": 5,
+            "5": 2,
+            "7": 1,
+            "13": 1,
+            "14": 1,
+            "20": 1
+          }
+        }
+      },
+      "L4": {
+        "threshold_5": {
+          "blocks": 4588,
+          "isolates": 6309,
+          "singletons": 4040,
+          "max": 374,
+          "median": 1.0,
+          "size_counts": {
+            "1": 4040,
+            "2": 357,
+            "3": 77,
+            "4": 35,
+            "5": 22,
+            "6": 16,
+            "7": 11,
+            "8": 2,
+            "9": 3,
+            "10": 1,
+            "11": 2,
+            "12": 1,
+            "13": 2,
+            "14": 3,
+            "15": 2,
+            "16": 1,
+            "17": 3,
+            "18": 1,
+            "19": 2,
+            "20": 2,
+            "34": 1,
+            "37": 1,
+            "50": 1,
+            "58": 1,
+            "374": 1
+          }
+        },
+        "threshold_12": {
+          "blocks": 3856,
+          "isolates": 6309,
+          "singletons": 3246,
+          "max": 585,
+          "median": 1.0,
+          "size_counts": {
+            "1": 3246,
+            "2": 367,
+            "3": 92,
+            "4": 44,
+            "5": 27,
+            "6": 15,
+            "7": 9,
+            "8": 9,
+            "9": 9,
+            "10": 3,
+            "11": 2,
+            "12": 5,
+            "14": 2,
+            "15": 4,
+            "17": 5,
+            "19": 1,
+            "20": 1,
+            "22": 1,
+            "23": 1,
+            "24": 2,
+            "25": 2,
+            "26": 1,
+            "27": 1,
+            "39": 2,
+            "42": 2,
+            "57": 1,
+            "112": 1,
+            "585": 1
+          }
+        },
+        "threshold_25": {
+          "blocks": 3257,
+          "isolates": 6309,
+          "singletons": 2617,
+          "max": 770,
+          "median": 1.0,
+          "size_counts": {
+            "1": 2617,
+            "2": 344,
+            "3": 108,
+            "4": 54,
+            "5": 30,
+            "6": 22,
+            "7": 14,
+            "8": 8,
+            "9": 7,
+            "10": 5,
+            "11": 7,
+            "12": 5,
+            "13": 2,
+            "14": 2,
+            "15": 5,
+            "16": 1,
+            "17": 5,
+            "18": 1,
+            "20": 1,
+            "22": 2,
+            "25": 2,
+            "26": 1,
+            "27": 1,
+            "29": 1,
+            "30": 2,
+            "33": 1,
+            "34": 1,
+            "37": 1,
+            "39": 1,
+            "42": 1,
+            "44": 1,
+            "61": 1,
+            "90": 1,
+            "116": 1,
+            "770": 1
+          }
+        }
+      }
+    }
+  },
+  "pseudo_target_eligibility_fold_L4_source_only": {
+    "marin_rlc_plus_drug_loci": {
+      "snp_5": {
+        "RIF": {
+          "L1": {
+            "resistant_isolates": 119,
+            "resistant_isolates_with_a_block": 119,
+            "resistant_blocks": 100,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 1847,
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_blocks": 1326,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 370,
+            "resistant_isolates_with_a_block": 370,
+            "resistant_blocks": 333,
+            "meets_100_resistant_blocks": true
+          }
+        },
+        "INH": {
+          "L1": {
+            "resistant_isolates": 163,
+            "resistant_isolates_with_a_block": 163,
+            "resistant_blocks": 146,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 2289,
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_blocks": 1618,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 405,
+            "resistant_isolates_with_a_block": 405,
+            "resistant_blocks": 371,
+            "meets_100_resistant_blocks": true
+          }
+        }
+      },
+      "snp_12": {
+        "RIF": {
+          "L1": {
+            "resistant_isolates": 119,
+            "resistant_isolates_with_a_block": 119,
+            "resistant_blocks": 87,
+            "meets_100_resistant_blocks": false
+          },
+          "L2": {
+            "resistant_isolates": 1847,
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_blocks": 850,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 370,
+            "resistant_isolates_with_a_block": 370,
+            "resistant_blocks": 310,
+            "meets_100_resistant_blocks": true
+          }
+        },
+        "INH": {
+          "L1": {
+            "resistant_isolates": 163,
+            "resistant_isolates_with_a_block": 163,
+            "resistant_blocks": 131,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 2289,
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_blocks": 1049,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 405,
+            "resistant_isolates_with_a_block": 405,
+            "resistant_blocks": 349,
+            "meets_100_resistant_blocks": true
+          }
+        }
+      },
+      "snp_25": {
+        "RIF": {
+          "L1": {
+            "resistant_isolates": 119,
+            "resistant_isolates_with_a_block": 119,
+            "resistant_blocks": 84,
+            "meets_100_resistant_blocks": false
+          },
+          "L2": {
+            "resistant_isolates": 1847,
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_blocks": 451,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 370,
+            "resistant_isolates_with_a_block": 370,
+            "resistant_blocks": 291,
+            "meets_100_resistant_blocks": true
+          }
+        },
+        "INH": {
+          "L1": {
+            "resistant_isolates": 163,
+            "resistant_isolates_with_a_block": 163,
+            "resistant_blocks": 128,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 2289,
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_blocks": 581,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 405,
+            "resistant_isolates_with_a_block": 405,
+            "resistant_blocks": 327,
+            "meets_100_resistant_blocks": true
+          }
+        }
+      }
+    },
+    "pe_ppe_repeats_plus_drug_loci": {
+      "snp_5": {
+        "RIF": {
+          "L1": {
+            "resistant_isolates": 119,
+            "resistant_isolates_with_a_block": 119,
+            "resistant_blocks": 107,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 1847,
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_blocks": 1368,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 370,
+            "resistant_isolates_with_a_block": 370,
+            "resistant_blocks": 334,
+            "meets_100_resistant_blocks": true
+          }
+        },
+        "INH": {
+          "L1": {
+            "resistant_isolates": 163,
+            "resistant_isolates_with_a_block": 163,
+            "resistant_blocks": 154,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 2289,
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_blocks": 1672,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 405,
+            "resistant_isolates_with_a_block": 405,
+            "resistant_blocks": 373,
+            "meets_100_resistant_blocks": true
+          }
+        }
+      },
+      "snp_12": {
+        "RIF": {
+          "L1": {
+            "resistant_isolates": 119,
+            "resistant_isolates_with_a_block": 119,
+            "resistant_blocks": 88,
+            "meets_100_resistant_blocks": false
+          },
+          "L2": {
+            "resistant_isolates": 1847,
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_blocks": 905,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 370,
+            "resistant_isolates_with_a_block": 370,
+            "resistant_blocks": 315,
+            "meets_100_resistant_blocks": true
+          }
+        },
+        "INH": {
+          "L1": {
+            "resistant_isolates": 163,
+            "resistant_isolates_with_a_block": 163,
+            "resistant_blocks": 133,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 2289,
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_blocks": 1118,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 405,
+            "resistant_isolates_with_a_block": 405,
+            "resistant_blocks": 355,
+            "meets_100_resistant_blocks": true
+          }
+        }
+      },
+      "snp_25": {
+        "RIF": {
+          "L1": {
+            "resistant_isolates": 119,
+            "resistant_isolates_with_a_block": 119,
+            "resistant_blocks": 84,
+            "meets_100_resistant_blocks": false
+          },
+          "L2": {
+            "resistant_isolates": 1847,
+            "resistant_isolates_with_a_block": 1846,
+            "resistant_blocks": 468,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 370,
+            "resistant_isolates_with_a_block": 370,
+            "resistant_blocks": 294,
+            "meets_100_resistant_blocks": true
+          }
+        },
+        "INH": {
+          "L1": {
+            "resistant_isolates": 163,
+            "resistant_isolates_with_a_block": 163,
+            "resistant_blocks": 128,
+            "meets_100_resistant_blocks": true
+          },
+          "L2": {
+            "resistant_isolates": 2289,
+            "resistant_isolates_with_a_block": 2289,
+            "resistant_blocks": 606,
+            "meets_100_resistant_blocks": true
+          },
+          "L3": {
+            "resistant_isolates": 405,
+            "resistant_isolates_with_a_block": 405,
+            "resistant_blocks": 330,
+            "meets_100_resistant_blocks": true
+          }
+        }
+      }
+    }
+  },
+  "sublineage_blocks": {
+    "definition": "GENOMES.SUBLINEAGE. Isolates with no sub-lineage are each their own block.",
+    "sizes_genotype_only": {
+      "L1": {
+        "blocks": 7,
+        "isolates": 609,
+        "singletons": 1,
+        "max": 177,
+        "median": 66.0,
+        "size_counts": {
+          "1": 1,
+          "34": 1,
+          "36": 1,
+          "66": 1,
+          "140": 1,
+          "155": 1,
+          "177": 1
+        },
+        "missing_sublineage_isolates_each_its_own_block": 0
+      },
+      "L2": {
+        "blocks": 13,
+        "isolates": 4357,
+        "singletons": 1,
+        "max": 1561,
+        "median": 220.0,
+        "size_counts": {
+          "1": 1,
+          "31": 1,
+          "54": 1,
+          "55": 1,
+          "100": 1,
+          "126": 1,
+          "220": 1,
+          "280": 1,
+          "288": 1,
+          "400": 1,
+          "433": 1,
+          "808": 1,
+          "1561": 1
+        },
+        "missing_sublineage_isolates_each_its_own_block": 0
+      },
+      "L3": {
+        "blocks": 4,
+        "isolates": 937,
+        "singletons": 0,
+        "max": 735,
+        "median": 81.0,
+        "size_counts": {
+          "50": 1,
+          "71": 1,
+          "81": 1,
+          "735": 1
+        },
+        "missing_sublineage_isolates_each_its_own_block": 0
+      },
+      "L4": {
+        "blocks": 34,
+        "isolates": 6337,
+        "singletons": 2,
+        "max": 1263,
+        "median": 96.0,
+        "size_counts": {
+          "1": 2,
+          "5": 3,
+          "6": 2,
+          "8": 1,
+          "11": 1,
+          "15": 1,
+          "20": 1,
+          "22": 1,
+          "24": 1,
+          "29": 1,
+          "59": 1,
+          "67": 1,
+          "83": 1,
+          "96": 1,
+          "113": 1,
+          "124": 1,
+          "159": 1,
+          "163": 1,
+          "178": 1,
+          "188": 1,
+          "202": 1,
+          "231": 1,
+          "240": 1,
+          "249": 1,
+          "278": 1,
+          "292": 1,
+          "313": 1,
+          "753": 1,
+          "1128": 1,
+          "1263": 1
+        },
+        "missing_sublineage_isolates_each_its_own_block": 0
+      }
+    },
+    "eligibility_fold_L4_source_only": {
+      "RIF": {
+        "L1": {
+          "resistant_isolates": 119,
+          "resistant_isolates_with_a_block": 119,
+          "resistant_blocks": 6,
+          "meets_100_resistant_blocks": false
+        },
+        "L2": {
+          "resistant_isolates": 1847,
+          "resistant_isolates_with_a_block": 1847,
+          "resistant_blocks": 13,
+          "meets_100_resistant_blocks": false
+        },
+        "L3": {
+          "resistant_isolates": 370,
+          "resistant_isolates_with_a_block": 370,
+          "resistant_blocks": 4,
+          "meets_100_resistant_blocks": false
+        }
+      },
+      "INH": {
+        "L1": {
+          "resistant_isolates": 163,
+          "resistant_isolates_with_a_block": 163,
+          "resistant_blocks": 6,
+          "meets_100_resistant_blocks": false
+        },
+        "L2": {
+          "resistant_isolates": 2289,
+          "resistant_isolates_with_a_block": 2289,
+          "resistant_blocks": 13,
+          "meets_100_resistant_blocks": false
+        },
+        "L3": {
+          "resistant_isolates": 405,
+          "resistant_isolates_with_a_block": 405,
+          "resistant_blocks": 4,
+          "meets_100_resistant_blocks": false
+        }
+      }
+    }
+  },
+  "variants_parquet": {
+    "md5": "45dcd2628e147f90391fb37cdebb845b",
+    "rows": 83581726,
+    "row_groups": 80,
+    "columns": {
+      "GENE_POSITION": "double",
+      "CODON_IDX": "double",
+      "NUCLEOTIDE_INDEX": "int64",
+      "INDEL_LENGTH": "int64",
+      "INDEL_NUCLEOTIDES": "string",
+      "VCF_IDX": "double",
+      "IS_NULL": "bool",
+      "IS_MINOR": "bool",
+      "MINOR_VARIANT": "string",
+      "MINOR_READS": "int64",
+      "COVERAGE": "int64",
+      "UNIQUEID": "string",
+      "GENE": "dictionary<values=string, indices=int16, ordered=0>",
+      "VARIANT": "string"
+    },
+    "first_batch_gene_sample": {
+      "rows_read": 5000,
+      "distinct_genes": 1751,
+      "includes_pe_or_ppe": true,
+      "has_genome_position_column": false,
+      "note": "A sample of the first row-group batch. Not a census of every gene in the file."
+    }
+  },
+  "distance_definition": "A site counts when both samples are not N and the bases differ. The search stops after 40 differences, so every pair at or below 25 SNPs was counted exactly. N treated as the reference would overstate the distance; that prefilter was not used.",
+  "cohort_runs": 12240
+}

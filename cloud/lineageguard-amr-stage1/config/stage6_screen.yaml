@@ -1,0 +1,84 @@
+# Frozen before any Stage 6 fit. Tag stage6-screen-plan.
+# RIF and INH are not in eligible_drugs. Studies A, B, and C stay nulls.
+status: screen_plan_not_a_registration
+inventory: outputs/stage6/inventory.json
+inventory_file_sha256: 0675148fa64289d26bd9711040db235be3b5e0d8a0158ab567705cb4a39c8bdf
+inventory_body_sha256: c14f04ffc668d0d486ae82507adfe35118e4a217cb995b884137f78ded5ec713
+
+eligible_drugs: [AMI, BDQ, CFZ, DLM, EMB, ETH, KAN, LEV, LZD, MXF]
+not_screened: [RIF, INH]
+outer_folds: [L2, L3, L4]
+never_label_used_as_source: [L1]
+l1_in_the_median: true
+l1_label: non_confirmatory
+
+# Lineages with at least 10 resistant isolates inside each source fold.
+# Taken from the inventory after dedup. The fit does not add a target.
+pseudo_targets:
+  AMI: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  BDQ: {L2: [L3, L4], L3: [L2, L4], L4: [L2, L3]}
+  CFZ: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  DLM: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  EMB: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  ETH: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  KAN: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  LEV: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+  LZD: {L2: [L1, L4], L3: [L1, L2, L4], L4: [L1, L2]}
+  MXF: {L2: [L1, L3, L4], L3: [L1, L2, L4], L4: [L1, L2, L3]}
+
+ecoff_mg_l:
+  AMI: 1.0
+  BDQ: 0.25
+  CFZ: 0.25
+  DLM: 0.12
+  EMB: 4.0
+  ETH: 4.0
+  KAN: 4.0
+  LEV: 1.0
+  LZD: 1.0
+  MXF: 1.0
+
+delta:
+  formula: "max(0.005, 0.05 * median unedited source Brier on that drug's eligible pseudo-targets)"
+  floor: 0.005
+  fraction: 0.05
+  computed_at: fit_time
+  decision: median_per_drug
+
+gates:
+  G0: "same 5-fold SNP-cluster cross-fit as Stage 5. Pass when the median ceiling gain is at least delta for that drug."
+  attenuation: "AP-4 common action space. Greedy path. H is the max of delta_brier over kappa in {0.1, 0.25, 0.5} and B in {5, 10, 20}. Pass when the median H is at least delta."
+  ssx: "Stage 5 greedy oracle, B <= 20, kappa_max 1.0, no scale 0, no sign flip. Pass when the median gain is at least delta."
+  carry_forward: "G0 and at least one of attenuation or SSX. Otherwise the drug stops. No Grok call."
+  holm: "one-sided alpha 0.05 across drugs that are carried forward, and only if at least two are carried. Applied to the realised comparison, not to the gates."
+
+features:
+  genes: "WHO genes for that drug that have a trusted Gene_Coordinates row in the inventory"
+  protected: "WHO final grade 1 or 2. A protected coefficient is not edited."
+  group3: "not forced to zero and not treated as neutral"
+  gene_class_if_absent: unassigned
+  min_carriers_on: source_rows_only
+  b0: "elastic-net C=1, l1_ratio=0.5, source-only intercept"
+  ceiling: "config/studyC_exploration.yaml ceiling block, unchanged"
+  labels_for_ceiling_and_oracle_only: true
+  no_derived_writes: true
+  no_raw_writes: true
+  no_sealed_reads: true
+
+ssx:
+  budget_B_max: 20
+  kappa_max: 1.0
+  eligible_consequences: [missense, nonsense, frameshift, inframe_indel, start_loss, promoter]
+  excluded_grades: ["4", "5"]
+
+attenuation:
+  kappas: [0.1, 0.25, 0.5]
+  budgets: [5, 10, 20]
+  space: common
+
+grok:
+  only_if_carried_forward: true
+  folds: [L4]
+  calls_max: 600
+  cpu_hours_max: 48
+  training_cutoff: UNVERIFIED

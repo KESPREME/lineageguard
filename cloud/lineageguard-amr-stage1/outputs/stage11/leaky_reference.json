@@ -1,0 +1,665 @@
+{
+  "ETH": {
+    "label": "leaky_who_v2_grade_1_or_2",
+    "note": "Reference only. Not a model feature. Promoter bases keep their reference letter. inhA upstream bases that sit nearer fabG1 are named on fabG1. Stops match a coding indel at that codon. Ambiguous X codons are not stops. Catalogue-key counts are how many grade 1 or 2 strings match at least one cohort row.",
+    "audit": {
+      "grade12_rows": 84,
+      "exact_tokens": 18,
+      "ter_codons": 63,
+      "lof_genes": [
+        "ethA"
+      ],
+      "start_genes": [
+        "ethA"
+      ],
+      "matched_cryptic_tokens": 184,
+      "catalogue_keys_matched": 35,
+      "catalogue_keys_absent": 49,
+      "catalogue_keys_unparsed": 0,
+      "matched_by": {
+        "token": 16,
+        "ter_codon": 16,
+        "lof": 2,
+        "start": 1
+      },
+      "matched_variants": [
+        "ethA_LoF",
+        "ethA_c.-7T>C",
+        "ethA_deletion",
+        "ethA_p.Ala341Val",
+        "ethA_p.Arg207Gly",
+        "ethA_p.Asn379Asp",
+        "ethA_p.Cys253*",
+        "ethA_p.Gln246*",
+        "ethA_p.Gln73*",
+        "ethA_p.Glu427*",
+        "ethA_p.Glu476*",
+        "ethA_p.Leu35Arg",
+        "ethA_p.Met1?",
+        "ethA_p.Ser208*",
+        "ethA_p.Ser390Phe",
+        "ethA_p.Ser57Tyr",
+        "ethA_p.Thr88Ile",
+        "ethA_p.Trp167*",
+        "ethA_p.Trp240*",
+        "ethA_p.Trp256*",
+        "ethA_p.Trp289*",
+        "ethA_p.Trp45*",
+        "ethA_p.Tyr147*",
+        "ethA_p.Tyr276*",
+        "ethA_p.Tyr32*",
+        "ethA_p.Tyr369*",
+        "ethA_p.Tyr60*",
+        "ethA_p.Val202Gly",
+        "inhA_c.-154G>A",
+        "inhA_c.-770T>A",
+        "inhA_c.-770T>C",
+        "inhA_c.-770T>G",
+        "inhA_c.-777C>T",
+        "inhA_c.-779G>T",
+        "inhA_p.Ser94Ala"
+      ],
+      "absent_variants": [
+        "ethA_p.Arg279*",
+        "ethA_p.Arg292*",
+        "ethA_p.Arg421*",
+        "ethA_p.Arg65*",
+        "ethA_p.Cys131*",
+        "ethA_p.Cys294*",
+        "ethA_p.Cys403Tyr",
+        "ethA_p.Gln121*",
+        "ethA_p.Gln165*",
+        "ethA_p.Gln206*",
+        "ethA_p.Gln215*",
+        "ethA_p.Gln24*",
+        "ethA_p.Gln254*",
+        "ethA_p.Gln269*",
+        "ethA_p.Gln271*",
+        "ethA_p.Gln291*",
+        "ethA_p.Gln347*",
+        "ethA_p.Gln359*",
+        "ethA_p.Gln360*",
+        "ethA_p.Gln449*",
+        "ethA_p.Glu132*",
+        "ethA_p.Glu155*",
+        "ethA_p.Glu332*",
+        "ethA_p.Leu293*",
+        "ethA_p.Lys103*",
+        "ethA_p.Lys241*",
+        "ethA_p.Lys394*",
+        "ethA_p.Lys86*",
+        "ethA_p.Ser197*",
+        "ethA_p.Ser399*",
+        "ethA_p.Trp109*",
+        "ethA_p.Trp116*",
+        "ethA_p.Trp21*",
+        "ethA_p.Trp228*",
+        "ethA_p.Trp391*",
+        "ethA_p.Trp455*",
+        "ethA_p.Trp69*",
+        "ethA_p.Tyr140*",
+        "ethA_p.Tyr143*",
+        "ethA_p.Tyr211*",
+        "ethA_p.Tyr250*",
+        "ethA_p.Tyr382*",
+        "ethA_p.Tyr386*",
+        "ethA_p.Tyr408*",
+        "ethA_p.Tyr438*",
+        "ethA_p.Tyr461*",
+        "ethA_p.Tyr84*",
+        "ethA_p.Tyr92*",
+        "inhA_c.-778A>G"
+      ],
+      "unparsed_variants": []
+    },
+    "feature_table": {
+      "rows": 8761,
+      "by_gene": {
+        "ethR": {
+          "missense": 210,
+          "frameshift": 122,
+          "promoter": 14,
+          "inframe_indel": 4
+        },
+        "ethA": {
+          "missense": 1645,
+          "frameshift": 495,
+          "promoter": 64,
+          "inframe_indel": 61,
+          "start_loss": 40
+        },
+        "mshA": {
+          "missense": 4458,
+          "frameshift": 22,
+          "promoter": 10
+        },
+        "fabG1": {
+          "promoter": 1334,
+          "missense": 37,
+          "frameshift": 3
+        },
+        "inhA": {
+          "missense": 238,
+          "frameshift": 1,
+          "promoter": 3
+        }
+      },
+      "expert_truncating_missing_codon": {
+        "rows": 125,
+        "upstream_indel": 125,
+        "other": 0,
+        "by_gene": {
+          "ethA": 125
+        }
+      }
+    },
+    "solo_gate": {
+      "L2": {
+        "alleles": 738,
+        "alleles_at_least_5": 57,
+        "clade_markers": 2,
+        "catalogued": 25,
+        "at_least_5_not_catalogued": 30
+      },
+      "L3": {
+        "alleles": 738,
+        "alleles_at_least_5": 90,
+        "clade_markers": 3,
+        "catalogued": 38,
+        "at_least_5_not_catalogued": 49
+      },
+      "L4": {
+        "alleles": 738,
+        "alleles_at_least_5": 53,
+        "clade_markers": 2,
+        "catalogued": 24,
+        "at_least_5_not_catalogued": 27
+      },
+      "L1": {
+        "alleles": 738,
+        "alleles_at_least_5": 89,
+        "clade_markers": 2,
+        "catalogued": 41,
+        "at_least_5_not_catalogued": 46
+      }
+    },
+    "pooled_L2_L3_L4": {
+      "n": 10444,
+      "resistant": 1426,
+      "called_resistant": 1849,
+      "sensitivity": 0.8113604488078542,
+      "specificity": 0.9232645819472167,
+      "ppv": 0.625743645213629,
+      "tp": 1157,
+      "fp": 692,
+      "tn": 8326,
+      "fn": 269
+    },
+    "by_lineage": {
+      "L1": {
+        "n": 570,
+        "resistant": 122,
+        "called_resistant": 103,
+        "sensitivity": 0.7459016393442623,
+        "specificity": 0.9732142857142857,
+        "ppv": 0.883495145631068,
+        "tp": 91,
+        "fp": 12,
+        "tn": 436,
+        "fn": 31
+      },
+      "L2": {
+        "n": 3899,
+        "resistant": 610,
+        "called_resistant": 863,
+        "sensitivity": 0.7967213114754098,
+        "specificity": 0.8853754940711462,
+        "ppv": 0.5631517960602549,
+        "tp": 486,
+        "fp": 377,
+        "tn": 2912,
+        "fn": 124
+      },
+      "L3": {
+        "n": 829,
+        "resistant": 49,
+        "called_resistant": 68,
+        "sensitivity": 0.5306122448979592,
+        "specificity": 0.9461538461538461,
+        "ppv": 0.38235294117647056,
+        "tp": 26,
+        "fp": 42,
+        "tn": 738,
+        "fn": 23
+      },
+      "L4": {
+        "n": 5716,
+        "resistant": 767,
+        "called_resistant": 918,
+        "sensitivity": 0.8409387222946545,
+        "specificity": 0.9448373408769448,
+        "ppv": 0.7026143790849673,
+        "tp": 645,
+        "fp": 273,
+        "tn": 4676,
+        "fn": 122
+      }
+    },
+    "minor_notation": {
+      "mutation_rows": 11539,
+      "is_null": 135,
+      "is_minor": 1254,
+      "frs_below_0.75": 1168,
+      "missing_frs_and_minor": 13,
+      "confident_calls_kept": 9882,
+      "confident_calls_dropped_by_frequency": 0,
+      "note": "IS_MINOR rows in these genes are Z or minorindel strings. is_confident_call rejects them. No confident call was dropped by the 0.75 rule."
+    }
+  },
+  "CFZ": {
+    "label": "leaky_who_v2_grade_1_or_2",
+    "note": "Reference only. Not a model feature. Promoter bases keep their reference letter. inhA upstream bases that sit nearer fabG1 are named on fabG1. Stops match a coding indel at that codon. Ambiguous X codons are not stops. Catalogue-key counts are how many grade 1 or 2 strings match at least one cohort row.",
+    "audit": {
+      "grade12_rows": 19,
+      "exact_tokens": 8,
+      "ter_codons": 8,
+      "lof_genes": [
+        "Rv0678",
+        "pepQ"
+      ],
+      "start_genes": [
+        "Rv0678"
+      ],
+      "matched_cryptic_tokens": 35,
+      "catalogue_keys_matched": 9,
+      "catalogue_keys_absent": 10,
+      "catalogue_keys_unparsed": 0,
+      "matched_by": {
+        "token": 6,
+        "ter_codon": 1,
+        "lof": 2,
+        "start": 0
+      },
+      "matched_variants": [
+        "Rv0678_LoF",
+        "Rv0678_p.Ala36Val",
+        "Rv0678_p.Asn70Asp",
+        "Rv0678_p.Cys46Arg",
+        "Rv0678_p.Leu117Arg",
+        "Rv0678_p.Leu32Ser",
+        "Rv0678_p.Met146Thr",
+        "Rv0678_p.Tyr145*",
+        "pepQ_LoF"
+      ],
+      "absent_variants": [
+        "Rv0678_p.Arg156*",
+        "Rv0678_p.Arg38*",
+        "Rv0678_p.Gln115*",
+        "Rv0678_p.Gln22*",
+        "Rv0678_p.Gln76*",
+        "Rv0678_p.Glu113*",
+        "Rv0678_p.Glu138*",
+        "Rv0678_p.Gly121Arg",
+        "Rv0678_p.Ile67Ser",
+        "Rv0678_p.Met1?"
+      ],
+      "unparsed_variants": []
+    },
+    "feature_table": {
+      "rows": 25689,
+      "by_gene": {
+        "mmpL5": {
+          "missense": 17801,
+          "frameshift": 58,
+          "inframe_indel": 6,
+          "start_loss": 1
+        },
+        "Rv1979c": {
+          "missense": 3889,
+          "promoter": 135,
+          "frameshift": 2776,
+          "inframe_indel": 494
+        },
+        "Rv0678": {
+          "frameshift": 97,
+          "missense": 138,
+          "promoter": 73,
+          "inframe_indel": 3
+        },
+        "pepQ": {
+          "missense": 144,
+          "frameshift": 4,
+          "promoter": 1
+        },
+        "atpE": {
+          "missense": 9,
+          "frameshift": 1
+        },
+        "mmpS5": {
+          "missense": 40,
+          "promoter": 13,
+          "inframe_indel": 2,
+          "frameshift": 4
+        }
+      },
+      "expert_truncating_missing_codon": {
+        "rows": 0,
+        "upstream_indel": 0,
+        "other": 0,
+        "by_gene": {}
+      }
+    },
+    "solo_gate": {
+      "L2": {
+        "alleles": 1264,
+        "alleles_at_least_5": 304,
+        "clade_markers": 4,
+        "catalogued": 3,
+        "at_least_5_not_catalogued": 297
+      },
+      "L3": {
+        "alleles": 1264,
+        "alleles_at_least_5": 46,
+        "clade_markers": 4,
+        "catalogued": 5,
+        "at_least_5_not_catalogued": 37
+      },
+      "L4": {
+        "alleles": 1264,
+        "alleles_at_least_5": 296,
+        "clade_markers": 1,
+        "catalogued": 4,
+        "at_least_5_not_catalogued": 291
+      },
+      "L1": {
+        "alleles": 1264,
+        "alleles_at_least_5": 316,
+        "clade_markers": 2,
+        "catalogued": 6,
+        "at_least_5_not_catalogued": 308
+      }
+    },
+    "pooled_L2_L3_L4": {
+      "n": 9269,
+      "resistant": 389,
+      "called_resistant": 113,
+      "sensitivity": 0.07455012853470437,
+      "specificity": 0.9905405405405405,
+      "ppv": 0.25663716814159293,
+      "tp": 29,
+      "fp": 84,
+      "tn": 8796,
+      "fn": 360
+    },
+    "by_lineage": {
+      "L1": {
+        "n": 538,
+        "resistant": 15,
+        "called_resistant": 3,
+        "sensitivity": 0.06666666666666667,
+        "specificity": 0.9961759082217974,
+        "ppv": 0.3333333333333333,
+        "tp": 1,
+        "fp": 2,
+        "tn": 521,
+        "fn": 14
+      },
+      "L2": {
+        "n": 3653,
+        "resistant": 198,
+        "called_resistant": 43,
+        "sensitivity": 0.10606060606060606,
+        "specificity": 0.9936324167872649,
+        "ppv": 0.4883720930232558,
+        "tp": 21,
+        "fp": 22,
+        "tn": 3433,
+        "fn": 177
+      },
+      "L3": {
+        "n": 681,
+        "resistant": 35,
+        "called_resistant": 7,
+        "sensitivity": 0.05714285714285714,
+        "specificity": 0.9922600619195047,
+        "ppv": 0.2857142857142857,
+        "tp": 2,
+        "fp": 5,
+        "tn": 641,
+        "fn": 33
+      },
+      "L4": {
+        "n": 4935,
+        "resistant": 156,
+        "called_resistant": 63,
+        "sensitivity": 0.038461538461538464,
+        "specificity": 0.9880728185812931,
+        "ppv": 0.09523809523809523,
+        "tp": 6,
+        "fp": 57,
+        "tn": 4722,
+        "fn": 150
+      }
+    },
+    "minor_notation": {
+      "mutation_rows": 27520,
+      "is_null": 281,
+      "is_minor": 300,
+      "frs_below_0.75": 216,
+      "missing_frs_and_minor": 1,
+      "confident_calls_kept": 26740,
+      "confident_calls_dropped_by_frequency": 0,
+      "note": "IS_MINOR rows in these genes are Z or minorindel strings. is_confident_call rejects them. No confident call was dropped by the 0.75 rule."
+    }
+  },
+  "BDQ": {
+    "label": "leaky_who_v2_grade_1_or_2",
+    "note": "Reference only. Not a model feature. Promoter bases keep their reference letter. inhA upstream bases that sit nearer fabG1 are named on fabG1. Stops match a coding indel at that codon. Ambiguous X codons are not stops. Catalogue-key counts are how many grade 1 or 2 strings match at least one cohort row.",
+    "audit": {
+      "grade12_rows": 33,
+      "exact_tokens": 14,
+      "ter_codons": 16,
+      "lof_genes": [
+        "Rv0678",
+        "pepQ"
+      ],
+      "start_genes": [
+        "Rv0678"
+      ],
+      "matched_cryptic_tokens": 37,
+      "catalogue_keys_matched": 16,
+      "catalogue_keys_absent": 17,
+      "catalogue_keys_unparsed": 0,
+      "matched_by": {
+        "token": 9,
+        "ter_codon": 5,
+        "lof": 2,
+        "start": 0
+      },
+      "matched_variants": [
+        "Rv0678_LoF",
+        "Rv0678_p.Ala36Val",
+        "Rv0678_p.Arg132*",
+        "Rv0678_p.Arg134*",
+        "Rv0678_p.Asn70Asp",
+        "Rv0678_p.Cys46Arg",
+        "Rv0678_p.Gly121Arg",
+        "Rv0678_p.Ile67Ser",
+        "Rv0678_p.Leu117Arg",
+        "Rv0678_p.Leu32Ser",
+        "Rv0678_p.Met146Thr",
+        "Rv0678_p.Trp42*",
+        "Rv0678_p.Tyr145*",
+        "Rv0678_p.Tyr92*",
+        "atpE_p.Glu61Asp",
+        "pepQ_LoF"
+      ],
+      "absent_variants": [
+        "Rv0678_p.Arg156*",
+        "Rv0678_p.Arg38*",
+        "Rv0678_p.Gln115*",
+        "Rv0678_p.Gln22*",
+        "Rv0678_p.Gln76*",
+        "Rv0678_p.Glu113*",
+        "Rv0678_p.Glu138*",
+        "Rv0678_p.Glu147*",
+        "Rv0678_p.Met1?",
+        "Rv0678_p.Ser53*",
+        "Rv0678_p.Tyr157*",
+        "atpE_p.Ala63Pro",
+        "atpE_p.Asp28Ala",
+        "atpE_p.Asp28Gly",
+        "atpE_p.Asp28Val",
+        "atpE_p.Ile66Met",
+        "pepQ_p.Gln5*"
+      ],
+      "unparsed_variants": []
+    },
+    "feature_table": {
+      "rows": 26119,
+      "by_gene": {
+        "mmpL5": {
+          "missense": 19099,
+          "frameshift": 60,
+          "inframe_indel": 6,
+          "start_loss": 1
+        },
+        "Rv1979c": {
+          "missense": 3507,
+          "frameshift": 2288,
+          "inframe_indel": 419,
+          "promoter": 150
+        },
+        "Rv0678": {
+          "frameshift": 121,
+          "promoter": 80,
+          "missense": 154,
+          "inframe_indel": 7
+        },
+        "pepQ": {
+          "missense": 144,
+          "frameshift": 4,
+          "promoter": 2
+        },
+        "atpE": {
+          "missense": 10,
+          "frameshift": 1
+        },
+        "mmpS5": {
+          "missense": 46,
+          "promoter": 13,
+          "inframe_indel": 2,
+          "frameshift": 5
+        }
+      },
+      "expert_truncating_missing_codon": {
+        "rows": 0,
+        "upstream_indel": 0,
+        "other": 0,
+        "by_gene": {}
+      }
+    },
+    "solo_gate": {
+      "L2": {
+        "alleles": 1289,
+        "alleles_at_least_5": 307,
+        "clade_markers": 3,
+        "catalogued": 4,
+        "at_least_5_not_catalogued": 300
+      },
+      "L3": {
+        "alleles": 1289,
+        "alleles_at_least_5": 49,
+        "clade_markers": 3,
+        "catalogued": 6,
+        "at_least_5_not_catalogued": 40
+      },
+      "L4": {
+        "alleles": 1289,
+        "alleles_at_least_5": 300,
+        "clade_markers": 1,
+        "catalogued": 4,
+        "at_least_5_not_catalogued": 295
+      },
+      "L1": {
+        "alleles": 1289,
+        "alleles_at_least_5": 321,
+        "clade_markers": 1,
+        "catalogued": 7,
+        "at_least_5_not_catalogued": 313
+      }
+    },
+    "pooled_L2_L3_L4": {
+      "n": 10106,
+      "resistant": 123,
+      "called_resistant": 154,
+      "sensitivity": 0.2601626016260163,
+      "specificity": 0.9877792246819593,
+      "ppv": 0.2077922077922078,
+      "tp": 32,
+      "fp": 122,
+      "tn": 9861,
+      "fn": 91
+    },
+    "by_lineage": {
+      "L1": {
+        "n": 537,
+        "resistant": 4,
+        "called_resistant": 1,
+        "sensitivity": 0.25,
+        "specificity": 1.0,
+        "ppv": 1.0,
+        "tp": 1,
+        "fp": 0,
+        "tn": 533,
+        "fn": 3
+      },
+      "L2": {
+        "n": 3902,
+        "resistant": 59,
+        "called_resistant": 64,
+        "sensitivity": 0.3559322033898305,
+        "specificity": 0.9888108248763986,
+        "ppv": 0.328125,
+        "tp": 21,
+        "fp": 43,
+        "tn": 3800,
+        "fn": 38
+      },
+      "L3": {
+        "n": 761,
+        "resistant": 25,
+        "called_resistant": 10,
+        "sensitivity": 0.28,
+        "specificity": 0.9959239130434783,
+        "ppv": 0.7,
+        "tp": 7,
+        "fp": 3,
+        "tn": 733,
+        "fn": 18
+      },
+      "L4": {
+        "n": 5443,
+        "resistant": 39,
+        "called_resistant": 80,
+        "sensitivity": 0.10256410256410256,
+        "specificity": 0.9859363434492968,
+        "ppv": 0.05,
+        "tp": 4,
+        "fp": 76,
+        "tn": 5328,
+        "fn": 35
+      }
+    },
+    "minor_notation": {
+      "mutation_rows": 28007,
+      "is_null": 299,
+      "is_minor": 333,
+      "frs_below_0.75": 230,
+      "missing_frs_and_minor": 1,
+      "confident_calls_kept": 27171,
+      "confident_calls_dropped_by_frequency": 0,
+      "note": "IS_MINOR rows in these genes are Z or minorindel strings. is_confident_call rejects them. No confident call was dropped by the 0.75 rule."
+    }
+  }
+}

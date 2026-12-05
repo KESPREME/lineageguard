@@ -1,0 +1,11 @@
+Drug: {drug}
+Budget B: {budget_b}
+Kappa: {kappa}
+This is the annotation-only pack. It has no coefficients and no source carrier counts.
+
+Schema:
+{{"edits": [{{"block_id": "<id>", "scale": 0.5, "evidence_ids": ["<pack id>"], "rationale": "<at most 40 words>"}}]}}
+{{"edits": []}} is a valid no-op.
+
+Knowledge pack (JSON):
+{pack_json}

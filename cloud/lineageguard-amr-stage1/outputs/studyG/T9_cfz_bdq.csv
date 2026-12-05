@@ -1,0 +1,9 @@
+drug,lineage,n,R,S,source,note
+CFZ,L1,538,15,523,Study F outputs/stage11,Study F catalogue fact: 3 of 1264 alleles catalogued in the L2 source. No Study G endpoint.
+CFZ,L2,3653,198,3455,Study F outputs/stage11,Study F catalogue fact: 3 of 1264 alleles catalogued in the L2 source. No Study G endpoint.
+CFZ,L3,681,35,646,Study F outputs/stage11,Study F catalogue fact: 3 of 1264 alleles catalogued in the L2 source. No Study G endpoint.
+CFZ,L4,4935,156,4779,Study F outputs/stage11,Study F catalogue fact: 3 of 1264 alleles catalogued in the L2 source. No Study G endpoint.
+BDQ,L1,537,4,533,Study F outputs/stage11,Study F in-sample rule sensitivity 0.260. No Study G endpoint.
+BDQ,L2,3902,59,3843,Study F outputs/stage11,Study F in-sample rule sensitivity 0.260. No Study G endpoint.
+BDQ,L3,761,25,736,Study F outputs/stage11,Study F in-sample rule sensitivity 0.260. No Study G endpoint.
+BDQ,L4,5443,39,5404,Study F outputs/stage11,Study F in-sample rule sensitivity 0.260. No Study G endpoint.

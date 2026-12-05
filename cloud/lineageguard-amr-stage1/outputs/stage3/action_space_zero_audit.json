@@ -1,0 +1,6 @@
+{
+  "source": "outputs/stage3/pilot_fold_L4.json",
+  "zero_scale_steps_silent_or_group45": 154,
+  "zero_scale_steps_otherwise": 0,
+  "examples": []
+}

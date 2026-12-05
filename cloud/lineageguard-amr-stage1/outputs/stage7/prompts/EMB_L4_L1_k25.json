@@ -1,0 +1,777 @@
+{
+  "blocks": [
+    {
+      "ahpc": false,
+      "beta_sum": -1.3077585409493433,
+      "block_id": "B0087",
+      "consequences": [
+        "synonymous"
+      ],
+      "genes": [
+        "embC"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 25,
+      "k_resistant": 3,
+      "protected": false,
+      "source_carriers": 4572,
+      "source_resistant": 1182
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.024877502020676,
+      "block_id": "B0097",
+      "consequences": [
+        "frameshift"
+      ],
+      "genes": [
+        "glpK"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 2,
+      "k_resistant": 2,
+      "protected": false,
+      "source_carriers": 42,
+      "source_resistant": 29
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 4.619669226455218,
+      "block_id": "B0068",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 1,
+      "protected": true,
+      "source_carriers": 728,
+      "source_resistant": 532
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 3.8348473915131933,
+      "block_id": "B0066",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 1,
+      "protected": true,
+      "source_carriers": 444,
+      "source_resistant": 285
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -0.09676315883756165,
+      "block_id": "B0112",
+      "consequences": [
+        "missingness"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "missingness"
+      ],
+      "k_carriers": 4,
+      "k_resistant": 1,
+      "protected": true,
+      "source_carriers": 1046,
+      "source_resistant": 274
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -0.9032787750530782,
+      "block_id": "B0108",
+      "consequences": [
+        "missingness"
+      ],
+      "genes": [
+        "Rv2477c"
+      ],
+      "grade_after_rules": [
+        "missingness"
+      ],
+      "k_carriers": 3,
+      "k_resistant": 1,
+      "protected": true,
+      "source_carriers": 739,
+      "source_resistant": 187
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.2197854029209596,
+      "block_id": "B0062",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 1,
+      "protected": true,
+      "source_carriers": 47,
+      "source_resistant": 29
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.4088693222001787,
+      "block_id": "B0141",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embR"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 1,
+      "protected": false,
+      "source_carriers": 27,
+      "source_resistant": 10
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.014836197637613985,
+      "block_id": "B0125",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "aftB"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 2,
+      "k_resistant": 1,
+      "protected": false,
+      "source_carriers": 29,
+      "source_resistant": 7
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.19963800440721824,
+      "block_id": "B0054",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 1,
+      "protected": false,
+      "source_carriers": 19,
+      "source_resistant": 2
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -0.906778054720001,
+      "block_id": "B0020",
+      "consequences": [
+        "missense",
+        "synonymous"
+      ],
+      "genes": [
+        "aftB",
+        "embA"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 7567,
+      "source_resistant": 2041
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -1.4317659671138687,
+      "block_id": "B0001",
+      "consequences": [
+        "missense",
+        "synonymous"
+      ],
+      "genes": [
+        "Rv2477c",
+        "embC",
+        "glpK"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 2311,
+      "source_resistant": 478
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -0.007979731418770664,
+      "block_id": "B0083",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embC"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 222,
+      "source_resistant": 159
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 1.2466235485214252,
+      "block_id": "B0115",
+      "consequences": [
+        "missingness"
+      ],
+      "genes": [
+        "glpK"
+      ],
+      "grade_after_rules": [
+        "missingness"
+      ],
+      "k_carriers": 2,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 292,
+      "source_resistant": 137
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 4.4738935657720935,
+      "block_id": "B0074",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 193,
+      "source_resistant": 134
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.020927846057228215,
+      "block_id": "B0078",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 391,
+      "source_resistant": 115
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -0.3805504306468395,
+      "block_id": "B0056",
+      "consequences": [
+        "synonymous"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 367,
+      "source_resistant": 70
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.4828965129820983,
+      "block_id": "B0046",
+      "consequences": [
+        "promoter"
+      ],
+      "genes": [
+        "embA"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 93,
+      "source_resistant": 67
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 1.357128695272832,
+      "block_id": "B0134",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 2,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 145,
+      "source_resistant": 54
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 1.1427037788066747,
+      "block_id": "B0042",
+      "consequences": [
+        "promoter"
+      ],
+      "genes": [
+        "embA"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 68,
+      "source_resistant": 53
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 1.5435756970093275,
+      "block_id": "B0148",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "ubiA"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 67,
+      "source_resistant": 48
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 3.7517189172406353,
+      "block_id": "B0071",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 45,
+      "source_resistant": 44
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.4793736159635507,
+      "block_id": "B0043",
+      "consequences": [
+        "promoter"
+      ],
+      "genes": [
+        "embA"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 54,
+      "source_resistant": 41
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.1342923662396718,
+      "block_id": "B0122",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "Rv2752c"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 101,
+      "source_resistant": 36
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.47945901714838934,
+      "block_id": "B0079",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 41,
+      "source_resistant": 32
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.915296491778023,
+      "block_id": "B0053",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 39,
+      "source_resistant": 31
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.321415254361869,
+      "block_id": "B0098",
+      "consequences": [
+        "synonymous"
+      ],
+      "genes": [
+        "glpK"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 86,
+      "source_resistant": 30
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.0,
+      "block_id": "B0109",
+      "consequences": [
+        "missingness"
+      ],
+      "genes": [
+        "Rv2752c"
+      ],
+      "grade_after_rules": [
+        "missingness"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 69,
+      "source_resistant": 29
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.361554212412986,
+      "block_id": "B0059",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 72,
+      "source_resistant": 27
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.759025833954068,
+      "block_id": "B0072",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 35,
+      "source_resistant": 27
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.0,
+      "block_id": "B0110",
+      "consequences": [
+        "missingness"
+      ],
+      "genes": [
+        "aftB"
+      ],
+      "grade_after_rules": [
+        "missingness"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 60,
+      "source_resistant": 20
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 1.7247046545373281,
+      "block_id": "B0061",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "2"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 42,
+      "source_resistant": 17
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.4861081121404296,
+      "block_id": "B0102",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "glpK"
+      ],
+      "grade_after_rules": [
+        "3"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 56,
+      "source_resistant": 17
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.509080683467245,
+      "block_id": "B0120",
+      "consequences": [
+        "frameshift"
+      ],
+      "genes": [
+        "Rv2752c"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 32,
+      "source_resistant": 17
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -1.7218484255634336,
+      "block_id": "B0039",
+      "consequences": [
+        "synonymous"
+      ],
+      "genes": [
+        "embA"
+      ],
+      "grade_after_rules": [
+        "4"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 117,
+      "source_resistant": 16
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 2.3428104661215934,
+      "block_id": "B0055",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embB"
+      ],
+      "grade_after_rules": [
+        "1"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 32,
+      "source_resistant": 16
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.2508656003247251,
+      "block_id": "B0086",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embC"
+      ],
+      "grade_after_rules": [
+        "5"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 101,
+      "source_resistant": 16
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 1.0790163292547306,
+      "block_id": "B0111",
+      "consequences": [
+        "missingness"
+      ],
+      "genes": [
+        "embA"
+      ],
+      "grade_after_rules": [
+        "missingness"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": true,
+      "source_carriers": 44,
+      "source_resistant": 16
+    },
+    {
+      "ahpc": false,
+      "beta_sum": 0.11281190463838894,
+      "block_id": "B0130",
+      "consequences": [
+        "missense"
+      ],
+      "genes": [
+        "embA"
+      ],
+      "grade_after_rules": [
+        "pooled_rare"
+      ],
+      "k_carriers": 1,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 85,
+      "source_resistant": 16
+    },
+    {
+      "ahpc": false,
+      "beta_sum": -1.235645644270739,
+      "block_id": "B0005",
+      "consequences": [
+        "missense",
+        "synonymous"
+      ],
+      "genes": [
+        "Rv2477c",
+        "embA"
+      ],
+      "grade_after_rules": [
+        "3",
+        "4"
+      ],
+      "k_carriers": 0,
+      "k_resistant": 0,
+      "protected": false,
+      "source_carriers": 54,
+      "source_resistant": 14
+    }
+  ],
+  "drug": "EMB",
+  "fold": "L4",
+  "k": 25,
+  "system": "You edit coefficients of a penalised logistic regression for one dev pseudo-target.\nPropose at most 10 block multipliers. Allowed multipliers are 0.5, 0.75, 1.25 and 1.5.\nDo not edit a protected block or an ahpC block. Grade 4 or 5 may only use 0.5 or 0.75.\nDo not use 0. Do not change the sign of a coefficient. Group 3 and unlisted blocks are not neutral and are not set to zero.\nUse only the pack fields. Return JSON with an edits list of block_id, multiplier and a short rationale.\nAn empty edits list is the no-edit option.",
+  "target": "L1"
+}

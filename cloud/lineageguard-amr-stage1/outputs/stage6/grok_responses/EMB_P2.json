@@ -1,0 +1,94 @@
+{
+  "edits": [
+    {
+      "block_id": "B0053",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 1.93, 15 resistant carriers of 22. Scale 1.5."
+    },
+    {
+      "block_id": "B0054",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 1.31, 4 resistant carriers of 5. Scale 1.5."
+    },
+    {
+      "block_id": "B0073",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embB missense, grade 3, beta_sum 0.97, 4 resistant carriers of 6. Scale 1.5."
+    },
+    {
+      "block_id": "B0134",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "embB pooled missense, beta_sum 1.64, 34 resistant carriers. Not treated as neutral. Scale 1.5."
+    },
+    {
+      "block_id": "B0046",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 1.85, 10 resistant carriers of 14. Scale 1.5."
+    },
+    {
+      "block_id": "B0043",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 1.53, 10 resistant carriers of 13. Scale 1.5."
+    },
+    {
+      "block_id": "B0044",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 1.23, 4 resistant carriers of 5. Scale 1.5."
+    },
+    {
+      "block_id": "B0050",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:3"
+      ],
+      "rationale": "embA promoter, grade 3, beta_sum 1.03, 4 resistant carriers of 5. Scale 1.5."
+    },
+    {
+      "block_id": "B0128",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "embA frameshift, pooled, beta_sum 2.46, 11 resistant carriers of 12. Scale 1.5."
+    },
+    {
+      "block_id": "B0148",
+      "action": "scale",
+      "value": 1.5,
+      "evidence_ids": [
+        "grade:pooled_rare"
+      ],
+      "rationale": "ubiA missense, pooled, beta_sum 0.86, 18 resistant carriers of 33. Scale 1.5."
+    }
+  ]
+}

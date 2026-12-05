@@ -1,0 +1,13 @@
+model,exposure,masked,stratum,n,n_r,beta,se,p_onesided,h2,converged,label,pyseer_version,fc4_pass
+pyseer_lmm,i_any_uncatalogued_nonsyn,False,pooled,9281,300,0.16772783974949101,0.0073364714402837745,0.0,0.6884346050476666,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+firth,i_any_uncatalogued_nonsyn,False,pooled,9281,300,2.4969800602190584,0.14499631444788544,0.0,,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+pyseer_lmm,i_any_uncatalogued_nonsyn,True,pooled,9281,300,0.16711861988518448,0.00733918896235647,0.0,0.6884346050476666,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+firth,i_any_uncatalogued_nonsyn,True,pooled,9281,300,2.5035549096948744,0.1447641913682419,0.0,,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+pyseer_lmm,i_any_uncatalogued_nonsyn,True,L2,3256,146,0.1970786420573408,0.013126158714762514,0.0,0.752360462559145,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+firth,i_any_uncatalogued_nonsyn,True,L2,3256,146,2.7202575976623344,0.23538564792754782,0.0,,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+pyseer_lmm,i_any_uncatalogued_nonsyn,True,L4,4783,102,0.13821131609235954,0.008889300132820634,0.0,0.4221801094678392,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+firth,i_any_uncatalogued_nonsyn,True,L4,4783,102,2.875406241077184,0.2513221392869869,0.0,,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+pyseer_lmm,ii_blosum_sum,False,pooled,9281,300,-0.07738510800619008,0.0037598354015448868,1.0,0.6884346050476666,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+firth,ii_blosum_sum,False,pooled,9281,300,-1.0564050598059167,0.06835590651564485,1.0,,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+pyseer_lmm,ii_blosum_sum,True,pooled,9281,300,-0.07738510800619008,0.0037598354015448868,1.0,0.6884346050476666,True,post-hoc-informed development (after Studies F and G),1.3.11,True
+firth,ii_blosum_sum,True,pooled,9281,300,-1.0564050598059167,0.06835590651564485,1.0,,True,post-hoc-informed development (after Studies F and G),1.3.11,True

@@ -1,0 +1,168 @@
+{
+  "label": "sensitivity \u2014 cannot change AP-4",
+  "sealed_files_opened": false,
+  "timing": {
+    "RIF": {
+      "seconds_first_target": 160.126106762,
+      "projected_cpu_hours": 0.26687684460333333,
+      "n_targets": 6
+    },
+    "INH": {
+      "seconds_first_target": 76.64844056499999,
+      "projected_cpu_hours": 0.19162110141249997,
+      "n_targets": 9
+    }
+  },
+  "rows": [
+    {
+      "drug": "RIF",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.00021117711780446052,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0015025547259418723,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.00011331657728630429,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.001382187527920395,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0013007211450909231,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "RIF",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0009793901717126338,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L1",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0032935845702830313,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L3",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.000424218898658367,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L2",
+      "lineage": "L4",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.002473586841962201,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L1",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0037144047898539576,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L2",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0004643523469639553,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L3",
+      "lineage": "L4",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0038343850670407853,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L1",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.006678214004192398,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L2",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.0003994415862622405,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    },
+    {
+      "drug": "INH",
+      "fold": "fold_L4",
+      "lineage": "L3",
+      "beam_width": 50,
+      "kappa": 0.5,
+      "max_edits": 20,
+      "best_delta": 0.00020865066503282514,
+      "label": "sensitivity \u2014 cannot change AP-4"
+    }
+  ]
+}

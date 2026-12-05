@@ -1,0 +1,9 @@
+stratum,resistant,n,label
+1_marker_only,0,181,post-hoc-informed internal validation after Study F
+1_marker_only,1,9,post-hoc-informed internal validation after Study F
+2_marker_plus_other,0,26,post-hoc-informed internal validation after Study F
+2_marker_plus_other,1,6,post-hoc-informed internal validation after Study F
+3_nonmarker_missense_only,0,105,post-hoc-informed internal validation after Study F
+3_nonmarker_missense_only,1,34,post-hoc-informed internal validation after Study F
+4_lof_or_promoter,0,54,post-hoc-informed internal validation after Study F
+4_lof_or_promoter,1,43,post-hoc-informed internal validation after Study F

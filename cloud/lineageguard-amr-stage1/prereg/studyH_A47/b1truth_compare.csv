@@ -1,0 +1,101 @@
+sample_id,kind,runs,genome_id,UNIQUEID,stratum,lineage,stage1_truth,stage1_variants_truth,cryptic,agree_truth_vs_catalogue
+ERR13259981,reads,ERR13259981,,site.01.subj.DR0044.lab.DR0044.iso.1,B_ethA_small_indel,L2,R,ethA 1010_del_t,R,True
+ERR13260027,reads,ERR13260027,,site.01.subj.DR0650.lab.DR0650.iso.1,C_carrier,L4,R,ethA 1265_del_c;fabG1 c-15t,R,True
+ERR4810793,reads,ERR4810793,,site.02.subj.0052.lab.22A002.iso.1,C_carrier,L2,R,fabG1 t-8c,R,True
+ERR4810974,reads,ERR4810974,,site.02.subj.0119.lab.22A073.iso.1,A_large_del,L2,R,ethA 53_del_gcgcggcctggcacctgcaggaccgttgcccgaccaagagctacgccatcctggaaaagcgggaatccatgggcggcacctgggatttgttccgttatcccggaattcgctccgactccgacatgtacacgctaggtttccgattccgtccctggaccggacggcaggcgatcgccgacggcaagcccatcctcgagtacgtcaagagcaccgcggccatgtatggaatcgacaggcatatccggttccaccacaaggtgatcagtgccgattggtcgaccgcggaaaaccgctggaccgttcacatccaaagccacggcacgctcagcgccctcacctgcgaattcctctttctgtgcagcggctactacaactacgacgagggctactcgccgagattcgccggctcggaggatttcgtcgggccgatcatccatccgcagcactggcccgaggacctcgactacgacgctaagaacatcgtcgtgatcggcagtggcgcaacggcggtcacgctcgtgccggcgctggcggactcgggcgccaagcacgtcacgatgctgcagcgctcacccacctacatcgtgtcgcagccagaccgggacggcatcgccgagaagctcaaccgctggctgccggagaccatggcctacaccgcggtacggtggaagaacgtgctgcgccaggcggccgtgtacagcgcctgccagaagtggccacggcgcatgcggaagatgttcctgagcctgatccagcgccagctacccgaggggtacgacgtgcgaaagcacttcggcccgcactacaacccctgggaccagcgattgtgcttggtgcccaacggcgacctgttccgggccattcgtcacgggaaggtcgaggtggtgaccgacaccattgaacggttcaccgcgaccggaatccggctgaactcaggtcgcgaactgccggctgacatcatcattaccgcaacggggttgaacctgcagctttttggtggggcgacggcgactatcgacggacaacaagtggacatcaccacgacgatggcctacaagggcatgatgctttccggcatccccaacatggcctacacggttggctacaccaatgcctcctggacgctgaaggccgacctggtgtcggagtttgtctgtcgcttgttgaattacatggacgacaacggttttgacaccgtggtcgtcgagcgaccgggctcagatgtcgaagagcggcccttcatggagttcaccccaggttacgtgctgcgctcgctggacgagctgcccaagcagggttcgcgtacaccgtggcgcctgaatcagaactacctacgtgacatccggctcatccggcgcggcaagatcgacgacgagggtctgcggttcgccaaaaggcctgccccggtgggggtttag,R,True
+ERR4810992,reads,ERR4810992,,site.02.subj.0135.lab.22A090.iso.1,C_carrier,L2,R,fabG1 c-15t,R,True
+ERR4811091,reads,ERR4811091,,site.02.subj.0318.lab.2015234027.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR4810577,reads,ERR4810577,,site.02.subj.0494.lab.234031-14.iso.1,D_random,L2,rule_negative,,S,True
+ERR4810679,reads,ERR4810679,,site.02.subj.0583.lab.241044-14.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR4810665,reads,ERR4810665,,site.02.subj.0688.lab.2014241024.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR4811292,reads,ERR4811292,,site.02.subj.0911.lab.22A145.iso.1,B_ethA_small_indel,L2,R,ethA 299_del_t;fabG1 c-15t,R,True
+ERR4811339,reads,ERR4811339,,site.02.subj.0961.lab.22A201.iso.1,C_carrier,L2,R,ethA 1307_ins_c;fabG1 c-15t,R,True
+ERR4811645,reads,ERR4811645,,site.02.subj.1189.lab.2015291004.iso.1,D_random,L2,rule_negative,,S,True
+ERR4831274,reads,ERR4831274,,site.03.subj.BOR-19000362.lab.IML-01769.iso.1,C_carrier,L3,R,ethA Y408!,R,True
+ERR4830952,reads,ERR4830952,,site.03.subj.DR-143.lab.IML-01118.iso.1,B_ethA_small_indel,L2,R,ethA 1054_del_g,R,True
+ERR4830988,reads,ERR4830988,,site.03.subj.DR-221.lab.IML-01154.iso.1,D_random,L2,rule_negative,,U,True
+ERR4830658,reads,ERR4830658,,site.03.subj.DR-5.lab.IML-01058.iso.1,D_random,L2,rule_negative,,U,True
+ERR4822614,reads,ERR4822614,,site.03.subj.GB-81150105.lab.IML-00746.iso.1,D_random,L4,rule_negative,,S,True
+ERR4831178,reads,ERR4831178,,site.03.subj.GB-84160003.lab.IML-02016.iso.1,C_carrier,L4,R,ethA M1R,R,True
+ERR4831370,reads,ERR4831370,,site.03.subj.GB-91920042.lab.IML-01868.iso.1,D_random,L4,rule_negative,,S,True
+ERR4822389,reads,ERR4822389,,site.03.subj.KGZ-7080-2018.lab.7080-2018.iso.1,C_carrier,L2,R,fabG1 c-15t,R,True
+ERR4830070,reads,ERR4830070,,site.03.subj.T8041.lab.IML00144.iso.1,B_ethA_small_indel,L2,R,ethA 110_del_a;fabG1 c-15t,R,True
+ERR4822406,reads,ERR4822406,,site.03.subj.UA22-2017.lab.UA22-2017.iso.1,A_large_del,L2,rule_negative,,R,False
+ERR4796270,reads,ERR4796270,,site.04.subj.00011.lab.629655.iso.1,C_carrier,L3,R,fabG1 c-15t,R,True
+ERR4796559,reads,ERR4796559,,site.04.subj.00302.lab.701856.iso.1,C_carrier,L2,R,ethA 752_ins_g,R,True
+ERR4796360,reads,ERR4796360,,site.04.subj.00326.lab.630662.iso.1,B_ethA_small_indel,L2,R,ethA 1047_del_t;fabG1 c-15t,R,True
+ERR4796803,reads,ERR4796803,,site.04.subj.00539.lab.706551.iso.1,C_carrier,L2,R,fabG1 c-15t,R,True
+ERR4796925,reads,ERR4796925,,site.04.subj.00564.lab.709046.iso.1,C_carrier,L2,R,fabG1 c-15t,R,True
+ERR4796657,reads,ERR4796657,,site.04.subj.00690.lab.703982.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR4797044,reads,ERR4797044,,site.04.subj.00692.lab.714045.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR4796916,reads,ERR4796916,,site.04.subj.00716.lab.708601.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR4797052,reads,ERR4797052,,site.04.subj.00762.lab.714159.iso.1,C_carrier,L1,rule_negative,,U,True
+ERR4796821,reads,ERR4796821,,site.04.subj.00812.lab.706781.iso.1,C_carrier,L4,R,ethA C253!,R,True
+ERR4796914,reads,ERR4796914,,site.04.subj.00813.lab.708572.iso.1,A_large_del,L2,R,ethA 780_del_gcggaagatgttcctgagcctgatccagcgccagctacccgaggggtacgacgtgcgaaagcacttcggcccgcactacaacccctgggaccagcgattgtgcttggtgcccaacggcgacctgttccgggccattcgtcacgggaaggtcgaggtggtgaccgacacc;fabG1 c-15t,R,True
+ERR4796329,reads,ERR4796329,,site.04.subj.00833.lab.22128.iso.1,A_large_del,L2,R,fabG1 t-8c,R,True
+ERR4797170,reads,ERR4797170,,site.04.subj.00999.lab.716396.iso.1,C_carrier,L1,rule_negative,,U,True
+ERR4797338,reads,ERR4797338,,site.04.subj.01130.lab.718446.iso.1,B_ethA_small_indel,L4,R,ethA 1242_ins_t,R,True
+ERR4798153,reads,ERR4798153,,site.04.subj.01466.lab.800682.iso.1,C_carrier,L3,R,ethA 1242_del_t,R,True
+ERR4797646,reads,ERR4797646,,site.04.subj.01507.lab.726918.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4811774,reads,ERR4811774,,site.05.subj.CA-0099.lab.CO-07481-18.iso.1,D_random,L4,R,fabG1 c-15t,R,True
+ERR4811813,reads,ERR4811813,,site.05.subj.CA-0185.lab.CO-08626-18.iso.1,D_random,L4,rule_negative,,S,True
+ERR4812000,reads,ERR4812000,,site.05.subj.CA-1013.lab.CO-15652-18.iso.1,D_random,L4,rule_negative,,U,True
+ERR4812932,reads,ERR4812932,,site.05.subj.CA-1655.lab.CO-01159-19.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR4813341,reads,ERR4813341,,site.05.subj.LR-2148.lab.FN-00001-16.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4812985,reads,ERR4812985,,site.05.subj.LR-2438.lab.FN-01326-16.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4813604,reads,ERR4813604,,site.05.subj.LR-2593.lab.FN-00467-15.iso.1,A_large_del,L4,R,ethA 901_del_ctgttccgggccattcgtcacgggaaggtcgaggtggtgaccgacaccattgaacggttcaccgcgaccggaatccggctgaactcaggtcgcgaactgccggctgacatcatcattaccgcaacggggttgaacctgcagctttttggtggggcgacggcgac,R,True
+ERR4813139,reads,ERR4813139,,site.05.subj.LR-3046.lab.CR-00300-16.iso.1,C_carrier,L4,R,ethA 757_del_t,R,True
+ERR4813140,reads,ERR4813140,,site.05.subj.LR-3047.lab.CR-00320-16.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4813220,reads,ERR4813220,,site.05.subj.LR-3126.lab.CR-02242-16.iso.1,B_ethA_small_indel,L4,R,ethA 672_ins_g,R,True
+ERR13260611,reads,ERR13260611,,site.05.subj.LR-3226.lab.CR-01678-15.iso.1,D_random,L4,rule_negative,,S,True
+ERR13260384,reads,ERR13260384,,site.05.subj.LR-3384.lab.CR-00894-18.iso.1,D_random,L2,rule_negative,,S,True
+ERR13261872,reads,ERR13261872,,site.05.subj.LR-3557.lab.CR-01815-16.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR13260204,reads,ERR13260204,,site.05.subj.LR-3721.lab.CR-01589-18.iso.1,C_carrier,L4,R,ethA M1T,R,True
+ERR4811944,reads,ERR4811944,,site.05.subj.LS-0583.lab.LS-09795-18.iso.1,C_carrier,L4,R,ethA 364_ins_a,R,True
+ERR4812065,reads,ERR4812065,,site.05.subj.LS-0726.lab.LS-10174-18.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4813232,reads,ERR4813232,,site.05.subj.LS-1200.lab.MA-06417-18.iso.1,D_random,L4,rule_negative,,U,True
+ERR4812032,reads,ERR4812032,,site.05.subj.LS-1406.lab.LS-00279-19.iso.1,C_carrier,L4,R,fabG1 g-17t,R,True
+ERR3287781,reads,ERR3287781,,site.05.subj.PMFR-0723.lab.MFR-192.iso.1,A_large_del,L4,rule_negative,,R,False
+ERR3287618,reads,ERR3287618,,site.05.subj.PMK-0939.lab.MK-0501.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR3287495,reads,ERR3287495,,site.05.subj.PMK-1054.lab.MK-2433.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR3287427,reads,ERR3287427,,site.05.subj.PMOP-0607.lab.MOP-166.iso.1,B_ethA_small_indel,L4,R,ethA 622_del_tc,R,True
+ERR3287874,reads,ERR3287874,,site.05.subj.PSLM-0819.lab.SLM-082.iso.1,A_large_del,L4,R,fabG1 c-15t,R,True
+ERR3287511,reads,ERR3287511,,site.05.subj.PSLM-0841.lab.SLM-108.iso.3,C_carrier,L4,R,ethA 1333_ins_g,R,True
+ERR2184288,reads,ERR2184288,,site.05.subj.PTAN-0087.lab.TAN-261.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR2184543,reads,ERR2184543,,site.05.subj.PTAN-0342.lab.TAN-349.iso.1,D_random,L4,rule_negative,,S,True
+ERR2510676,reads,ERR2510676,,site.06.subj.06TB_0037.lab.06MIL0498.iso.1,B_ethA_small_indel,L4,R,ethA 1242_del_t,R,True
+ERR4829395,reads,ERR4829395,,site.06.subj.06TB_0048.lab.06MIL0509.iso.1,C_carrier,L2,R,ethA 110_del_a,R,True
+ERR4829828,reads,ERR4829828,,site.06.subj.06TB_0454.lab.06MIL1132.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4829002,reads,ERR4829002,,site.06.subj.06TB_0485.lab.06MIL1163.iso.1,C_carrier,L4,R,ethA 1391_ins_a;fabG1 c-15t,R,True
+ERR4829054,reads,ERR4829054,,site.06.subj.06TB_0602.lab.06MIL1456.iso.1,C_carrier,L1,R,fabG1 c-15t,R,True
+ERR4829406,reads,ERR4829406,,site.06.subj.06TB_0861.lab.06MIL1809.iso.1,B_ethA_small_indel,L2,R,ethA 768_del_g;fabG1 L203L,R,True
+ERR4829465,reads,ERR4829465,,site.06.subj.06TB_0922.lab.06MIL1917.iso.1,D_random,L4,rule_negative,,S,True
+ERR4829770,reads,ERR4829770,,site.06.subj.06TB_1588.lab.06MIL2867.iso.1,C_carrier,L4,R,ethA 623_del_c,R,True
+ERR4829792,reads,ERR4829792,,site.06.subj.06TB_1619.lab.06MIL2898.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR5917734,reads,ERR5917734,,site.06.subj.14006.lab.06MIL2158.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR4830745,reads,ERR4830745,,site.06.subj.IR2.lab.06MIL1827.iso.1,C_carrier,L2,R,ethA 1290_del_c,R,True
+ERR2510530,reads,ERR2510530,,site.06.subj.MHL_0073-14.lab.06MIL0324.iso.1,B_ethA_small_indel,L3,R,ethA 382_ins_g,R,True
+ERR13264938,reads,ERR13264938,,site.06.subj.RLH-638.lab.06MIL3132.iso.2,B_ethA_small_indel,L3,R,ethA 755_ins_gc;fabG1 g-17t,R,True
+ERR2510600,reads,ERR2510600,,site.06.subj.RLH_0319-14.lab.06MIL0402.iso.1,D_random,L3,rule_negative,,S,True
+ERR2510398,reads,ERR2510398,,site.06.subj.SSM_0128-14.lab.06MIL0176.iso.1,D_random,L4,rule_negative,,S,True
+ERR4831733,reads,ERR4831733,,site.08.subj.02TB0270.lab.17432.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR4832064,reads,ERR4832064,,site.08.subj.02TB2016.lab.24551.iso.1,C_carrier,L4,rule_negative,,U,True
+ERR4830262,reads,ERR4830262,,site.08.subj.02TB2596.lab.25914.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR13265259,reads,ERR13265259,,site.08.subj.BTN_P59_18.lab.BTN_P59_18.iso.1,C_carrier,L2,rule_negative,,U,True
+ERR9992861,reads,ERR9992861,,site.10.subj.BC01699318.lab.BC01699318.iso.1,C_carrier,L4,R,ethA 1105_del_t,R,True
+ERR8975907,reads,ERR8975907,,site.10.subj.VG00071928.lab.VG00071928.iso.1,D_random,L4,rule_negative,,S,True
+ERR13260504,reads,ERR13260504,,site.10.subj.XD01969416.lab.XD01969416.iso.1,D_random,L2,rule_negative,,U,True
+ERR13288856,reads,ERR13288856,,site.10.subj.YA00011711.lab.YA00011711.iso.1,D_random,L4,rule_negative,,S,True
+ERR4809065,reads,ERR4809065,,site.10.subj.YA00016436.lab.YA00016436.iso.1,C_carrier,L4,R,ethA 869_ins_a;fabG1 c-15t,R,True
+ERR8976031,reads,ERR8976031,,site.10.subj.YA00022280.lab.YA00022280.iso.1,C_carrier,L2,R,fabG1 g-17t,R,True
+ERR4809225,reads,ERR4809225,,site.10.subj.YA00023156.lab.YA00023156.iso.1,C_carrier,L4,R,fabG1 t-8a,R,True
+ERR8976073,reads,ERR8976073,,site.10.subj.YA00028535.lab.YA00028535.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR4809072,reads,ERR4809072,,site.10.subj.YA00046933.lab.YA00046933.iso.1,C_carrier,L2,R,fabG1 g-17t,R,True
+ERR4809073,reads,ERR4809073,,site.10.subj.YA00046939.lab.YA00046939.iso.1,C_carrier,L4,R,ethA 869_ins_a;fabG1 c-15t,R,True
+ERR8975807,reads,ERR8975807,,site.10.subj.YA00053964.lab.YA00053964.iso.1,A_large_del,L4,R,ethA 867_del_ggaccagcgattgtgcttggtgcccaacggcgacctgttccgggccattcgtcacgggaaggtcgagg,R,True
+ERR8975602,reads,ERR8975602,,site.10.subj.YA00106041.lab.YA00106041.iso.1,C_carrier,L1,R,fabG1 c-15t,R,True
+ERR8975611,reads,ERR8975611,,site.10.subj.YA00106049.lab.YA00106049.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR5918107,reads,ERR5918107,,site.10.subj.YA00127806.lab.YA00127806.iso.1,C_carrier,L4,R,inhA S94A,R,True
+ERR4813966,reads,ERR4813966,,site.14.subj.3823.lab.3823.iso.1,C_carrier,L4,R,fabG1 c-15t,R,True
+ERR4813991,reads,ERR4813991,,site.14.subj.4194.lab.4194.iso.1,D_random,L4,rule_negative,,S,True
+ERR8699802,reads,ERR8699802,,site.20.subj.SA00051645.lab.YA00134635.iso.1,C_carrier,L2,R,fabG1 c-15t,R,True

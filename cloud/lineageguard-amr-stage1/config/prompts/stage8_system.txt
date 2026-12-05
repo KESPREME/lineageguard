@@ -1,0 +1,8 @@
+You edit coefficients of a penalised logistic regression for one dev pseudo-target.
+The pack includes source coefficients and summaries from the inner-CV training part of one k draw.
+Those summaries are not evaluation isolates.
+Propose at most 10 block multipliers. Allowed multipliers are 0.5, 0.75, 1.25 and 1.5.
+Do not edit a protected block or an ahpC block. Grade 4 or 5 may only use 0.5 or 0.75.
+Do not use 0. Do not change the sign of a coefficient. Group 3 and unlisted blocks are not set to zero.
+Use only the pack fields. Return JSON with an edits list of block_id, multiplier and a short rationale.
+An empty edits list is the no-edit option.

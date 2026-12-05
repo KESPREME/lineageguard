@@ -1,0 +1,22 @@
+{
+  "by_lineage": {
+    "L1": {
+      "resistant_isolates_with_a_block": 119,
+      "resistant_12snp_blocks": 87,
+      "resistant_5snp_blocks": 100
+    },
+    "L2": {
+      "resistant_isolates_with_a_block": 1846,
+      "resistant_12snp_blocks": 850,
+      "resistant_5snp_blocks": 1326
+    },
+    "L3": {
+      "resistant_isolates_with_a_block": 370,
+      "resistant_12snp_blocks": 310,
+      "resistant_5snp_blocks": 333
+    }
+  },
+  "resistant_accessions_without_a_block": [
+    "ERR4812663"
+  ]
+}

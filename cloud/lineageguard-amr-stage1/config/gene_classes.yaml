@@ -1,0 +1,49 @@
+# Draft gene-class list for the knowledge pack (protocol Section 5.4).
+# Compiled 2026-11-10 from the sources named below, before Freeze 1.
+# This is a frozen-candidate curation, not a result and not a clinical classification.
+compiled: "2026-11-10"
+status: draft_pending_freeze_1
+classes:
+  rpoB:
+    gene_class: target
+    drug: RIF
+    citations:
+      - "WHO catalogue 3rd ed., 30 Oct 2026, Table 1 (RRDR additional grading rule)"
+      - "PDB 5UHC, M. tuberculosis transcription initiation complex with rifampin, released 12 Apr 2017"
+  rpoA:
+    gene_class: compensatory
+    drug: RIF
+    citations:
+      - "Comas et al., Nat Genet 2012;44:106-110. doi:10.1038/ng.1038"
+  rpoC:
+    gene_class: compensatory
+    drug: RIF
+    citations:
+      - "Comas et al., Nat Genet 2012;44:106-110. doi:10.1038/ng.1038"
+  katG:
+    gene_class: prodrug_activator
+    drug: INH
+    citations:
+      - "WHO catalogue 3rd ed., 30 Oct 2026, Table 1 (katG loss-of-function rule)"
+  inhA:
+    gene_class: target
+    drug: INH
+    citations:
+      - "WHO catalogue 3rd ed., 30 Oct 2026, Table 1 (inhA low-level interpretation criterion)"
+  fabG1:
+    gene_class: target
+    drug: INH
+    note: "fabG1 is included because the inhA promoter is analysed on the nucleotide level in this region (WHO Web Annex B Gene_Coordinates comment on inhA)."
+    citations:
+      - "WHO catalogue 3rd ed. Web Annex B, Gene_Coordinates, inhA comment, accessed 2026-11-10"
+  ahpC:
+    gene_class: compensatory
+    drug: INH
+    note: "ahpC promoter changes are compensatory in the 3rd edition. They are not treated as a standalone cause of INH resistance."
+    citations:
+      - "WHO catalogue 3rd ed., 30 Oct 2026, Fig. 1 and the worked katG Ala122Asp example"
+  furA:
+    gene_class: regulator
+    drug: INH
+    citations:
+      - "WHO catalogue 3rd ed. minimum INH locus list (protocol Section 5.3); furA is included in the katG coordinate comment of Web Annex B"

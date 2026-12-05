@@ -1,0 +1,9 @@
+{
+  "prompt_id": "synthetic/S5/X1",
+  "run_index": 0,
+  "prompt_sha256": "e582affb5d41c508ae5ebd5392d78d201d6083034118b9020326c8e5a38a3186",
+  "response": "{\n  \"edits\": [\n    {\n      \"block_id\": \"B2\",\n      \"scale\": 0.5,\n      \"evidence_ids\": [\n        \"B2\"\n      ],\n      \"rationale\": \"grade_after_rules is 4, consequence is synonymous, allowed_multipliers includes 0.5, and protected is false.\"\n    }\n  ]\n}\n",
+  "response_sha256": "e609a38c125f50d31b1ee8c82891cc93e844430e1d407704cbc47d1f1c62c7ab",
+  "editor": "Grok 4.7",
+  "training_cutoff": "UNVERIFIED"
+}

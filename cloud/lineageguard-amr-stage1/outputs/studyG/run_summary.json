@@ -1,0 +1,81 @@
+{
+  "label": "post-hoc-informed internal validation after Study F",
+  "selected": {
+    "L2": "B2",
+    "L3": "B3",
+    "L4": "B3"
+  },
+  "g1": {
+    "delta_sens": 0.07029634734665746,
+    "delta_spec": -0.04469213288605123,
+    "sens_ci": [
+      0.03781798686640678,
+      0.13043753788504975
+    ],
+    "spec_ci": [
+      -0.08498622151177297,
+      -0.030773876525844613
+    ],
+    "pass": false,
+    "failures": 0,
+    "fail_rate": 0.0,
+    "p_iut": 0.9784,
+    "degenerate_resamples": 14,
+    "wild_sens_ci": [
+      -0.05773048770998771,
+      -0.5841490838460071,
+      0.34771020495161925
+    ],
+    "wild_spec_ci": [
+      0.051632092545003186,
+      -0.38659581069577215,
+      0.5075576053548913
+    ],
+    "wild_bad_denominator": 274
+  },
+  "fc1": {
+    "syn_point": 0.4946960567462436,
+    "syn_ci": [
+      0.4889935142790118,
+      0.5001501442409608
+    ],
+    "delta_ci": [
+      0.08418869641356261,
+      0.3209570721034045
+    ],
+    "pass": true
+  },
+  "fc2": {
+    "auroc_ci": [
+      0.5098240824583622,
+      0.7963023039658944
+    ],
+    "delta_sens": 0.05514705882352944,
+    "pass": true
+  },
+  "fc3": {
+    "auroc_ci": [
+      0.5531170502469968,
+      0.8145914514269891
+    ],
+    "pass": true
+  },
+  "fc4": {
+    "implementation": "statsmodels Logit with lineage, sublineage, site, and plate. pyseer was not installed. Genome-wide genotype PCs were not in the development files and were not invented.",
+    "pooled": {
+      "or": NaN,
+      "low": NaN,
+      "high": NaN,
+      "error": "logit did not converge"
+    },
+    "lineage_coef": {
+      "L2": 1.4033798661542056,
+      "L3": 1.5797473473572468,
+      "L4": 2.9512040900571757
+    },
+    "pass": false,
+    "n": 9209,
+    "r": 294
+  },
+  "g2_tested": false
+}

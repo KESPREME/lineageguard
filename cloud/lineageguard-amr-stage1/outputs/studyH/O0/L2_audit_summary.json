@@ -1,0 +1,18 @@
+{
+  "label": "post-hoc-informed internal validation after Study F",
+  "rung": "B2",
+  "tau": -1.465804547432286,
+  "tie_probability": 0.573397435897436,
+  "delta_sens": 0.14790996784565924,
+  "delta_spec": -0.10514220051709278,
+  "rescued_r": 92,
+  "rescued_s": 366,
+  "single_rare_missense_n": 850,
+  "single_rare_missense_score": -1.465804547432286,
+  "tau_sits_on_single_rare_missense_tier": true,
+  "tied_rescued_s": 284,
+  "above_rescued_s": 82,
+  "marker_rescued_s": 207,
+  "inh_fab_rescued_s": 8,
+  "reproduced_92_366": true
+}

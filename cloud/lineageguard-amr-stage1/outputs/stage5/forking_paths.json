@@ -1,0 +1,58 @@
+{
+  "label": "Every Stage 5 attempt, including the ones that were not run.",
+  "sealed_files_opened": false,
+  "training_cutoff": "UNVERIFIED",
+  "order": ["SSX", "KEB", "HTM"],
+  "addon": "LFR",
+  "comparator": "E8",
+  "rule": "The first method passing G0-G3 is carried forward. G0 failed for both drugs, so nothing was carried forward.",
+  "attempts": [
+    {
+      "candidate": "G0",
+      "drug": "RIF",
+      "ran": true,
+      "median_gain": 0.0006823120147411311,
+      "delta": 0.005,
+      "passed": false,
+      "source": "outputs/stage5/ceiling.json"
+    },
+    {
+      "candidate": "G0",
+      "drug": "INH",
+      "ran": true,
+      "median_gain": 0.003583794022500579,
+      "delta": 0.005,
+      "passed": false,
+      "source": "outputs/stage5/ceiling.json"
+    },
+    {
+      "candidate": "SSX",
+      "ran": false,
+      "reason": "G0 failed for both drugs. T2 was not started."
+    },
+    {
+      "candidate": "KEB",
+      "ran": false,
+      "reason": "Not reached. SSX was not run, and G0 had already failed."
+    },
+    {
+      "candidate": "HTM",
+      "ran": false,
+      "reason": "Not reached. KEB was not run, and G0 had already failed."
+    },
+    {
+      "candidate": "LFR",
+      "ran": false,
+      "reason": "No method reached T2-T4, so the add-on was not applied."
+    },
+    {
+      "candidate": "E8",
+      "ran": false,
+      "reason": "No method reached T2-T4, so the comparator was not run."
+    }
+  ],
+  "selected": {
+    "RIF": null,
+    "INH": null
+  }
+}

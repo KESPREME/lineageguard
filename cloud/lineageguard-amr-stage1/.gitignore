@@ -1,0 +1,20 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+data/raw/
+data/derived/
+# The old symmetric ciphertexts and the symmetric key stay untracked.
+# The step-1 age re-seal files are the exception.
+data/sealed/**
+!data/sealed/**/
+!data/sealed/**/*.age2
+!data/sealed/README.md
+data/custodian/**
+!data/custodian/
+!data/custodian/reseal_manifest.json
+!data/custodian/canary.age
+logs/
+models/
+data_build/snp_blocks
+outputs/stage1/llm_cache/
+.venv/

@@ -1,0 +1,15 @@
+{
+  "status": "PUBLISHED_PIN_NOT_LOCALLY_VERIFIED",
+  "provider": "local-open-weights",
+  "model": "microsoft/Phi-4-mini-instruct",
+  "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+  "published_sha256": {
+    "model-00001-of-00002.safetensors": "bc703090b63eda16f639fa4de7ac54635c23105ab1da2f6ec4d3403151d38ee6",
+    "model-00002-of-00002.safetensors": "7ff79b9d2d31076bac2663393451f6530f4fc8ca49b09002116c92c373dba983",
+    "tokenizer.json": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea"
+  },
+  "local_sha256": null,
+  "note": "These hashes are the historical AP-8 pin. AP-12 replaces this file as the editor. The open-weights model is not run.",
+  "superseded_by": "AP-12",
+  "replicate_not_downloaded": "meta-llama/Llama-3.2-3B-Instruct@0cb88a4f764b7a12671c53f0838cd831a0843b95"
+}

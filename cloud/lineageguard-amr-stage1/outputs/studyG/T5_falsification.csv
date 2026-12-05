@@ -1,0 +1,5 @@
+check,syn_point,pass,syn_lb,syn_ub,delta_lb,delta_ub,auroc_lb,auroc_ub,delta_sens,or,or_lb,or_ub,implementation
+FC1,0.4946960567462436,True,0.4889935142790118,0.5001501442409608,0.08418869641356261,0.3209570721034045,,,,,,,
+FC2,,True,,,,,0.5098240824583622,0.7963023039658944,0.05514705882352944,,,,
+FC3,,True,,,,,0.5531170502469968,0.8145914514269891,,,,,
+FC4,,False,,,,,,,,,,,"statsmodels Logit with lineage, sublineage, site, and plate. pyseer was not installed. Genome-wide genotype PCs were not in the development files and were not invented."

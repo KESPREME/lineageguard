@@ -1,0 +1,8 @@
+test,value,pass
+G0-a agreement,0.997168816269129,True
+G0-a R recall,0.9876276512175962,True
+G0-b sensitivity,0.8018927444794953,True
+G0-b specificity,0.9267470371883939,True
+G0-d floor,0.8018927444794953,True
+G0-e unexplained,0.0,True
+G0-f hashes,1.0,True

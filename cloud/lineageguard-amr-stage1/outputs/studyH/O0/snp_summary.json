@@ -1,0 +1,17 @@
+{
+  "n_cohort": 11289,
+  "n_nonindel_keys": 396949,
+  "n_frequency_window": 10337,
+  "n_after_shared_position_filter": 10212,
+  "n_biallelic": 10212,
+  "n_amr_in_window": 64,
+  "n_core": 10148,
+  "pc_variance_20": 0.8198694093568258,
+  "pc1_variance": 0.3441951484343854,
+  "fasttree_version": "FastTree 2.1.11 Double precision (No SSE3), command: FastTree -nt -gtr",
+  "n_uncatalogued_etha_nonsyn": 306,
+  "n_clade_restricted_fitch": 1,
+  "n_clade_restricted_knn": 7,
+  "tree_leaves": 11289,
+  "frequency_rule": "non-indel, not null, not minor, count/n in [0.005, 0.995]"
+}

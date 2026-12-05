@@ -1,0 +1,154 @@
+{
+  "label": "post-hoc-informed development (after Studies F and G)",
+  "s": 0.01,
+  "tau": -0.22517993338392062,
+  "lineage_quantiles": {
+    "L1": -1.040820201622377,
+    "L2": -0.22517993338392062,
+    "L3": -1.638015403711699,
+    "L4": -1.7013433848556183
+  },
+  "sha256": {
+    "model_fitch.joblib": "f8509247abfb945c13f343fb6a304001da2f86937cdcbeeb1e54ee3f983cd28b",
+    "model_unsplit.joblib": "cbcbf8a1cb695bce2f925b0b9d7811f9a55c81ddccc8c42a53c4d43b6933702a",
+    "model_knn.joblib": "692aa469b2e63ddf560cc518b2c9d337eef0d74b106d811844e8b2947bb211fc"
+  },
+  "coefficients_standardized": {
+    "fitch": {
+      "lof": -0.09758331438048719,
+      "promoter": 0.40706120863165535,
+      "conv_nonsyn": 1.2990640818616257,
+      "clade_nonsyn": 0.05278382069857905,
+      "conv_blosum": -0.26699269484884125,
+      "clade_blosum": 0.0,
+      "conv_dosage": -0.5549094254742034,
+      "clade_dosage": 0.05278382069857905,
+      "conv_min_rsa": -0.16228588286836554,
+      "clade_min_rsa": 0.05278382069857905,
+      "conv_min_dist": -0.2944147447569057,
+      "clade_min_dist": 0.05278382069857948,
+      "inh_fab": 0.10388917703775341
+    },
+    "unsplit": {
+      "lof": -0.09563956763870916,
+      "promoter": 0.40644954425097174,
+      "nonsyn": 1.2966474781954043,
+      "blosum": -0.2258677269925097,
+      "dosage": -0.511782107892264,
+      "min_rsa": -0.14377380199777862,
+      "min_dist": -0.2596084823437609,
+      "inh_fab": 0.10666241685930114
+    },
+    "knn": {
+      "lof": -0.07280571851362946,
+      "promoter": 0.4149488513437616,
+      "conv_nonsyn": 0.9931546777880548,
+      "clade_nonsyn": 0.24602016097869028,
+      "conv_blosum": -0.18070406288494323,
+      "clade_blosum": 0.30620302426927776,
+      "conv_dosage": -0.26477333056595054,
+      "clade_dosage": 0.24602016097869028,
+      "conv_min_rsa": -0.08100481185791643,
+      "clade_min_rsa": -0.43225090081601336,
+      "conv_min_dist": -0.19039964729523323,
+      "clade_min_dist": 0.35119856714655434,
+      "inh_fab": 0.1102839928766659
+    }
+  },
+  "intercept": {
+    "fitch": -3.9002196932950235,
+    "unsplit": -3.8899236211917243,
+    "knn": -3.9748983409264844
+  },
+  "in_sample_spend": [
+    {
+      "lineage": "L1",
+      "n_s": 457,
+      "flagged_s": 1,
+      "spend": 0.002188183807439825
+    },
+    {
+      "lineage": "L2",
+      "n_s": 3110,
+      "flagged_s": 78,
+      "spend": 0.02508038585209003
+    },
+    {
+      "lineage": "L3",
+      "n_s": 733,
+      "flagged_s": 2,
+      "spend": 0.002728512960436562
+    },
+    {
+      "lineage": "L4",
+      "n_s": 4681,
+      "flagged_s": 1,
+      "spend": 0.00021362956633198035
+    }
+  ],
+  "lolo_spend": [
+    {
+      "held": "L1",
+      "tau": -0.22517993338392062,
+      "rule": "frozen tau from the all-lineage fit",
+      "L1": null,
+      "L2": 0.0077170418006430866,
+      "L3": 0.001364256480218281,
+      "L4": 0.00021362956633198035,
+      "held_spend": 0.0,
+      "held_n_s": 457
+    },
+    {
+      "held": "L2",
+      "tau": -0.22517993338392062,
+      "rule": "frozen tau from the all-lineage fit",
+      "L1": 0.006564551422319475,
+      "L2": null,
+      "L3": 0.002728512960436562,
+      "L4": 0.000640888698995941,
+      "held_spend": 0.031189710610932477,
+      "held_n_s": 3110
+    },
+    {
+      "held": "L3",
+      "tau": -0.22517993338392062,
+      "rule": "frozen tau from the all-lineage fit",
+      "L1": 0.002188183807439825,
+      "L2": 0.02508038585209003,
+      "L3": null,
+      "L4": 0.00021362956633198035,
+      "held_spend": 0.002728512960436562,
+      "held_n_s": 733
+    },
+    {
+      "held": "L4",
+      "tau": -0.22517993338392062,
+      "rule": "frozen tau from the all-lineage fit",
+      "L1": 0.002188183807439825,
+      "L2": 0.005787781350482315,
+      "L3": 0.0,
+      "L4": null,
+      "held_spend": 0.0004272591326639607,
+      "held_n_s": 4681
+    }
+  ],
+  "n": 9281,
+  "n_r": 300,
+  "fitch_restricted_alleles": [
+    "N345K"
+  ],
+  "knn_restricted_alleles": [
+    "A381P",
+    "N345K",
+    "P334A",
+    "P378L",
+    "S266R",
+    "T314I",
+    "T453I"
+  ],
+  "gemme": "not installed; the GEMME sensitivity model was not fit",
+  "stamps": {
+    "utc": "2026-11-14T15:08:12.021684+00:00",
+    "ist": "2026-11-14T20:38:12.021684+05:30"
+  }
+}

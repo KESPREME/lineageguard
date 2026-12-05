@@ -1,0 +1,73 @@
+{
+  "stamps": {
+    "utc": "2026-11-10T20:35:11.291413+00:00",
+    "ist": "2026-11-11T02:05:11.291413+05:30"
+  },
+  "sealed_files_opened": false,
+  "model_called": false,
+  "tokenizer_sha256": "382cc235b56c725945e149cc25f191da667c836655efd0857b004320e90e91ea",
+  "bootstrap_stability": "null on every row; no per-block stability statistic was computed",
+  "who_tier_and_genomic_position": "null when the grade table does not carry them",
+  "folds": {
+    "L4": {
+      "RIF": {
+        "blocks": 127,
+        "characters": 88612,
+        "tokens": 31839,
+        "chunks_at_20": 7,
+        "x1_characters": 80604,
+        "x1_tokens": 26208,
+        "pack_sha256": "b8ee49d1d03e8fd9c2ad118515826fd155c5f87bf717a33023cb18028ede712a"
+      },
+      "INH": {
+        "blocks": 74,
+        "characters": 52207,
+        "tokens": 18261,
+        "chunks_at_20": 4,
+        "x1_characters": 47177,
+        "x1_tokens": 14870,
+        "pack_sha256": "ef9a9d45e370a2fae28a4227f04d0dd692bee728344b635ae67b0c84628983b1"
+      }
+    },
+    "L2": {
+      "RIF": {
+        "blocks": 146,
+        "characters": 101442,
+        "tokens": 36554,
+        "chunks_at_20": 8,
+        "x1_characters": 92439,
+        "x1_tokens": 30141,
+        "pack_sha256": "000de47fd578d3bd79aec1bb3f2f7b26882599d8d4084f642d1e9a2fece13e0b"
+      },
+      "INH": {
+        "blocks": 94,
+        "characters": 65855,
+        "tokens": 23177,
+        "chunks_at_20": 5,
+        "x1_characters": 59733,
+        "x1_tokens": 18966,
+        "pack_sha256": "8e2958acad5fa0de1bc70f4fe3f77d28d5fea05caac3f32769bfbe9898a58969"
+      }
+    },
+    "L3": {
+      "RIF": {
+        "blocks": 196,
+        "characters": 135098,
+        "tokens": 48823,
+        "chunks_at_20": 10,
+        "x1_characters": 123047,
+        "x1_tokens": 40207,
+        "pack_sha256": "814d39c0ea6fe48454b1f1a3d3672290148acce3e1dacd196311ea44f0430c5f"
+      },
+      "INH": {
+        "blocks": 104,
+        "characters": 72775,
+        "tokens": 25685,
+        "chunks_at_20": 6,
+        "x1_characters": 65881,
+        "x1_tokens": 20967,
+        "pack_sha256": "ad9bc7a2c5931629411c6ff753885b28761eaf427ea1abc77ad8ed4d07d9f083"
+      }
+    }
+  }
+}
