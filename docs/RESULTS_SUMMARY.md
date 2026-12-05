@@ -100,10 +100,6 @@ Source: `amr-active-learning/v7/v8_candidate_plan.md`, `amr-active-learning/v7/v
 - Pan-genome and SNP scan: lineage markers only. It does not transfer.
 - Status: no result is both novel and confirmatory.
 
-## Trading desk
+## Finance work
 
-Source: `trading-desk/audit/phase0-completion.json`, `trading-desk/procurement/TRI_VALIDATION.md`.
-
-- Phase 0 status: `INCOMPLETE_BLOCKED`. No ledger, no tests run.
-- NIFTY 50 TRI and NTR validation: 28 files, 6,805 unique sessions from 1999-06-30 to 2026-11-06, 0 parse failures, 0 duplicate dates. The data files are not in this repository.
-- Phase 1A to 1C.0 results are UNVERIFIED until `cloud/quant-desk/` is imported.
+The trading desk is not in this repository. It is in [KESPREME/quantdesk](https://github.com/KESPREME/quantdesk).

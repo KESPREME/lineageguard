@@ -1,6 +1,8 @@
 # LineageGuard and related research work
 
-This repository collects the research work done for Nipun Gupta, SRM Institute of Science and Technology, Kattankulathur. It holds three projects, the research-review logs, and placeholders for two cloud repositories whose history is imported separately.
+This repository collects the tuberculosis and antimicrobial-resistance research work done for Nipun Gupta, SRM Institute of Science and Technology, Kattankulathur. It holds two projects, the research-review logs, and a placeholder for one cloud repository whose history is imported separately.
+
+The finance work lives in a separate repository: [KESPREME/quantdesk](https://github.com/KESPREME/quantdesk).
 
 All results are development-stage associations. No result is a clinical validation. No sealed test label was opened.
 
@@ -10,7 +12,7 @@ All results are development-stage associations. No result is a clinical validati
 - Human authors of the LineageGuard paper, as written in `lineageguard-tb/paper/ieee/LineageGuard_IEEE.tex`: Nipun Gupta, Moksh Maheshwari, A. Robert Singh.
 - No AI is an author. Some internal notes carry a "Prepared by Grok Bot (research assistant)" process line. That line records who drafted the note. It is not an authorship claim.
 - Locked plan files were left byte-exact, so their recorded hashes still match. See `docs/PROVENANCE.md`.
-- Git author email on the commits made for this repository is the placeholder `nipun.gupta@example.invalid`. Rewrite it before you publish if you want a real address.
+- Git author and committer on every commit in this repository is `Nipun Gupta <71698290+KESPREME@users.noreply.github.com>`.
 
 ## Projects
 
@@ -22,17 +24,13 @@ A study of whether language-model-guided editing or machine-learning rescue of a
 
 A redesign of an active-learning method for antimicrobial-resistance prediction under lineage shift, from plan v1 to v8. The plan v5.1 headroom screen passed 0 of 11 pairs. The plan v6.0 screen passed 1 pair and closed as a null. The locked plan v7 leave-one-cluster-out test found 5 eligible clusters where 6 were required, so stop rule S2 applied and claims A and B were not tested. The v8 prototypes are exploratory, tried after all held-out labels had been seen, and are not novel. There is no positive novel result. See `amr-active-learning/README.md`.
 
-### Trading desk (`trading-desk/`)
-
-A paper-only quantitative trading desk for Indian cash equities, with trading disabled. This repository holds only the Phase 0 audit files and the NIFTY 50 TRI validation notes. Phase 0 is recorded as `INCOMPLETE_BLOCKED`. Phase 1A to 1C is UNVERIFIED until the Quant Desk cloud repository is imported. See `trading-desk/README.md`.
-
 ### Research-review logs (`research-review-logs/`)
 
 Prompts and responses from the Gemini (Neon and Argon) critique rounds, and a novelty search script. See `research-review-logs/README.md`.
 
-### Cloud repositories (`cloud/`)
+### Cloud repository (`cloud/`)
 
-`cloud/lineageguard-amr-stage1/` and `cloud/quant-desk/` are placeholders. Their history is imported separately.
+`cloud/lineageguard-amr-stage1/` is a placeholder. Its history is coming and is imported separately.
 
 ## Repository map
 
@@ -42,10 +40,9 @@ docs/                    diagrams, results summary, provenance
 lineageguard-tb/         TB project: protocol, stage reports, paper, scripts
 amr-active-learning/     AMR plans v1 to v8, pilots, LOCO results
   lgal/                  lgal package with its own history (git subtree)
-trading-desk/            Phase 0 audit files, TRI procurement notes
 research-review-logs/    Gemini critique logs, novelty search
 tools/                   md2docx.py
-cloud/                   placeholders for two cloud repositories
+cloud/                   placeholder for the LineageGuard-AMR stage 1 cloud repository
 ```
 
 Regenerate the file count with `git ls-files | wc -l`.
@@ -55,7 +52,6 @@ Regenerate the file count with `git ls-files | wc -l`.
 - `docs/TIMELINE.md`: project timeline.
 - `docs/LINEAGEGUARD_PIPELINE.md`: TB stages 1 to 8, Studies E to H, genotyping bridges.
 - `docs/AMR_AL_EVOLUTION.md`: plans v5 to v8 and the v7 leave-one-cluster-out design.
-- `docs/TRADING_DESK_PHASES.md`: trading desk phases.
 - `docs/RESULTS_SUMMARY.md`: result tables copied from the reports.
 - `docs/PROVENANCE.md`: data sources, locked hashes, the lgal hash map, deviations.
 
@@ -67,8 +63,7 @@ GitHub renders the mermaid diagrams in these files.
 |---|---|---|
 | LineageGuard TB | Development only. Freeze 1 not tagged. Study H exploratory. | No gate passed |
 | AMR active learning | Plan v7 locked and run. Claims A and B not tested. v8 exploratory. | None |
-| Trading desk | Phase 0 incomplete. Phase 1A to 1C UNVERIFIED. | Not applicable |
-| Cloud imports | Pending | Not applicable |
+| Cloud import (stage 1) | Pending | Not applicable |
 
 ## How to reproduce
 
@@ -95,7 +90,6 @@ Exact versions of the full environments were not recorded for every script. Trea
 - Sealed label ciphertexts, keys, and custodian files.
 - Raw and large data: genome assemblies, feature matrices, VCFs, parquet tables, virtual environments.
 - Third-party papers, PDFs and scraped web pages. Our own notes that cite them stay.
-- NSE and exchange data files, because redistribution is restricted.
 - Per-genome phenotype tables and held-out prediction files.
 
 ## License

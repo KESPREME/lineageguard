@@ -11,9 +11,8 @@
 | Yu et al. AMR_prediction GitHub repository | Split tables, E. coli data | The repository named in the Yu et al. paper |
 | BV-BRC public genome API | Assemblies for AMRFinderPlus | https://www.bv-brc.org |
 | AMRFinderPlus 4.2.7, database 2026-10-29.1 | Gene and mutation features | NCBI AMRFinderPlus |
-| NSE Indices NIFTY 50 TRI and NTR history | Trading desk benchmark validation | https://www.niftyindices.com/reports/historical-data |
 
-None of these files is in the repository. The NSE files are excluded because exchange terms restrict redistribution. `trading-desk/procurement/TRI_VALIDATION.md` lists the manual download steps.
+None of these files is in the repository. The trading desk and its TRI validation notes are in [KESPREME/quantdesk](https://github.com/KESPREME/quantdesk).
 
 ## Locked plan hashes
 
@@ -39,17 +38,17 @@ LineageGuard tags and hashes recorded in the reports: Study G plan tag `studyG-p
 
 ## lgal history rewrite and hash map
 
-The original lgal commits had an AI-assistant author identity and a local placeholder identity (`lgal@localhost`). The history was rewritten so every commit has author and committer `Nipun Gupta <nipun.gupta@example.invalid>`. Tree contents are unchanged. Commit hashes changed, so text in older files that cites an old hash points to the new hash below. `amr-active-learning/PLAN_v6.0.lock` and `amr-active-learning/lgal/docs/PLAN_v6.0.lock` cite the old hash `aba06b3` and were not edited.
+The original lgal commits had an AI-assistant author identity and a local placeholder identity (`lgal@localhost`). The history was rewritten twice. Tree contents are unchanged. The first rewrite set the author and committer to `Nipun Gupta <nipun.gupta@example.invalid>`. A later rewrite set them to `Nipun Gupta <71698290+KESPREME@users.noreply.github.com>`. Commit hashes changed each time. `amr-active-learning/PLAN_v6.0.lock` and `amr-active-learning/lgal/docs/PLAN_v6.0.lock` cite the original hash `aba06b3` and were not edited.
 
-| Old hash | New hash |
-|---|---|
-| `aba06b34bfde39b00abdb5b4d6f968583a73f158` | `8d362be603bad4cabfa6faa25bb3c58c28b2fb5e` |
-| `4e007a6a5a280aca0911556fab780cda2319bc87` | `7f1a64c9b8737246b5d767c9b97dd8bc4bbf8dea` |
-| `f2a07e263093f07fbd0d70a89e29d580a8579d19` | `51114c25d16ce7671081b4aa74b3ce52fe2ccfc2` |
-| `da92fff309e3211c6031c82ba5bc383adeaddc43` | `1505fec1c02e99b55eadcd23546b6bd5ed2a4b65` |
-| `b8ec00b959b82b55c9b42cabed11ad340f30a7bc` | `0b1b6408f1a60b4cfc97c5dfecac725fe66cd679` |
-| `a3283f1307378fc51b7ebe58815d3976773768ea` | `e01402170a8484a6b108a35030b118b5f2dbcdbe` |
-| `9baa00c69d5d93b3a2ca98d3339f7d06a67b6d7e` | `86b9bc157ef5c49f7c3ccf86de8c8db52fba80ab` |
+| Original | After first rewrite | In this repository |
+|---|---|---|
+| `aba06b34bfde39b00abdb5b4d6f968583a73f158` | `8d362be603bad4cabfa6faa25bb3c58c28b2fb5e` | `48b7f182a7e2c71b2da2ccf70545541fde3d3183` |
+| `4e007a6a5a280aca0911556fab780cda2319bc87` | `7f1a64c9b8737246b5d767c9b97dd8bc4bbf8dea` | `0ac801c6eb543b8cda237217ebe0319fe7ee94ee` |
+| `f2a07e263093f07fbd0d70a89e29d580a8579d19` | `51114c25d16ce7671081b4aa74b3ce52fe2ccfc2` | `05702d2b3563854fc4028d84e89623bba5f9bf10` |
+| `da92fff309e3211c6031c82ba5bc383adeaddc43` | `1505fec1c02e99b55eadcd23546b6bd5ed2a4b65` | `7b14a5062c2ebf213da3b28fe6e2c3932858a979` |
+| `b8ec00b959b82b55c9b42cabed11ad340f30a7bc` | `0b1b6408f1a60b4cfc97c5dfecac725fe66cd679` | `5dedece9c959ea43a52bc3d5a3063ad599e4013f` |
+| `a3283f1307378fc51b7ebe58815d3976773768ea` | `e01402170a8484a6b108a35030b118b5f2dbcdbe` | `5eeaf1d4adbc9e4be991e4fcb5d869c399945335` |
+| `9baa00c69d5d93b3a2ca98d3339f7d06a67b6d7e` | `86b9bc157ef5c49f7c3ccf86de8c8db52fba80ab` | `4b36ce7e5d330f2d660963884031d6163f892e57` |
 
 The history is in this repository through `git subtree add` at `amr-active-learning/lgal/`.
 
