@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: LineageGuard
+authors:
+  - family-names: Gupta
+    given-names: Nipun
+    affiliation: SRM Institute of Science and Technology, Kattankulathur
+repository-code: https://github.com/KESPREME/lineageguard

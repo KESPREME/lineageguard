@@ -1,0 +1,338 @@
+{
+  "PPE35": {
+    "locus": "Rv1918c",
+    "uniprot": "Q79FI8",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv0010c": {
+    "locus": "Rv0010c",
+    "uniprot": "P9WMA3",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv0678": {
+    "locus": "Rv0678",
+    "uniprot": "I6Y8F7",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv1129c": {
+    "locus": "Rv1129c",
+    "uniprot": "O06581",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv1258c": {
+    "locus": "Rv1258c",
+    "uniprot": "P9WJX9",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv1453": {
+    "locus": "Rv1453",
+    "uniprot": "O06807",
+    "dejesus_call": "GA",
+    "is_essential": 0,
+    "snippet": "Disruption of this gene provides a growth advantage for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv2477c": {
+    "locus": "Rv2477c",
+    "uniprot": "P9WQK3",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv2680": {
+    "locus": "Rv2680",
+    "uniprot": "O86317",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv2752c": {
+    "locus": "Rv2752c",
+    "uniprot": "P9WGZ9",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv2983": {
+    "locus": "Rv2983",
+    "uniprot": "P9WP83",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv3083": {
+    "locus": "Rv3083",
+    "uniprot": "P9WNF7",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "Rv3236c": {
+    "locus": "Rv3236c",
+    "uniprot": "L7N665",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "aftB": {
+    "locus": "Rv3805c",
+    "uniprot": "O53582",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "alr": {
+    "locus": "Rv3423c",
+    "uniprot": "P9WQA9",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "atpE": {
+    "locus": "Rv1305",
+    "uniprot": "P9WPS1",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "bacA": {
+    "locus": "Rv1819c",
+    "uniprot": "P9WQI9",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "ccsA": {
+    "locus": "Rv0529",
+    "uniprot": "O06393",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "cycA": {
+    "locus": "Rv1704c",
+    "uniprot": "O33203",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "ddlA": {
+    "locus": "Rv2981c",
+    "uniprot": "P9WP31",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "ddn": {
+    "locus": "Rv3547",
+    "uniprot": "P9WP15",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "dnaA": {
+    "locus": "Rv0001",
+    "uniprot": "P9WNW3",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "eis": {
+    "locus": "Rv2416c",
+    "uniprot": "P9WFK7",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "embB": {
+    "locus": "Rv3795",
+    "uniprot": "P9WNL7",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "embR": {
+    "locus": "Rv1267c",
+    "uniprot": "P9WGJ9",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "ethA": {
+    "locus": "Rv3854c",
+    "uniprot": "P9WNF9",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "fabG1": {
+    "locus": "Rv1483",
+    "uniprot": "P9WGT3",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "fbiA": {
+    "locus": "Rv3261",
+    "uniprot": "P9WP81",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "fbiB": {
+    "locus": "Rv3262",
+    "uniprot": "P9WP79",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "fbiC": {
+    "locus": "Rv1173",
+    "uniprot": "P9WP77",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "fgd1": {
+    "locus": "Rv0407",
+    "uniprot": "P9WNE1",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "gid": {
+    "locus": "Rv3919c",
+    "uniprot": "P9WGW9",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "glpK": {
+    "locus": "Rv3696c",
+    "uniprot": "P9WPK1",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "gyrA": {
+    "locus": "Rv0006",
+    "uniprot": "P9WG47",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "gyrB": {
+    "locus": "Rv0005",
+    "uniprot": "P9WG45",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "inhA": {
+    "locus": "Rv1484",
+    "uniprot": "P9WGR1",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "katG": {
+    "locus": "Rv1908c",
+    "uniprot": "P9WIE5",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "lpqB": {
+    "locus": "Rv3244c",
+    "uniprot": "P9WK37",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "mshA": {
+    "locus": "Rv0486",
+    "uniprot": "P9WMY7",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "mshC": {
+    "locus": "Rv2130c",
+    "uniprot": "P9WJM9",
+    "dejesus_call": "GD",
+    "is_essential": 0,
+    "snippet": "Disruption of this gene results in growth defect of H37Rv in vitro, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "mtrB": {
+    "locus": "Rv3245c",
+    "uniprot": "P9WGK9",
+    "dejesus_call": "GD",
+    "is_essential": 0,
+    "snippet": "Disruption of this gene results in growth defect of H37Rv in vitro, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "pepQ": {
+    "locus": "Rv2535c",
+    "uniprot": "I6YDN6",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "pncA": {
+    "locus": "Rv2043c",
+    "uniprot": "I6XD65",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "rplC": {
+    "locus": "Rv0701",
+    "uniprot": "P9WH87",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "rpoB": {
+    "locus": "Rv0667",
+    "uniprot": "P9WGY9",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "rpsA": {
+    "locus": "Rv1630",
+    "uniprot": "P9WH43",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "rpsL": {
+    "locus": "Rv0682",
+    "uniprot": "P9WH63",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "tlyA": {
+    "locus": "Rv1694",
+    "uniprot": "P9WJ63",
+    "dejesus_call": "NE",
+    "is_essential": 0,
+    "snippet": "Non-essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  },
+  "ubiA": {
+    "locus": "Rv3806c",
+    "uniprot": "P9WFR5",
+    "dejesus_call": "ES",
+    "is_essential": 1,
+    "snippet": "Essential gene for in vitro growth of H37Rv, by analysis of saturated Himar1 transposon libraries (see DeJesus et al. 2017)."
+  }
+}

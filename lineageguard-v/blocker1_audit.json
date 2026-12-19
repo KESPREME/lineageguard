@@ -1,0 +1,203 @@
+{
+  "audit": {
+    "code4": {
+      "hygiene": {
+        "total_code_rows": 258,
+        "non_missense_pattern": 51,
+        "synonymous": 0,
+        "mmpL5": 0,
+        "pos1_start": 0,
+        "kept": 207
+      },
+      "total_rows": 207,
+      "unique_pairs": 185,
+      "overlap_count": 18,
+      "overlap_pairs": [
+        [
+          "Rv0678",
+          "C46R"
+        ],
+        [
+          "Rv0678",
+          "I67S"
+        ],
+        [
+          "Rv0678",
+          "M146T"
+        ],
+        [
+          "gyrB",
+          "A403S"
+        ],
+        [
+          "katG",
+          "S315I"
+        ],
+        [
+          "pncA",
+          "A46V"
+        ],
+        [
+          "pncA",
+          "D63G"
+        ],
+        [
+          "pncA",
+          "F58S"
+        ],
+        [
+          "pncA",
+          "G105V"
+        ],
+        [
+          "pncA",
+          "G17D"
+        ],
+        [
+          "pncA",
+          "G78V"
+        ],
+        [
+          "pncA",
+          "K96N"
+        ],
+        [
+          "pncA",
+          "P54S"
+        ],
+        [
+          "pncA",
+          "T100P"
+        ],
+        [
+          "pncA",
+          "V125F"
+        ],
+        [
+          "pncA",
+          "V7A"
+        ],
+        [
+          "pncA",
+          "W119R"
+        ],
+        [
+          "rpoB",
+          "E250G"
+        ]
+      ],
+      "unseen_unique_pairs": 167,
+      "unseen_rows": 189,
+      "emerging_genes": [
+        "PPE35",
+        "Rv0010c",
+        "Rv1129c",
+        "Rv1258c",
+        "Rv2477c",
+        "Rv2680",
+        "Rv2752c",
+        "Rv3083",
+        "Rv3236c",
+        "aftB",
+        "bacA",
+        "ccsA",
+        "dnaA",
+        "embR",
+        "glpK",
+        "lpqB",
+        "mshA",
+        "mtrB",
+        "rpsA",
+        "ubiA"
+      ]
+    },
+    "code5": {
+      "hygiene": {
+        "total_code_rows": 6683,
+        "non_missense_pattern": 6643,
+        "synonymous": 0,
+        "mmpL5": 0,
+        "pos1_start": 0,
+        "kept": 40
+      },
+      "total_rows": 40,
+      "unique_pairs": 39,
+      "overlap_count": 2,
+      "overlap_pairs": [
+        [
+          "ddn",
+          "L49P"
+        ],
+        [
+          "rpoB",
+          "T444A"
+        ]
+      ],
+      "unseen_unique_pairs": 37,
+      "unseen_rows": 38,
+      "emerging_genes": [
+        "Rv1453",
+        "alr",
+        "cycA",
+        "ddlA",
+        "mshC"
+      ]
+    }
+  },
+  "all_emerging": [
+    "PPE35",
+    "Rv0010c",
+    "Rv1129c",
+    "Rv1258c",
+    "Rv1453",
+    "Rv2477c",
+    "Rv2680",
+    "Rv2752c",
+    "Rv3083",
+    "Rv3236c",
+    "aftB",
+    "alr",
+    "bacA",
+    "ccsA",
+    "cycA",
+    "ddlA",
+    "dnaA",
+    "embR",
+    "glpK",
+    "lpqB",
+    "mshA",
+    "mshC",
+    "mtrB",
+    "rpsA",
+    "ubiA"
+  ],
+  "cryptic_covered_emerging": [
+    "PPE35",
+    "Rv0010c",
+    "Rv1129c",
+    "Rv1258c",
+    "Rv1453",
+    "Rv2477c",
+    "Rv2680",
+    "Rv2752c",
+    "Rv3083",
+    "Rv3236c",
+    "aftB",
+    "alr",
+    "bacA",
+    "ccsA",
+    "cycA",
+    "ddlA",
+    "dnaA",
+    "embR",
+    "glpK",
+    "lpqB",
+    "mshA",
+    "mshC",
+    "mtrB",
+    "rpsA",
+    "ubiA"
+  ],
+  "cryptic_absent_emerging": [],
+  "pos1_examples": []
+}
