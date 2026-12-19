@@ -1,0 +1,14 @@
+# Derived from imports in lineageguard-v/*.py.
+# pandas.read_parquet / DataFrame.to_parquet also need pyarrow.
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+torch
+transformers
+pyarrow
+openpyxl
+biopython
+duckdb
+requests

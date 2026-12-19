@@ -8,7 +8,14 @@ venv/
 *-venv/
 node_modules/
 *.aux
+*.log
 *.log.tmp
+
+# LineageGuard-V caches and structure downloads
+esm2_cache/
+**/esm2_cache/
+pdbs/
+**/pdbs/
 
 # Secrets and keys (never commit)
 .env
@@ -39,6 +46,18 @@ data_g/
 **/loco/data/
 **/dev_sanity/data/
 **/dev856_annot/fna/
+# Raw WHO catalogues and CRyPTIC tables used by LineageGuard-V
+panel_sources/
+**/panel_sources/
+B09961-eng.xlsx
+mycobrowser_H37Rv.txt
+who_v2_*.parquet
+who_v3_*.parquet
+MUTATIONS.parquet
+PREDICTIONS.parquet
+EFFECTS.parquet
+GENOMES.parquet
+UKMYC_PHENOTYPES.parquet
 *.npy
 *.npz
 *.pkl
@@ -54,6 +73,7 @@ data_g/
 *.fasta
 *.fna
 *.fa
+*.xlsx
 
 # Third-party sources and scraped dumps
 *_sources/
